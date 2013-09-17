@@ -17,7 +17,7 @@ This is a common practice in OWL and RDF, and is also possible in '''-ontop-''' 
 
 === The database ===
 
-As usual, before we start, make sure you have the tutorial database, in this case the **StudentEnrollment** database. The StudentEnrollment database consists of 3 tables with a many-to-many relation. Download [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/InstallingTutorialDatabases/enrollment.sql enrollment.sql] [[Image(http://scarsdalebaseball.vnsports.com/images/icon_new.gif)]]. If you have not installed it, see [https://babbage.inf.unibz.it/trac/obdapublic/wiki/InstallingTutorialDatabases#StudentEnrollment Installing the Tutorial Databases] and return here when you've completed the installation. 
+As usual, before we start, make sure you have the tutorial database, in this case the '''StudentEnrollment'''  database. The StudentEnrollment database consists of 3 tables with a many-to-many relation. Download [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/InstallingTutorialDatabases/enrollment.sql enrollment.sql] [[Image(http://scarsdalebaseball.vnsports.com/images/icon_new.gif)]]. If you have not installed it, see [https://babbage.inf.unibz.it/trac/obdapublic/wiki/InstallingTutorialDatabases#StudentEnrollment Installing the Tutorial Databases] and return here when you've completed the installation. 
 
 The usual case for having ''n''-ary relationship (n>2) is when a table introduces a [http://en.wikipedia.org/wiki/Compound_key compound key]. That is, when some components determine the value of others. For example, in the case of this example Student + Course + Semester determine the Score value (see the figure below).
 

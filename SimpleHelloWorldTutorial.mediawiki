@@ -5,7 +5,7 @@ __TOC__
 
 In this tutorial, we are going to show a very simple usage of [[ObdalibQuestMappinglanguage| mappings]] and [[ObdalibQuestQuerylanguage| queries]]. At the beginning, we will create mapping assertions between an ontology and a relational database using '''-ontopPro-''' and then do queries using [http://www.w3.org/TR/rdf-sparql-query/ SPARQL] and our '''Quest''' reasoner. The setting for the <tt>data mode</tt> is '''Virtual RDF Graph''' (previously known as '''Virtual ABox''' mode). Quest offers also another data mode: '''Classic RDF Graph''' (aka '''Classic ABox''' mode) which will be another topic for another tutorial.
 
-This tutorial assumes that you are familiar with Protégé. If not, please check [http://protege.stanford.edu/ Protégé's website] for an introduction.  You also need a pre-installed **HelloWorld** database for the data source. If you have not installed it, see [[InstallingTutorialDatabases| Installing the Tutorial Databases]] and return here when you've completed the installation. 
+This tutorial assumes that you are familiar with Protégé. If not, please check [http://protege.stanford.edu/ Protégé's website] for an introduction.  You also need a pre-installed '''HelloWorld'''  database for the data source. If you have not installed it, see [[InstallingTutorialDatabases| Installing the Tutorial Databases]] and return here when you've completed the installation. 
 
 === The Hello World SQL database ===
 
@@ -52,7 +52,7 @@ Now we will create a small ontology that will accommodate the database. We are u
 
 [[Image(protege-workspace.png, 600px, margin-left=20)]]
 
-We now start constructing the ontology by defining the **Classes**, **Object properties**, and **Data properties**. First, let's create a [[span(Person, style=font-family:monospace;color:#E9AB17)]] class. Go to the "Classes" tab and click on "Add subclass" icon [[Image(add-subclass.png)]] and type "Person" in the dialog box.
+We now start constructing the ontology by defining the '''Classes''' , **Object properties**, and **Data properties**. First, let's create a [[span(Person, style=font-family:monospace;color:#E9AB17)]] class. Go to the "Classes" tab and click on "Add subclass" icon [[Image(add-subclass.png)]] and type "Person" in the dialog box.
 
 [[Image(create-class.png, 600px, margin-left=20)]]
 
@@ -101,7 +101,7 @@ SELECT pid FROM person
 
 [[Image(new-mapping-dialog.png, 380px, margin-left=20)]]
 
-Repeat the above steps to create two additional mappings. **Note**: The table cells below indicate **Source (SQL Query)** --> **Target (Triple Template)**
+Repeat the above steps to create two additional mappings. '''Note''' : The table cells below indicate **Source (SQL Query)** --> **Target (Triple Template)**
 <pre>
 #td style="font-family:monospace;font-size:13px;" width=300px
 select pid_1, pid_2 from [[span(says_hello, style=color:#7E2217)]]

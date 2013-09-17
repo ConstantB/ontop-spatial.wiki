@@ -41,15 +41,15 @@ Translations:
 **'''OWLQuantifiedRestriction<P,F>''' - partial translation, see below
 ***'''OWLCardinalityRestriction<P,F>''' - partial translation, see below
 ***'''OWLDataCardinalityRestriction''' - partial translation, see below
-****'''OWLDataExactCardinalityRestriction''' - no translation
-****'''OWLDataMaxCardinalityRestriction''' - no translation
-****'''OWLDataMinCardinalityRestriction''' - translated only in the case 
+'''''' '''OWLDataExactCardinalityRestriction''' - no translation
+'''''' '''OWLDataMaxCardinalityRestriction''' - no translation
+'''''' '''OWLDataMinCardinalityRestriction''' - translated only in the case 
       of <tt>U min 1</tt> with no nested typing, e.g., <tt>U min 1 xsd:string</tt> has
       no translation
 ***'''OWLObjectCardinalityRestriction''' - partial translation, see below
-****'''OWLObjectExactCardinalityRestriction''' - no translation
-****'''OWLObjectMaxCardinalityRestriction''' - no translation
-****'''OWLObjectMinCardinalityRestriction''' - translated only in the
+'''''' '''OWLObjectExactCardinalityRestriction''' - no translation
+'''''' '''OWLObjectMaxCardinalityRestriction''' - no translation
+'''''' '''OWLObjectMinCardinalityRestriction''' - translated only in the
       case where <tt>R min 1 Thing</tt> as ExistentialConceptDescription, or in 
       the case of <tt>R min 1 OWLDescription</tt>, then translated as 
       QualifiedExistentialConceptDescription only if the OWLDescription
@@ -84,8 +84,8 @@ assertions into assertions in our own API.
     approximations should be taken into account:
 ***Number restrictions. Number restrictions are in general not supported
       except in the case were the restriction are:
-****<tt>R min 1 Thing</tt>. Valid as subsumer or subsumed. This gets translated as <tt>ExistentialConceptDescription</tt>
-****<tt>R min 1 OWLDescription </tt> Valid only as subsumer. This gets translated as 
+'''''' <tt>R min 1 Thing</tt>. Valid as subsumer or subsumed. This gets translated as <tt>ExistentialConceptDescription</tt>
+'''''' <tt>R min 1 OWLDescription </tt> Valid only as subsumer. This gets translated as 
         <tt>QualifiedExistentialConceptDescription</tt> only if the OWLDescription can be
         translated into a general concept description.
 ***OWLObjectIntersectionOf is only allowed to appear as subsumer, in which 

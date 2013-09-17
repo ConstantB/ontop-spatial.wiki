@@ -35,7 +35,7 @@ It is recommended to '''start protege using the run.sh or run.bat''' scripts, so
 This is required in order to use Quest, query using SPARQL and other features of -ontop-. Please also read the [[ObdalibPluginJDBC| JDBC information page]] we have setup to learn about JDBC, download JDBC drivers and find out about JDBC connections.
 
 Adding a new JDBC Driver
-* Open Protege's Preference panel (**Windows** and **Linux**: ''Files > Preferences...'', **MacOS**: ''Protege > Preferences...'') and go to the "JDBC Drives" tab.
+* Open Protege's Preference panel ('''Windows'''  and '''Linux''' : ''Files > Preferences...'', '''MacOS''' : ''Protege > Preferences...'') and go to the "JDBC Drives" tab.
 * Add a new entry. 
 * Type a description (e.g., 'PostgreSQL JDBC Driver')
 * Type the driver's class string (e.g., <tt>org.postgresql.Driver</tt>)

@@ -166,7 +166,7 @@ This makes it easy to copy or move pages to a sub-hierarchy by [[WikiNewPage#ren
 
 In order to link explicitly to a [=#toplevel toplevel] Wiki page,
 use the <tt>wiki:/</tt> prefix.
-Be careful **not** to use the <tt>/</tt> prefix alone, as this corresponds to the
+Be careful '''not'''  to use the <tt>/</tt> prefix alone, as this corresponds to the
 [#Server-relativelinks] syntax and with such a link you will lack the <tt>/wiki/</tt> 
 part in the resulting URL.
 

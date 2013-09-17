@@ -5,7 +5,7 @@ __TOC__
 
 This tutorial completes our introduction to the plugin and query answering in [[ObdalibQuestModes#Virtual| virtual mode]]. The ontology is larger than our previous tutorials in which it consists of 18 Class, 16 Object property and 21 Data property. We have prepared 18 mappings and 11 example queries for you to try. You might experience some of the queries require a significant amount of execution time.
 
-Before you start, you should already have the **StockExchange** database installed. If you have not installed it, see [[InstallingTutorialDatabases| Installing the Tutorial Databases]] and return here when you've completed the installation.
+Before you start, you should already have the '''StockExchange'''  database installed. If you have not installed it, see [[InstallingTutorialDatabases| Installing the Tutorial Databases]] and return here when you've completed the installation.
 
 [[Image(stockexchange-onto.png, 800px)]]
 

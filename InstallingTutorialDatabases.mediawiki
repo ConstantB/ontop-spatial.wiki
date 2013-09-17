@@ -47,7 +47,7 @@ We assume that you're familiar with PostgreSQL and have it installed to your com
 <pre>
 $ psql [dbname] < [infile] [username]
 </pre>
-where ''infile'' is the SQL dump file (*.sql) given by us. The database ''dbname'' is the target database (**Note**: you have to create an empty database first before executing this command). And lastly, the ''username'' is the database owner id. When you execute this command, the system will ask the user password. So, for example, you might execute the command below for installing the HelloWorld database.
+where ''infile'' is the SQL dump file (*.sql) given by us. The database ''dbname'' is the target database ('''Note''' : you have to create an empty database first before executing this command). And lastly, the ''username'' is the database owner id. When you execute this command, the system will ask the user password. So, for example, you might execute the command below for installing the HelloWorld database.
 
 <pre>
 $ psql helloworld < helloworld.sql postgres

@@ -17,8 +17,8 @@ These steps will show you how to create a metadata model for the text file using
   * Model Class = "Relational"
   * Model Type = "Source Model"
   * Model Builder = "Generate File Translator Procedures"
-3. Select **Next**.
-4. Accept all the options and select **Finish**. You should see a new metadata model "bookprices.xmi" in the Model Explorer.
+3. Select '''Next''' .
+4. Accept all the options and select '''Finish''' . You should see a new metadata model "bookprices.xmi" in the Model Explorer.
 5. Save it.
 
 === Create Data Source ===
@@ -30,8 +30,8 @@ These steps will show you how to create a metadata model for the text file using
   [[Image(teiid-flat-file.png, 400px)]]
 
 5. Select "Flat File Data Source" and type "bookprices" in the Name field.
-6. Locate the directory of the text file (e.g., <tt>JBOSS_PATH/server/default/data/teiid/bookprices/</tt>). Select **Finish** to go back to the parent window.
-7. Select **OK** to close the window.
+6. Locate the directory of the text file (e.g., <tt>JBOSS_PATH/server/default/data/teiid/bookprices/</tt>). Select '''Finish'''  to go back to the parent window.
+7. Select '''OK'''  to close the window.
 8. Again, do a right-click and select <tt>Modelling > Create Data Source</tt>.
 9. Type "bookprices-file" in the Data Source Name field.
 10. Select <tt>Use Model Connection Info</tt> option and select "bookprices" as the Source Model (we created this in step 1-5).
@@ -42,19 +42,19 @@ These steps will show you how to create a metadata model for the text file using
 After we have the metadata and deploy the data source, it's time to extend our VDB.
 #Open "bookselling.vdb" in the Model Explorer.
 2. Select the Add icon.
-3. Locate the "bookprices.xmi" in the Project Explorer. Select **OK** and a new row entry is added to the VDB.
+3. Locate the "bookprices.xmi" in the Project Explorer. Select '''OK'''  and a new row entry is added to the VDB.
 4. Make sure the Translator is "file" and rename the JNDI Name to "bookprices-file" (this should follow the data source name).
 5. Save the VDB.
 
 ==== Redeploy the VDB ====
 
 Before we start redeploying the new VDB, we need to activate the file connection (it doesn't go automatically as in JDBC case).
-#Go to "Database Designer" perspective. If you don't see this perspective at the corner top-right, select <tt>Window > Open Perspective > Other...</tt> in the main menu and then select "Database Development". Select **OK**.
-2. Select <tt>ODA Data Sources > Flat File Data Source > bookprices</tt> in the Data Source Explorer. Do a right-click and select **Connect**.
+#Go to "Database Designer" perspective. If you don't see this perspective at the corner top-right, select <tt>Window > Open Perspective > Other...</tt> in the main menu and then select "Database Development". Select '''OK''' .
+2. Select <tt>ODA Data Sources > Flat File Data Source > bookprices</tt> in the Data Source Explorer. Do a right-click and select '''Connect''' .
 
 Now we are ready to redeploy the VDB.
 #Select "bookselling.vdb" in the Model Explorer.
-2. Do a right-click and select <tt>Modelling > Execute VDB</tt>. **Note**: ''If any error message appears, try to undeploy the old VDB and repeat these steps.''
+2. Do a right-click and select <tt>Modelling > Execute VDB</tt>. '''Note''' : ''If any error message appears, try to undeploy the old VDB and repeat these steps.''
 
 ==== Query the VDB ====
 
@@ -76,7 +76,7 @@ If you observe the query string, it is cluttered with the data organization insi
   * Model Name = "bookprices_view"
   * Model Class = "Relational"
   * Model Type = "View Model"
-3. Select **Finish** and save it.
+3. Select '''Finish'''  and save it.
 4. Select the new metadata "bookprices_view.xmi" and select <tt>New Child > Base Table</tt> action. Name the table "tb_prices".
 5. Create three new columns: <tt>New Child > Column</tt>
   * bk_code:int
@@ -102,7 +102,7 @@ select * from tb_prices
 === Working with OBDA Plugin ===
 
 We are going to leave this part as your exercise :) Here's a todo list to remind you:
-#Extend the ontology. **Hint**: You just need to add one data properties called "price".
+#Extend the ontology. '''Hint''' : You just need to add one data properties called "price".
 2. Develop some new mappings.
 3. Create the queries.
 

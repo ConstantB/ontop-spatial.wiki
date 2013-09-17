@@ -229,7 +229,7 @@ Quest works properly, and offers great performance, with any version and any dri
 <pre>
 JDBC URL: jdbc:postgresql://localhost/stockclient1
 Username: user
-Password: ****
+Password: '''''' 
 Driver: org.postgresql.Driver
 </pre> 
 
@@ -244,7 +244,7 @@ An example of the JDBC connection parameters for mysql are:
 <pre>
 JDBC URL: jdbc:mysql://localhost/stockclient1
 Username: user
-Password: ****
+Password: '''''' 
 Driver: com.mysql.jdbc.Driver
 </pre> 
 
@@ -268,7 +268,7 @@ The following is an example of the connection parameters for this driver:
 <pre>
 JDBC URL: jdbc:db2://192.168.8.130:50000/SAMPLE:currentSchema=DB2INST1;
 Username: user
-Password: *****
+Password: '''''' *
 Driver: com.ibm.db2.jcc.DB2Driver
 </pre>
 

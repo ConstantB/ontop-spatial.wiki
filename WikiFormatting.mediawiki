@@ -42,10 +42,10 @@ A few other wiki pages present the advanced features of the Trac wiki markup in 
 |- 
 | colspan=2| <tt>monospaced and nowiki</tt> 
 |- 
-|  <tt>**bold**</tt>, <tt>//italic//</tt>, <tt>**//WikiCreole style//**</tt> 
+|  <tt>'''bold''' </tt>, <tt>//italic//</tt>, <tt>**//WikiCreole style//**</tt> 
 |  \
 |- 
-| colspan=2| **bold**, //italic//, **//WikiCreole style//** 
+| colspan=2| '''bold''' , //italic//, **//WikiCreole style//** 
 |}
 
 |-----------------------------------------------------------
@@ -386,7 +386,7 @@ The Trac wiki supports the following font styles:
 **<s>strike-through</s>
 **<sup>superscript</sup> 
 **<sub>subscript</sub>
-****also bold**, //italic as well//, 
+'''''' also bold**, //italic as well//, 
      and **'' bold italic **'' //(since 0.12)//
   </pre>
 </pre>
@@ -494,9 +494,9 @@ Example:
   <pre>
 **Item 1
 ***Item 1.1
-*****Item 1.1.1   
-*****Item 1.1.2
-*****Item 1.1.3
+'''''' *Item 1.1.1   
+'''''' *Item 1.1.2
+'''''' *Item 1.1.3
 ***Item 1.2
 **Item 2
   * items can start at the beginning of a line
@@ -519,9 +519,9 @@ Example:
 <pre>#td
 *Item 1
 **Item 1.1
-****Item 1.1.1   
-****Item 1.1.2
-****Item 1.1.3
+'''''' Item 1.1.1   
+'''''' Item 1.1.2
+'''''' Item 1.1.3
 **Item 1.2
 *Item 2
 * items can start at the beginning of a line

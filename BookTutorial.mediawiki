@@ -74,7 +74,7 @@ Demonstrate how to create mappings for data properties and how to include these 
 </pre>
 
 We are going to approach each case in **three steps**:
-* The first step looks for any relevant **Classes** or **Object Properties** or **Data Properties** in the ontology, and any relevant **Tables** in the database that match the requirement. 
+* The first step looks for any relevant '''Classes'''  or **Object Properties** or **Data Properties** in the ontology, and any relevant '''Tables'''  in the database that match the requirement. 
 * The second step constructs the OBDA model that maps the data in the database and the classes and properties in the ontology. 
 * Last, the third step tests the OBDA model by executing a query using a reasoner. The query is written using SPARQL.
 
@@ -96,7 +96,7 @@ We define the requirements for this example case as follows:
 
 **Step 1: Analysis of sources and targets**
 From the ontology, we will need to map the following entities:
-  * **Classes**, i.e., [[span(Author, style=font-family:monospace;color:#E9AB17)]],  [[span(Book, style=font-family:monospace;color:#E9AB17)]] and  [[span(Editor, style=font-family:monospace;color:#E9AB17)]].
+  * '''Classes''' , i.e., [[span(Author, style=font-family:monospace;color:#E9AB17)]],  [[span(Book, style=font-family:monospace;color:#E9AB17)]] and  [[span(Editor, style=font-family:monospace;color:#E9AB17)]].
   * **Data properties**, i.e.,  [[span(name, style=font-family:monospace;color:#4AA02C)]] and [[span(title, style=font-family:monospace;color:#4AA02C)]].
 
 Analysing our database we find that the following tables can be used to create mappings for these classes and properties: i.e., [[span(tb_affiliated_writers, style=font-family:monospace;color:#7E2217)]], [[span(tb_books, style=font-family:monospace;color:#7E2217)]] and [[span(tb_editor, style=font-family:monospace;color:#7E2217)]].
@@ -110,7 +110,7 @@ the primary keys of these tables or the titles and names of these. In this case 
 
 Having analysed the tables, now we express this analysis as the following mappings: 
 
-**Note**: We present the mapping as **[Source]** --> **[Target]**.
+'''Note''' : We present the mapping as **[Source]** --> **[Target]**.
 
 * **RE-001**: Query for all the author names. 
 <pre>
@@ -156,7 +156,7 @@ select ed_code,ed_name from [[span(tb_editor, style=color:#7E2217)]]
 </pre>
 
 
-To add these mappings open the "Mapping Manager" tab, select **Books** as the data source and then insert the mappings one by one, clicking on the "create new mapping" button.
+To add these mappings open the "Mapping Manager" tab, select '''Books'''  as the data source and then insert the mappings one by one, clicking on the "create new mapping" button.
 
 Each of these mappings accomplishes three things at the same time, 1. they create URI's for individuals, 2. they state that this individual belongs to a class (is instance of a class) and 3. associate this individual with a value (the name or title). The URI for this individual is defined as a template that gets "filled" using the values that come from the columns in SQL query in the mapping.
 
@@ -206,7 +206,7 @@ We define the requirements for this example case as follows:
 
 **Step 1: Analysing the sources and targets**
 From the ontology we want to map the following entities:
-  * **Classes**, i.e., [[span(EmergingWriter, style=font-family:monospace;color:#E9AB17)]], [[span(AudioBook, style=font-family:monospace;color:#E9AB17)]] and [[span(SpecialEdition, style=font-family:monospace;color:#E9AB17)]]. Notice that these are sub-classes of other classes (see the [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/BookTutorial/books-ontology.png ontology schema]).
+  * '''Classes''' , i.e., [[span(EmergingWriter, style=font-family:monospace;color:#E9AB17)]], [[span(AudioBook, style=font-family:monospace;color:#E9AB17)]] and [[span(SpecialEdition, style=font-family:monospace;color:#E9AB17)]]. Notice that these are sub-classes of other classes (see the [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/BookTutorial/books-ontology.png ontology schema]).
   * **Data properties**, i.e.,  [[span(name, style=font-family:monospace;color:#4AA02C)]],  [[span(title, style=font-family:monospace;color:#4AA02C)]], [[span(dateOfPublication, style=font-family:monospace;color:#4AA02C)]] and [[span(editionNumber, style=color:#4AA02C)]]. Notice that some of these properties are shared between objects belonging to different classes. You will see that we will map them differently, depending on the kind of object attached to the values retrieved from the source (i.e., is it the name of a book, or the name of an author?).
 
 Looking at the database we find that the following tables have data for the previous entities: [[span(tb_on_prob_wr, style=font-family:monospace;color:#7E2217)]], [[span(tb_books, style=font-family:monospace;color:#7E2217)]] and [[span(tb_edition, style=font-family:monospace;color:#7E2217)]]. In one case, tb_books, we have used the rows in this table to already create Book individuals. However, in this new mappings we will refine our SQL query to identify a particular kind of book in this rows, AudioBooks. We know that a row in this table identifies an AudioBook based on the value of the bk_type column.
@@ -214,7 +214,7 @@ Looking at the database we find that the following tables have data for the prev
 [[Image(Case02_db.png)]]
 
 **Step 2: Creating mappings**\\ \\
-Go to the "Mapping Manager" tab, select **Books** as the data source and then insert these following mappings.
+Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then insert these following mappings.
 * **RE-004**: Present all the book titles that are a audio book.
 <pre>
 #td style="font-family:monospace;font-size:13px;" width=450px
@@ -247,8 +247,8 @@ select wr_code,wr_name from [[span(tb_on_prob_wr, style=color:#7E2217)]]
 #td style="font-family:monospace;font-size:13px;" width=620px
 :author/{wr_code}/ a [[span(:EmergingWriter, style=color:#E9AB17)]] ; [[span(:name, style=color:#4AA02C)]] {wr_name} .
 </pre>
-***Note**:
-    > The [[span(EmergingWriter, style=font-family:monospace;color:#E9AB17)]] is a sub-class of [[span(Author, style=font-family:monospace;color:#E9AB17)]]. However, both's classes do **NOT** share the same data source (i.e., one uses the table [[span(tb_on_prob_wr, style=font-family:monospace;color:#7E2217)]] another the table [[span(tb_affiliated_writers, style=font-family:monospace;color:#7E2217)]]). Thus, it is necessary to add new mappings to make sure that emerging writers also have a value for [[span(name, style=font-family:monospace;color:#4AA02C)]].
+*'''Note''' :
+    > The [[span(EmergingWriter, style=font-family:monospace;color:#E9AB17)]] is a sub-class of [[span(Author, style=font-family:monospace;color:#E9AB17)]]. However, both's classes do '''NOT'''  share the same data source (i.e., one uses the table [[span(tb_on_prob_wr, style=font-family:monospace;color:#7E2217)]] another the table [[span(tb_affiliated_writers, style=font-family:monospace;color:#7E2217)]]). Thus, it is necessary to add new mappings to make sure that emerging writers also have a value for [[span(name, style=font-family:monospace;color:#4AA02C)]].
 \\
 * **RE-006**: Present all the date of publication of a special edition.
 <pre>
@@ -343,7 +343,7 @@ We define the requirements for this example case as follows:
   [[Image(Case03_db.png)]]
 
 **Step 2: Creating the mappings**\\ \\
-Go to the "Mapping Manager" tab, select **Books** as the data source and then insert these following mappings.
+Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then insert these following mappings.
 * **RE-007**: Present all the book titles written by a specific author.
 <pre>
 #td style="font-family:monospace;font-size:13px;" width=400px
@@ -357,7 +357,7 @@ select bk_code,wr_id from [[span(tb_authors, style=color:#7E2217)]]
 #td style="font-family:monospace;font-size:13px;" width=600px
 :book/{bk_code}/ [[span(:writtenBy, style=color:#1569C7)]] :author/{wr_id}/ .
 </pre>
-***Note**:
+*'''Note''' :
     > Mapping a relation requires that we create two URI's, one for each individual. To construct the URI's we use URI templates and use the values for the primary key or foreign key as the parameters for these templates. The [[span(writtenBy, style=font-family:monospace;color:#1569C7)]] property uses two foreign keys in [[span(tb_authors, style=font-family:monospace;color:#7E2217)]] table that relates books and writers with respect to authorship. It is important to use the same URI template that we used in the mappings for the classes [[span(Book, style=font-family:monospace;color:#E9AB17)]] and [[span(Author, style=font-family:monospace;color:#E9AB17)]], otherwise we would be introducing new individuals to our model instead of referencing to existing ones. See [[ObdalibQuestMappinglanguage#URIfunctions| URI templates for more information about URI construction]].
 \\
 
@@ -387,12 +387,12 @@ select id_bk,gen_name from  [[span(tb_bk_gen, style=color:#7E2217)]]
 #td style="font-family:monospace;font-size:13px;" width=600px
 :book/{id_bk}/ [[span(:genre, style=color:#4AA02C)]] {gen_name} .
 </pre>
-***Note**:
+*'''Note''' :
     > The [[span(hasEdition, style=font-family:monospace;color:#1569C7)]] property uses a foreign key and a primary key in [[span(tb_edition, style=font-family:monospace;color:#7E2217)]] table that relates books and editions with respect to the book publication. Additionally, we add one more data property for the book (i.e., [[span(genre, style=font-family:monospace;color:#4AA02C)]]) to meet the requirement.
 \\
 
 **Step 3: SPARQL Queries**\\ \\
-Go to the "OBDA Query" tab and use these individual ABox queries to fetch the result from the database. **Note**: Don't forget to '''synchronise the reasoner'''.
+Go to the "OBDA Query" tab and use these individual ABox queries to fetch the result from the database. '''Note''' : Don't forget to '''synchronise the reasoner'''.
 * **RE-007**: Present all the book titles written by a specific author (2 tuples).
 <pre>
 PREFIX : <http://meraka/moss/exampleBooks.owl#>
@@ -400,7 +400,7 @@ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 select distinct ?title where {?x rdf:type :Book. ?x :title ?title. ?x :writtenBy ?y. ?y rdf:type :Author. ?y :name "L.C. Higgs"^^xsd:string}
 </pre>
-***Note**:
+*'''Note''' :
     > We put "L.C. Higgs" as the author.
 \\
 
@@ -421,7 +421,7 @@ select distinct ?title ?author ?genre ?edition where {
   ?y a :Author; :name ?author. 
   ?z a :Edition; :editionNumber ?edition}
 </pre>
-***Note**:
+*'''Note''' :
     > Both queries are equivalent. However, we trimmed the latter query.
 \\
 
