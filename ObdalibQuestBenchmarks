@@ -1,0 +1,18 @@
+[[TOC(heading=Table of Contents, ObdalibQuest, ObdalibQuestOntologylanguage, ObdalibQuestMappinglanguage, ObdalibQuestQuerylanguage, ObdalibQuestModes, ObdalibQuestArchitecture,ObdalibQuestReasoning,depth=2)]]
+
+= Quest Benchmark's =
+
+{{{
+#!div class="important"
+'''Benchmarking'''. If you plan on benchmarking Quest for publication purposes, please contact the authors to ensure the system is setup in the best possible way. 
+}}} 
+
+ > This page is under construction. 
+
+Benchmarks related to the '''Semantic Index''' can be found [https://babbage.inf.unibz.it/trac/obdapublic/wiki/Semanticindex here]. The semantic index is one of the main optimizations implemented in Quest for classic mode.
+
+
+ - [wiki:ObdalibQuestBenchmarksBsbm Berlin SPARQL benchmark]
+ - [wiki:ObdalibQuestBenchmarksFishmark Fishmark benchmark]
+ - [wiki:ObdalibQuestBenchmarksIMDB IMDB benchmark]
+ - [wiki:ObdalibQuestBenchmarksiLog ILog benchmark]

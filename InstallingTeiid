@@ -1,0 +1,65 @@
+= Installing Teiid =
+
+[[TOC(heading=Table of Contents, InstallingTeiid, depth=3)]] 
+
+This part is a step-by-step quick start guide for installing Teiid 8.3 into your machine.
+
+== Requirements ==
+
+This tutorial uses software components:
+1. JBoss application server 7.1.1 ([http://www.jboss.org/jbossas/downloads.html download])
+2. Teiid Runtime 8.3 ([http://sourceforge.net/projects/teiid/files/teiid/8.3/Final/teiid-8.3.0.Final-jboss-dist.zip/download download])
+3. Teiid Designer 8.1
+4. Eclipse Juno 4.2.2
+
+All these components require Java 1.6 installed already in your machine.
+
+== Step 1: Install JBoss AS Server ==
+
+1. Unzip the JBoss AS content into your workspace. We will refer this location as your `JBOSS_HOME` path.
+2. Unzip and put the Teiid Runtime contents into JBoss AS home directory. Notice that the Teiid directory structure matches to the JBoss AS directory installation structure. Update carefully the files according to their proper location.
+
+We are now going to test running the server and to check if Teiid is properly installed.
+3. Go to `JBOSS_HOME/bin` using a command line application.
+4. Execute the `./standalone.bat`.
+5. Open a web browser and type `http://localhost:8080` or `http://127.0.0.1:8080` and a welcome page should appear.
+
+[[Image(jboss-running.png, 600px, margin-left=20)]]
+
+6. Select "Administration Console" and enter the username and password. Note that a setup page will appear instead of the login page if you run JBOSS for the first time. Follow the instructions given by the setup page to create a new user.
+
+7. Click on "Manage Deployments" on the left panel and check if Teiid components have been loaded.
+{{{
+teiid-connector-file.rar
+teiid-connector-google.rar
+teiid-connector-infinispan.rar
+teiid-connector-ldap.rar
+teiid-connector-salesforce.rar
+teiid-connector-ws.rar
+}}}
+
+8. You may stop the JBoss server from the terminal.
+
+== Step 2: Install Eclipse Juno 4.2 ==
+
+Download and install Eclipse Juno ([http://www.eclipse.org/downloads/packages/eclipse-classic-422/junosr2 download])
+
+== Step 3: Install JBoss AS Tools into Eclipse ==
+
+1. Run Eclipse and select `Help > Install New Software...` in the menu bar.
+2. Select `Add...` button.
+3. Add a new software update site:
+  Name: JBossAs Tools
+  Location:   http://download.jboss.org/jbosstools/updates/development/juno
+4. Expand Abrigdged JBoss Tools 4.0 and put a check mark on JBoss AS Tools component.
+5. Finish the installation.
+
+== Step 4: Install Teiid Designer 8.1 into Eclipse ==
+
+1. Run Eclipse and select `Help > Install New Software...` in the menu bar.
+2. Select `Add...` button.
+3. Add a new software update site:
+  Name: Teiid Designer 8.x
+  Location:  http://download.jboss.org/jbosstools/updates/release/juno/soa-tooling/teiiddesigner/
+4. Put a check mark to the plugin "Data Services" in which it will select 3 components: Teiid Data Tools Connectivity, Teiid Designer and Teiid Designer Runtime.
+5. Finish the installation.

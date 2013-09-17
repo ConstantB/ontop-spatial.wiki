@@ -1,0 +1,128 @@
+= Data Types in OBDA System =
+
+Since version 1.7, Quest supports data-typing in query answering. Currently, the reasoner can handle six primitive data types which are LITERAL, STRING, INTEGER, DOUBLE, DATE-TIME and BOOLEAN.
+
+This document provides you a guideline how to write data types properly in your SPARQL queries. Particularly, in the case when you need constants in the query (e.g., for filtering). This is important so that the system can process the input data-types and produce a correct semantic output. Note that our system uses [http://incubator.apache.org/jena/ Jena] processor to parse the query string thus we based our examples according to Jena parsing rules.
+
+The table below shows you the correct and incorrect constant writing in SPARQL queries. The first column lists the data types that are supported by Quest. The second column shows you several options for writing the constant values. And the last column shows you some examples that would trigger parsing error in the system. 
+
+{{{
+#!html
+<table border=1 width=1450 style='table-layout:fixed'>
+<col width=320>
+<col width=570>
+<col width=570>
+<tr><th>Data Type</th><th>Valid Writing</th><th>Invalid Writing</th></tr>
+<tr>
+  <td><b>LITERAL and STRING</b><br/><i>Writing these data types requires double-quote signs. Alternatively, you may put the XSD string flag.</i></td>
+  <td>"Via Roma 33"<br/>"Via Roma 33"^^&lt;http://www.w3.org/2001/XMLSchema#string></td>
+  <td>Via Roma 33 (without quotes)</td>
+</tr>
+<tr>
+  <td><b>INTEGER</b><br/><i>Writing an integer can be done in three ways, i.e., with or without the quotes, or using the XSD integer flag.</i></td>
+  <td>"123456789"<br/>123456789<br/>"123456789"^^&lt;http://www.w3.org/2001/XMLSchema#integer><br/>"+12345678"<br/>+12345678<br/>"+123456789"^^&lt;http://www.w3.org/2001/XMLSchema#integer><br/>"-12345678"<br/>-12345678<br/>"-123456789"^^&lt;http://www.w3.org/2001/XMLSchema#integer></td>
+  <td>-</td>
+</tr>
+<tr>
+  <td><b>DECIMAL</b><br/><i></i></td>
+  <td>"1234.5678"<br/>1234.5678<br />"1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"+1234.5678"<br/>+1234.5678<br />"+1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"-1234.5678"<br/>-1234.5678<br />"-1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal></td>
+  <td>-</td>  
+</tr>
+<tr>
+  <td><b>DOUBLE</b><br/><i>Writing a double-precision number should use the scientific notation.</i></td>
+  <td>"1.2345678e+03"<br/>1.2345678e+03<br/>"1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double><br/>"+1.2345678e+03"<br/>+1.2345678e+03<br/>"+1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double><br/>"-1.2345678e+03"<br/>-1.2345678e+03<br/>"-1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double></td>
+  <td>-</td>  
+</tr>
+<tr>
+  <td><b>DATE-TIME</b><br/><i>Writing a date-time value requires double-quote signs or using the XSD date time flag. However, when using the XSD date time flag, the string must follow to the international standard of date-time <a href="http://www.w3.org/TR/NOTE-datetime">ISO8601</a>.</i></td>
+  <td>"2012-02-06"<br/>"2012-02-06 10:48:12"<br/>"2012-02-06T10:48:12Z"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06T10:48:12.3Z"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime>
+</td>
+  <td>2012-02-06<br/>2012-02-06 10:48:12<br/>2012-02-06T10:48:12Z<br/>"2012-02-06"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06 10:48:12"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime></td>
+</tr>
+<tr>
+  <td><b>BOOLEAN</b><br/><i>Writing a boolean value can be with or without double-quote signs, or using the XSD boolean flag.</i></td>
+  <td>"true"<br/>"TRUE"<br/>"1"<br/>true<br/>TRUE<br/>1<br/>"true"^^&lt;http://www.w3.org/2001/XMLSchema#boolean><br/>"1"^^&lt;http://www.w3.org/2001/XMLSchema#boolean></td>
+  <td>"TRUE"^^&lt;http://www.w3.org/2001/XMLSchema#boolean></td>
+</tr>
+</table>
+}}}
+
+== Cross compatibility ==
+
+Table below shows the cross compatibility of data types between different DBMS (i.e., H2, MySQL and PostgreSQL), Quest and Jena.
+
+{{{
+#!html
+<table border=1 width=1150 style='table-layout:fixed'>
+<col width=150>
+<col width=200>
+<col width=200>
+<col width=200>
+<col width=200>
+<col width=200>
+<tr><th rowspan=2>Data Type</th><th colspan=3>DBMS</th><th rowspan=2>Quest</th><th rowspan=2>Jena</th></tr>
+<tr><th>H2</th><th>MySQL</th><th>PostgreSQL</th></tr>
+<tr>
+  <td>LITERAL</td><td>varchar(<i>n</i>)</td><td>varchar(<i>n</i>)</td><td>varchar(<i>n</i>)</td><td>COL_TYPE.LITERAL</td><td>xsd:string</td>
+</tr>
+<tr>
+  <td>STRING</td><td>varchar(<i>n</i>)</td><td>varchar(<i>n</i>)</td><td>varchar(<i>n</i>)</td><td>COL_TYPE.STRING</td><td>xsd:string</td>
+</tr>
+<tr>
+  <td>INTEGER</td><td>integer</td><td>integer</td><td>integer</td><td>COL_TYPE.INTEGER</td><td>xsd:integer, xsd:int</td>
+</tr>
+<tr>
+  <td>DECIMAL*</td><td>decimal</td><td>decimal</td><td>decimal</td><td>COL_TYPE.DECIMAL</td><td>xsd:decimal</td>
+</tr>
+<tr>
+  <td>DOUBLE*</td><td>double precision</td><td>double precision</td><td>double precision</td><td>COL_TYPE.DOUBLE</td><td>xsd:double</td>
+</tr>
+<tr>
+  <td>DATE-TIME</td><td>timestamp</td><td>timestamp</td><td>timestamp</td><td>COL_TYPE.DATETIME</td><td>xsd:dateTime</td>
+</tr>
+<tr>
+  <td>BOOLEAN</td><td>boolean</td><td>boolean</td><td>boolean</td><td>COL_TYPE.BOOLEAN</td><td>xsd:boolean</td>
+</tr>
+</table>
+}}}
+'''Note''': *) The difference between double-precision and decimal is that the first suggests the approximation value and the latter is the exact value. Thus, using double-precision (or float) may cause rounding and some digits are truncated.
+
+== Recommendation ==
+
+In order to maintain the cross-compatibility between different libraries in the system, we recommend you to use (and write) the constants in SPARQL queries as follows:
+1. LITERAL/STRING: Always put the double-quote signs.
+  e.g., 
+{{{ 
+PREFIX : ...
+SELECT DISTINCT $x $street WHERE { $x a :Address; :inStreet $street; :inCity "Bolzano"^^<http://www.w3.org/2001/XMLSchema#string>. }
+}}}
+2. INTEGER: Do not put double-quote signs and the input must in numerical characters.
+  e.g.,
+{{{
+PREFIX : ...
+SELECT DISTINCT $x $street WHERE { $x a :Address; :inStreet $street; :hasNumber 3. } 
+}}}
+3. DECIMAL: Similar to the INTEGER, do not put the double-quote signs.
+  e.g.,
+{{{
+PREFIX : ...
+SELECT DISTINCT $x $name WHERE { $x a :Company; :companyName $name; :netWorth 1234.5678 . } 
+}}}
+4. DOUBLE: Similar to the INTEGER, do not put the double-quote signs. 
+  e.g.,
+{{{
+PREFIX : ...
+SELECT DISTINCT $x $name WHERE { $x a :Company; :companyName $name; :netWorth 1.2345678e+03. } 
+}}}
+5. DATE-TIME: Write the value using the format 'YYYY-MM-dd hh:mm:ss' and with double-quote signs. Additionally, use TIMESTAMP instead of DATE type in the SQL table definition. 
+  e.g.,
+{{{
+PREFIX : ...
+SELECT DISTINCT $x $id WHERE { $x a :Transaction; :transactionID $id; :transactionDate "2008-04-02T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>. } 
+}}}
+6. BOOLEAN: Write the boolean value in 'true' or 'false' (without quotes).
+  e.g.,
+{{{
+PREFIX : ...
+SELECT DISTINCT $x $amount WHERE { $x a :Stock; :amountOfShares $amount; :typeOfShares true. } 
+}}}

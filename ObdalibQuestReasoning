@@ -1,0 +1,13 @@
+[[TOC(heading=Table of Contents, ObdalibQuest, ObdalibQuestOntologylanguage, ObdalibQuestMappinglanguage, ObdalibQuestQuerylanguage, ObdalibQuestModes, ObdalibQuestArchitecture,ObdalibQuestReasoning,depth=2)]]
+
+= Quest Reasoning =
+
+== Query reformulation ==
+
+* [[ObdalibQuestReformulation | Quest's optimized reformulation engine]]
+
+== Query Unfolding ==
+* [[ObdalibQuestUnfolding | Quest's optimized unfolding engine]]
+
+== Virtual Data Expansion ==
+* [[ObdalibQuestCompletion | Quest's virtual data expansion engines]]

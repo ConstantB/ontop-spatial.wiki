@@ -1,0 +1,18 @@
+= Stock Exchange Tutorial =
+
+[[TOC(heading=Table of Contents, StockExchangeTutorial_Virtual, depth=3)]] 
+
+This tutorial completes our introduction to the plugin and query answering in [wiki:ObdalibQuestModes#Virtual virtual mode]. The ontology is larger than our previous tutorials in which it consists of 18 Class, 16 Object property and 21 Data property. We have prepared 18 mappings and 11 example queries for you to try. You might experience some of the queries require a significant amount of execution time.
+
+Before you start, you should already have the **!StockExchange** database installed. If you have not installed it, see [wiki:InstallingTutorialDatabases Installing the Tutorial Databases] and return here when you've completed the installation.
+
+[[Image(stockexchange-onto.png, 800px)]]
+
+== Instructions ==
+Nothing to see here :) We are confident that you have learned a lot about the plugin. Now try to browse our example project and do as many experiments as you like. 
+
+We are open for  your inputs in our [http://obda.inf.unibz.it/protege-plugin/page9/page9.html mailing lists].
+
+== Resources ==
+1. [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/StockExchangeTutorial_Virtual/StockExchange.owl StockExchange.owl]. The OWL ontology file.
+2. [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/StockExchangeTutorial_Virtual/StockExchange.obda StockExchange.obda]. The OBDA workspace file.

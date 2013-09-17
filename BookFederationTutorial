@@ -1,0 +1,188 @@
+= Data Federation Tutorial (Part 1) =
+
+[[TOC(heading=Table of Contents, BookFederationTutorial, depth=3)]] 
+
+In this tutorial, we are going to introduce data federation over multiple and possibly different data sources. Data federation technology provides an organization with the ability to aggregate data from disparate sources into a virtual database where it can be used for more comprehensive analysis. The tool we are going to use is called [http://www.jboss.org/teiid Teiid] from JBoss community.
+
+Before we start, follow [wiki:InstallingTeiid these instructions] first to have Teiid ready in your machine. In addition, you should already have the **!Books** and **!BookStores** databases installed. If you haven't installed them, see [wiki:InstallingTutorialDatabases Installing the Tutorial Databases] and return here when you've completed the installation. 
+
+== System Setup ==
+
+=== Create Relational Metadata Model ===
+
+These steps will show you how to create a metadata model for our sample databases using Teiid Designer in Eclipse.
+1. Select `File > New > Others...` from the menu bar.
+2. Create a new project `Teiid Designer > Teiid Model Project` and name the project `!BookFederation`. Accept all the default settings by clicking "Finish".
+3. Select `File > Import...` from the menu bar.
+4. Select `Teiid Designer > JDBC Database` in the Import window.
+5. Create a new Connection Profile by selecting `New...`.
+6. Choose '''PostgreSQL''' as the "Connection Profile Types" and type the value `books` in the "Name" field.
+
+{{{
+#!div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #FFFF99"
+'''IMPORTANT:''' The input "Name" field in the Connection Profile MUST follow the target database name. The reason is because the value will become the namespace for each table across different databases.
+}}}
+
+7. Select the JDBC driver for PostgreSQL from the selector field. You may add the driver JAR from the external directory. 
+8. Fill in all the connection parameters according to your settings. Perform test connection to ensure the parameters are typed correctly. Select "Finish".
+
+[[Image(teiid-connection-details.png, 400px)]]
+
+9. Proceed to "Next" to "Select Database Metadata" dialog. Choose '''TABLE''' in "Table Types" list. Select "Next".
+10. In the next dialog, put a check mark on '''public''' schema that will mark all the tables in `books` database. Select "Next"
+10. Accept all the default values in the "Specify Import Options" dialog. Select "Finish".
+11. Once the import operation finishes, the plugin will create an XMI metadata file called `books.xmi. You should be able to find it in the "Model Explorer" tab under !BookFederation project folder.
+12. Repeat the above steps for creating the metadata for the `bookstores` database.
+
+[[Image(xmi-modelling.png, 1000px)]]
+
+=== Create Teiid Server Instance ===
+
+These steps will show you to create a server instance in Eclipse for data source deployment:
+
+1. Click on the "No default server defined" link at the bottom of "Model Explorer" tab. A dialog window will pop out to create a new Teiid server connection.
+2. Put the "Display Name": `!BookFederationServer`
+3. Click on "New..." link for the "JBoss Server" and another dialog window will pop out.
+4. Select "JBoss AS 7.1"
+5. Put the server's host name according to your server installation (by default, use `localhost` for local installation). Accept the other default values by selecting "Next".
+6. Adjust the "Home Directory" to your `JBOSS_HOME` location.
+7. Adjust the "Configuration file" to `JBOSS_HOME/standalone/configuration/standalone-teiid.xml`. Accept all the default values until it reaches "Finish".
+8. Optional: You can create security questions for password protection.
+9. Put the "User name" and "Password" according to your initial server installation. Select "Finish".
+
+'''Testing server instance'''
+
+1. Run the server by clicking the start icon in "Servers" tab. If the tab doesn't show, go to `Window > Show View > Other...` in the Eclipse main menu. Select `Server > Servers`.
+2. Look at the "Console" tab and make sure the server runs properly (i.e., no error messages).
+
+'''Testing JDBC connection'''
+
+[[Image(teiid-server-instance.png, 800px)]]
+
+1. Go to "Teiid Server" tab (see image above). If the tab doesn't show, go to "Servers" tab, expand "Teiid Server Configuration" and do double-click on "!BookFederationServer".
+2. Go to "JDBC Connection" section and modify the "User name" as `user` and "Password" as `user`. Those are the default values.
+3. Click on "Test JDBC Connection" link and "Test Administration Connection". Both must return OK.
+
+'''Data preview'''
+
+You can perform data preview through your metadata models without creating VDBs. To preview the records of `!Books` database:
+1. Select "books.xmi" in "Model Explorer' tab and do right-click followed by selecting `Modeling > Set Connection Profile`. 
+2. Expand the "Database Connections" and select "books". Select "OK".
+3. Expand "books.xmi" and select a table (e.g., "tb_books").
+4. Do a right-click and select `Modeling > Preview Data`.
+5. Browse the "SQL Results View" tab to see the returned data.
+
+  [[Image(teiid-record-preview.png, 520px)]]
+
+=== Troubleshooting ===
+
+There might be a deployment issue when you try to preview data for other different databases. To solve it, you have to delete all the deployment files in the `JBOSS_HOME/standalone/data/teiid-data/` folder, i.e., all files begin with `PREVIEW_` prefix. This action will force Designer to redeploy the files and redo the connection to the new database.
+
+{{{
+#!html
+<hr />
+}}}
+== Book Federation ==
+
+The `!BookStores` database consists of 2 tables. This database has a relationship with the `!BookPublication`. This section will show you how to integrate both databases into a single Virtual Database (VDB).
+
+=== Step 1: Create Data Source ===
+ 
+In order for a VDB to be executable, a Data Source (or, Connection Factory) needs to be deployed in the server instance.
+
+1. Select "books.xmi" in "Model Explorer" tab.
+2. Do a right click and then select `Modelling > Create Data Source`
+3. Put the "Data Source Name": `books`
+4. Select the "Connection Source" by selecting "Use Connection Profile Info" option and choose `books` in the drop menu. Select "Finish".
+5. Repeat all the steps to setup the data source for "bookstores.xmi" model.
+
+  [[Image(teiid-data-source.png, 400px)]]
+
+=== Step 2: Create VDB ===
+
+We are now ready to create a virtual database (VDB) for the two relational models.
+
+1. Select both "books.xmi" and "bookstores.xmi" in Model Explorer and do right-click `New > Teiid VDB`
+2. Put the "VDB Name": `bookselling`. Select "Finish"
+3. The VDB Editor will open and it displays your model description (see image below)
+
+  [[Image(teiid-vdb-editor.png, 550px)]]
+
+4. Select one of the models (e.g., "books.xmi") and check the "Translator Name" and "JNDI Name" are properly given (Note: both properties are available in "Source Binding Definition" tab).
+5. If the "Translator Name" is empty, enter the appropriate value based on the target DBMS. In this case select `postgresql` from the combo box.
+6. Save the VDB if any modification occurs.
+
+=== Step 3: Deploying VDB ===
+
+Select "bookselling.vdb" in "Model Explorer" and do right-click `Modeling > Execute VDB`. This action will deploy the VDB to the server and Eclipse will switch to "Database Development" perspective.
+
+\\
+=== Step 4: Querying VDB ===
+
+After the VDB is successfully deployed to the server, we can treat it like an ordinary database using common SQL query language.
+
+1. Expand "Database Connections" in "Data Source Explorer" tab ans select "bookselling".
+2. Do a right click and select "Open SQL Scrapbook"
+3. Enter an example query:
+{{{
+select st_name, bk_title 
+from tb_books, 
+     tb_seller, 
+     tb_stores 
+where tb_books.bk_code = tb_seller.bk_code and 
+      tb_seller.st_code = tb_stores.st_code order by st_name
+}}}
+4. Do a right-click inside the editor and select `Execute All`.
+5. Check the results in the "SQL Results" tab.
+
+  [[Image(teiid-query-result.png, 500px)]]
+
+{{{
+#!html
+<hr />
+}}}
+== Working with Ontop ==
+
+This section will guide you how to access VDB data using Ontop.
+
+Download these resources for the tutorial:
+- [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.owl BookFederation.owl] 
+- [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.obda BookFederation.obda].
+- [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.q BookFederation.q].
+
+=== Define data source connection ===
+
+1. Launch Protégé and open the downloaded files.
+2. Go to "Datasource Selector" tab and select the "Books" data source.
+3. Take a brief look at the connection parameters for Teiid:
+  - JDBC URL: "jdbc:teiid:bookselling@mm://localhost:31000"
+  - Database Username: "user"
+  - Database Password: "user"
+  - JDBC Driver: "org.teiid.jdbc.!TeiidDriver"
+
+You might need to setup Teiid JDBC driver in the Protégé preferences:
+1. [http://sourceforge.net/projects/teiid/files/teiid-8.3.0.Final-jdbc.jar/download Download] the JDBC driver.
+2. Select "File > Preferences..." in Protégé main menu and go to "JDBC Drivers" tab. Select "Add" 
+3. Fill the parameters as follow:
+  - Description: "Teiid Driver"
+  - Class Name: "org.teiid.jdbc.!TeiidDriver"
+  - Driver File (jar): (The JDBC jar location).
+4. Select "OK" and close the Preference window.
+
+=== Execute queries ===
+
+Go to the "OBDA Query" tab and try to run these query samples.
+
+- Get the full description for each store.
+{{{
+PREFIX : <http://meraka/moss/exampleBooksExtended.owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+select ?x ?y ?z where {?x rdf:type :Store. ?x :name ?y. ?x :address ?z}
+}}}
+
+- Get all the books that are sold by 'Athesia'
+{{{
+PREFIX : <http://meraka/moss/exampleBooksExtended.owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+select ?title where {?x rdf:type :Store. ?x :sells ?y. ?y rdf:type :Book. ?y :title ?title. ?x :name "Athesia"^^xsd:string}
+}}}

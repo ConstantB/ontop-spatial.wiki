@@ -1,0 +1,77 @@
+'''About TAGS''': This instructions also work for compiling other tags/branches, not just the '''trunk'''. If you want to setup a workspace for an specific tag just select that tag from the repository instead of the trunk.
+
+= Setting up an Eclipse workspace =
+
+These are the instructions to setup an Eclipse workspace to be able to compile and run all the Quonto and OBDA plugins for protege 4. You will need Eclipse 3.4 and above.
+
+ 1. Start eclipse and create a new workspace (avoid folder names that contain white spaces or special characters).
+ 1. Install SVN for Eclipse. Follow the instructions http://subclipse.tigris.org/
+ 1. Setup Protege 4 in your Eclipse workspace. Follow the instructions http://www.cs.man.ac.uk/~iannonel/eclipseSetup/eclipseSetupMain.html and make sure you are able to run Protege 4 from within Eclipse before proceeding. Preferably name the project in your workspace '''protege4'''.
+ 1. Switch to the '''SVN repository exploring''' perspective [[Image(svn1.png)]]. 
+ 1. Using the ''New repository..." menu [[Image(svn2.png)]], create the following 2 repositories:
+{{{
+http://www.dis.uniroma1.it/svn/quonto
+https://babbage.inf.unibz.it/krdb/obda/obdalib
+https://babbage.inf.unibz.it/krdb/mrodriguez
+}}}
+Note that you will need to supply your username and password for https connections.
+ 6. Checkout the '''trunk''' of all {{{www.dis.uniroma1.it}}} project. Note that you can do this in one step, simply expand all project tree so that ''trunk'' is visible and select all of them at the same time with control + click (or apple click in mac), then select checkout from the context menu as in the figure. [[Image(svn3.png)]]. Click 'Finish'.
+ 6. Checkout the '''trunk''' of the following projects in the {{{https://babbage.inf.unibz.it/krdb/obda/obdalib}}} repository:
+  * inf.unibz.it.obda.api/truk
+  * inf.unibz.it.obda.owlapi/trunk
+  * inf.unibz.it.obda.protege4.obdaplugin/trunk
+ 6. Checkout the '''trunk''' of the following projects in the {{{https://babbage.inf.unibz.it/krdb/mrodriguez}}} repository:
+  * inf.unibz.it.sharedlibs (no trunk, checkout the root)
+  * it.fub.inf.quonto.protege4
+  * it.uniroma1.dis.quonto.abox.jods
+  * it.uniroma1.dis.quonto.configuration (no trunk, checkout root)
+  * it.uniroma1.dis.quonto.mastromanager
+  * it.uniroma1.dis.quonto.owlapi
+  * mastro_dig_server
+ 6. Close the {{{inf.unibz.it.obda.protege4.obdaplugin}}} and {{{it.fub.inf.quonto.protege4}}} projects using the contextual menu. 
+[[Image(close1.png)]].
+ 10. Using a simple text editor (e.g., wordpad, textedit, notepad, etc.) open the {{{.project}}} file located in the {{{inf.unibz.it.obda.protege4.obdaplugin}}} and {{{it.fub.inf.quonto.protege4}}} folders of your workspace.
+ 10. Replace all occurrences of the string {{{/Users/mariano/Documents/OBDA/obda_eclipse_workspace}}} with the path to the location of your own eclipse workspace. Note in Windows a proper path must look like this {{{C:/folder1/folder2/.../etc}}}, in Linux or Mac the path must look like {{{/folder1/folder2/.../etc}}}. Remember to use '''correct lower and upercase''' and to use '''absolute paths''' (starting from 'C' or the root folder '/'. 
+ 10. Save the changes to the {{{.project}}} files and open the closed projects in eclipse again.
+ 10. Select all projects and do a ''Refresh'' (with F5 or using the item in the contextual menu).
+
+Now your workspace is setup. All projects should compile cleanly as in the picture. 
+
+[[Image(ready.png)]]
+
+Moreover, each of the linked folders in the {{{inf.unibz.it.obda.protege4.obdaplugin}}} and {{{it.fub.inf.quonto.protege4}}} projects should contain the classes from the source folders to which it's linked showing the icon with the arrow 
+
+[[Image(arrow.png)]]
+
+== Creating a run/debug configuration ==
+ Once you have setup the workspace and and you see that there are no compilation errors you 
+
+ 1. Go to the "Debug configurations" dialog.
+ 
+ [[Image(debug1.png)]]
+ 2. Duplicate your existing protege4 configuration (the one that you created in step 3 of the guide) using the duplicate item in the contextual menu. 
+
+ [[Image(debug2.png)]]
+ 3. Select the new configuration and rename it to ''protege4 with plugins''.
+ [[Image(debug3.png)]]
+
+ 4. Go to the ''Arguments'' tab and replace the current content with:
+{{{
+-Dosgi.clean=true
+-Dlog4j.configuration=file:log4j.xml
+-Dorg.protege.plugin.extra="${workspace_loc:inf.unibz.it.obda.protege4.obdaplugin}/bin";"${workspace_loc:it.fub.inf.quonto.protege4}/bin"
+-Xmx2048m
+}}} 
+ in Linux or Mac OS X, in Windows the folder separator is not {{{;}}} but {{{:}}}, then you must use the following options instead:
+{{{
+-Dosgi.clean=true
+-Dlog4j.configuration=file:log4j.xml
+-Dorg.protege.plugin.extra="${workspace_loc:inf.unibz.it.obda.protege4.obdaplugin}/bin":"${workspace_loc:it.fub.inf.quonto.protege4}/bin"
+-Xmx2048m
+}}}
+ 5. Go to the ''Source'' tab, click ''Add..'' and add all the projects in the workspace.
+ 6. Click ''Apply'' and ''Run'' or ''Debug''.
+
+Now you can start the projects using the shortcut in the debug or run menu.
+
+ [[Image(debug4.png)]]

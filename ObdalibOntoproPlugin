@@ -1,0 +1,10 @@
+== -ontopPro- plugin ==
+- [wiki:ObdalibPluginInstallation Requirements and installation]
+- [wiki:ObdalibPluginModelTab Declaring data source and creating mappings]
+- [wiki:ObdalibPluginMappingAssistant Introducing Mapping Assistant] [[Image(new.gif)]]
+- [wiki:ObdalibPluginPreference Enabling Quest reasoner]
+- [wiki:ObdalibPluginQueryTab Writing SPARQL queries]
+- [wiki:ObdalibPluginMenu Reading statistics and data importing]
+- [wiki:ObdalibPluginObdafiles Saving mappings and queries].
+- [wiki:ObdalibPluginShortcuts Keyboard shortcuts]
+- [wiki:ObdalibObdaQueryFile Q file format (for saved queries)]

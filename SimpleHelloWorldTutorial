@@ -1,0 +1,197 @@
+= Hello, World! =
+
+[[TOC(heading=Table of Contents, SimpleHelloWorldTutorial, depth=2)]]
+
+In this tutorial, we are going to show a very simple usage of [wiki:ObdalibQuestMappinglanguage mappings] and [wiki:ObdalibQuestQuerylanguage queries]. At the beginning, we will create mapping assertions between an ontology and a relational database using '''-ontopPro-''' and then do queries using [http://www.w3.org/TR/rdf-sparql-query/ SPARQL] and our '''Quest''' reasoner. The setting for the `data mode` is '''Virtual RDF Graph''' (previously known as '''Virtual ABox''' mode). Quest offers also another data mode: '''Classic RDF Graph''' (aka '''Classic ABox''' mode) which will be another topic for another tutorial.
+
+This tutorial assumes that you are familiar with Protégé. If not, please check [http://protege.stanford.edu/ Protégé's website] for an introduction.  You also need a pre-installed **!HelloWorld** database for the data source. If you have not installed it, see [wiki:InstallingTutorialDatabases Installing the Tutorial Databases] and return here when you've completed the installation. 
+
+== The Hello World SQL database ==
+
+The !HelloWorld database has a very simple structure where it consists of two tables with a small set of data in it.
+
+[[Image(HelloWorld_db.png)]]
+
+The dummy data:
+
+**Table: person**
+|| ''pid'' || ''full_name'' ||
+|| `ID001` || `John Smith` ||
+|| `ID002` || `Mary Smith` ||
+|| `ID003` || `Adam Doe` ||
+
+**Table: says_hello**
+|| ''pid_1'' || ''pid_2'' ||
+|| `ID001` || `ID002` ||
+|| `ID003` || `ID002` ||
+
+This simple database will be the data source for our ''ontology-based data access'' (OBDA) system. 
+
+== Create a new OWL Ontology ==
+
+Now we will create a small ontology that will accommodate the database. We are using Protégé 4.1 to construct the ontology. On the splash screen, click "Create new OWL ontology" and leave the default Ontology IRI given by Protégé. Give our ontology a name `HelloWorld.owl` on the next screen and accept the format as RDF/XML. Click "Finish" and you will get the following open window:
+
+[[Image(protege-workspace.png, 600px, margin-left=20)]]
+
+We now start constructing the ontology by defining the **Classes**, **Object properties**, and **Data properties**. First, let's create a [[span(Person, style=font-family:monospace;color:#E9AB17)]] class. Go to the "Classes" tab and click on "Add subclass" icon [[Image(add-subclass.png)]] and type "Person" in the dialog box.
+
+[[Image(create-class.png, 600px, margin-left=20)]]
+
+Then create a relation between objects by going to the next tab "Object properties". Click the "Add property" icon [[Image(add-obj-property.png)]] and type [[span(saysHello, style=font-family:monospace;color:#1569C7)]] in the dialog box.
+
+[[Image(create-object-properties.png, 600px, margin-left=20)]]
+
+Lastly create a class attribute by going again to the next tab "Data properties". Click on "Add property" icon [[Image(add-data-property.png)]] and [[span(pid, style=font-family:monospace;color:#4AA02C)]] in the dialog box. Create one more for [[span(fullName, style=font-family:monospace;color:#4AA02C)]] as our second attribute.
+
+[[Image(create-data-properties.png, 600px, margin-left=20)]]
+
+== Define the Data Source ==
+
+Defining a data source using '''-ontopPro-''' works as follows:
+
+1. Select the "OBDA Model" tab. 
+2. Go to "Datasource Manager" sub-tab and click on the "Create New..." button.
+3. Type "!HelloWorld" as the ID for the data source (any name will do).
+4. Fill in the JDBC connection parameters according to our tutorial database configuration:
+  * Connection URL: `jdbc:h2:tcp://localhost/helloworld;DATABASE_TO_UPPER=FALSE`
+  * Database Username: `sa`
+  * Database Password: (blank)
+  * Driver class: `org.h2.Driver`
+
+[[Image(define-data-source.png, 600px, margin-left=20)]]
+
+{{{
+#!div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' To become familiar with JDBC Drivers or JDBC connections please read the information we have in the [wiki:ObdalibPluginJDBC JDBC page].
+}}}
+
+== Create new Mappings ==
+
+Now we will define the mapping assertions that will tell the reasoner how the data in the data source relates to the classes and properties in the ontology. Creating mappings  using '''-ontopPro-''' works as follows:
+
+1. Still inside the "OBDA Model" tab, go to the "Mappings Manager" sub-tab and select the data source we just defined.
+2. Click the "Create" button. This action will launch a new dialog window.
+3. Type the following SQL query in the '''Source (SQL Query)''' field that returns all PID entries from table Person. You can check the returned date by clicking the "Test SQL Query" button (shortcut CTRL+T).
+{{{
+SELECT pid FROM person
+}}}
+4. Next, type the following '''triple graph''' in the '''Target (Triple Template)''' field. The string indicates how to construct triples using the data returned by the SQL query. Notice the `$pid` variable that refers to the `pid` column name in the previous SQL query.
+{{{
+<"&:;Person-{$pid}"> a :Person .
+}}}
+
+[[Image(new-mapping-dialog.png, 380px, margin-left=20)]]
+
+Repeat the above steps to create two additional mappings. **Note**: The table cells below indicate **Source (SQL Query)** --> **Target (Triple Template)**
+{{{
+#!td style="font-family:monospace;font-size:13px;" width=300px
+select pid_1, pid_2 from [[span(says_hello, style=color:#7E2217)]]
+}}}
+{{{
+#!td width=30px align=center
+-->
+}}}
+{{{
+#!td style="font-family:monospace;font-size:13px;" width=500px
+:Person-{pid_1} [[span(:saysHello, style=color:#1569C7)]] :Person-{pid_2} .
+}}}
+|----------
+{{{
+#!td style="font-family:monospace;font-size:13px;" width=300px
+select pid, full_name from [[span(person, style=color:#7E2217)]]
+}}}
+{{{
+#!td width=30px align=center
+-->
+}}}
+{{{
+#!td style="font-family:monospace;font-size:13px;" width=500px
+:Person-{pid} [[span(:fullName, style=color:#4AA02C)]] {full_name} .
+}}}
+
+[[Image(mappings.png, 600px, margin-left=20)]]
+
+{{{
+#!div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' You can write any SQL query in the "Source" field including the one that uses WHERE and JOINs clauses. For the "Target" string, the syntax is similar to [http://www.w3.org/TR/turtle/ RDF Turtle]. To learn more about '''-ontop-''' mappings [wiki:ObdalibObdaTurtlesyntax see our documentation on mappings].
+}}}
+
+== Executing SPARQL Queries ==
+
+The plugin -ontopPro- uses '''Quest''' to answer SPARQL queries over the OBDA model (i.e., all the artifacts: ontology, data source and mapping assertions). 
+
+=== Preparations ===
+
+We are going to execute the query using the '''Virtual RDF Graph''' mode. Put this setting as follows:
+1. Open Protégé preferences window: File > Preferences...
+2. Select "Quest" tab
+3. On the "Data Configuration" panel, select 'Virtual ABox mode (virtual RDF graph)'
+
+Now we can start Quest reasoner as follows:
+1. Select "Reasoner" on the Protégé menu bar and select "Quest 1.7-alpha",
+2. Select "Start reasoner" immediately.
+
+{{{
+#!div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' Once Quest is started, any changes in the ontology or mappings can only take its effect after you rerun the reasoner. Use "Synchronize reasoner" to do so.
+}}}
+
+=== Execution ===
+
+Go to "OBDA Query" tab and create a new query as follows:
+1. In the "OBDA query editor" panel, click the "Attach Prefixes" button. This action will bring out a dialog box to add any relevant prefix definitions in the query. 
+2. Select the `:` and the `rdf` prefix and click "Accept".
+3. Type the query string as shown below and put it after the prefix definitions.
+{{{
+select distinct ?x where {?x rdf:type :Person}
+}}}
+4. Click "Execute" to retrieve the result.
+
+[[Image(simple-query.png, 700px, margin-left=20)]]
+5. Click "Save Changes" to remember the query.
+
+{{{
+#!div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' Quest answers SPARQL queries by translating them into SQL query and then executing it through the DBMS system. If you would like to see the SQL string generated by Quest, do a right click over the query. Select "Get expended/unfolded query for this UCQ" on the pop-up menu.
+}}}
+
+Some other query suggestions:
+
+1. Get all DISTINCT full names.
+{{{
+PREFIX : <http://www.semanticweb.org/ontologies/2011/4/HelloWorld.owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT DISTINCT ?x ?y WHERE {?x rdf:type :Person. ?x :fullName ?y}
+}}}
+
+2. Get the full name of people who greets whom.
+{{{
+PREFIX : <http://www.semanticweb.org/ontologies/2011/4/HelloWorld.owl#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+select ?x ?y where {?a :saysHello ?b. ?a :fullName ?x. ?b :fullName ?y}
+}}}
+
+== !Saving/Loading Mappings and Queries ==
+
+'''-ontopPro-''' will automatically save your mappings and queries every time you do save file in Protégé. The mappings are stored in `*.obda` file and the queries are stored in a `*.q` file. Both are located in the same folder as the ontology with names correspond to the ontology file's name.
+
+When opening an ontology, '''-ontopPro-''' will look for the `.obda` and `.q` files and loads the saved information regarding the data sources, mappings and queries.
+
+If you would like to learn more about the syntax of `.obda` and `.q` files, find the introduction [wiki:ObdalibObdaFile here] and [wiki:ObdalibObdaQueryFile here].
+
+{{{
+#!div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' The OBDA and Q files can also be loaded programmatically in Java using a separated API package.
+}}}
+
+== Resources ==
+
+1. [attachment:HelloWorld.owl HelloWorld.owl]. The OWL !HelloWorld ontology file.
+2. [attachment:HelloWorld.obda HelloWorld.obda]. The OBDA file.
+3. [attachment:HelloWorld.q HelloWorld.q]. The Q file.
+4. [attachment:helloworld.sql helloworld.sql]. The source data.
+
+{{{
+#!div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' To immediately download the file click on the small "download-arrow" icon instead of clicking the file name.
+}}}

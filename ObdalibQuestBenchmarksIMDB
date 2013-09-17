@@ -1,0 +1,53 @@
+= IMDB Benchmark scenario performance = 
+
+Note that the MO-IMDB scenario is  challenging one given that the mappings used are relatively complex. Our algorithms still have some issues optimizing of the generated queries.  We expect these numbers to improve with each release of the system, as we improve our optimisation techniques.
+
+The following tables give you the performance values that we obtained running this scenario on an ''average'' desktop PC with 8 gb of RAM. We ran a couple of warm up queries before compiling these numbers as of January 2013.
+
+==== Simple Queries ====
+|| Query ID || Time execution (in ms) ||
+|| Find actress || 44 ||
+|| Find movie || 48 ||
+|| Find TV series || 90 ||
+|| Find writer || 41 ||
+|| Find producer || 37 ||
+|| Find director || 39 ||
+|| Find editor || 38 ||
+|| Find movie genre || 42 ||
+|| Find TV series genre || 40 ||
+|| Find movie budget || 41 ||
+|| Find TV series budget || 37 ||
+|| Find movie gross || 38 ||
+|| Find TV series gross || 42 ||
+|| Find movie production year || 40 ||
+|| Find TV series production year || 37 ||
+|| Find movie actors (male and female) || 43 ||
+|| Find movie male actor || 40 ||
+|| Find movie female actor || 39 ||
+|| Find movie director || 36 ||
+|| Find movie producer || 40 ||
+|| Find movie editor || 36 ||
+|| Find movie producing company || 40 ||
+|| Find movie producing company county origin || 41 ||
+
+==== Complex Queries ====
+|| Query ID || Time execution (in ms) ||
+|| Find the Top 25 movie titles based on a specific genre || 3,795 ||
+|| Find the Bottom 10 movie titles based on rating || 785 ||
+|| Find all movie information given a particular movie title || 1,607 ||
+|| Find production companies in a specific region || 818 ||
+|| Find movie titles produced by production companies in Eastern Asia and ... || 1,046 ||
+|| Find action movies produced in Eastern Asia || 3,730 ||
+|| Find names that act as both the director and the actor at the same ... || 2,441 ||
+
+==== ISWC Queries ====
+|| Query ID || Time execution (in ms) ||
+|| Q1 || 49 ||
+|| Q2 || 4,375 ||
+|| Q3 || 41 ||
+|| Q4 || 471 ||
+|| Q5 || 4,669 ||
+
+==== Interesting Query ====
+|| Query ID || Time execution (in ms) ||
+|| Q1 || 914 ||

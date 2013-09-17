@@ -1,0 +1,3 @@
+'''I'm in Mac, copy paste doesn't work'''
+
+The default bindings for the shortcuts in the plugin are those of Java. Java maintains an independent set of bindings, not those of the operating system. The default is always {{{CTRL + C}}} and {{{CTRL + V}}} (as in Windows) instead of Mac's method, {{{CMD + C}}} and {{{CMD + V}}}. Not very Mac friendly... 

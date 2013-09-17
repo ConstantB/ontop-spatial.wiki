@@ -1,0 +1,33 @@
+= Protege4 plugin =
+Is a menu plugin for Protege 4 that approximates the current ontology and opens it in a new window.
+
+== Screenshots ==
+The entry point to the plugin is located in menu Tools
+
+[[Image(01b.png)]]
+
+User gets a dialog window where the approximation parameters and a reasoner can be chosen. An approximation either can include full chains (a complete ''DL-Lite,,A,,'' approximation), or can be a "simple" (fast, but incomplete) approximation. If the user chooses to fully approximate existential chains, then extending the original alphabet can be allowed/prohibited. If it is not allowed, then the maximum chain length must be specified.
+
+[[Image(02b.png)]]
+
+After choosing the parameters
+
+[[Image(03b.png)]]
+
+one has to wait for the approximation process to finish
+
+[[Image(04.png)]]
+
+The approximated ontology appears in a new window and has the same name as the original file plus suffix "_approx".
+
+[[Image(05.png)]]
+
+Then the new ontology can be saved:
+
+[[Image(06.png)]]
+
+== [wiki:approx_semantic_protege4_plugin_install Installation] ==
+
+== [wiki:approx_semantic_protege4_plugin_usage_basic Usage Basic] ==
+
+== [wiki:approx_semantic_protege4_plugin_usage_ext Usage Extended] ==

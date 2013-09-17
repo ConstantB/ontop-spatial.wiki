@@ -1,0 +1,9 @@
+= Keyboard Shortcut =
+
+== Windows, MacOS ==
+||'''Keybord keys'''|| '''Action''' ||
+|| `Ctrl+R` || Start reasoner ||
+|| `Ctrl+S` || Save file ||
+|| `Space` (when a mapping is selected) || Open mapping editor ||
+|| `Delete` (when a mapping is selected) || Remove a mapping ||
+|| `Ctrl+Enter` or `Alt+X` || Execute query ||

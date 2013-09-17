@@ -1,0 +1,67 @@
+= Console/ANT checkout and compilation =
+
+These are instructions to checkout and compile the OBDALib projects with the
+SVN and ANT console tools. 
+
+== Checking out the projects ==
+
+ 1. Create a OBDA_HOME folder, e.g., /user/obda 
+ 1. Navigate to that folder: 
+{{{ 
+cd /user/obda
+}}}
+ 3. Checkout the tree projects:
+{{{
+svn co https://obdalib.svn.sourceforge.net/svnroot/obdalib/obdalib/trunk inf.unibz.it.obda.api
+svn co https://obdalib.svn.sourceforge.net/svnroot/obdalib/obdalib-owlapi/trunk inf.unibz.it.obda.owlapi
+svn co https://obdalib.svn.sourceforge.net/svnroot/obdalib/obdalib-protege4/trunk inf.unibz.it.obda.protege4.obdaplugin
+}}}
+'''Note:''' We recommend not changing the project names. If you do, edit the appropriate entries in the
+build.xml files.
+
+== Building the projects ==
+
+=== To build the OBDA Lib ===
+
+ 1. Do:
+{{{
+	bash> cd inf.unibzit.obda.api
+	bash> ant 
+}}}
+The library is now ready at inf.unibzit.obda.api/dist/obdaapi.jar
+
+=== To compile the OBDALib OWLAPI bindings ===
+
+ 1. Compile the OBDA Lib first
+ 1. Do:
+{{{
+	bash> cd inf.unibz.it.obda.owlapi
+	bash> ant
+}}}
+The library is now ready at inf.unibz.it.obda.owlapi/dist/obda-owlapi.jar
+
+=== To compile the OBDA Plugin for Protege 4 ===
+
+ 1. change folder to inf.unibz.it.obda.protege4.obdaplugin
+ 1. Compile the OBDA Lib
+ 1. Compile the the OWLAPI Bindings 
+ 1. Setup the PROTEGE_HOME environment variable to point to your Protege 4 
+installation folder. For example 
+{{{ 
+export PROTEGE_HOME=/Applications/Protege_4.0 
+}}}
+ 5. Do:
+{{{	
+bash> ant 
+}}}
+
+Now the OBDA Lib plugin has been compiled and is ready for installation at
+lib/inf.unibz.it.obda.protege4.obdaplugin.jar
+
+Optionally, to install the compiled plugin into the PROTEGE_HOME installation
+do:
+{{{	
+ant install 
+}}}
+
+ 	  	 

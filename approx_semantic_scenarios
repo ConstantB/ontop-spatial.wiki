@@ -1,0 +1,27 @@
+= Scenarios =
+ 1. '''Acute Renal Failure''' [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/approx_semantic_scenarios/RenalFailure.owl RenalFailure.owl] (to download this file, click on the link, then at the bottom of the page save the file in the Original Format)
+
+The ''TBox'':
+
+{{{
+  Pharyngitis subClassOf hasTreatment some {ciproxin}
+   {ciproxin} subClassOf Antibiotic
+   {ciproxin} subClassOf sideEffect only (Nausea or RenalPain)
+   Antibiotic subClassOf Drug
+         Drug subClassOf sideEffect some Thing
+       Nausea subClassOf symptomOf some AcuteRenalFailure
+    RenalPain subClassOf symptomOf some AcuteRenalFailure
+}}}
+
+The ''ABox'': 
+{{{
+  hasCondition(john, c)
+  Pharyngitis(c)
+}}}
+
+Implied chain inclusion: 
+{{{
+  Pharyngitis subClassOf hasTreatment some ( sideEffect some ( symptomOf some AcuteRenalFailure ) )
+}}}
+
+ 2. Ontology 2
