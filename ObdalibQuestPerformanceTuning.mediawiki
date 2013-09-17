@@ -4,23 +4,23 @@
 In order to get the best performance, we recommend the following general tips by categories:
 
 Queries:
-- Avoid complex queries, SELECT-PROJECT-JOIN queries work best. 
+* Avoid complex queries, SELECT-PROJECT-JOIN queries work best. 
 Mappings:
-- Avoid unnecessary joins in the source query. They are the main performance issue, since they can slow down queries up to 100 times.
-- Use primary keys as part of the URI templates if possible.
-- Do not use UNION in SQL, use multiple mappings instead.
-- Try to use a minimal number of mappings.
+* Avoid unnecessary joins in the source query. They are the main performance issue, since they can slow down queries up to 100 times.
+* Use primary keys as part of the URI templates if possible.
+* Do not use UNION in SQL, use multiple mappings instead.
+* Try to use a minimal number of mappings.
 Database:
-- Define primary and foreign keys in your database.
-- Memory: set your database to use around 2/3 of available memory.
-- Disks: in most cases they are the  bottlenecks of database performance. If possible put your data on a faster disk. 
-- Indexes and Keys: create indexes in your SQL tables for columns that are used in JOINs and or WHERE clauses. Quest uses optimizations based mainly on primary keys. Indexes speed queries a lot. Use indexes where possible (when your data is more or less static, there are few inserts, or space is not an issue).
+* Define primary and foreign keys in your database.
+* Memory: set your database to use around 2/3 of available memory.
+* Disks: in most cases they are the  bottlenecks of database performance. If possible put your data on a faster disk. 
+* Indexes and Keys: create indexes in your SQL tables for columns that are used in JOINs and or WHERE clauses. Quest uses optimizations based mainly on primary keys. Indexes speed queries a lot. Use indexes where possible (when your data is more or less static, there are few inserts, or space is not an issue).
 Benchmarking:
-- System warmup: for the best performance allow the system to "warm up". First queries are always slower, because of connections to database, initializations, etc...
+* System warmup: for the best performance allow the system to "warm up". First queries are always slower, because of connections to database, initializations, etc...
 
 
 In particular, when you have a set of queries on which you would like to obtain maximal performance, here are the things that you can do:
-- analyze your queries, check which tables they use, see if the database uses indexes on the selected columns. This you can do by analyzing the [http://www.razorsql.com/docs/sql_explain.html query plan]. Copy the generated SQL query, prefix it with the keyword "EXPLAIN", and execute it over an SQL querying interface over the database. It will give you information about which indexes and keys it uses, and from here you can get a hint if you need to create a new, possibly combined index on the table columns.
+* analyze your queries, check which tables they use, see if the database uses indexes on the selected columns. This you can do by analyzing the [http://www.razorsql.com/docs/sql_explain.html query plan]. Copy the generated SQL query, prefix it with the keyword "EXPLAIN", and execute it over an SQL querying interface over the database. It will give you information about which indexes and keys it uses, and from here you can get a hint if you need to create a new, possibly combined index on the table columns.
 Example: having a database table about train logistics event ([[Example_iLog| iLog scenario]])
 {| border=1 class="simple"
 ! ituevent 
@@ -77,8 +77,8 @@ QVIEW1.<tt>eventTime</tt> IS NOT NULL AND
 ORDER BY SUB_QVIEW.<tt>terminal</tt>
 </pre>
 
-- analyze the generated UCQ and SQL for unneccessary joins. First, the length of the query can make you suspicious that there are unnecessary fragments. Analyze your mappings, to see that for each class, object and data property you have only one mapping as a source of materialization, if possible. Be sure not to use joins inside the mappings.
-- keep a minimal number of mappings
+* analyze the generated UCQ and SQL for unneccessary joins. First, the length of the query can make you suspicious that there are unnecessary fragments. Analyze your mappings, to see that for each class, object and data property you have only one mapping as a source of materialization, if possible. Be sure not to use joins inside the mappings.
+* keep a minimal number of mappings
 Example: having three tables
 {| border=1 class="simple"
 ! Book 
@@ -133,8 +133,8 @@ source		select bid, title, authorID from Book
 </pre>
 
 
-- when your database is properly set up with primary keys, foreign keys and indexes, and you have the clearest set of mappings, you can do the following: increase database memory buffer to almost maximum, warm up (run the query several times) before you record the performance values.
-- use "DISTINCT" and "ORDER BY" in the SPARQL query only when necessary. It slows down performance significantly with large result sets.
+* when your database is properly set up with primary keys, foreign keys and indexes, and you have the clearest set of mappings, you can do the following: increase database memory buffer to almost maximum, warm up (run the query several times) before you record the performance values.
+* use "DISTINCT" and "ORDER BY" in the SPARQL query only when necessary. It slows down performance significantly with large result sets.
 
 
 

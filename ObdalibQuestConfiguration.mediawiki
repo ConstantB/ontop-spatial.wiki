@@ -18,8 +18,8 @@ Note that the default configuration that ships with Quest generally offers the h
 === Classic-Mode only parameters ===
 
 *'''org.obda.owlreformulationplatform.dbtype''' Possible values: (direct, semantic) Indicates how to construct the database repository to store the ABox/data of the system. '''RECOMMENDED''': semantic
- - DIRECT: this is a simple way to create the interntal database schema, one table per class, one table per property.
- - SEMANTIC: A way to construct the interntal database that already takes into account the semantics of the ontology and allows to considerably simplify the rewriting process. The particular technique is called ''Semantic Index'' (see publications related to Quest).
+ * DIRECT: this is a simple way to create the interntal database schema, one table per class, one table per property.
+ * SEMANTIC: A way to construct the interntal database that already takes into account the semantics of the ontology and allows to considerably simplify the rewriting process. The particular technique is called ''Semantic Index'' (see publications related to Quest).
 *'''org.obda.owlreformulationplatform.obtainFromOntology'''. Possible values: (true, false) Tells Quest to import data triples (i.e., ABox assertions) from the input ontology or not. 
 *'''org.obda.owlreformulationplatform.obtainFromMappings'''. Possible values: (true, false) Tells Quest to import data triples (i.e., ABox assertions) from the input OBDA model or not.
 *'''org.obda.owlreformulationplatform.optimizeTboxSigma'''. '''EXPERIMENTAL'''. Possible values: (true, false). Optimize the TBox using information about the state of completeness of the internal database repository, as described in the article "Dependencies: Making OBDA work in practice". This optimization only acts when the data repository is a "semantic index" repository. '''RECOMMENDED VALUE''': true

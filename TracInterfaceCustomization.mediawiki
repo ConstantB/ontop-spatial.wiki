@@ -190,12 +190,12 @@ SetEnv TRAC_ENV_INDEX_TEMPLATE /path/to/template
 </pre>
 
 For [[TracStandalone]], you'll need to set up the <tt>TRAC_ENV_INDEX_TEMPLATE</tt> environment variable in the shell used to launch tracd:
- - Unix
+ * Unix
    <pre>
 #sh
 $ export TRAC_ENV_INDEX_TEMPLATE=/path/to/template
    </pre>
- - Windows
+ * Windows
    <pre>
 #sh
 $ set TRAC_ENV_INDEX_TEMPLATE=/path/to/template

@@ -4,7 +4,7 @@ __TOC__
 == Troubleshooting ==
 
 === [[ObdalibQuestSesameFAQ| Sesame Workbench]] ===
-- Find useful information about troubleshooting the Sesame Workbench [[ObdalibQuestSesameFAQ| here]].
+* Find useful information about troubleshooting the Sesame Workbench [[ObdalibQuestSesameFAQ| here]].
 
 === Troubleshoot OWL API ===
 

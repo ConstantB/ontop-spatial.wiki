@@ -3,9 +3,9 @@ __TOC__
 
 == Requirements ==
 
-- Java Runtime Environment version 1.6.x ('''JRE 1.6'''). Follow [http://www.java.com/en/download/manual.jsp these intructions] if you haven't installed Java yet.
-- '''Protégé version 4.1 or 4.2'''. Follow [http://protegewiki.stanford.edu/wiki/Protege-OWL_4_FAQ#How_do_I_install_Protege-OWL.3F these instructions] to install Protégé in your machine. If you are new in Protégé we recommend to follow [http://protegewiki.stanford.edu/wiki/Protege4UserDocs#Protege-OWL_Editor this tutorial].
-- '''The JDBC Plugins for Protege'''. See bellow.
+* Java Runtime Environment version 1.6.x ('''JRE 1.6'''). Follow [http://www.java.com/en/download/manual.jsp these intructions] if you haven't installed Java yet.
+* '''Protégé version 4.1 or 4.2'''. Follow [http://protegewiki.stanford.edu/wiki/Protege-OWL_4_FAQ#How_do_I_install_Protege-OWL.3F these instructions] to install Protégé in your machine. If you are new in Protégé we recommend to follow [http://protegewiki.stanford.edu/wiki/Protege4UserDocs#Protege-OWL_Editor this tutorial].
+* '''The JDBC Plugins for Protege'''. See bellow.
 
 == Bundle installation ==
 
@@ -35,12 +35,12 @@ It is recommended to '''start protege using the run.sh or run.bat''' scripts, so
 This is required in order to use Quest, query using SPARQL and other features of -ontop-. Please also read the [[ObdalibPluginJDBC| JDBC information page]] we have setup to learn about JDBC, download JDBC drivers and find out about JDBC connections.
 
 Adding a new JDBC Driver
-- Open Protege's Preference panel (**Windows** and **Linux**: ''Files > Preferences...'', **MacOS**: ''Protege > Preferences...'') and go to the "JDBC Drives" tab.
-- Add a new entry. 
-- Type a description (e.g., 'PostgreSQL JDBC Driver')
-- Type the driver's class string (e.g., <tt>org.postgresql.Driver</tt>)
-- Type or select the location of the driver's JAR file in your system (e.g., <tt>/mariano/jdbc-drivers/postgresql-8.4-701.jdbc4.jar</tt>).
-- Click "OK" 
+* Open Protege's Preference panel (**Windows** and **Linux**: ''Files > Preferences...'', **MacOS**: ''Protege > Preferences...'') and go to the "JDBC Drives" tab.
+* Add a new entry. 
+* Type a description (e.g., 'PostgreSQL JDBC Driver')
+* Type the driver's class string (e.g., <tt>org.postgresql.Driver</tt>)
+* Type or select the location of the driver's JAR file in your system (e.g., <tt>/mariano/jdbc-drivers/postgresql-8.4-701.jdbc4.jar</tt>).
+* Click "OK" 
 
 If everything went fine you should see a dialog like the one in the screenshot.
 

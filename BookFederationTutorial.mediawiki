@@ -147,41 +147,41 @@ where tb_books.bk_code = tb_seller.bk_code and
 This section will guide you how to access VDB data using Ontop.
 
 Download these resources for the tutorial:
-- [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.owl BookFederation.owl] 
-- [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.obda BookFederation.obda].
-- [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.q BookFederation.q].
+* [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.owl BookFederation.owl] 
+* [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.obda BookFederation.obda].
+* [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.q BookFederation.q].
 
 ==== Define data source connection ====
 
 #Launch Protégé and open the downloaded files.
 2. Go to "Datasource Selector" tab and select the "Books" data source.
 3. Take a brief look at the connection parameters for Teiid:
-  - JDBC URL: "jdbc:teiid:bookselling@mm://localhost:31000"
-  - Database Username: "user"
-  - Database Password: "user"
-  - JDBC Driver: "org.teiid.jdbc.TeiidDriver"
+  * JDBC URL: "jdbc:teiid:bookselling@mm://localhost:31000"
+  * Database Username: "user"
+  * Database Password: "user"
+  * JDBC Driver: "org.teiid.jdbc.TeiidDriver"
 
 You might need to setup Teiid JDBC driver in the Protégé preferences:
 #[http://sourceforge.net/projects/teiid/files/teiid-8.3.0.Final-jdbc.jar/download Download] the JDBC driver.
 2. Select "File > Preferences..." in Protégé main menu and go to "JDBC Drivers" tab. Select "Add" 
 3. Fill the parameters as follow:
-  - Description: "Teiid Driver"
-  - Class Name: "org.teiid.jdbc.TeiidDriver"
-  - Driver File (jar): (The JDBC jar location).
+  * Description: "Teiid Driver"
+  * Class Name: "org.teiid.jdbc.TeiidDriver"
+  * Driver File (jar): (The JDBC jar location).
 4. Select "OK" and close the Preference window.
 
 ==== Execute queries ====
 
 Go to the "OBDA Query" tab and try to run these query samples.
 
-- Get the full description for each store.
+* Get the full description for each store.
 <pre>
 PREFIX : <http://meraka/moss/exampleBooksExtended.owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 select ?x ?y ?z where {?x rdf:type :Store. ?x :name ?y. ?x :address ?z}
 </pre>
 
-- Get all the books that are sold by 'Athesia'
+* Get all the books that are sold by 'Athesia'
 <pre>
 PREFIX : <http://meraka/moss/exampleBooksExtended.owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>

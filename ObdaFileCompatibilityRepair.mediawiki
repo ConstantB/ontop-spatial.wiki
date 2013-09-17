@@ -15,9 +15,9 @@ found in the section "The Commands".
 === Version 1 ===
 
 This is the earliest version of OBDA file. The document includes three important elements:
-- The <tt><mappings></tt> tag, which collects the mapping schema between the conjunctive query (CQ) strings and the database SQL query strings.
-- The <tt><dataSource></tt> tag, which contains the input strings necessary to make a connection to the data source, e.g., to a database.
-- The <tt><SavedQueries></tt> tag, which collects individual queries that are saved by users for later purposes.
+* The <tt><mappings></tt> tag, which collects the mapping schema between the conjunctive query (CQ) strings and the database SQL query strings.
+* The <tt><dataSource></tt> tag, which contains the input strings necessary to make a connection to the data source, e.g., to a database.
+* The <tt><SavedQueries></tt> tag, which collects individual queries that are saved by users for later purposes.
 
 <pre>
 #xml

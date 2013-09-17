@@ -252,14 +252,14 @@ Exporting mappings from -ontoPro- takes all mappings of a specific data source a
 
 === Open issues ===
 
-- no support for inverseExpression
-- predicate cannot be uritemplate (column reference or template declaration)
-- object cannot be uritemplate (column reference or template declaration) when predicate is rdf:type
-- no support for bnode in Quest
-- no support for sqlversion
-- no support for graphMaps (hence context graphs)
-- duplicate rows from database get processed as duplicate statements
-- bnode naming is arbitrary
+* no support for inverseExpression
+* predicate cannot be uritemplate (column reference or template declaration)
+* object cannot be uritemplate (column reference or template declaration) when predicate is rdf:type
+* no support for bnode in Quest
+* no support for sqlversion
+* no support for graphMaps (hence context graphs)
+* duplicate rows from database get processed as duplicate statements
+* bnode naming is arbitrary
 
 
 

@@ -84,9 +84,9 @@ The [http://trac-hacks.org/wiki/JiraToTracIntegration Jira2Trac plugin] provides
 
 The plugin consists of a Python 3.1 commandline tool that:
 
- - Parses the Jira backup XML file
- - Sends the imported Jira data and attachments to Trac using the [http://trac-hacks.org/wiki/XmlRpcPlugin XmlRpcPlugin]
- - Generates a htpasswd file containing the imported Jira users and their SHA-512 base64 encoded passwords
+ * Parses the Jira backup XML file
+ * Sends the imported Jira data and attachments to Trac using the [http://trac-hacks.org/wiki/XmlRpcPlugin XmlRpcPlugin]
+ * Generates a htpasswd file containing the imported Jira users and their SHA-512 base64 encoded passwords
 
 === Other ===
 

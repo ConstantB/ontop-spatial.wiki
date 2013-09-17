@@ -5,10 +5,10 @@ Processors are WikiMacros designed to provide alternative markup formats for the
 
 Wiki processors can be used in any Wiki text throughout Trac,
 for various different purposes, like:
- - [#CodeHighlightingSupport syntax highlighting] or for rendering text verbatim,
- - rendering [#HTMLrelated Wiki markup inside a context], 
+ * [#CodeHighlightingSupport syntax highlighting] or for rendering text verbatim,
+ * rendering [#HTMLrelated Wiki markup inside a context], 
    like inside <div> blocks or <span> or within <td> or <th> table cells,
- - using an alternative markup syntax, like [[WikiHtml| raw HTML]] and
+ * using an alternative markup syntax, like [[WikiHtml| raw HTML]] and
    [[WikiRestructuredText| Restructured Text]],
    or [http://www.textism.com/tools/textile/ textile]
 

@@ -7,8 +7,8 @@ Fishmark is a benchmark for comparing the performance of storage systems that ex
 This document presents the results of running the Fishmark benchmark against:
 
 <pre>#td style="background: #ffd"
- - Virtuoso Opensource 6.1.6 RDF Views
- - Quest 1.7alpha
+ * Virtuoso Opensource 6.1.6 RDF Views
+ * Quest 1.7alpha
 </pre>
 
 

@@ -36,16 +36,16 @@ If you select one of the table name then the editor will print a complete standa
 
 Now let we start having the mapping for class <tt>Book</tt>. From the '''Data Set''' choose table <tt>tb_books</tt>.
 
-- '''Step 1-2''': Click on the <tt>bk_code</tt> column header in the data preview table. The name will be immediately copied to the '''Focus on URI''' field as part of the URI template. Please note that to make this action works, the cursor must be active inside the text field. \\
-- '''Step 3''': Type the name of the class <tt>Book</tt> in the '''Mapping for class''' text field.
+* '''Step 1-2''': Click on the <tt>bk_code</tt> column header in the data preview table. The name will be immediately copied to the '''Focus on URI''' field as part of the URI template. Please note that to make this action works, the cursor must be active inside the text field. \\
+* '''Step 3''': Type the name of the class <tt>Book</tt> in the '''Mapping for class''' text field.
 
 [[Image(step3.png, 800px, margin-left=20)]]
 
 To create the data property mapping <tt>title</tt>, the step is similar:
 
-- '''Step 1''': Type the name of the property <tt>title</tt> and press [ENTER] (or click the [[Image(plus-icon.png, 16px)]] plus button). A new property mapping item will appear in the '''Current property mappings''' list. \\
-- '''Step 2-3''': Again click on the <tt>bk_title</tt> column header and the name will be immediately copied to the property mapping item's text field. Notice that the item has an extra '''Data type selector''' component at the top right corner. We will use this component in the second mapping creation. \\
-- '''Step 4''': Select the '''Create Mapping''' button to store the new mapping.
+* '''Step 1''': Type the name of the property <tt>title</tt> and press [ENTER] (or click the [[Image(plus-icon.png, 16px)]] plus button). A new property mapping item will appear in the '''Current property mappings''' list. \\
+* '''Step 2-3''': Again click on the <tt>bk_title</tt> column header and the name will be immediately copied to the property mapping item's text field. Notice that the item has an extra '''Data type selector''' component at the top right corner. We will use this component in the second mapping creation. \\
+* '''Step 4''': Select the '''Create Mapping''' button to store the new mapping.
 
 [[Image(step4.png, 800px, margin-left=20)]]
 
@@ -59,12 +59,12 @@ Go to the '''Mapping Manager''' tab to check the newly created mapping.
 
 We are going to link another '''''data property''''' <tt>genre</tt> and with specifying the data type.
 
-- '''Step 1''': Choose table <tt>tb_bk_gen</tt> in the '''Data Set'''.
-- '''Step 2-3''': Click on the <tt>id_bk</tt> column header to copy the name to '''Focus on URI''' field.
-- '''Step 4''': Write the data property <tt>genre</tt> and press [ENTER]. Notice that we don't specify again class <tt>Book</tt> in '''Mapping for class'''.
-- '''Step 5-6''': Click on the <tt>gen_name</tt> column header to copy the name to property mapping item's field.
-- '''Step 7''': Select <tt>xsd:string</tt> in the '''Data type selector''' to specify the data type for this attribute. Using this option it will override the type of data provided both by the database schema and ontology. In this case, "xsd:string" will be the ultimate data type for object predicate <tt>gen_name</tt>.
-- '''Step 8''': Select '''Create Mapping''' button to finish creating the mapping.
+* '''Step 1''': Choose table <tt>tb_bk_gen</tt> in the '''Data Set'''.
+* '''Step 2-3''': Click on the <tt>id_bk</tt> column header to copy the name to '''Focus on URI''' field.
+* '''Step 4''': Write the data property <tt>genre</tt> and press [ENTER]. Notice that we don't specify again class <tt>Book</tt> in '''Mapping for class'''.
+* '''Step 5-6''': Click on the <tt>gen_name</tt> column header to copy the name to property mapping item's field.
+* '''Step 7''': Select <tt>xsd:string</tt> in the '''Data type selector''' to specify the data type for this attribute. Using this option it will override the type of data provided both by the database schema and ontology. In this case, "xsd:string" will be the ultimate data type for object predicate <tt>gen_name</tt>.
+* '''Step 8''': Select '''Create Mapping''' button to finish creating the mapping.
 
 [[Image(step5.png, 800px, margin-left=20)]]
 
@@ -78,11 +78,11 @@ Go to the '''Mapping Manager''' tab and check the new mapping. There are two thi
 
 Finally we are going to link an '''''object property''''' <tt>writtenBy</tt>.
 
-- '''Step 1''': Choose table <tt>tb_authors</tt> in the '''Data Set'''.
-- '''Step 2-3''': Click on the <tt>bk_code</tt> column header to copy the name to '''Focus on URI''' field.
-- '''Step 4''': Write the data property <tt>writtenBy</tt> and press [ENTER].
-- '''Step 5-6''': Click on the <tt>wr_id</tt> column header to copy the name to property mapping item's field.
-- '''Step 7''': Select '''Create Mapping''' button to finish creating the mapping.
+* '''Step 1''': Choose table <tt>tb_authors</tt> in the '''Data Set'''.
+* '''Step 2-3''': Click on the <tt>bk_code</tt> column header to copy the name to '''Focus on URI''' field.
+* '''Step 4''': Write the data property <tt>writtenBy</tt> and press [ENTER].
+* '''Step 5-6''': Click on the <tt>wr_id</tt> column header to copy the name to property mapping item's field.
+* '''Step 7''': Select '''Create Mapping''' button to finish creating the mapping.
 
 [[Image(step6.png, 800px, margin-left=20)]]
 

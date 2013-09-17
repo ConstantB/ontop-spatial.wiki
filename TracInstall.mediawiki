@@ -84,9 +84,9 @@ A web server is optional because Trac is shipped with a server included, see the
 
 Alternatively you configure Trac to run in any of the following environments.
 *[http://httpd.apache.org/ Apache] with 
-   - [http://code.google.com/p/modwsgi/ mod_wsgi], see [[TracModWSGI]] and 
+   * [http://code.google.com/p/modwsgi/ mod_wsgi], see [[TracModWSGI]] and 
      http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac
-   - [http://modpython.org/ mod_python 3.3.1], see TracModPython)
+   * [http://modpython.org/ mod_python 3.3.1], see TracModPython)
 *a [http://www.fastcgi.com/ FastCGI]-capable web server (see TracFastCgi)
 *an [http://tomcat.apache.org/connectors-doc/ajp/ajpv13a.html AJP]-capable web
    server (see [trac:TracOnWindowsIisAjp TracOnWindowsIisAjp])
@@ -121,12 +121,12 @@ With setuptools you can install Trac from the subversion repository;
 
 A few examples:
 
- - install Trac 0.12:
+ * install Trac 0.12:
    <pre>
    easy_install Trac==0.12
    </pre>
 
- - install latest development version 0.12dev:
+ * install latest development version 0.12dev:
    <pre>
    easy_install Trac==dev
    </pre>
@@ -139,12 +139,12 @@ To get a trac installation up and running in less than 5 minutes:
 
 Assuming you want to have your entire pip installation in /opt/user/trac
 
- - 
+ * 
 <pre>
 pip -E /opt/user/trac install trac psycopg2 
 </pre>
 or
- - 
+ * 
 <pre>
 pip -E /opt/user/trac install trac mysql-python 
 </pre>

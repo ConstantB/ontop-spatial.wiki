@@ -243,10 +243,10 @@ Display:
 Many Trac resources have more than one way to be rendered, depending on some extra parameters. For example, a Wiki page can accept a <tt>version</tt> or a <tt>format</tt> parameter, a report can make use of dynamic variables, etc.
 
 Trac links can support an arbitrary set of parameters, written in the same way as they would be for the corresponding URL. Some examples:
- - <tt>wiki:WikiStart?format=txt</tt>
- - <tt>ticket:1?version=1</tt>
- - <tt>[/newticket?component=module1 create a ticket for module1]</tt>
- - <tt>[/newticket?summary=Add+short+description+here create a ticket with URL with spaces]</tt>
+ * <tt>wiki:WikiStart?format=txt</tt>
+ * <tt>ticket:1?version=1</tt>
+ * <tt>[/newticket?component=module1 create a ticket for module1]</tt>
+ * <tt>[/newticket?summary=Add+short+description+here create a ticket with URL with spaces]</tt>
 
 
 === TracLinks Reference ===
@@ -271,12 +271,12 @@ See also [#export:links].
 
 When you're inside a given ticket, you can simply write e.g. comment:3 to link to the third change comment.
 It is possible to link to a comment of a specific ticket from anywhere using one of the following syntax:
- - <tt>comment:3:ticket:123</tt> 
- - <tt>ticket:123#comment:3</tt> (note that you can't write <tt>#123#comment:3</tt>!)
+ * <tt>comment:3:ticket:123</tt> 
+ * <tt>ticket:123#comment:3</tt> (note that you can't write <tt>#123#comment:3</tt>!)
 It is also possible to link to the ticket's description using one of the following syntax:
- - <tt>comment:description</tt> (within the ticket)
- - <tt>comment:description:ticket:123</tt>
- - <tt>ticket:123#comment:description</tt>
+ * <tt>comment:description</tt> (within the ticket)
+ * <tt>comment:description:ticket:123</tt>
+ * <tt>ticket:123#comment:description</tt>
 
 ==== query: links ====
 
@@ -292,8 +292,8 @@ See TracSearch#SearchLinks
 Besides the obvious <tt>ticket:id</tt> form, it is also possible to specify a list of tickets or even a range of tickets instead of the <tt>id</tt>. This generates a link to a custom query view containing this fixed set of tickets.
 
 Example: 
- - <tt>ticket:5000-6000</tt>
- - <tt>ticket:1,150</tt>
+ * <tt>ticket:5000-6000</tt>
+ * <tt>ticket:1,150</tt>
 
 ''(since Trac 0.11)''
 
@@ -302,10 +302,10 @@ Example:
 Links to the timeline can be created by specifying a date in the ISO:8601 format. The date can be optionally followed by a time specification. The time is interpreted as being UTC time, but alternatively you can specify your local time, followed by your timezone if you don't want to compute the UTC time.
 
 Examples:
- - <tt>timeline:2008-01-29</tt>
- - <tt>timeline:2008-01-29T15:48</tt>
- - <tt>timeline:2008-01-29T15:48Z</tt>
- - <tt>timeline:2008-01-29T16:48+01</tt>
+ * <tt>timeline:2008-01-29</tt>
+ * <tt>timeline:2008-01-29T15:48</tt>
+ * <tt>timeline:2008-01-29T15:48Z</tt>
+ * <tt>timeline:2008-01-29T16:48+01</tt>
 
 ''(since Trac 0.11)''
 
@@ -321,15 +321,15 @@ The default behavior for a source:/some/path link is to open the browser in that
 if the path points to a directory or to show the latest content of the file.
 
 It's also possible to link directly to a specific revision of a file like this:
- - <tt>source:/some/file@123</tt> - link to the file's revision 123
- - <tt>source:/some/file@head</tt> - link explicitly to the latest revision of the file
+ * <tt>source:/some/file@123</tt> - link to the file's revision 123
+ * <tt>source:/some/file@head</tt> - link explicitly to the latest revision of the file
 
 If the revision is specified, one can even link to a specific line number:
- - <tt>source:/some/file@123#L10</tt>
- - <tt>source:/tag/0.10@head#L10</tt>
+ * <tt>source:/some/file@123#L10</tt>
+ * <tt>source:/tag/0.10@head#L10</tt>
 
 Finally, one can also highlight an arbitrary set of lines:
- - <tt>source:/some/file@123:10-20,100,103#L99</tt> - highlight lines 10 to 20, and lines 100 and 103.
+ * <tt>source:/some/file@123:10-20,100,103#L99</tt> - highlight lines 10 to 20, and lines 100 and 103.
    ''(since 0.11)''
 
 Note that in presence of multiple repositories, the name of the repository is simply integrated in the path you specify for <tt>source:</tt> (e.g. <tt>source:reponame/trunk/README</tt>). ''(since 0.12)''
@@ -348,16 +348,16 @@ If the path is to a directory in the repository instead of a specific file, the 
 ==== log: links ====
 
 The <tt>log:</tt> links are used to display revision ranges. In its simplest form, it can link to the latest revisions of the specified path, but it can also support displaying an arbitrary set of revisions.
- - <tt>log:/</tt> - the latest revisions starting at the root of the repository
- - <tt>log:/trunk/tools</tt> - the latest revisions in <tt>trunk/tools</tt>
- - <tt>log:/trunk/tools@10000</tt> - the revisions in <tt>trunk/tools</tt> starting from  revision 10000
- - <tt>log:@20788,20791:20795</tt> - list revision 20788 and the revisions from 20791 to 20795 
- - <tt>log:/trunk/tools@20788,20791:20795</tt> - list revision 20788 and the revisions from 20791 to 20795 which affect the given path
+ * <tt>log:/</tt> - the latest revisions starting at the root of the repository
+ * <tt>log:/trunk/tools</tt> - the latest revisions in <tt>trunk/tools</tt>
+ * <tt>log:/trunk/tools@10000</tt> - the revisions in <tt>trunk/tools</tt> starting from  revision 10000
+ * <tt>log:@20788,20791:20795</tt> - list revision 20788 and the revisions from 20791 to 20795 
+ * <tt>log:/trunk/tools@20788,20791:20795</tt> - list revision 20788 and the revisions from 20791 to 20795 which affect the given path
 
 There are short forms for revision ranges as well:
- - <tt>[20788,20791:20795]</tt>
- - <tt>[20788,20791:20795/trunk/tools]</tt>
- - <tt>r20791:20795</tt> (but not <tt>r20788,20791:20795</tt> nor <tt>r20791:20795/trunk</tt>)
+ * <tt>[20788,20791:20795]</tt>
+ * <tt>[20788,20791:20795/trunk/tools]</tt>
+ * <tt>r20791:20795</tt> (but not <tt>r20788,20791:20795</tt> nor <tt>r20791:20795/trunk</tt>)
 
 Finally, note that in all of the above, a revision range can be written either as <tt>x:y</tt> or <tt>x-y</tt>.
 

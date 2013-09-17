@@ -13,10 +13,10 @@ These steps will show you how to create a metadata model for the text file using
 
 #Select <tt>File > New > Teiid Metadata Model</tt> action from the main menu.
 2. Fill the parameters:
-  - Model Name = "bookprices"
-  - Model Class = "Relational"
-  - Model Type = "Source Model"
-  - Model Builder = "Generate File Translator Procedures"
+  * Model Name = "bookprices"
+  * Model Class = "Relational"
+  * Model Type = "Source Model"
+  * Model Builder = "Generate File Translator Procedures"
 3. Select **Next**.
 4. Accept all the options and select **Finish**. You should see a new metadata model "bookprices.xmi" in the Model Explorer.
 5. Save it.
@@ -73,14 +73,14 @@ Execute the query and you should get the result as shown in the image below.
 If you observe the query string, it is cluttered with the data organization inside the file. We can hide this information and simplify the query by creating a view in the VDB.
 #Create a new metadata: <tt>File > New > Teiid Metadata Model</tt>.
 2. 2. Fill the parameters:
-  - Model Name = "bookprices_view"
-  - Model Class = "Relational"
-  - Model Type = "View Model"
+  * Model Name = "bookprices_view"
+  * Model Class = "Relational"
+  * Model Type = "View Model"
 3. Select **Finish** and save it.
 4. Select the new metadata "bookprices_view.xmi" and select <tt>New Child > Base Table</tt> action. Name the table "tb_prices".
 5. Create three new columns: <tt>New Child > Column</tt>
-  - bk_code:int
-  - bk_price:double
+  * bk_code:int
+  * bk_price:double
 
   [[Image(teiid-transformation-diagram.png, 500px)]]
 

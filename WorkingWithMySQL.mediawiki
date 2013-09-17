@@ -22,11 +22,11 @@ Overall, we found that the streaming results method is not reliable in MySQL and
 One way to use cursors in MySQL is at the server side level [1]. MySQL will compute the results and store them in a temporary table. First it will attempt to use a MEMORY table. If the table gets too large it will materialize in a MyISAM table.
 
 '''Pro:'''
-- No table locking.
-- Flexible fetch_size
+* No table locking.
+* Flexible fetch_size
 
 '''Cons:'''
-- Requires an additional time to materialize the whole results in the server.
+* Requires an additional time to materialize the whole results in the server.
 
 
 To enable this functionality with the Connector-J driver you need to add an extra parameter "<tt>useCursorFetch=true</tt>" in the JDBC URL string, for example:
@@ -47,12 +47,12 @@ stmt.setFetchSize(FETCH_AMOUNT);
 A second option available is to use table locking and cursors. This method reassembles in a better way the usual behavior of streaming results expected form a DB engine. It is very fast to retrieve the first results. However, due to MySQL protocol limitations, it is only possible to get one tuple at a time during the streaming, which increases the network overhead and the overal time to retrieve ALL the results of the query. Additionally, the MySQL protocol requires the client to consume ALL results before releasing the locks on the tables used during query answering. This has the effect that calling the ResultSet.close() or Statement.close() or Connection.close() method will will not take a constant time, as would be expected from such an operation. Moreover, if the result set is big, the close() operations will take an extremely long time.
 
 '''Pro:'''
-- Initial results can be retrieved very fast. They start streaming after the first are computed.
+* Initial results can be retrieved very fast. They start streaming after the first are computed.
 
 '''Cons:'''
-- The operation has to read (or close) all of the rows in the result set before you can issue any other queries on the connection.
-- Involves locking the tables until it streams all the results.
-- The fetch_size is fixed to 1
+* The operation has to read (or close) all of the rows in the result set before you can issue any other queries on the connection.
+* Involves locking the tables until it streams all the results.
+* The fetch_size is fixed to 1
 
 To enable this functionality, you need to create the Statement instance as follows:
 <pre>
@@ -65,8 +65,8 @@ stmt.setFetchSize(Integer.MIN_VALUE);
 === Bibliography ===
 
 [1] http://dev.mysql.com/doc/refman/5.5/en/cursor-restrictions.html
-- http://dev.mysql.com/doc/refman/5.5/en/connector-j-reference-implementation-notes.html
-- http://dev.mysql.com/doc/refman/5.5/en/connector-j-reference-configuration-properties.html
+* http://dev.mysql.com/doc/refman/5.5/en/connector-j-reference-implementation-notes.html
+* http://dev.mysql.com/doc/refman/5.5/en/connector-j-reference-configuration-properties.html
 
 
 

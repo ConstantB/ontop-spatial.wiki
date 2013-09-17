@@ -7,10 +7,10 @@ The main tab in '''-ontopPro-''' is the OBDA Model tab. The tab can be enabled u
 
 The Datasources Selector is the first sub-tab of the OBDA Model tab. Using this tab you will be able to manage data source declarations. Your OBDA model will consists of one or more data source declarations. All sources must be JDBC data sources and you must provide the usual JDBC connection parameters for them: 
 
-- The JDBC URL string. 
-- The database username,
-- The database password, and 
-- The JDBC driver.
+* The JDBC URL string. 
+* The database username,
+* The database password, and 
+* The JDBC driver.
 
 Making a source declaration requires you to click the "new..." button and enter the parameters. Once the information is filled you may use the "Test Connection" button to check that the system can establish a connection to the database. Make sure the connection is correct before querying using Quest.
 

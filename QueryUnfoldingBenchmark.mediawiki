@@ -43,27 +43,27 @@ We conducted an empirical experiment by repetitively measuring the execution tim
 (X ⋈ R) ⋈ X
 </pre>
 where <tt>X</tt> is composed of multiple union operations. For example:
-- One union operator
+* One union operator
 <pre>
 ((A ∪ B) ⋈ R) ⋈ (A ∪ B)
 </pre>
-- Two union operators
+* Two union operators
 <pre>
 ((A ∪ B ∪ C) ⋈ R) ⋈ (A ∪ B ∪ C)
 </pre>
-- and so on.
+* and so on.
 
 Using unfolding operation (explained later), we "expand" the query and repeat the execution until it has no nested statement. Reaching at this point, the query is rewritten and becomes a sequence of union operations that has several join operations. Using the same examples above, they are transformed into as follows at the end of the unfolding operation:
-- One union operator
+* One union operator
 <pre>
 ((A ⋈ R) ⋈ A) ∪ ((B ⋈ R) ⋈ A) ∪ ((A ⋈ R) ⋈ B) ∪ ((B ⋈ R) ⋈ B)
 </pre>
-- Two union operators
+* Two union operators
 <pre>
 ((A ⋈ R) ⋈ A) ∪ ((A ⋈ R) ⋈ B) ∪ ((A ⋈ R) ⋈ C) ∪ ((B ⋈ R) ⋈ A) ∪ ((B ⋈ R) ⋈ B) ∪ 
 ((B ⋈ R) ⋈ C) ∪ ((C ⋈ R) ⋈ A) ∪ ((C ⋈ R) ⋈ B) ∪ ((C ⋈ R) ⋈ C)
 </pre>
-- and so on.
+* and so on.
 
 We compared these two constructions using several parameters and making some combinations. In this experiment, we consider five parameters:
 #'''Database engine'''. Different database engines use different kinds of strategy in executing the query. We would like to observe which engine support our hypothesis. Currently, we are working on two DBMS, i.e., MySQL dan PostgreSQL.
@@ -193,7 +193,7 @@ usage: java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCrea
 </pre>
 
 '''Generating data for MySQL server'''
-- CSV Output:
+* CSV Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Dmysql 
@@ -202,7 +202,7 @@ java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClie
      conf/database/mysql/innodb/
 </pre>
 
-- Database Output:
+* Database Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Dmysql 
@@ -212,7 +212,7 @@ java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClie
 </pre>
 
 '''Generating data for PostgreSQL server'''
-- CSV Output:
+* CSV Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Dpgsql 
@@ -221,7 +221,7 @@ java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClie
      conf/database/pgsql/
 </pre>
 
-- Database Output:
+* Database Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Dpgsql 
@@ -231,7 +231,7 @@ java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClie
 </pre>
 
 '''Generating data for DB2 server'''
-- CSV Output:
+* CSV Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:db2cc.jar:db2cc4.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Ddb2
@@ -240,7 +240,7 @@ java -classpath sqlnfbench-1.1.jar:db2cc.jar:db2cc4.jar:. inf.unibz.it.benchmark
      conf/database/db2/
 </pre>
 
-- Database Output:
+* Database Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:db2cc.jar:db2cc4.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Ddb2
@@ -263,7 +263,7 @@ usage: java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClie
 </pre>
 
 '''Measuring performance for MySQL server'''
-- CSV Output:
+* CSV Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient
      -Tdirect
@@ -273,7 +273,7 @@ java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient
      conf/observation/mysql_innodb.properties
 </pre>
 
-- Database Output:
+* Database Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient
      -Tdirect
@@ -284,7 +284,7 @@ java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient
 </pre>
 
 '''Measuring performance for PostgreSQL server'''
-- CSV Output:
+* CSV Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient
      -Tdirect
@@ -294,7 +294,7 @@ java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient
      conf/observation/pgsql.properties
 </pre>
 
-- Database Output:
+* Database Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient 
      -Tdirect
@@ -305,7 +305,7 @@ java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient
 </pre>
 
 '''Measuring performance for DB2 server'''
-- CSV Output:
+* CSV Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:db2cc.jar:db2cc4.jar:. inf.unibz.it.benchmark.BenchmarkClient 
      -Tdirect
@@ -315,7 +315,7 @@ java -classpath sqlnfbench-1.1.jar:db2cc.jar:db2cc4.jar:. inf.unibz.it.benchmark
      conf/observation/db2.properties
 </pre>
 
-- Database Output:
+* Database Output:
 <pre>
 java -classpath sqlnfbench-1.1.jar:db2cc.jar:db2cc4.jar:. inf.unibz.it.benchmark.BenchmarkClient 
      -Tdirect
@@ -348,12 +348,12 @@ We execute our experiment in a machine with the following specifications:
 
 
 Download link:
-- <tt>mysql_output.csv</tt>,
-- <tt>postgres_output.csv</tt>
+* <tt>mysql_output.csv</tt>,
+* <tt>postgres_output.csv</tt>
 
 We also have stored both results in a database.
-- SQL dump for MySQL.
-- SQL dump for PostgreSQL. 
+* SQL dump for MySQL.
+* SQL dump for PostgreSQL. 
 
 === Conclusion ===
 

@@ -46,13 +46,13 @@ The <tt>accept.permissions</tt> line specifies what permissions the user must ha
 The <tt>accept.operations</tt> line specifies changes that will be made to the ticket in addition to the status change when this action is taken.  In this case, when a user clicks on <tt>accept</tt>, the ticket owner field is updated to the logged in user.  Multiple operations may be specified in a comma separated list.
 
 The available operations are:
- - del_owner -- Clear the owner field.
- - set_owner -- Sets the owner to the selected or entered owner.
-   - ''actionname''<tt>.set_owner</tt> may optionally be set to a comma delimited list or a single value.
- - set_owner_to_self -- Sets the owner to the logged in user.
- - del_resolution -- Clears the resolution field
- - set_resolution -- Sets the resolution to the selected value.
-   - ''actionname''<tt>.set_resolution</tt> may optionally be set to a comma delimited list or a single value.
+ * del_owner -- Clear the owner field.
+ * set_owner -- Sets the owner to the selected or entered owner.
+   * ''actionname''<tt>.set_owner</tt> may optionally be set to a comma delimited list or a single value.
+ * set_owner_to_self -- Sets the owner to the logged in user.
+ * del_resolution -- Clears the resolution field
+ * set_resolution -- Sets the resolution to the selected value.
+   * ''actionname''<tt>.set_resolution</tt> may optionally be set to a comma delimited list or a single value.
 <pre>
 Example:
 
@@ -62,7 +62,7 @@ resolve_new.operations = set_resolution
 resolve_new.permissions = TICKET_MODIFY
 resolve_new.set_resolution = invalid,wontfix
 </pre>
- - leave_status -- Displays "leave as <current status>" and makes no change to the ticket.
+ * leave_status -- Displays "leave as <current status>" and makes no change to the ticket.
 '''Note:''' Specifying conflicting operations (such as <tt>set_owner</tt> and <tt>del_owner</tt>) has unspecified results.
 
 <pre>

@@ -6,22 +6,22 @@ This ontology is intended for benchmark tests. It is based on the LUBM Universit
 [[Image(ontology.png, 600px)]]
 
 For benchmarking we provide two different versions of the ontology:
-- one with 1 university
-- and one with 5 universities
+* one with 1 university
+* and one with 5 universities
 
 Both versions can be downloaded [http://obda.inf.unibz.it/files/univ-bench-withimports.zip here].
 
 === Getting started ===
 In order to load the onotolgies into Protègè you first need to set the proper file paths for the imports in the owl file.
 This can be done following these steps:
-- Download the [http://obda.inf.unibz.it/files/univ-bench-withimports.zip univ-bench-withimports.zip] file.
-- Extract alls files from the zip file.
-- Open the <tt>univ-bench-dllite-import.owl</tt> file with a text editor.
-- Insert the correct path for importing the files defined in a tag called <tt><owl:imports rdf:resource="..."/></tt>
-  - **UNIX system**: If the file location is at <tt>/home/files</tt> then the tag should be <tt><owl:imports rdf:resource="file:/home/files/University0_0.owl"/></tt>.
-  - **Windows system**: If the file location is at <tt>C:\Users\Smith\files</tt> then the tag should be <tt><owl:imports rdf:resource="file:/C:/Users/Smith/files/University0_0.owl"/></tt>. Notice that the path uses slash character instead of backslash.
-- Save the changes.
-- Open the ontolgy with Protégé.
+* Download the [http://obda.inf.unibz.it/files/univ-bench-withimports.zip univ-bench-withimports.zip] file.
+* Extract alls files from the zip file.
+* Open the <tt>univ-bench-dllite-import.owl</tt> file with a text editor.
+* Insert the correct path for importing the files defined in a tag called <tt><owl:imports rdf:resource="..."/></tt>
+  * **UNIX system**: If the file location is at <tt>/home/files</tt> then the tag should be <tt><owl:imports rdf:resource="file:/home/files/University0_0.owl"/></tt>.
+  * **Windows system**: If the file location is at <tt>C:\Users\Smith\files</tt> then the tag should be <tt><owl:imports rdf:resource="file:/C:/Users/Smith/files/University0_0.owl"/></tt>. Notice that the path uses slash character instead of backslash.
+* Save the changes.
+* Open the ontolgy with Protégé.
 
 The example contains already a set of queries, which can be used for testing. If you need to create your own queries, [https://babbage.inf.unibz.it/trac/obdapublic/wiki/ObdalibQuestQuerylanguage#Querylanguages here] you can be found a descripion of the query language.
 

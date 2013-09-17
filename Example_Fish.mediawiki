@@ -4,9 +4,9 @@
 [http://owl.cs.manchester.ac.uk/fishmark/ FishMark] is a multi-purpose benchmarking scenario using FishBase, a MySQL backed data collection about fish. It is designed to measure performance of several data stores, and generated randomized queries.
 
 The [http://mum-benchmark.googlecode.com/files/fishmark_querytemplates_obda.zip original FishMark benchmark] comes together with OBDA mappings for Quest, which was created for an older version of our system with less functionalities. In order to reflect the new changes, we created an optimized version of the use case scenario. In order to use FishMark with Quest, download the following files:
-- [attachment:fishdelish-complex.owl fishdelish-complex.owl]: the ontology file
-- [attachment:fishdelish-complex-primary-wo-countref.obda fishdelish-complex.obda]: the optimized mapping file
-- [attachment:fishdelish-complex.q fishdelish-complex.q]: the queries file
+* [attachment:fishdelish-complex.owl fishdelish-complex.owl]: the ontology file
+* [attachment:fishdelish-complex-primary-wo-countref.obda fishdelish-complex.obda]: the optimized mapping file
+* [attachment:fishdelish-complex.q fishdelish-complex.q]: the queries file
 
 
 

@@ -140,17 +140,17 @@ For spans, you should rather use the Macro call syntax:
  <pre>
  Simple 2x2 table with rich content:
  <pre>#th align=left
-  - Left
-  - Header
+  * Left
+  * Header
  </pre>
  <pre>#th align=left
-  - Right
-  - Header
+  * Right
+  * Header
  </pre>
  |----------------------------------
  <pre>#td style="background: #ffd"
-  - Left
-  - Content
+  * Left
+  * Content
  </pre>
  <pre>#td style="vertical-align: top"
  RightContent
@@ -210,17 +210,17 @@ For spans, you should rather use the Macro call syntax:
 <pre>#td valign=top
 Simple 2x2 table with rich content:
 <pre>#th align=left
- - Left
- - Header
+ * Left
+ * Header
 </pre>
 <pre>#th align=left
- - Right
- - Header
+ * Right
+ * Header
 </pre>
 |----------------------------------
 <pre>#td style="background: #ffd"
- - Left
- - Content
+ * Left
+ * Content
 </pre>
 <pre>#td style="vertical-align: top"
 RightContent

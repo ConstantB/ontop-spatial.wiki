@@ -14,10 +14,10 @@ Note that for Trac 0.12, <tt>authz_policy</tt> has been integrated in trunk bran
 An example policy based on an Authz-style system has been added. See
 [trac:source:branches/0.11-stable/sample-plugins/permissions/authz_policy.py authz_policy.py] for details (current version requires >= Python 2.4). (See also [trac:source:branches/0.11-stable/sample-plugins/permissions sample-plugins/permissions] for more samples.)
 
- - Install [http://www.voidspace.org.uk/python/configobj.html ConfigObj] (required).
- - Copy authz_policy.py into your plugins directory.
- - Put a [http://swapoff.org/files/authzpolicy.conf authzpolicy.conf] file somewhere, preferably on a secured location on the server, not readable for others than the webuser. If the  file contains non-ASCII characters, the UTF-8 encoding should be used.
- - Update your <tt>trac.ini</tt>:
+ * Install [http://www.voidspace.org.uk/python/configobj.html ConfigObj] (required).
+ * Copy authz_policy.py into your plugins directory.
+ * Put a [http://swapoff.org/files/authzpolicy.conf authzpolicy.conf] file somewhere, preferably on a secured location on the server, not readable for others than the webuser. If the  file contains non-ASCII characters, the UTF-8 encoding should be used.
+ * Update your <tt>trac.ini</tt>:
 ##modify the [TracIni#trac-section permission_policies] entry in the <tt>[trac]</tt> section
 <pre>
 [trac]
@@ -61,9 +61,9 @@ jack           WIKI_VIEW
 </pre>
 
 Then: 
- - All versions of WikiStart will be viewable by everybody (including anonymous)
- - PrivatePage will be viewable only by john
- - other pages will be viewable only by john and jack
+ * All versions of WikiStart will be viewable by everybody (including anonymous)
+ * PrivatePage will be viewable only by john
+ * other pages will be viewable only by john and jack
 
 
 ==== mod_authz_svn-like permission policy ====

@@ -9,25 +9,25 @@
 The IMDB Movie Ontology is a sample scenario of using controlled vocabulary to semantically describe the movie domain in a OBDA system. The scenario uses IMDB data as its data source which contains comprehensive movie information such as title, genre, director and actor, e.g., "Finding Nemo", "Animation", "Andrew Stanton" and "Alexander Gould".
 
 ==== Resources ====
-- [attachment:movieontology.owl movieontology.owl]: the movie ontology file
-- [attachment:dbpedia_3.7.owl dbpedia_3.7.owl]: an additional ontology to complement the movie ontology.
-- [attachment:movieontology.obda movieontology.obda]: the mapping file
-- [attachment:movieontology.q movieontology.q]: the query file
-- [http://obdavm.inf.unibz.it/mo/ the SQL script] to generate the '''full''' IMDB database (requires a postgres database)
-- [attachment:imdbpg.sql]: the SQL script to generate the '''schema only/no data''' IMDB database (requires postgres, doesn't include any data, just tables). Use it if you don't have space to restore the full IMDB dataset.
+* [attachment:movieontology.owl movieontology.owl]: the movie ontology file
+* [attachment:dbpedia_3.7.owl dbpedia_3.7.owl]: an additional ontology to complement the movie ontology.
+* [attachment:movieontology.obda movieontology.obda]: the mapping file
+* [attachment:movieontology.q movieontology.q]: the query file
+* [http://obdavm.inf.unibz.it/mo/ the SQL script] to generate the '''full''' IMDB database (requires a postgres database)
+* [attachment:imdbpg.sql]: the SQL script to generate the '''schema only/no data''' IMDB database (requires postgres, doesn't include any data, just tables). Use it if you don't have space to restore the full IMDB dataset.
 
 ==== About Movie Ontology ====
 
 The ontology is developed by the Department of Informatics at the University of Zurich. The ontology contains concept hierarchies for movie categorization that enables user-friendly presentation of movie descriptions in the appropriate detail.
 
 There are several additions to the ontology terminology due to the requirements in the test cases:
-- Concept: <tt>:TVSeries</tt> and <tt>:Actress</tt>
-- Data property: <tt>dbpedia:productionStartYear</tt>, <tt>dbpedia:budget</tt>, <tt>dbpedia:gross</tt>, <tt>:countryCode</tt>, <tt>:companyName</tt>
-- Object property: <tt>:hasCompanyLocation</tt>
+* Concept: <tt>:TVSeries</tt> and <tt>:Actress</tt>
+* Data property: <tt>dbpedia:productionStartYear</tt>, <tt>dbpedia:budget</tt>, <tt>dbpedia:gross</tt>, <tt>:countryCode</tt>, <tt>:companyName</tt>
+* Object property: <tt>:hasCompanyLocation</tt>
 
 Additionally, there are also modifications in the ontology due to our system limitation, especially due to datatype constraints:
-- Replace <tt>xsd:gYear</tt> to <tt>xsd:int</tt>
-- Replace <tt>xsd:date</tt> to <tt>xsd:dateTime</tt>
+* Replace <tt>xsd:gYear</tt> to <tt>xsd:int</tt>
+* Replace <tt>xsd:date</tt> to <tt>xsd:dateTime</tt>
 
 ==== About IMDB Data ====
 

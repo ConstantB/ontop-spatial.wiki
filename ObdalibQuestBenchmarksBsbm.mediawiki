@@ -7,10 +7,10 @@ The [http://www4.wiwiss.fu-berlin.de/bizer/BerlinSPARQLBenchmark/ Berlin SPARQL 
 This document presents the results of running the Berlin SPARQL Benchmark against:
 
 <pre>#td style="background: #ffd"
- - Virtuoso Opensource 6.1.6 Triple Store
- - D2RQ Server 0.8.1
- - Virtuoso Opensource 6.1.6 RDF Views
- - Quest
+ * Virtuoso Opensource 6.1.6 Triple Store
+ * D2RQ Server 0.8.1
+ * Virtuoso Opensource 6.1.6 RDF Views
+ * Quest
 </pre>
 
 

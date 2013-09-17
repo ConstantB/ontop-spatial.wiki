@@ -4,22 +4,22 @@
 This page presents the test configurations and the detailed results in the paper submitted for ISWC 2013 entitled: "Ontology-Based Data Access: Ontop of Databases".
 
 The following systems were used and presented in the paper:
-- [http://ontop.inf.unibz.it/ -onTop-] using MySQL and DB2 as the back-end
-- [http://stardog.com/ Stardog 1.2]
-- [http://www.ontotext.com/owlim OWLIM-SE 5.3.5849]
+* [http://ontop.inf.unibz.it/ -onTop-] using MySQL and DB2 as the back-end
+* [http://stardog.com/ Stardog 1.2]
+* [http://www.ontotext.com/owlim OWLIM-SE 5.3.5849]
 
 === 1. Benchmark Machine ===
 
 The tests were run on the same machine with the following specification:
-- Hardware
-   - Processors: 24 units Intel Xeon 6 cores @3.47GHz
-   - Memory: 106GB DDR3
-   - Hard Disks: 1TB (15,000 rpm) SCSI and 200GB (15,000 rpm) SCSI
-- Software
-   - Operating System: Ubuntu 12.04 64-bit, Kernel 3.2.0
-      - Filesystem: ext3
-      - Separate partitions for application (on 200GB HDD) and databases (on 1TB HDD)
-   - Java Version and JVM: Version 1.6.0_27, OpenJDK 64-Bit Server VM (build 20.0-b12, mixed mode)
+* Hardware
+   * Processors: 24 units Intel Xeon 6 cores @3.47GHz
+   * Memory: 106GB DDR3
+   * Hard Disks: 1TB (15,000 rpm) SCSI and 200GB (15,000 rpm) SCSI
+* Software
+   * Operating System: Ubuntu 12.04 64-bit, Kernel 3.2.0
+      * Filesystem: ext3
+      * Separate partitions for application (on 200GB HDD) and databases (on 1TB HDD)
+   * Java Version and JVM: Version 1.6.0_27, OpenJDK 64-Bit Server VM (build 20.0-b12, mixed mode)
 
 === 2. LUBM Benchmark ===
 The benchmark uses three different datasets generated with 50, 100 and 200 universities.
@@ -28,8 +28,8 @@ The benchmark uses three different datasets generated with 50, 100 and 200 unive
 
 ==== 2.1.1 Configuration ====
 
-- MySQL: Version 5.6
-   - Configuration file changes:
+* MySQL: Version 5.6
+   * Configuration file changes:
 <pre>
 # CACHES AND LIMITS #
 tmp_table_size                 = 32M
@@ -54,12 +54,12 @@ innodb_thread_concurrency = 0
 innodb_read_io_threads = 32
 </pre>
 
-   - Indexes:
+   * Indexes:
 <pre>
-- Indexes on primary keys
-- Indexes on columns given by LUBM benchmark
+* Indexes on primary keys
+* Indexes on columns given by LUBM benchmark
 </pre>
-   - Other notes:
+   * Other notes:
 <pre>
 After loading the dataset, we performed index generation and did "analyse table" on all tables in the database.
 MySQL Connector Version 5.0.8 was used for JDBC access.
@@ -86,17 +86,17 @@ The table below summarises the load times of the CSV dump files (in hh:mm:ss):
 
 ==== 2.2.1 Configuration ====
 
-- MySQL: Version 5.6
-- Indexes:
+* MySQL: Version 5.6
+* Indexes:
 <pre>
-- Indexes on primary key
-- Indexes on columns given by bsbmtools data generator
+* Indexes on primary key
+* Indexes on columns given by bsbmtools data generator
 </pre>
-- Other notes:
+* Other notes:
 <pre>
-- Set buffer pool page size 32K
-- Set automatic memory, i.e., DB2 will use any available system memory
-- After loading the dataset, we performed index generation and did "RUNSTATS" on all tables in the database.
+* Set buffer pool page size 32K
+* Set automatic memory, i.e., DB2 will use any available system memory
+* After loading the dataset, we performed index generation and did "RUNSTATS" on all tables in the database.
 </pre>   
 
 
@@ -106,19 +106,19 @@ The table below summarises the load times of the CSV dump files (in hh:mm:ss):
 
 ==== 2.3.1 Configuration ====
 
-- Stardog Version 1.2
-- Server configuration in <tt>stardog.properties</tt>:
+* Stardog Version 1.2
+* Server configuration in <tt>stardog.properties</tt>:
 <pre>
 strict.parsing=false
 </pre>
-- Indexing:
+* Indexing:
 <pre>
 Create less index by adding "--index-triples-only" in the loading command.
 </pre>
-- Other notes:
+* Other notes:
 <pre>
-- Use multiple input files (bulk load)
-- Each input file was compressed using gzip.
+* Use multiple input files (bulk load)
+* Each input file was compressed using gzip.
 </pre>
 
 ==== 2.3.2 Load Time ====
@@ -138,8 +138,8 @@ Create less index by adding "--index-triples-only" in the loading command.
 
 ==== 2.4.1 Configuration ====
 
-- OWLIM-SE Version 5.3.5849
-- Repository configuration template for BSBM 25:
+* OWLIM-SE Version 5.3.5849
+* Repository configuration template for BSBM 25:
 <pre>
 #
 # Sesame configuration template for owlim repository
