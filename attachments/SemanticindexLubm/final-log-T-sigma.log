@@ -1,0 +1,1259 @@
+11:30:24.459 DEBUG - OBDA Lib initialized
+11:30:24.625 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course
+11:30:24.627 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Director subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Program
+11:30:24.627 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchAssistant subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchGroup
+11:30:24.627 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department
+11:30:24.628 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#College
+11:30:24.628 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization
+11:30:24.628 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateCourse
+11:30:24.629 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#TeachingAssistant subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teachingAssistantOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course
+11:30:24.733 DEBUG - Starting semantic-reduction
+11:30:24.737 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE2, range=[[-1:-1]], index=-1}
+11:30:24.740 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE5, range=[[-1:-1]], index=-1}
+11:30:24.741 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf, range=[[-1:-1]], index=-1}
+11:30:24.741 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE1, range=[[-1:-1]], index=-1}
+11:30:24.741 DEBUG - Not redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE1, range=[[-1:-1]], index=-1}
+11:30:24.741 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE3, range=[[-1:-1]], index=-1}
+11:30:24.742 DEBUG - Not redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE3, range=[[-1:-1]], index=-1}
+11:30:24.742 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE4, range=[[-1:-1]], index=-1}
+11:30:24.743 DEBUG - Not redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE4, range=[[-1:-1]], index=-1}
+11:30:24.743 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^-, range=[[-1:-1]], index=-1}
+11:30:24.743 DEBUG - Not redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[-1:-1]], index=-1} DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^-, range=[[-1:-1]], index=-1}
+11:30:24.744 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE2^-, range=[[-1:-1]], index=-1}
+11:30:24.744 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE5^-, range=[[-1:-1]], index=-1}
+11:30:24.744 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf^-, range=[[-1:-1]], index=-1}
+11:30:24.744 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE1^-, range=[[-1:-1]], index=-1}
+11:30:24.745 DEBUG - Not redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE1^-, range=[[-1:-1]], index=-1}
+11:30:24.745 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE3^-, range=[[-1:-1]], index=-1}
+11:30:24.745 DEBUG - Not redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE3^-, range=[[-1:-1]], index=-1}
+11:30:24.746 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE4^-, range=[[-1:-1]], index=-1}
+11:30:24.746 DEBUG - Not redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE4^-, range=[[-1:-1]], index=-1}
+11:30:24.746 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member, range=[[-1:-1]], index=-1}
+11:30:24.747 DEBUG - Not redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, range=[[-1:-1]], index=-1} DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member, range=[[-1:-1]], index=-1}
+11:30:24.747 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE1, range=[[-1:-1]], index=-1}
+11:30:24.748 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE3, range=[[-1:-1]], index=-1}
+11:30:24.748 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE4, range=[[-1:-1]], index=-1}
+11:30:24.748 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE1^-, range=[[-1:-1]], index=-1}
+11:30:24.749 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE3^-, range=[[-1:-1]], index=-1}
+11:30:24.749 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor^-, range=[[-1:-1]], index=-1} DAGNode{description=ER.A-AUXROLE4^-, range=[[-1:-1]], index=-1}
+11:30:24.750 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom, range=[[-1:-1]], index=-1} DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^-, range=[[-1:-1]], index=-1}
+11:30:24.750 DEBUG - Not redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom, range=[[-1:-1]], index=-1} DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^-, range=[[-1:-1]], index=-1}
+11:30:24.751 DEBUG - Not directly redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom^-, range=[[-1:-1]], index=-1} DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus, range=[[-1:-1]], index=-1}
+11:30:24.751 DEBUG - Not redundant role DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom^-, range=[[-1:-1]], index=-1} DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus, range=[[-1:-1]], index=-1}
+11:30:24.751 DEBUG - Finished semantic-reduction [http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, EER.A-AUXROLE5^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, EER.A-AUXROLE7^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Work, EER.A-AUXROLE6^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Work, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE2 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE5 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE1 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE3 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE4 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE7 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University, EER.A-AUXROLE1 ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, EER.A-AUXROLE3 ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, EER.A-AUXROLE4 ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, EER.A-AUXROLE1^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, EER.A-AUXROLE3^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, EER.A-AUXROLE4^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom^-, ER.A-AUXROLE1 ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, ER.A-AUXROLE3 ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, ER.A-AUXROLE4 ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, ER.A-AUXROLE1^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, ER.A-AUXROLE3^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, ER.A-AUXROLE4^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom^-]
+11:30:24.832 DEBUG - Generating mappings for DAG DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent, range=[[16:16]], index=16}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateCourse, range=[[11:11]], index=11}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#College, range=[[6:6]], index=6}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff, range=[[32:32]], index=32}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#UndergraduateStudent, range=[[18:18]], index=18}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Program, range=[[4:4]], index=4}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, range=[[20:33]], index=20}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Faculty, range=[[21:30]], index=21}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AdministrativeStaff, range=[[31:33]], index=31}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Schedule, range=[[1:1]], index=1}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Director, range=[[14:14]], index=14}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer, range=[[29:29]], index=29}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor, range=[[26:26]], index=26}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student, range=[[17:19]], index=17}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchAssistant, range=[[19:19]], index=19}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#TeachingAssistant, range=[[15:15]], index=15}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchGroup, range=[[3:3]], index=3}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, range=[[2:8]], index=2}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Institute, range=[[5:5]], index=5}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department, range=[[7:7]], index=7}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University, range=[[8:8]], index=8}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff, range=[[33:33]], index=33}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor, range=[[22:28]], index=22}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc, range=[[30:30]], index=30}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Software, range=[[35:35]], index=35}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor, range=[[23:23]], index=23}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor, range=[[24:24]], index=24}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair, range=[[25:25]], index=25}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean, range=[[27:27]], index=27}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor, range=[[28:28]], index=28}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Book, range=[[40:40]], index=40}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Work, range=[[9:12]], index=9}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course, range=[[10:11]], index=10}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Research, range=[[12:12]], index=12}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, range=[[13:33]], index=13}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#TechnicalReport, range=[[38:38]], index=38}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#JournalArticle, range=[[39:39]], index=39}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#UnofficialPublication, range=[[41:41]], index=41}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Manual, range=[[42:42]], index=42}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Publication, range=[[34:43]], index=34}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Article, range=[[36:39]], index=36}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Specification, range=[[43:43]], index=43}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ConferencePaper, range=[[37:37]], index=37}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#officeNumber, range=[[44:44]], index=44}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse, range=[[45:45]], index=45}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationDate, range=[[46:46]], index=46}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#researchInterest, range=[[47:47]], index=47}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured, range=[[48:48]], index=48}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#softwareDocumentation, range=[[49:49]], index=49}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#name, range=[[50:50]], index=50}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf, range=[[51:51]], index=51}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, range=[[52:54]], index=52}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor, range=[[53:54]], index=53}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom, range=[[69:69]], index=69}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf, range=[[54:54]], index=54}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#affiliateOf, range=[[55:55]], index=55}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#telephone, range=[[56:56]], index=56}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor, range=[[57:57]], index=57}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#softwareVersion, range=[[58:58]], index=58}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teachingAssistantOf, range=[[59:59]], index=59}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#title, range=[[60:60]], index=60}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationAuthor, range=[[61:61]], index=61}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf, range=[[62:62]], index=62}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#affiliatedOrganizationOf, range=[[63:63]], index=63}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#researchProject, range=[[64:64]], index=64}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#age, range=[[65:65]], index=65}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom, range=[[66:69]], index=66}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom, range=[[67:67]], index=67}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom, range=[[68:68]], index=68}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationResearch, range=[[70:70]], index=70}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#emailAddress, range=[[71:71]], index=71}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#orgPublication, range=[[72:72]], index=72}
+DAGNode{description=http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#listedCourse, range=[[73:73]], index=73}
+
+11:30:24.864 DEBUG - Given assertions: [http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, EER.A-AUXROLE5^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, EER.A-AUXROLE7^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Work, EER.A-AUXROLE6^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Work, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE2 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE5 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE1 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE3 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE4 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE7 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University, EER.A-AUXROLE1 ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, EER.A-AUXROLE3 ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, EER.A-AUXROLE4 ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, EER.A-AUXROLE1^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, EER.A-AUXROLE3^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, EER.A-AUXROLE4^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom^-, ER.A-AUXROLE1 ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, ER.A-AUXROLE3 ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, ER.A-AUXROLE4 ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, ER.A-AUXROLE1^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, ER.A-AUXROLE3^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, ER.A-AUXROLE4^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom^-]
+11:30:24.868 DEBUG - Computed assertions: [ER.A-AUXROLE4 ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, ER.A-AUXROLE3 ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE1 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, ER.A-AUXROLE1 ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom^-, EER.A-AUXROLE3 ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, EER.A-AUXROLE4 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, EER.A-AUXROLE1^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, EER.A-AUXROLE7 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE2 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, ER.A-AUXROLE1^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, ER.A-AUXROLE3^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, ER.A-AUXROLE4^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, EER.A-AUXROLE3 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University, EER.A-AUXROLE4^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, EER.A-AUXROLE5 ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^- ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, EER.A-AUXROLE3^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom^-, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, EER.A-AUXROLE5^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member ISAR http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus^-, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member^- ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf^-, EER.A-AUXROLE7^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Work, EER.A-AUXROLE6^- ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Work, EER.A-AUXROLE4 ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf, http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor ISA http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person, EER.A-AUXROLE1 ISA Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf]
+11:30:24.878 DEBUG - Setting up ComplexMappingUnfolder
+11:30:24.879 DEBUG - Mappings recreived: 75
+11:30:24.879 DEBUG - Splitting mappings
+11:30:24.881 DEBUG - Mappings after split: 75
+11:30:24.881 DEBUG - Computing the compilation of the mappings
+11:30:24.882 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AdministrativeStaff(aux1_0) :- http://obda.org/reformulation/auxPredicate#Aux1(aux1_0)
+11:30:24.885 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AdministrativeStaff(aux1_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 31) AND ( IDX <= 33))
+11:30:24.885 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Article(aux2_0) :- http://obda.org/reformulation/auxPredicate#Aux2(aux2_0)
+11:30:24.885 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Article(aux2_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 36) AND ( IDX <= 39))
+11:30:24.885 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor(aux3_0) :- http://obda.org/reformulation/auxPredicate#Aux3(aux3_0)
+11:30:24.885 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor(aux3_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 24)
+11:30:24.885 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor(aux4_0) :- http://obda.org/reformulation/auxPredicate#Aux4(aux4_0)
+11:30:24.885 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor(aux4_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 23)
+11:30:24.885 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Book(aux5_0) :- http://obda.org/reformulation/auxPredicate#Aux5(aux5_0)
+11:30:24.885 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Book(aux5_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 40)
+11:30:24.885 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(aux6_0) :- http://obda.org/reformulation/auxPredicate#Aux6(aux6_0)
+11:30:24.886 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(aux6_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 25)
+11:30:24.886 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff(aux7_0) :- http://obda.org/reformulation/auxPredicate#Aux7(aux7_0)
+11:30:24.886 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff(aux7_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 33)
+11:30:24.886 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#College(aux8_0) :- http://obda.org/reformulation/auxPredicate#Aux8(aux8_0)
+11:30:24.886 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#College(aux8_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 6)
+11:30:24.886 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ConferencePaper(aux9_0) :- http://obda.org/reformulation/auxPredicate#Aux9(aux9_0)
+11:30:24.886 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ConferencePaper(aux9_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 37)
+11:30:24.886 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(aux10_0) :- http://obda.org/reformulation/auxPredicate#Aux10(aux10_0)
+11:30:24.886 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(aux10_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 10) AND ( IDX <= 11)) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 51) OR (IDX = 59) OR (IDX = 73)
+11:30:24.886 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean(aux11_0) :- http://obda.org/reformulation/auxPredicate#Aux11(aux11_0)
+11:30:24.887 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean(aux11_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 27)
+11:30:24.887 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(aux12_0) :- http://obda.org/reformulation/auxPredicate#Aux12(aux12_0)
+11:30:24.887 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(aux12_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 7)
+11:30:24.887 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Director(aux13_0) :- http://obda.org/reformulation/auxPredicate#Aux13(aux13_0)
+11:30:24.887 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Director(aux13_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 14)
+11:30:24.887 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee(aux14_0) :- http://obda.org/reformulation/auxPredicate#Aux14(aux14_0)
+11:30:24.887 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee(aux14_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 20) AND ( IDX <= 33)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) OR (IDX = 51) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 57)
+11:30:24.887 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Faculty(aux15_0) :- http://obda.org/reformulation/auxPredicate#Aux15(aux15_0)
+11:30:24.887 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Faculty(aux15_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 21) AND ( IDX <= 30)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) OR (IDX = 51) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 57)
+11:30:24.887 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor(aux16_0) :- http://obda.org/reformulation/auxPredicate#Aux16(aux16_0)
+11:30:24.888 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor(aux16_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 26)
+11:30:24.888 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateCourse(aux17_0) :- http://obda.org/reformulation/auxPredicate#Aux17(aux17_0)
+11:30:24.888 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateCourse(aux17_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 11)
+11:30:24.888 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(aux18_0) :- http://obda.org/reformulation/auxPredicate#Aux18(aux18_0)
+11:30:24.888 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(aux18_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 16)
+11:30:24.888 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Institute(aux19_0) :- http://obda.org/reformulation/auxPredicate#Aux19(aux19_0)
+11:30:24.888 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Institute(aux19_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 5)
+11:30:24.888 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#JournalArticle(aux20_0) :- http://obda.org/reformulation/auxPredicate#Aux20(aux20_0)
+11:30:24.888 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#JournalArticle(aux20_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 39)
+11:30:24.889 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer(aux21_0) :- http://obda.org/reformulation/auxPredicate#Aux21(aux21_0)
+11:30:24.889 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer(aux21_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 29)
+11:30:24.889 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Manual(aux22_0) :- http://obda.org/reformulation/auxPredicate#Aux22(aux22_0)
+11:30:24.889 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Manual(aux22_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 42)
+11:30:24.889 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(aux23_0) :- http://obda.org/reformulation/auxPredicate#Aux23(aux23_0)
+11:30:24.889 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(aux23_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 2) AND ( IDX <= 8)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 55) OR ((IDX >= 62) AND ( IDX <= 64)) OR (IDX = 72) UNION ALL SELECT URI2 as X FROM role WHERE ((IDX >= 52) AND ( IDX <= 54)) OR ((IDX >= 62) AND ( IDX <= 63)) OR ((IDX >= 66) AND ( IDX <= 69))
+11:30:24.889 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(aux24_0) :- http://obda.org/reformulation/auxPredicate#Aux24(aux24_0)
+11:30:24.889 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(aux24_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 13) AND ( IDX <= 33)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) OR ((IDX >= 51) AND ( IDX <= 54)) OR ((IDX >= 56) AND ( IDX <= 57)) OR ((IDX >= 59) AND ( IDX <= 60)) OR ((IDX >= 65) AND ( IDX <= 69)) OR (IDX = 71) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 55) OR (IDX = 57) OR (IDX = 61)
+11:30:24.889 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc(aux25_0) :- http://obda.org/reformulation/auxPredicate#Aux25(aux25_0)
+11:30:24.889 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc(aux25_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 30)
+11:30:24.890 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(aux26_0) :- http://obda.org/reformulation/auxPredicate#Aux26(aux26_0)
+11:30:24.890 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(aux26_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 22) AND ( IDX <= 28)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 57)
+11:30:24.890 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Program(aux27_0) :- http://obda.org/reformulation/auxPredicate#Aux27(aux27_0)
+11:30:24.890 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Program(aux27_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 4)
+11:30:24.890 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Publication(aux28_0) :- http://obda.org/reformulation/auxPredicate#Aux28(aux28_0)
+11:30:24.890 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Publication(aux28_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 34) AND ( IDX <= 43)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 46) OR (IDX = 49) OR (IDX = 58) OR (IDX = 61) OR (IDX = 70) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 49) OR (IDX = 72)
+11:30:24.890 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Research(aux29_0) :- http://obda.org/reformulation/auxPredicate#Aux29(aux29_0)
+11:30:24.890 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Research(aux29_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 12) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 64) OR (IDX = 70)
+11:30:24.890 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchAssistant(aux30_0) :- http://obda.org/reformulation/auxPredicate#Aux30(aux30_0)
+11:30:24.890 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchAssistant(aux30_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 19)
+11:30:24.891 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchGroup(aux31_0) :- http://obda.org/reformulation/auxPredicate#Aux31(aux31_0)
+11:30:24.891 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchGroup(aux31_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 3) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 64)
+11:30:24.891 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Schedule(aux32_0) :- http://obda.org/reformulation/auxPredicate#Aux32(aux32_0)
+11:30:24.891 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Schedule(aux32_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 1) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 73)
+11:30:24.891 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Software(aux33_0) :- http://obda.org/reformulation/auxPredicate#Aux33(aux33_0)
+11:30:24.891 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Software(aux33_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 35) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 49) OR (IDX = 58)
+11:30:24.891 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Specification(aux34_0) :- http://obda.org/reformulation/auxPredicate#Aux34(aux34_0)
+11:30:24.891 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Specification(aux34_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 43)
+11:30:24.891 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(aux35_0) :- http://obda.org/reformulation/auxPredicate#Aux35(aux35_0)
+11:30:24.891 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(aux35_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 17) AND ( IDX <= 19))
+11:30:24.892 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff(aux36_0) :- http://obda.org/reformulation/auxPredicate#Aux36(aux36_0)
+11:30:24.892 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff(aux36_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 32)
+11:30:24.892 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#TeachingAssistant(aux37_0) :- http://obda.org/reformulation/auxPredicate#Aux37(aux37_0)
+11:30:24.892 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#TeachingAssistant(aux37_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 15) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 59)
+11:30:24.892 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#TechnicalReport(aux38_0) :- http://obda.org/reformulation/auxPredicate#Aux38(aux38_0)
+11:30:24.892 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#TechnicalReport(aux38_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 38)
+11:30:24.892 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#UndergraduateStudent(aux39_0) :- http://obda.org/reformulation/auxPredicate#Aux39(aux39_0)
+11:30:24.892 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#UndergraduateStudent(aux39_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 18)
+11:30:24.892 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University(aux40_0) :- http://obda.org/reformulation/auxPredicate#Aux40(aux40_0)
+11:30:24.892 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University(aux40_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 8) UNION ALL SELECT URI2 as X FROM role WHERE ((IDX >= 66) AND ( IDX <= 69))
+11:30:24.893 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#UnofficialPublication(aux41_0) :- http://obda.org/reformulation/auxPredicate#Aux41(aux41_0)
+11:30:24.893 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#UnofficialPublication(aux41_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 41)
+11:30:24.893 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor(aux42_0) :- http://obda.org/reformulation/auxPredicate#Aux42(aux42_0)
+11:30:24.893 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor(aux42_0)   SQL: SELECT URI as X FROM class WHERE (IDX = 28)
+11:30:24.893 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Work(aux43_0) :- http://obda.org/reformulation/auxPredicate#Aux43(aux43_0)
+11:30:24.893 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Work(aux43_0)   SQL: SELECT URI as X FROM class WHERE ((IDX >= 9) AND ( IDX <= 12)) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 51) OR (IDX = 59) OR (IDX = 64) OR (IDX = 70) OR (IDX = 73)
+11:30:24.893 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(aux44_0, aux44_1) :- http://obda.org/reformulation/auxPredicate#Aux44(aux44_0, aux44_1)
+11:30:24.893 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(aux44_0, aux44_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 57)
+11:30:24.893 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#affiliateOf(aux45_0, aux45_1) :- http://obda.org/reformulation/auxPredicate#Aux45(aux45_0, aux45_1)
+11:30:24.893 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#affiliateOf(aux45_0, aux45_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 55)
+11:30:24.894 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#affiliatedOrganizationOf(aux46_0, aux46_1) :- http://obda.org/reformulation/auxPredicate#Aux46(aux46_0, aux46_1)
+11:30:24.894 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#affiliatedOrganizationOf(aux46_0, aux46_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 63)
+11:30:24.894 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#age(aux47_0, aux47_1) :- http://obda.org/reformulation/auxPredicate#Aux47(aux47_0, aux47_1)
+11:30:24.894 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#age(aux47_0, aux47_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 65)
+11:30:24.894 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom(aux48_0, aux48_1) :- http://obda.org/reformulation/auxPredicate#Aux48(aux48_0, aux48_1)
+11:30:24.894 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom(aux48_0, aux48_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 66) AND ( IDX <= 69))
+11:30:24.895 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(aux49_0, aux49_1) :- http://obda.org/reformulation/auxPredicate#Aux49(aux49_0, aux49_1)
+11:30:24.895 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(aux49_0, aux49_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 69)
+11:30:24.895 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#emailAddress(aux50_0, aux50_1) :- http://obda.org/reformulation/auxPredicate#Aux50(aux50_0, aux50_1)
+11:30:24.895 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#emailAddress(aux50_0, aux50_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 71)
+11:30:24.895 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(aux51_0, aux51_1) :- http://obda.org/reformulation/auxPredicate#Aux51(aux51_0, aux51_1)
+11:30:24.895 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(aux51_0, aux51_1)   SQL: SELECT URI1 as Y, URI2 as X FROM role WHERE ((IDX >= 66) AND ( IDX <= 69))
+11:30:24.895 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(aux52_0, aux52_1) :- http://obda.org/reformulation/auxPredicate#Aux52(aux52_0, aux52_1)
+11:30:24.896 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(aux52_0, aux52_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 54)
+11:30:24.896 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#listedCourse(aux53_0, aux53_1) :- http://obda.org/reformulation/auxPredicate#Aux53(aux53_0, aux53_1)
+11:30:24.896 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#listedCourse(aux53_0, aux53_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 73)
+11:30:24.896 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(aux54_0, aux54_1) :- http://obda.org/reformulation/auxPredicate#Aux54(aux54_0, aux54_1)
+11:30:24.896 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(aux54_0, aux54_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 67)
+11:30:24.896 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(aux55_0, aux55_1) :- http://obda.org/reformulation/auxPredicate#Aux55(aux55_0, aux55_1)
+11:30:24.896 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(aux55_0, aux55_1)   SQL: SELECT URI1 as Y, URI2 as X FROM role WHERE ((IDX >= 52) AND ( IDX <= 54))
+11:30:24.896 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(aux56_0, aux56_1) :- http://obda.org/reformulation/auxPredicate#Aux56(aux56_0, aux56_1)
+11:30:24.896 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(aux56_0, aux56_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 52) AND ( IDX <= 54))
+11:30:24.896 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#name(aux57_0, aux57_1) :- http://obda.org/reformulation/auxPredicate#Aux57(aux57_0, aux57_1)
+11:30:24.896 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#name(aux57_0, aux57_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 50)
+11:30:24.897 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#officeNumber(aux58_0, aux58_1) :- http://obda.org/reformulation/auxPredicate#Aux58(aux58_0, aux58_1)
+11:30:24.897 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#officeNumber(aux58_0, aux58_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 44)
+11:30:24.897 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#orgPublication(aux59_0, aux59_1) :- http://obda.org/reformulation/auxPredicate#Aux59(aux59_0, aux59_1)
+11:30:24.897 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#orgPublication(aux59_0, aux59_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 72)
+11:30:24.897 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationAuthor(aux60_0, aux60_1) :- http://obda.org/reformulation/auxPredicate#Aux60(aux60_0, aux60_1)
+11:30:24.897 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationAuthor(aux60_0, aux60_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 61)
+11:30:24.897 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationDate(aux61_0, aux61_1) :- http://obda.org/reformulation/auxPredicate#Aux61(aux61_0, aux61_1)
+11:30:24.897 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationDate(aux61_0, aux61_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 46)
+11:30:24.897 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationResearch(aux62_0, aux62_1) :- http://obda.org/reformulation/auxPredicate#Aux62(aux62_0, aux62_1)
+11:30:24.898 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationResearch(aux62_0, aux62_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 70)
+11:30:24.898 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#researchInterest(aux63_0, aux63_1) :- http://obda.org/reformulation/auxPredicate#Aux63(aux63_0, aux63_1)
+11:30:24.898 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#researchInterest(aux63_0, aux63_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 47)
+11:30:24.898 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#researchProject(aux64_0, aux64_1) :- http://obda.org/reformulation/auxPredicate#Aux64(aux64_0, aux64_1)
+11:30:24.898 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#researchProject(aux64_0, aux64_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 64)
+11:30:24.898 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#softwareDocumentation(aux65_0, aux65_1) :- http://obda.org/reformulation/auxPredicate#Aux65(aux65_0, aux65_1)
+11:30:24.898 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#softwareDocumentation(aux65_0, aux65_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 49)
+11:30:24.898 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#softwareVersion(aux66_0, aux66_1) :- http://obda.org/reformulation/auxPredicate#Aux66(aux66_0, aux66_1)
+11:30:24.898 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#softwareVersion(aux66_0, aux66_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 58)
+11:30:24.899 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(aux67_0, aux67_1) :- http://obda.org/reformulation/auxPredicate#Aux67(aux67_0, aux67_1)
+11:30:24.899 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(aux67_0, aux67_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 62)
+11:30:24.899 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(aux68_0, aux68_1) :- http://obda.org/reformulation/auxPredicate#Aux68(aux68_0, aux68_1)
+11:30:24.899 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(aux68_0, aux68_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 45)
+11:30:24.899 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(aux69_0, aux69_1) :- http://obda.org/reformulation/auxPredicate#Aux69(aux69_0, aux69_1)
+11:30:24.899 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(aux69_0, aux69_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 51)
+11:30:24.899 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teachingAssistantOf(aux70_0, aux70_1) :- http://obda.org/reformulation/auxPredicate#Aux70(aux70_0, aux70_1)
+11:30:24.899 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teachingAssistantOf(aux70_0, aux70_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 59)
+11:30:24.899 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#telephone(aux71_0, aux71_1) :- http://obda.org/reformulation/auxPredicate#Aux71(aux71_0, aux71_1)
+11:30:24.899 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#telephone(aux71_0, aux71_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 56)
+11:30:24.900 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured(aux72_0, aux72_1) :- http://obda.org/reformulation/auxPredicate#Aux72(aux72_0, aux72_1)
+11:30:24.900 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured(aux72_0, aux72_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 48)
+11:30:24.900 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#title(aux73_0, aux73_1) :- http://obda.org/reformulation/auxPredicate#Aux73(aux73_0, aux73_1)
+11:30:24.900 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#title(aux73_0, aux73_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 60)
+11:30:24.900 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(aux74_0, aux74_1) :- http://obda.org/reformulation/auxPredicate#Aux74(aux74_0, aux74_1)
+11:30:24.900 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(aux74_0, aux74_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 68)
+11:30:24.900 DEBUG - Rule generated: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(aux75_0, aux75_1) :- http://obda.org/reformulation/auxPredicate#Aux75(aux75_0, aux75_1)
+11:30:24.900 DEBUG - Aux: http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(aux75_0, aux75_1)   SQL: SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 53) AND ( IDX <= 54))
+11:30:24.908 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course
+11:30:24.909 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Director subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Program
+11:30:24.909 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchAssistant subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchGroup
+11:30:24.910 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department
+11:30:24.910 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#College
+11:30:24.910 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization
+11:30:24.911 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateCourse
+11:30:24.911 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#TeachingAssistant subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teachingAssistantOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course
+11:30:24.913 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course
+11:30:24.913 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Director subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Program
+11:30:24.914 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchAssistant subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchGroup
+11:30:24.914 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department
+11:30:24.914 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#College
+11:30:24.915 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization
+11:30:24.915 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateCourse
+11:30:24.916 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#TeachingAssistant subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teachingAssistantOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course
+11:30:24.918 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course
+11:30:24.918 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Director subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Program
+11:30:24.919 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchAssistant subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchGroup
+11:30:24.919 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department
+11:30:24.920 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#College
+11:30:24.920 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Employee subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization
+11:30:24.920 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateCourse
+11:30:24.921 DEBUG - Generating encoding for http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#TeachingAssistant subclassof Ehttp://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teachingAssistantOf.http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course
+11:30:24.922 INFO  - ##################  Rewriting query: query-1
+11:30:25.285 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, http://www.Department0.University0.edu/GraduateCourse0)
+
+11:30:25.286 DEBUG - Anonymizing the query
+11:30:25.286 DEBUG - Removing redundant atoms by query containment
+11:30:25.287 DEBUG - Starting maing rewriting loop
+11:30:25.289 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.289 DEBUG - Removing auxiliary queries...
+11:30:25.289 DEBUG - Done. New size: 1
+11:30:25.289 DEBUG - Removing trivially contained queries
+11:30:25.289 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.291 DEBUG - Done. Time elapse: 0s
+11:30:25.291 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.291 DEBUG - Removing CQC contained queries
+11:30:25.291 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.293 DEBUG - Done. Time elapse: 0s
+11:30:25.293 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.294 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, http://www.Department0.University0.edu/GraduateCourse0)
+
+11:30:25.294 DEBUG - Final size of the reformulation: 1
+11:30:25.294 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.296 INFO  - Total time for rewriting: 370
+11:30:25.296 INFO  - ##################  Rewriting query: query-2
+11:30:25.298 DEBUG - Starting query rewrting. Received query: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(z, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(x, y)
+
+11:30:25.298 DEBUG - Anonymizing the query
+11:30:25.298 DEBUG - Removing redundant atoms by query containment
+11:30:25.298 DEBUG - Starting maing rewriting loop
+11:30:25.311 DEBUG - Main loop ended. Queries produced: 10
+11:30:25.312 DEBUG - Removing auxiliary queries...
+11:30:25.312 DEBUG - Done. New size: 4
+11:30:25.312 DEBUG - Removing trivially contained queries
+11:30:25.312 DEBUG - Removing trivially redundant queries. Initial set size: 4:
+11:30:25.312 DEBUG - Done. Time elapse: 0s
+11:30:25.312 DEBUG - Resulting size: 4   Queries removed: 0
+11:30:25.312 DEBUG - Removing CQC contained queries
+11:30:25.312 DEBUG - Removing CQC redundant queries. Initial set size: 4:
+11:30:25.316 DEBUG - Done. Time elapse: 0s
+11:30:25.316 DEBUG - Resulting size: 4   Queries removed: 0
+11:30:25.317 DEBUG - Computed reformulation: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(z, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(z, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(x, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(z, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(x, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(z, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(x, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(z, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(z, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(x, y)
+
+11:30:25.317 DEBUG - Final size of the reformulation: 4
+11:30:25.317 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.317 INFO  - Total time for rewriting: 21
+11:30:25.317 INFO  - ##################  Rewriting query: query-3
+11:30:25.318 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Publication(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationAuthor(x, http://www.Department0.University0.edu/AssistantProfessor0)
+
+11:30:25.319 DEBUG - Anonymizing the query
+11:30:25.319 DEBUG - Removing redundant atoms by query containment
+11:30:25.319 DEBUG - Starting maing rewriting loop
+11:30:25.319 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.319 DEBUG - Removing auxiliary queries...
+11:30:25.319 DEBUG - Done. New size: 1
+11:30:25.320 DEBUG - Removing trivially contained queries
+11:30:25.320 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.320 DEBUG - Done. Time elapse: 0s
+11:30:25.320 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.320 DEBUG - Removing CQC contained queries
+11:30:25.320 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.320 DEBUG - Done. Time elapse: 0s
+11:30:25.320 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.320 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Publication(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationAuthor(x, http://www.Department0.University0.edu/AssistantProfessor0)
+
+11:30:25.320 DEBUG - Final size of the reformulation: 1
+11:30:25.320 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.321 INFO  - Total time for rewriting: 4
+11:30:25.321 INFO  - ##################  Rewriting query: query-4
+11:30:25.322 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, http://www.Department0.University0.edu)
+
+11:30:25.322 DEBUG - Anonymizing the query
+11:30:25.322 DEBUG - Removing redundant atoms by query containment
+11:30:25.322 DEBUG - Starting maing rewriting loop
+11:30:25.323 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.323 DEBUG - Removing auxiliary queries...
+11:30:25.323 DEBUG - Done. New size: 1
+11:30:25.323 DEBUG - Removing trivially contained queries
+11:30:25.323 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.323 DEBUG - Done. Time elapse: 0s
+11:30:25.323 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.323 DEBUG - Removing CQC contained queries
+11:30:25.323 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.324 DEBUG - Done. Time elapse: 0s
+11:30:25.324 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.324 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, http://www.Department0.University0.edu)
+
+11:30:25.324 DEBUG - Final size of the reformulation: 1
+11:30:25.324 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.324 INFO  - Total time for rewriting: 3
+11:30:25.324 INFO  - ##################  Rewriting query: query-5
+11:30:25.325 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+
+11:30:25.326 DEBUG - Anonymizing the query
+11:30:25.326 DEBUG - Removing redundant atoms by query containment
+11:30:25.326 DEBUG - Starting maing rewriting loop
+11:30:25.382 DEBUG - Main loop ended. Queries produced: 130
+11:30:25.382 DEBUG - Removing auxiliary queries...
+11:30:25.383 DEBUG - Done. New size: 40
+11:30:25.383 DEBUG - Removing trivially contained queries
+11:30:25.383 DEBUG - Removing trivially redundant queries. Initial set size: 40:
+11:30:25.395 DEBUG - Done. Time elapse: 0s
+11:30:25.395 DEBUG - Resulting size: 21   Queries removed: 19
+11:30:25.395 DEBUG - Removing CQC contained queries
+11:30:25.395 DEBUG - Removing CQC redundant queries. Initial set size: 21:
+11:30:25.428 DEBUG - Done. Time elapse: 0s
+11:30:25.428 DEBUG - Resulting size: 21   Queries removed: 0
+11:30:25.428 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(http://www.Department0.University0.edu, x)
+
+11:30:25.429 DEBUG - Final size of the reformulation: 21
+11:30:25.429 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.429 INFO  - Total time for rewriting: 105
+11:30:25.429 INFO  - ##################  Rewriting query: query-6
+11:30:25.430 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x)
+
+11:30:25.431 DEBUG - Anonymizing the query
+11:30:25.431 DEBUG - Removing redundant atoms by query containment
+11:30:25.431 DEBUG - Starting maing rewriting loop
+11:30:25.431 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.431 DEBUG - Removing auxiliary queries...
+11:30:25.431 DEBUG - Done. New size: 1
+11:30:25.431 DEBUG - Removing trivially contained queries
+11:30:25.431 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.431 DEBUG - Done. Time elapse: 0s
+11:30:25.431 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.432 DEBUG - Removing CQC contained queries
+11:30:25.432 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.432 DEBUG - Done. Time elapse: 0s
+11:30:25.432 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.432 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x)
+
+11:30:25.432 DEBUG - Final size of the reformulation: 1
+11:30:25.432 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.432 INFO  - Total time for rewriting: 3
+11:30:25.432 INFO  - ##################  Rewriting query: query-7
+11:30:25.436 DEBUG - Starting query rewrting. Received query: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(http://www.Department0.University0.edu/AssociateProfessor0, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, y)
+
+11:30:25.440 DEBUG - Anonymizing the query
+11:30:25.441 DEBUG - Removing redundant atoms by query containment
+11:30:25.441 DEBUG - Starting maing rewriting loop
+11:30:25.441 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.441 DEBUG - Removing auxiliary queries...
+11:30:25.442 DEBUG - Done. New size: 1
+11:30:25.442 DEBUG - Removing trivially contained queries
+11:30:25.442 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.442 DEBUG - Done. Time elapse: 0s
+11:30:25.442 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.442 DEBUG - Removing CQC contained queries
+11:30:25.442 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.442 DEBUG - Done. Time elapse: 0s
+11:30:25.442 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.442 DEBUG - Computed reformulation: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(http://www.Department0.University0.edu/AssociateProfessor0, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, y)
+
+11:30:25.442 DEBUG - Final size of the reformulation: 1
+11:30:25.442 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.443 INFO  - Total time for rewriting: 11
+11:30:25.443 INFO  - ##################  Rewriting query: query-8
+11:30:25.444 DEBUG - Starting query rewrting. Received query: 
+q(x, y, z) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(y, http://www.University0.edu), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#emailAddress(x, z)
+
+11:30:25.445 DEBUG - Anonymizing the query
+11:30:25.445 DEBUG - Removing redundant atoms by query containment
+11:30:25.445 DEBUG - Starting maing rewriting loop
+11:30:25.449 DEBUG - Main loop ended. Queries produced: 5
+11:30:25.449 DEBUG - Removing auxiliary queries...
+11:30:25.449 DEBUG - Done. New size: 2
+11:30:25.449 DEBUG - Removing trivially contained queries
+11:30:25.449 DEBUG - Removing trivially redundant queries. Initial set size: 2:
+11:30:25.449 DEBUG - Done. Time elapse: 0s
+11:30:25.449 DEBUG - Resulting size: 2   Queries removed: 0
+11:30:25.449 DEBUG - Removing CQC contained queries
+11:30:25.449 DEBUG - Removing CQC redundant queries. Initial set size: 2:
+11:30:25.451 DEBUG - Done. Time elapse: 0s
+11:30:25.451 DEBUG - Resulting size: 2   Queries removed: 0
+11:30:25.451 DEBUG - Computed reformulation: 
+q(x, y, z) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(y, http://www.University0.edu), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#emailAddress(x, z)
+q(x, y, z) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(y, http://www.University0.edu), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#emailAddress(x, z)
+
+11:30:25.452 DEBUG - Final size of the reformulation: 2
+11:30:25.452 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.452 INFO  - Total time for rewriting: 9
+11:30:25.452 INFO  - ##################  Rewriting query: query-9
+11:30:25.454 DEBUG - Starting query rewrting. Received query: 
+q(x, y, z) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Faculty(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(y, z)
+
+11:30:25.454 DEBUG - Anonymizing the query
+11:30:25.454 DEBUG - Removing redundant atoms by query containment
+11:30:25.454 DEBUG - Starting maing rewriting loop
+11:30:25.455 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.455 DEBUG - Removing auxiliary queries...
+11:30:25.455 DEBUG - Done. New size: 1
+11:30:25.455 DEBUG - Removing trivially contained queries
+11:30:25.455 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.455 DEBUG - Done. Time elapse: 0s
+11:30:25.455 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.455 DEBUG - Removing CQC contained queries
+11:30:25.455 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.456 DEBUG - Done. Time elapse: 0s
+11:30:25.456 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.456 DEBUG - Computed reformulation: 
+q(x, y, z) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Faculty(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(y, z)
+
+11:30:25.456 DEBUG - Final size of the reformulation: 1
+11:30:25.456 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.456 INFO  - Total time for rewriting: 4
+11:30:25.456 INFO  - ##################  Rewriting query: query-10
+11:30:25.457 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, http://www.Department0.University0.edu/GraduateCourse0)
+
+11:30:25.458 DEBUG - Anonymizing the query
+11:30:25.458 DEBUG - Removing redundant atoms by query containment
+11:30:25.458 DEBUG - Starting maing rewriting loop
+11:30:25.458 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.458 DEBUG - Removing auxiliary queries...
+11:30:25.458 DEBUG - Done. New size: 1
+11:30:25.458 DEBUG - Removing trivially contained queries
+11:30:25.458 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.458 DEBUG - Done. Time elapse: 0s
+11:30:25.458 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.458 DEBUG - Removing CQC contained queries
+11:30:25.459 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.459 DEBUG - Done. Time elapse: 0s
+11:30:25.459 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.459 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, http://www.Department0.University0.edu/GraduateCourse0)
+
+11:30:25.459 DEBUG - Final size of the reformulation: 1
+11:30:25.459 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.459 INFO  - Total time for rewriting: 3
+11:30:25.459 INFO  - ##################  Rewriting query: query-11
+11:30:25.461 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchGroup(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(x, http://www.University0.edu)
+
+11:30:25.462 DEBUG - Anonymizing the query
+11:30:25.462 DEBUG - Removing redundant atoms by query containment
+11:30:25.462 DEBUG - Starting maing rewriting loop
+11:30:25.463 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.463 DEBUG - Removing auxiliary queries...
+11:30:25.463 DEBUG - Done. New size: 1
+11:30:25.463 DEBUG - Removing trivially contained queries
+11:30:25.463 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.463 DEBUG - Done. Time elapse: 0s
+11:30:25.463 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.463 DEBUG - Removing CQC contained queries
+11:30:25.463 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.464 DEBUG - Done. Time elapse: 0s
+11:30:25.464 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.464 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchGroup(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(x, http://www.University0.edu)
+
+11:30:25.464 DEBUG - Final size of the reformulation: 1
+11:30:25.464 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.464 INFO  - Total time for rewriting: 5
+11:30:25.464 INFO  - ##################  Rewriting query: query-12
+11:30:25.465 DEBUG - Starting query rewrting. Received query: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(y, http://www.University0.edu)
+
+11:30:25.466 DEBUG - Anonymizing the query
+11:30:25.466 DEBUG - Removing redundant atoms by query containment
+11:30:25.466 DEBUG - Starting maing rewriting loop
+11:30:25.466 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.466 DEBUG - Removing auxiliary queries...
+11:30:25.466 DEBUG - Done. New size: 1
+11:30:25.466 DEBUG - Removing trivially contained queries
+11:30:25.467 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.467 DEBUG - Done. Time elapse: 0s
+11:30:25.467 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.467 DEBUG - Removing CQC contained queries
+11:30:25.467 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.467 DEBUG - Done. Time elapse: 0s
+11:30:25.467 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.467 DEBUG - Computed reformulation: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(y, http://www.University0.edu)
+
+11:30:25.467 DEBUG - Final size of the reformulation: 1
+11:30:25.467 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.467 INFO  - Total time for rewriting: 3
+11:30:25.467 INFO  - ##################  Rewriting query: query-13
+11:30:25.469 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(http://www.University0.edu, x)
+
+11:30:25.469 DEBUG - Anonymizing the query
+11:30:25.469 DEBUG - Removing redundant atoms by query containment
+11:30:25.469 DEBUG - Starting maing rewriting loop
+11:30:25.476 DEBUG - Main loop ended. Queries produced: 26
+11:30:25.477 DEBUG - Removing auxiliary queries...
+11:30:25.477 DEBUG - Done. New size: 20
+11:30:25.477 DEBUG - Removing trivially contained queries
+11:30:25.477 DEBUG - Removing trivially redundant queries. Initial set size: 20:
+11:30:25.477 DEBUG - Done. Time elapse: 0s
+11:30:25.477 DEBUG - Resulting size: 1   Queries removed: 19
+11:30:25.477 DEBUG - Removing CQC contained queries
+11:30:25.477 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.477 DEBUG - Done. Time elapse: 0s
+11:30:25.477 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.477 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(http://www.University0.edu, x)
+
+11:30:25.477 DEBUG - Final size of the reformulation: 1
+11:30:25.477 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.478 INFO  - Total time for rewriting: 10
+11:30:25.478 INFO  - ##################  Rewriting query: query-14
+11:30:25.479 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#UndergraduateStudent(x)
+
+11:30:25.479 DEBUG - Anonymizing the query
+11:30:25.479 DEBUG - Removing redundant atoms by query containment
+11:30:25.479 DEBUG - Starting maing rewriting loop
+11:30:25.480 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.480 DEBUG - Removing auxiliary queries...
+11:30:25.480 DEBUG - Done. New size: 1
+11:30:25.480 DEBUG - Removing trivially contained queries
+11:30:25.480 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.480 DEBUG - Done. Time elapse: 0s
+11:30:25.480 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.480 DEBUG - Removing CQC contained queries
+11:30:25.480 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.480 DEBUG - Done. Time elapse: 0s
+11:30:25.480 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.480 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#UndergraduateStudent(x)
+
+11:30:25.480 DEBUG - Final size of the reformulation: 1
+11:30:25.480 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.480 INFO  - Total time for rewriting: 2
+11:30:25.481 INFO  - ##################  Rewriting query: query-U-1
+11:30:25.482 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#affiliatedOrganizationOf(y, z)
+
+11:30:25.482 DEBUG - Anonymizing the query
+11:30:25.482 DEBUG - Removing redundant atoms by query containment
+11:30:25.482 DEBUG - Starting maing rewriting loop
+11:30:25.483 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.483 DEBUG - Removing auxiliary queries...
+11:30:25.483 DEBUG - Done. New size: 1
+11:30:25.483 DEBUG - Removing trivially contained queries
+11:30:25.483 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.483 DEBUG - Done. Time elapse: 0s
+11:30:25.483 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.483 DEBUG - Removing CQC contained queries
+11:30:25.483 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.483 DEBUG - Done. Time elapse: 0s
+11:30:25.484 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.484 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#affiliatedOrganizationOf(y, _)
+
+11:30:25.484 DEBUG - Final size of the reformulation: 1
+11:30:25.484 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.484 INFO  - Total time for rewriting: 3
+11:30:25.484 INFO  - ##################  Rewriting query: query-U-2
+11:30:25.485 DEBUG - Starting query rewrting. Received query: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(y)
+
+11:30:25.485 DEBUG - Anonymizing the query
+11:30:25.486 DEBUG - Removing redundant atoms by query containment
+11:30:25.486 DEBUG - Starting maing rewriting loop
+11:30:25.497 DEBUG - Main loop ended. Queries produced: 26
+11:30:25.497 DEBUG - Removing auxiliary queries...
+11:30:25.497 DEBUG - Done. New size: 20
+11:30:25.497 DEBUG - Removing trivially contained queries
+11:30:25.497 DEBUG - Removing trivially redundant queries. Initial set size: 20:
+11:30:25.497 DEBUG - Done. Time elapse: 0s
+11:30:25.497 DEBUG - Resulting size: 1   Queries removed: 19
+11:30:25.497 DEBUG - Removing CQC contained queries
+11:30:25.497 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.498 DEBUG - Done. Time elapse: 0s
+11:30:25.498 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.498 DEBUG - Computed reformulation: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(y)
+
+11:30:25.498 DEBUG - Final size of the reformulation: 1
+11:30:25.498 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.498 INFO  - Total time for rewriting: 14
+11:30:25.498 INFO  - ##################  Rewriting query: query-U-3
+11:30:25.500 DEBUG - Starting query rewrting. Received query: 
+q(x, y, z) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Faculty(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(y, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(z)
+
+11:30:25.500 DEBUG - Anonymizing the query
+11:30:25.500 DEBUG - Removing redundant atoms by query containment
+11:30:25.500 DEBUG - Starting maing rewriting loop
+11:30:25.501 DEBUG - Main loop ended. Queries produced: 1
+11:30:25.501 DEBUG - Removing auxiliary queries...
+11:30:25.501 DEBUG - Done. New size: 1
+11:30:25.501 DEBUG - Removing trivially contained queries
+11:30:25.501 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:25.502 DEBUG - Done. Time elapse: 0s
+11:30:25.502 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.502 DEBUG - Removing CQC contained queries
+11:30:25.502 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:25.502 DEBUG - Done. Time elapse: 0s
+11:30:25.502 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:25.502 DEBUG - Computed reformulation: 
+q(x, y, z) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Faculty(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(y, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(z)
+
+11:30:25.502 DEBUG - Final size of the reformulation: 1
+11:30:25.502 INFO  - Time elapsed for reformulation: 0.0s
+11:30:25.503 INFO  - Total time for rewriting: 5
+11:30:25.504 INFO  - ##################  Rewriting query: query-U-4
+11:30:25.505 DEBUG - Starting query rewrting. Received query: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+
+11:30:25.505 DEBUG - Anonymizing the query
+11:30:25.506 DEBUG - Removing redundant atoms by query containment
+11:30:25.506 DEBUG - Starting maing rewriting loop
+11:30:25.571 DEBUG - Main loop ended. Queries produced: 208
+11:30:25.571 DEBUG - Removing auxiliary queries...
+11:30:25.572 DEBUG - Done. New size: 140
+11:30:25.572 DEBUG - Removing trivially contained queries
+11:30:25.572 DEBUG - Removing trivially redundant queries. Initial set size: 140:
+11:30:25.576 DEBUG - Done. Time elapse: 0s
+11:30:25.576 DEBUG - Resulting size: 140   Queries removed: 0
+11:30:25.576 DEBUG - Removing CQC contained queries
+11:30:25.576 DEBUG - Removing CQC redundant queries. Initial set size: 140:
+11:30:26.135 DEBUG - Done. Time elapse: 0s
+11:30:26.135 DEBUG - Resulting size: 140   Queries removed: 0
+11:30:26.136 DEBUG - Computed reformulation: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#degreeFrom(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Lecturer(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(_, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssistantProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#VisitingProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Dean(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#doctoralDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#tenured(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#SystemsStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ClericalStaff(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#mastersDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#AssociateProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(x, _), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#FullProfessor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(_, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#PostDoc(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, _)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#member(y, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#headOf(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y)
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y)
+
+11:30:26.139 DEBUG - Final size of the reformulation: 140
+11:30:26.139 INFO  - Time elapsed for reformulation: 0.0s
+11:30:26.143 INFO  - Total time for rewriting: 639
+11:30:26.143 INFO  - ##################  Rewriting query: query-U-5
+11:30:26.145 DEBUG - Starting query rewrting. Received query: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, x)
+
+11:30:26.145 DEBUG - Anonymizing the query
+11:30:26.145 DEBUG - Removing redundant atoms by query containment
+11:30:26.146 DEBUG - Starting maing rewriting loop
+11:30:26.165 DEBUG - Main loop ended. Queries produced: 52
+11:30:26.165 DEBUG - Removing auxiliary queries...
+11:30:26.165 DEBUG - Done. New size: 40
+11:30:26.165 DEBUG - Removing trivially contained queries
+11:30:26.166 DEBUG - Removing trivially redundant queries. Initial set size: 40:
+11:30:26.166 DEBUG - Done. Time elapse: 0s
+11:30:26.166 DEBUG - Resulting size: 1   Queries removed: 39
+11:30:26.166 DEBUG - Removing CQC contained queries
+11:30:26.166 DEBUG - Removing CQC redundant queries. Initial set size: 1:
+11:30:26.166 DEBUG - Done. Time elapse: 0s
+11:30:26.166 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.166 DEBUG - Computed reformulation: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y)
+
+11:30:26.166 DEBUG - Final size of the reformulation: 1
+11:30:26.166 INFO  - Time elapsed for reformulation: 0.0s
+11:30:26.166 INFO  - Total time for rewriting: 22
+11:30:26.173 WARN  - Query controler: Query already exists. ID: query-1
+11:30:26.173 WARN  - Query controler: Query already exists. ID: query-2
+11:30:26.173 WARN  - Query controler: Query already exists. ID: query-3
+11:30:26.174 WARN  - Query controler: Query already exists. ID: query-4
+11:30:26.174 WARN  - Query controler: Query already exists. ID: query-5
+11:30:26.174 WARN  - Query controler: Query already exists. ID: query-6
+11:30:26.174 WARN  - Query controler: Query already exists. ID: query-7
+11:30:26.174 WARN  - Query controler: Query already exists. ID: query-8
+11:30:26.174 WARN  - Query controler: Query already exists. ID: query-9
+11:30:26.174 WARN  - Query controler: Query already exists. ID: query-10
+11:30:26.174 WARN  - Query controler: Query already exists. ID: query-11
+11:30:26.174 WARN  - Query controler: Query already exists. ID: query-12
+11:30:26.174 WARN  - Query controler: Query already exists. ID: query-13
+11:30:26.175 WARN  - Query controler: Query already exists. ID: query-14
+11:30:26.175 WARN  - Query controler: Query already exists. ID: query-U-1
+11:30:26.175 WARN  - Query controler: Query already exists. ID: query-U-2
+11:30:26.175 WARN  - Query controler: Query already exists. ID: query-U-3
+11:30:26.175 WARN  - Query controler: Query already exists. ID: query-U-4
+11:30:26.175 WARN  - Query controler: Query already exists. ID: query-U-5
+11:30:26.175 INFO  - ##################  Unfolding query: query-1
+11:30:26.177 INFO  - Computing unfolding for query of size: 1
+11:30:26.177 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, http://www.Department0.University0.edu/GraduateCourse0)
+
+11:30:26.177 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.178 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.178 DEBUG - Done. Time elapse: 0s
+11:30:26.178 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.178 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux18(x), http://obda.org/reformulation/auxPredicate#Aux68(x, http://www.Department0.University0.edu/GraduateCourse0)
+
+11:30:26.178 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.178 INFO  - Generating source query
+11:30:26.179 DEBUG - Resulting SQL query: 
+(SELECT alias_18.x as x FROM (SELECT URI as X FROM class WHERE (IDX = 16)) alias_18, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 45)) alias_68 WHERE alias_18.x=alias_68.X AND alias_68.Y='http://www.Department0.University0.edu/GraduateCourse0'):
+11:30:26.179 INFO  - Total time for unfolding: 4
+11:30:26.179 INFO  - ##################  Unfolding query: query-2
+11:30:26.181 INFO  - Computing unfolding for query of size: 1
+11:30:26.181 DEBUG - Computing partial evaluation for: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#GraduateStudent(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(z, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#undergraduateDegreeFrom(x, y)
+
+11:30:26.181 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.183 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.183 DEBUG - Done. Time elapse: 0s
+11:30:26.183 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.183 DEBUG - Computed partial evaluation: 
+q(x, y) :- http://obda.org/reformulation/auxPredicate#Aux40(y), http://obda.org/reformulation/auxPredicate#Aux12(z), http://obda.org/reformulation/auxPredicate#Aux18(x), http://obda.org/reformulation/auxPredicate#Aux56(x, z), http://obda.org/reformulation/auxPredicate#Aux67(z, y), http://obda.org/reformulation/auxPredicate#Aux74(x, y)
+
+11:30:26.183 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.183 INFO  - Generating source query
+11:30:26.184 DEBUG - Resulting SQL query: 
+(SELECT alias_18.x as x, alias_40.x as y FROM (SELECT URI as X FROM class WHERE (IDX = 8) UNION ALL SELECT URI2 as X FROM role WHERE ((IDX >= 66) AND ( IDX <= 69))) alias_40, (SELECT URI as X FROM class WHERE (IDX = 7)) alias_12, (SELECT URI as X FROM class WHERE (IDX = 16)) alias_18, (SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 52) AND ( IDX <= 54))) alias_56, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 62)) alias_67, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 68)) alias_74 WHERE alias_12.x=alias_67.X AND alias_40.x=alias_67.Y AND alias_12.x=alias_56.Y AND alias_40.x=alias_74.Y AND alias_18.x=alias_74.X AND alias_18.x=alias_56.X):
+11:30:26.184 INFO  - Total time for unfolding: 5
+11:30:26.184 INFO  - ##################  Unfolding query: query-3
+11:30:26.185 INFO  - Computing unfolding for query of size: 1
+11:30:26.186 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Publication(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#publicationAuthor(x, http://www.Department0.University0.edu/AssistantProfessor0)
+
+11:30:26.186 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.186 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.186 DEBUG - Done. Time elapse: 0s
+11:30:26.186 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.186 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux28(x), http://obda.org/reformulation/auxPredicate#Aux60(x, http://www.Department0.University0.edu/AssistantProfessor0)
+
+11:30:26.186 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.187 INFO  - Generating source query
+11:30:26.187 DEBUG - Resulting SQL query: 
+(SELECT alias_28.x as x FROM (SELECT URI as X FROM class WHERE ((IDX >= 34) AND ( IDX <= 43)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 46) OR (IDX = 49) OR (IDX = 58) OR (IDX = 61) OR (IDX = 70) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 49) OR (IDX = 72)) alias_28, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 61)) alias_60 WHERE alias_60.Y='http://www.Department0.University0.edu/AssistantProfessor0' AND alias_28.x=alias_60.X):
+11:30:26.187 INFO  - Total time for unfolding: 3
+11:30:26.187 INFO  - ##################  Unfolding query: query-4
+11:30:26.188 INFO  - Computing unfolding for query of size: 1
+11:30:26.189 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Professor(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, http://www.Department0.University0.edu)
+
+11:30:26.189 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.189 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.189 DEBUG - Done. Time elapse: 0s
+11:30:26.189 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.189 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux26(x), http://obda.org/reformulation/auxPredicate#Aux75(x, http://www.Department0.University0.edu)
+
+11:30:26.189 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.190 INFO  - Generating source query
+11:30:26.190 DEBUG - Resulting SQL query: 
+(SELECT alias_26.x as x FROM (SELECT URI as X FROM class WHERE ((IDX >= 22) AND ( IDX <= 28)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 57)) alias_26, (SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 53) AND ( IDX <= 54))) alias_75 WHERE alias_26.x=alias_75.X AND alias_75.Y='http://www.Department0.University0.edu'):
+11:30:26.190 INFO  - Total time for unfolding: 3
+11:30:26.190 INFO  - ##################  Unfolding query: query-5
+11:30:26.192 INFO  - Computing unfolding for query of size: 1
+11:30:26.192 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, http://www.Department0.University0.edu)
+
+11:30:26.192 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.193 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.193 DEBUG - Done. Time elapse: 0s
+11:30:26.193 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.193 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux24(x), http://obda.org/reformulation/auxPredicate#Aux56(x, http://www.Department0.University0.edu)
+
+11:30:26.193 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.193 INFO  - Generating source query
+11:30:26.193 DEBUG - Resulting SQL query: 
+(SELECT alias_24.x as x FROM (SELECT URI as X FROM class WHERE ((IDX >= 13) AND ( IDX <= 33)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) OR ((IDX >= 51) AND ( IDX <= 54)) OR ((IDX >= 56) AND ( IDX <= 57)) OR ((IDX >= 59) AND ( IDX <= 60)) OR ((IDX >= 65) AND ( IDX <= 69)) OR (IDX = 71) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 55) OR (IDX = 57) OR (IDX = 61)) alias_24, (SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 52) AND ( IDX <= 54))) alias_56 WHERE alias_24.x=alias_56.X AND alias_56.Y='http://www.Department0.University0.edu'):
+11:30:26.194 INFO  - Total time for unfolding: 4
+11:30:26.194 INFO  - ##################  Unfolding query: query-6
+11:30:26.195 INFO  - Computing unfolding for query of size: 1
+11:30:26.195 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x)
+
+11:30:26.195 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.195 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.195 DEBUG - Done. Time elapse: 0s
+11:30:26.195 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.195 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux35(x)
+
+11:30:26.196 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.196 INFO  - Generating source query
+11:30:26.196 DEBUG - Resulting SQL query: 
+(SELECT alias_35.x as x FROM (SELECT URI as X FROM class WHERE ((IDX >= 17) AND ( IDX <= 19))) alias_35):
+11:30:26.196 INFO  - Total time for unfolding: 2
+11:30:26.196 INFO  - ##################  Unfolding query: query-7
+11:30:26.197 INFO  - Computing unfolding for query of size: 1
+11:30:26.197 DEBUG - Computing partial evaluation for: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(http://www.Department0.University0.edu/AssociateProfessor0, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, y)
+
+11:30:26.198 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.199 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.199 DEBUG - Done. Time elapse: 0s
+11:30:26.199 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.199 DEBUG - Computed partial evaluation: 
+q(x, y) :- http://obda.org/reformulation/auxPredicate#Aux35(x), http://obda.org/reformulation/auxPredicate#Aux10(y), http://obda.org/reformulation/auxPredicate#Aux69(http://www.Department0.University0.edu/AssociateProfessor0, y), http://obda.org/reformulation/auxPredicate#Aux68(x, y)
+
+11:30:26.199 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.199 INFO  - Generating source query
+11:30:26.199 DEBUG - Resulting SQL query: 
+(SELECT alias_35.x as x, alias_10.x as y FROM (SELECT URI as X FROM class WHERE ((IDX >= 17) AND ( IDX <= 19))) alias_35, (SELECT URI as X FROM class WHERE ((IDX >= 10) AND ( IDX <= 11)) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 51) OR (IDX = 59) OR (IDX = 73)) alias_10, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 51)) alias_69, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 45)) alias_68 WHERE alias_10.x=alias_68.Y AND alias_69.X='http://www.Department0.University0.edu/AssociateProfessor0' AND alias_35.x=alias_68.X AND alias_10.x=alias_69.Y):
+11:30:26.199 INFO  - Total time for unfolding: 3
+11:30:26.199 INFO  - ##################  Unfolding query: query-8
+11:30:26.201 INFO  - Computing unfolding for query of size: 1
+11:30:26.201 DEBUG - Computing partial evaluation for: 
+q(x, y, z) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#memberOf(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(y, http://www.University0.edu), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#emailAddress(x, z)
+
+11:30:26.201 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.204 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.204 DEBUG - Done. Time elapse: 0s
+11:30:26.204 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.204 DEBUG - Computed partial evaluation: 
+q(x, y, z) :- http://obda.org/reformulation/auxPredicate#Aux35(x), http://obda.org/reformulation/auxPredicate#Aux12(y), http://obda.org/reformulation/auxPredicate#Aux56(x, y), http://obda.org/reformulation/auxPredicate#Aux67(y, http://www.University0.edu), http://obda.org/reformulation/auxPredicate#Aux50(x, z)
+
+11:30:26.204 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.204 INFO  - Generating source query
+11:30:26.205 DEBUG - Resulting SQL query: 
+(SELECT alias_35.x as x, alias_12.x as y, alias_50.Y as z FROM (SELECT URI as X FROM class WHERE ((IDX >= 17) AND ( IDX <= 19))) alias_35, (SELECT URI as X FROM class WHERE (IDX = 7)) alias_12, (SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 52) AND ( IDX <= 54))) alias_56, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 62)) alias_67, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 71)) alias_50 WHERE alias_12.x=alias_67.X AND alias_35.x=alias_56.X AND alias_12.x=alias_56.Y AND alias_35.x=alias_50.X AND alias_67.Y='http://www.University0.edu'):
+11:30:26.205 INFO  - Total time for unfolding: 6
+11:30:26.205 INFO  - ##################  Unfolding query: query-9
+11:30:26.206 INFO  - Computing unfolding for query of size: 1
+11:30:26.207 DEBUG - Computing partial evaluation for: 
+q(x, y, z) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Faculty(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(y, z)
+
+11:30:26.207 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.208 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.208 DEBUG - Done. Time elapse: 0s
+11:30:26.208 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.208 DEBUG - Computed partial evaluation: 
+q(x, y, z) :- http://obda.org/reformulation/auxPredicate#Aux35(x), http://obda.org/reformulation/auxPredicate#Aux15(y), http://obda.org/reformulation/auxPredicate#Aux10(z), http://obda.org/reformulation/auxPredicate#Aux44(x, y), http://obda.org/reformulation/auxPredicate#Aux68(x, z), http://obda.org/reformulation/auxPredicate#Aux69(y, z)
+
+11:30:26.208 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.208 INFO  - Generating source query
+11:30:26.209 DEBUG - Resulting SQL query: 
+(SELECT alias_35.x as x, alias_15.x as y, alias_10.x as z FROM (SELECT URI as X FROM class WHERE ((IDX >= 17) AND ( IDX <= 19))) alias_35, (SELECT URI as X FROM class WHERE ((IDX >= 21) AND ( IDX <= 30)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) OR (IDX = 51) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 57)) alias_15, (SELECT URI as X FROM class WHERE ((IDX >= 10) AND ( IDX <= 11)) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 51) OR (IDX = 59) OR (IDX = 73)) alias_10, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 57)) alias_44, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 45)) alias_68, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 51)) alias_69 WHERE alias_10.x=alias_68.Y AND alias_15.x=alias_69.X AND alias_15.x=alias_44.Y AND alias_35.x=alias_68.X AND alias_35.x=alias_44.X AND alias_10.x=alias_69.Y):
+11:30:26.209 INFO  - Total time for unfolding: 4
+11:30:26.209 INFO  - ##################  Unfolding query: query-10
+11:30:26.211 INFO  - Computing unfolding for query of size: 1
+11:30:26.211 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, http://www.Department0.University0.edu/GraduateCourse0)
+
+11:30:26.211 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.211 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.211 DEBUG - Done. Time elapse: 0s
+11:30:26.211 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.211 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux35(x), http://obda.org/reformulation/auxPredicate#Aux68(x, http://www.Department0.University0.edu/GraduateCourse0)
+
+11:30:26.211 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.212 INFO  - Generating source query
+11:30:26.212 DEBUG - Resulting SQL query: 
+(SELECT alias_35.x as x FROM (SELECT URI as X FROM class WHERE ((IDX >= 17) AND ( IDX <= 19))) alias_35, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 45)) alias_68 WHERE alias_35.x=alias_68.X AND alias_68.Y='http://www.Department0.University0.edu/GraduateCourse0'):
+11:30:26.212 INFO  - Total time for unfolding: 3
+11:30:26.212 INFO  - ##################  Unfolding query: query-11
+11:30:26.213 INFO  - Computing unfolding for query of size: 1
+11:30:26.214 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#ResearchGroup(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(x, http://www.University0.edu)
+
+11:30:26.214 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.214 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.214 DEBUG - Done. Time elapse: 0s
+11:30:26.214 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.214 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux31(x), http://obda.org/reformulation/auxPredicate#Aux67(x, http://www.University0.edu)
+
+11:30:26.214 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.214 INFO  - Generating source query
+11:30:26.215 DEBUG - Resulting SQL query: 
+(SELECT alias_31.x as x FROM (SELECT URI as X FROM class WHERE (IDX = 3) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 64)) alias_31, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 62)) alias_67 WHERE alias_31.x=alias_67.X AND alias_67.Y='http://www.University0.edu'):
+11:30:26.215 INFO  - Total time for unfolding: 3
+11:30:26.215 INFO  - ##################  Unfolding query: query-12
+11:30:26.216 INFO  - Computing unfolding for query of size: 1
+11:30:26.216 DEBUG - Computing partial evaluation for: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Chair(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Department(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#subOrganizationOf(y, http://www.University0.edu)
+
+11:30:26.217 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.217 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.217 DEBUG - Done. Time elapse: 0s
+11:30:26.217 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.217 DEBUG - Computed partial evaluation: 
+q(x, y) :- http://obda.org/reformulation/auxPredicate#Aux6(x), http://obda.org/reformulation/auxPredicate#Aux12(y), http://obda.org/reformulation/auxPredicate#Aux75(x, y), http://obda.org/reformulation/auxPredicate#Aux67(y, http://www.University0.edu)
+
+11:30:26.217 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.217 INFO  - Generating source query
+11:30:26.218 DEBUG - Resulting SQL query: 
+(SELECT alias_6.x as x, alias_12.x as y FROM (SELECT URI as X FROM class WHERE (IDX = 25)) alias_6, (SELECT URI as X FROM class WHERE (IDX = 7)) alias_12, (SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 53) AND ( IDX <= 54))) alias_75, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 62)) alias_67 WHERE alias_6.x=alias_75.X AND alias_12.x=alias_67.X AND alias_12.x=alias_75.Y AND alias_67.Y='http://www.University0.edu'):
+11:30:26.218 INFO  - Total time for unfolding: 3
+11:30:26.218 INFO  - ##################  Unfolding query: query-13
+11:30:26.219 INFO  - Computing unfolding for query of size: 1
+11:30:26.220 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(http://www.University0.edu, x)
+
+11:30:26.220 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.220 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.220 DEBUG - Done. Time elapse: 0s
+11:30:26.220 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.220 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux24(x), http://obda.org/reformulation/auxPredicate#Aux51(http://www.University0.edu, x)
+
+11:30:26.220 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.220 INFO  - Generating source query
+11:30:26.221 DEBUG - Resulting SQL query: 
+(SELECT alias_24.x as x FROM (SELECT URI as X FROM class WHERE ((IDX >= 13) AND ( IDX <= 33)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) OR ((IDX >= 51) AND ( IDX <= 54)) OR ((IDX >= 56) AND ( IDX <= 57)) OR ((IDX >= 59) AND ( IDX <= 60)) OR ((IDX >= 65) AND ( IDX <= 69)) OR (IDX = 71) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 55) OR (IDX = 57) OR (IDX = 61)) alias_24, (SELECT URI1 as Y, URI2 as X FROM role WHERE ((IDX >= 66) AND ( IDX <= 69))) alias_51 WHERE alias_51.X='http://www.University0.edu' AND alias_24.x=alias_51.Y):
+11:30:26.221 INFO  - Total time for unfolding: 3
+11:30:26.221 INFO  - ##################  Unfolding query: query-14
+11:30:26.222 INFO  - Computing unfolding for query of size: 1
+11:30:26.222 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#UndergraduateStudent(x)
+
+11:30:26.222 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.222 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.222 DEBUG - Done. Time elapse: 0s
+11:30:26.222 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.222 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux39(x)
+
+11:30:26.223 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.223 INFO  - Generating source query
+11:30:26.223 DEBUG - Resulting SQL query: 
+(SELECT alias_39.x as x FROM (SELECT URI as X FROM class WHERE (IDX = 18)) alias_39):
+11:30:26.223 INFO  - Total time for unfolding: 2
+11:30:26.223 INFO  - ##################  Unfolding query: query-U-1
+11:30:26.227 INFO  - Computing unfolding for query of size: 1
+11:30:26.227 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#affiliatedOrganizationOf(y, z)
+
+11:30:26.227 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.228 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.228 DEBUG - Done. Time elapse: 0s
+11:30:26.228 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.228 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux75(x, y), http://obda.org/reformulation/auxPredicate#Aux46(y, _)
+
+11:30:26.228 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.228 INFO  - Generating source query
+11:30:26.228 DEBUG - Resulting SQL query: 
+(SELECT alias_75.X as x FROM (SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 53) AND ( IDX <= 54))) alias_75, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 63)) alias_46 WHERE alias_75.Y=alias_46.X):
+11:30:26.228 INFO  - Total time for unfolding: 5
+11:30:26.228 INFO  - ##################  Unfolding query: query-U-2
+11:30:26.230 INFO  - Computing unfolding for query of size: 1
+11:30:26.230 DEBUG - Computing partial evaluation for: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(y)
+
+11:30:26.230 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.230 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.230 DEBUG - Done. Time elapse: 0s
+11:30:26.230 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.231 DEBUG - Computed partial evaluation: 
+q(x, y) :- http://obda.org/reformulation/auxPredicate#Aux24(x), http://obda.org/reformulation/auxPredicate#Aux69(x, y), http://obda.org/reformulation/auxPredicate#Aux10(y)
+
+11:30:26.231 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.231 INFO  - Generating source query
+11:30:26.231 DEBUG - Resulting SQL query: 
+(SELECT alias_24.x as x, alias_69.Y as y FROM (SELECT URI as X FROM class WHERE ((IDX >= 13) AND ( IDX <= 33)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) OR ((IDX >= 51) AND ( IDX <= 54)) OR ((IDX >= 56) AND ( IDX <= 57)) OR ((IDX >= 59) AND ( IDX <= 60)) OR ((IDX >= 65) AND ( IDX <= 69)) OR (IDX = 71) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 55) OR (IDX = 57) OR (IDX = 61)) alias_24, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 51)) alias_69, (SELECT URI as X FROM class WHERE ((IDX >= 10) AND ( IDX <= 11)) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 51) OR (IDX = 59) OR (IDX = 73)) alias_10 WHERE alias_24.x=alias_69.X AND alias_69.Y=alias_10.x):
+11:30:26.231 INFO  - Total time for unfolding: 3
+11:30:26.231 INFO  - ##################  Unfolding query: query-U-3
+11:30:26.233 INFO  - Computing unfolding for query of size: 1
+11:30:26.233 DEBUG - Computing partial evaluation for: 
+q(x, y, z) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Student(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#advisor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Faculty(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#takesCourse(x, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#teacherOf(y, z), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Course(z)
+
+11:30:26.233 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.234 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.234 DEBUG - Done. Time elapse: 0s
+11:30:26.234 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.234 DEBUG - Computed partial evaluation: 
+q(x, y, z) :- http://obda.org/reformulation/auxPredicate#Aux35(x), http://obda.org/reformulation/auxPredicate#Aux44(x, y), http://obda.org/reformulation/auxPredicate#Aux15(y), http://obda.org/reformulation/auxPredicate#Aux68(x, z), http://obda.org/reformulation/auxPredicate#Aux69(y, z), http://obda.org/reformulation/auxPredicate#Aux10(z)
+
+11:30:26.234 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.234 INFO  - Generating source query
+11:30:26.235 DEBUG - Resulting SQL query: 
+(SELECT alias_35.x as x, alias_44.Y as y, alias_68.Y as z FROM (SELECT URI as X FROM class WHERE ((IDX >= 17) AND ( IDX <= 19))) alias_35, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 57)) alias_44, (SELECT URI as X FROM class WHERE ((IDX >= 21) AND ( IDX <= 30)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) OR (IDX = 51) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 57)) alias_15, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 45)) alias_68, (SELECT URI1 as X, URI2 as Y FROM role WHERE (IDX = 51)) alias_69, (SELECT URI as X FROM class WHERE ((IDX >= 10) AND ( IDX <= 11)) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 51) OR (IDX = 59) OR (IDX = 73)) alias_10 WHERE alias_68.Y=alias_69.Y AND alias_68.Y=alias_10.x AND alias_44.Y=alias_69.X AND alias_35.x=alias_68.X AND alias_35.x=alias_44.X AND alias_44.Y=alias_15.x):
+11:30:26.235 INFO  - Total time for unfolding: 4
+11:30:26.235 INFO  - ##################  Unfolding query: query-U-4
+11:30:26.236 INFO  - Computing unfolding for query of size: 1
+11:30:26.237 DEBUG - Computing partial evaluation for: 
+q(x, y) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Organization(y)
+
+11:30:26.237 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.237 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.237 DEBUG - Done. Time elapse: 0s
+11:30:26.237 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.237 DEBUG - Computed partial evaluation: 
+q(x, y) :- http://obda.org/reformulation/auxPredicate#Aux24(x), http://obda.org/reformulation/auxPredicate#Aux75(x, y), http://obda.org/reformulation/auxPredicate#Aux23(y)
+
+11:30:26.237 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.238 INFO  - Generating source query
+11:30:26.238 DEBUG - Resulting SQL query: 
+(SELECT alias_24.x as x, alias_75.Y as y FROM (SELECT URI as X FROM class WHERE ((IDX >= 13) AND ( IDX <= 33)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) OR ((IDX >= 51) AND ( IDX <= 54)) OR ((IDX >= 56) AND ( IDX <= 57)) OR ((IDX >= 59) AND ( IDX <= 60)) OR ((IDX >= 65) AND ( IDX <= 69)) OR (IDX = 71) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 55) OR (IDX = 57) OR (IDX = 61)) alias_24, (SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 53) AND ( IDX <= 54))) alias_75, (SELECT URI as X FROM class WHERE ((IDX >= 2) AND ( IDX <= 8)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 55) OR ((IDX >= 62) AND ( IDX <= 64)) OR (IDX = 72) UNION ALL SELECT URI2 as X FROM role WHERE ((IDX >= 52) AND ( IDX <= 54)) OR ((IDX >= 62) AND ( IDX <= 63)) OR ((IDX >= 66) AND ( IDX <= 69))) alias_23 WHERE alias_75.Y=alias_23.x AND alias_24.x=alias_75.X):
+11:30:26.238 INFO  - Total time for unfolding: 3
+11:30:26.238 INFO  - ##################  Unfolding query: query-U-5
+11:30:26.239 INFO  - Computing unfolding for query of size: 1
+11:30:26.239 DEBUG - Computing partial evaluation for: 
+q(x) :- http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#Person(x), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#worksFor(x, y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#University(y), http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#hasAlumnus(y, x)
+
+11:30:26.240 DEBUG - Replacing any URI constants for function symbols if there are matching ones.
+11:30:26.240 DEBUG - Removing trivially redundant queries. Initial set size: 1:
+11:30:26.240 DEBUG - Done. Time elapse: 0s
+11:30:26.240 DEBUG - Resulting size: 1   Queries removed: 0
+11:30:26.240 DEBUG - Computed partial evaluation: 
+q(x) :- http://obda.org/reformulation/auxPredicate#Aux24(x), http://obda.org/reformulation/auxPredicate#Aux75(x, y), http://obda.org/reformulation/auxPredicate#Aux40(y), http://obda.org/reformulation/auxPredicate#Aux51(y, x)
+
+11:30:26.240 INFO  - Final size of unfolding: 1   Time elapsed: 0s
+11:30:26.241 INFO  - Generating source query
+11:30:26.241 DEBUG - Resulting SQL query: 
+(SELECT alias_24.x as x FROM (SELECT URI as X FROM class WHERE ((IDX >= 13) AND ( IDX <= 33)) UNION ALL SELECT URI1 as X FROM role WHERE (IDX = 48) OR ((IDX >= 51) AND ( IDX <= 54)) OR ((IDX >= 56) AND ( IDX <= 57)) OR ((IDX >= 59) AND ( IDX <= 60)) OR ((IDX >= 65) AND ( IDX <= 69)) OR (IDX = 71) UNION ALL SELECT URI2 as X FROM role WHERE (IDX = 55) OR (IDX = 57) OR (IDX = 61)) alias_24, (SELECT URI1 as X, URI2 as Y FROM role WHERE ((IDX >= 53) AND ( IDX <= 54))) alias_75, (SELECT URI as X FROM class WHERE (IDX = 8) UNION ALL SELECT URI2 as X FROM role WHERE ((IDX >= 66) AND ( IDX <= 69))) alias_40, (SELECT URI1 as Y, URI2 as X FROM role WHERE ((IDX >= 66) AND ( IDX <= 69))) alias_51 WHERE alias_75.Y=alias_40.x AND alias_24.x=alias_51.Y AND alias_75.Y=alias_51.X AND alias_24.x=alias_75.X):
+11:30:26.241 INFO  - Total time for unfolding: 3

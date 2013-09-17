@@ -1,0 +1,1198 @@
+<?xml version="1.0"?>
+
+
+<!DOCTYPE rdf:RDF [
+    <!ENTITY owl "http://www.w3.org/2002/07/owl#" >
+    <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+    <!ENTITY owl2xml "http://www.w3.org/2006/12/owl2-xml#" >
+    <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#" >
+    <!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#" >
+    <!ENTITY Ontology1207768242 "http://www.owl-ontologies.com/Ontology1207768242.owl#" >
+]>
+
+
+<rdf:RDF xmlns="http://www.owl-ontologies.com/Ontology1207768242.owl#"
+     xml:base="http://www.owl-ontologies.com/Ontology1207768242.owl"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:owl2xml="http://www.w3.org/2006/12/owl2-xml#"
+     xmlns:Ontology1207768242="http://www.owl-ontologies.com/Ontology1207768242.owl#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+    <owl:Ontology rdf:about=""/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#belongsToCompany -->
+
+    <owl:ObjectProperty rdf:about="#belongsToCompany">
+        <rdfs:range rdf:resource="#Company"/>
+        <rdfs:domain rdf:resource="#Stock"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#hasAddress -->
+
+    <owl:ObjectProperty rdf:about="#hasAddress">
+        <rdfs:range rdf:resource="#Address"/>
+        <rdfs:domain rdf:resource="#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#hasStock -->
+
+    <owl:ObjectProperty rdf:about="#hasStock">
+        <rdfs:domain rdf:resource="#Company"/>
+        <rdfs:range rdf:resource="#Stock"/>
+        <owl:inverseOf rdf:resource="#belongsToCompany"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#inverse_of_test1 -->
+
+    <owl:ObjectProperty rdf:about="#inverse_of_test1">
+        <rdfs:subPropertyOf rdf:resource="#inverseofhasAddress"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#inverse_test2 -->
+
+    <owl:ObjectProperty rdf:about="#inverse_test2">
+        <rdfs:subPropertyOf rdf:resource="#inverse_of_test1"/>
+        <owl:inverseOf rdf:resource="#test2"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#inverseofhasAddress -->
+
+    <owl:ObjectProperty rdf:about="#inverseofhasAddress">
+        <rdfs:domain rdf:resource="#Address"/>
+        <rdfs:range rdf:resource="#Person"/>
+        <owl:inverseOf rdf:resource="#hasAddress"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#involvesInstrument -->
+
+    <owl:ObjectProperty rdf:about="#involvesInstrument">
+        <rdfs:range rdf:resource="#FinantialInstrument"/>
+        <rdfs:domain rdf:resource="#Transaction"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#isExecutedBy -->
+
+    <owl:ObjectProperty rdf:about="#isExecutedBy">
+        <rdf:type rdf:resource="&owl;FunctionalProperty"/>
+        <rdfs:range rdf:resource="#StockExchangeMember"/>
+        <rdfs:domain rdf:resource="#Transaction"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#isExecutedFor -->
+
+    <owl:ObjectProperty rdf:about="#isExecutedFor">
+        <rdf:type rdf:resource="&owl;FunctionalProperty"/>
+        <rdfs:range rdf:resource="#Investor"/>
+        <rdfs:domain rdf:resource="#Transaction"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#isListedIn -->
+
+    <owl:ObjectProperty rdf:about="#isListedIn">
+        <rdfs:domain rdf:resource="#Stock"/>
+        <rdfs:range rdf:resource="#StockExchangeList"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#isTradedIn -->
+
+    <owl:ObjectProperty rdf:about="#isTradedIn">
+        <rdfs:range rdf:resource="#Transaction"/>
+        <owl:inverseOf rdf:resource="#involvesInstrument"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#listsStock -->
+
+    <owl:ObjectProperty rdf:about="#listsStock">
+        <rdfs:range rdf:resource="#Stock"/>
+        <owl:inverseOf rdf:resource="#isListedIn"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#test1 -->
+
+    <owl:ObjectProperty rdf:about="#test1">
+        <rdfs:subPropertyOf rdf:resource="#hasAddress"/>
+        <owl:inverseOf rdf:resource="#inverse_of_test1"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#test2 -->
+
+    <owl:ObjectProperty rdf:about="#test2">
+        <rdfs:subPropertyOf rdf:resource="#test1"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#tradesOnBehalfOf -->
+
+    <owl:ObjectProperty rdf:about="#tradesOnBehalfOf">
+        <owl:inverseOf rdf:resource="#usesBroker"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#usesBroker -->
+
+    <owl:ObjectProperty rdf:about="#usesBroker"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#addressID -->
+
+    <owl:DatatypeProperty rdf:about="#addressID">
+        <rdfs:domain rdf:resource="#Address"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#amountOfShares -->
+
+    <owl:DatatypeProperty rdf:about="#amountOfShares">
+        <rdfs:domain rdf:resource="#Stock"/>
+        <rdfs:range rdf:resource="&xsd;int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#companyName -->
+
+    <owl:DatatypeProperty rdf:about="#companyName">
+        <rdfs:domain rdf:resource="#Company"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#dateOfBirth -->
+
+    <owl:DatatypeProperty rdf:about="#dateOfBirth">
+        <rdfs:domain rdf:resource="#PhysicalPerson"/>
+        <rdfs:range rdf:resource="&xsd;date"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#financialInstrumentID -->
+
+    <owl:DatatypeProperty rdf:about="#financialInstrumentID">
+        <rdfs:domain rdf:resource="#FinantialInstrument"/>
+        <rdfs:range rdf:resource="&xsd;int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#firstName -->
+
+    <owl:DatatypeProperty rdf:about="#firstName">
+        <rdfs:domain rdf:resource="#PhysicalPerson"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#hasNumber -->
+
+    <owl:DatatypeProperty rdf:about="#hasNumber">
+        <rdfs:domain rdf:resource="#Address"/>
+        <rdfs:range rdf:resource="&xsd;int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#inCity -->
+
+    <owl:DatatypeProperty rdf:about="#inCity">
+        <rdfs:domain rdf:resource="#Address"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#inCountry -->
+
+    <owl:DatatypeProperty rdf:about="#inCountry">
+        <rdfs:domain rdf:resource="#Address"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#inState -->
+
+    <owl:DatatypeProperty rdf:about="#inState">
+        <rdfs:domain rdf:resource="#Address"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#inStreet -->
+
+    <owl:DatatypeProperty rdf:about="#inStreet">
+        <rdfs:domain rdf:resource="#Address"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#lastName -->
+
+    <owl:DatatypeProperty rdf:about="#lastName">
+        <rdfs:domain rdf:resource="#PhysicalPerson"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#listdate -->
+
+    <owl:DatatypeProperty rdf:about="#listdate">
+        <rdfs:domain rdf:resource="#StockExchangeList"/>
+        <rdfs:range rdf:resource="&xsd;date"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#marketShares -->
+
+    <owl:DatatypeProperty rdf:about="#marketShares">
+        <rdfs:domain rdf:resource="#Company"/>
+        <rdfs:range rdf:resource="&xsd;int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#membershipDate -->
+
+    <owl:DatatypeProperty rdf:about="#membershipDate">
+        <rdfs:range rdf:resource="&xsd;date"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#netWorth -->
+
+    <owl:DatatypeProperty rdf:about="#netWorth">
+        <rdfs:domain rdf:resource="#Company"/>
+        <rdfs:range rdf:resource="&xsd;float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#personID -->
+
+    <owl:DatatypeProperty rdf:about="#personID">
+        <rdfs:domain rdf:resource="#Person"/>
+        <rdfs:range rdf:resource="&xsd;int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#ssn -->
+
+    <owl:DatatypeProperty rdf:about="#ssn">
+        <rdfs:domain rdf:resource="#PhysicalPerson"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#transactionDate -->
+
+    <owl:DatatypeProperty rdf:about="#transactionDate">
+        <rdfs:domain rdf:resource="#Transaction"/>
+        <rdfs:range rdf:resource="&xsd;date"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#transactionID -->
+
+    <owl:DatatypeProperty rdf:about="#transactionID">
+        <rdfs:domain rdf:resource="#Transaction"/>
+        <rdfs:range rdf:resource="&xsd;date"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#typeOfShares -->
+
+    <owl:DatatypeProperty rdf:about="#typeOfShares">
+        <rdfs:domain rdf:resource="#Stock"/>
+        <rdfs:range rdf:resource="&xsd;boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#Acquisition -->
+
+    <owl:Class rdf:about="#Acquisition">
+        <rdfs:subClassOf rdf:resource="#Transaction"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:complementOf rdf:resource="#Offer"/>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#Address -->
+
+    <owl:Class rdf:about="#Address">
+        <rdfs:subClassOf rdf:resource="&owl;Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#inCountry"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#inCity"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#inStreet"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#addressID"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#inverseofhasAddress"/>
+                <owl:someValuesFrom rdf:resource="&owl;Thing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#inState"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#hasNumber"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#Company -->
+
+    <owl:Class rdf:about="#Company">
+        <rdfs:subClassOf rdf:resource="#LegalPerson"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#netWorth"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#companyName"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#marketShares"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#Dealer -->
+
+    <owl:Class rdf:about="#Dealer">
+        <owl:equivalentClass rdf:resource="#Trader"/>
+        <rdfs:subClassOf rdf:resource="#StockBroker"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#FinantialInstrument -->
+
+    <owl:Class rdf:about="#FinantialInstrument">
+        <rdfs:subClassOf rdf:resource="&owl;Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#financialInstrumentID"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#Investor -->
+
+    <owl:Class rdf:about="#Investor">
+        <rdfs:subClassOf rdf:resource="#Person"/>
+        <rdfs:subClassOf rdf:resource="&owl;Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#LegalPerson -->
+
+    <owl:Class rdf:about="#LegalPerson">
+        <rdfs:subClassOf rdf:resource="#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#Offer -->
+
+    <owl:Class rdf:about="#Offer">
+        <rdfs:subClassOf rdf:resource="#Transaction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#Person -->
+
+    <owl:Class rdf:about="#Person">
+        <rdfs:subClassOf rdf:resource="&owl;Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#personID"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#hasAddress"/>
+                <owl:someValuesFrom rdf:resource="&owl;Thing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#PhysicalPerson -->
+
+    <owl:Class rdf:about="#PhysicalPerson">
+        <rdfs:subClassOf rdf:resource="#Person"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#firstName"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#lastName"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#dateOfBirth"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:complementOf rdf:resource="#LegalPerson"/>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#ssn"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#Stock -->
+
+    <owl:Class rdf:about="#Stock">
+        <rdfs:subClassOf rdf:resource="#FinantialInstrument"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#typeOfShares"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#isListedIn"/>
+                <owl:someValuesFrom rdf:resource="&owl;Thing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#belongsToCompany"/>
+                <owl:someValuesFrom rdf:resource="&owl;Thing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#amountOfShares"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#StockBroker -->
+
+    <owl:Class rdf:about="#StockBroker">
+        <rdfs:subClassOf rdf:resource="#StockExchangeMember"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#tradesOnBehalfOf"/>
+                <owl:someValuesFrom rdf:resource="&owl;Thing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#StockExchangeList -->
+
+    <owl:Class rdf:about="#StockExchangeList">
+        <rdfs:subClassOf rdf:resource="&owl;Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#listdate"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#StockExchangeMember -->
+
+    <owl:Class rdf:about="#StockExchangeMember">
+        <rdfs:subClassOf rdf:resource="#Person"/>
+        <rdfs:subClassOf rdf:resource="&owl;Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#StockTrader -->
+
+    <owl:Class rdf:about="#StockTrader">
+        <owl:equivalentClass rdf:resource="#Trader"/>
+        <rdfs:subClassOf rdf:resource="#StockBroker"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#Trader -->
+
+    <owl:Class rdf:about="#Trader">
+        <rdfs:subClassOf rdf:resource="#StockBroker"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#Transaction -->
+
+    <owl:Class rdf:about="#Transaction">
+        <rdfs:subClassOf rdf:resource="&owl;Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#involvesInstrument"/>
+                <owl:someValuesFrom rdf:resource="&owl;Thing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#isExecutedBy"/>
+                <owl:someValuesFrom rdf:resource="&owl;Thing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#transactionDate"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#isExecutedFor"/>
+                <owl:someValuesFrom rdf:resource="&owl;Thing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#transactionID"/>
+                <owl:someValuesFrom rdf:resource="&rdfs;Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#Thing -->
+
+    <owl:Class rdf:about="&owl;Thing"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getAddressObj-991 -->
+
+    <Address rdf:about="#getAddressObj-991">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <inCountry>Mexico</inCountry>
+        <inState>Veracruz</inState>
+        <inStreet>Road street</inStreet>
+        <inCity>Chonala</inCity>
+        <addressID>991</addressID>
+        <hasNumber>24</hasNumber>
+    </Address>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getAddressObj-992 -->
+
+    <Address rdf:about="#getAddressObj-992">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <inCity>Bolzano</inCity>
+        <addressID>992</addressID>
+        <inStreet>Via Marconi</inStreet>
+        <inState>Bolzano</inState>
+        <hasNumber>3</hasNumber>
+        <inCountry>Italy</inCountry>
+    </Address>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getAddressObj-993 -->
+
+    <owl:Thing rdf:about="#getAddressObj-993">
+        <rdf:type rdf:resource="#Address"/>
+        <inCountry>Spain</inCountry>
+        <hasNumber>32</hasNumber>
+        <inCity>Malaga</inCity>
+        <inState>Malaga</inState>
+        <inStreet>Romer Street</inStreet>
+        <addressID>993</addressID>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getAddressObj-995 -->
+
+    <Address rdf:about="#getAddressObj-995">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <addressID>995</addressID>
+        <inStreet>Huberg Strasse</inStreet>
+        <inState>Bolzano</inState>
+        <inCity>Bolzano</inCity>
+        <inCountry>Italy</inCountry>
+        <hasNumber>3</hasNumber>
+    </Address>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getAddressObj-996 -->
+
+    <owl:Thing rdf:about="#getAddressObj-996">
+        <rdf:type rdf:resource="#Address"/>
+        <inCountry>Italy</inCountry>
+        <inStreet
+            >Via Piani di Bolzano</inStreet>
+        <addressID>996</addressID>
+        <inCity>Marconi</inCity>
+        <inState>Trentino</inState>
+        <hasNumber>7</hasNumber>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getAddressObj-997 -->
+
+    <Address rdf:about="#getAddressObj-997">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <hasNumber>9976</hasNumber>
+        <inCountry>Mexico</inCountry>
+        <addressID>997</addressID>
+        <inStreet>Samara road</inStreet>
+        <inState>Puebla</inState>
+        <inCity>Puebla</inCity>
+    </Address>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getAddressObj-998 -->
+
+    <Address rdf:about="#getAddressObj-998">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <inState>state</inState>
+        <inStreet>ID address</inStreet>
+        <inCity>city</inCity>
+        <inCountry>country</inCountry>
+        <hasNumber>245</hasNumber>
+        <addressID>998</addressID>
+    </Address>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getCompanyObj-211 -->
+
+    <owl:Thing rdf:about="#getCompanyObj-211">
+        <rdf:type rdf:resource="#Company"/>
+        <marketShares>25000000</marketShares>
+        <netWorth>7.5678766e+09</netWorth>
+        <companyName>General Motors</companyName>
+        <hasAddress rdf:resource="#getAddressObj-995"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getCompanyObj-212 -->
+
+    <Company rdf:about="#getCompanyObj-212">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <marketShares>100000</marketShares>
+        <companyName>GnA Investments</companyName>
+        <netWorth>12555322</netWorth>
+        <hasAddress rdf:resource="#getAddressObj-996"/>
+    </Company>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getPersonObj-111 -->
+
+    <owl:Thing rdf:about="#getPersonObj-111">
+        <rdf:type rdf:resource="#Investor"/>
+        <dateOfBirth>1950-03-21</dateOfBirth>
+        <firstName>John</firstName>
+        <ssn>JSRX229500321</ssn>
+        <lastName>Smith</lastName>
+        <hasAddress rdf:resource="#getAddressObj-991"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getPersonObj-112 -->
+
+    <owl:Thing rdf:about="#getPersonObj-112">
+        <rdf:type rdf:resource="#Dealer"/>
+        <rdf:type rdf:resource="#Investor"/>
+        <rdf:type rdf:resource="#StockBroker"/>
+        <lastName>Lopatenkko</lastName>
+        <ssn>JLPTK54992</ssn>
+        <firstName>Joana</firstName>
+        <dateOfBirth>1970-07-14</dateOfBirth>
+        <hasAddress rdf:resource="#getAddressObj-992"/>
+        <tradesOnBehalfOf rdf:resource="#getPersonObj-111"/>
+        <tradesOnBehalfOf rdf:resource="#getPersonObj-112"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getPersonObj-113 -->
+
+    <StockBroker rdf:about="#getPersonObj-113">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <ssn>WSCH9820783903</ssn>
+        <dateOfBirth>1968-09-03</dateOfBirth>
+        <firstName>Walter</firstName>
+        <lastName>Schmidt</lastName>
+        <hasAddress rdf:resource="#getAddressObj-993"/>
+        <tradesOnBehalfOf rdf:resource="#getCompanyObj-211"/>
+        <tradesOnBehalfOf rdf:resource="#getCompanyObj-212"/>
+    </StockBroker>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getPersonObj-114 -->
+
+    <owl:Thing rdf:about="#getPersonObj-114">
+        <rdf:type rdf:resource="#StockBroker"/>
+        <lastName>Lombrardi</lastName>
+        <firstName>Patricia</firstName>
+        <ssn>PTLM8878767830</ssn>
+        <dateOfBirth>1975-02-22</dateOfBirth>
+        <hasAddress rdf:resource="#getAddressObj-997"/>
+        <tradesOnBehalfOf rdf:resource="#getCompanyObj-212"/>
+        <tradesOnBehalfOf rdf:resource="#getPersonObj-111"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getPersonObj-118 -->
+
+    <Investor rdf:about="#getPersonObj-118">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <ssn>ssn1</ssn>
+        <firstName>name1</firstName>
+        <lastName>lastname1</lastName>
+        <dateOfBirth>1970-07-14</dateOfBirth>
+        <hasAddress rdf:resource="#getAddressObj-998"/>
+    </Investor>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getPersonObj-119 -->
+
+    <owl:Thing rdf:about="#getPersonObj-119">
+        <rdf:type rdf:resource="#Investor"/>
+        <ssn>ssn2</ssn>
+        <lastName>lastname2</lastName>
+        <firstName>name2</firstName>
+        <dateOfBirth>1970-07-15</dateOfBirth>
+        <hasAddress rdf:resource="#getAddressObj-998"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockBookObj-2008-04-01 -->
+
+    <StockExchangeList rdf:about="#getStockBookObj-2008-04-01">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <listdate>2008-04-01</listdate>
+        <listsStock rdf:resource="#getStockObj-661"/>
+    </StockExchangeList>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockBookObj-2008-04-02 -->
+
+    <owl:Thing rdf:about="#getStockBookObj-2008-04-02">
+        <rdf:type rdf:resource="#StockExchangeList"/>
+        <listdate>2008-04-02</listdate>
+        <listsStock rdf:resource="#getStockObj-662"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockBookObj-2008-04-03 -->
+
+    <owl:Thing rdf:about="#getStockBookObj-2008-04-03">
+        <rdf:type rdf:resource="#StockExchangeList"/>
+        <listdate>2008-04-03</listdate>
+        <listsStock rdf:resource="#getStockObj-663"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockBookObj-2008-04-04 -->
+
+    <StockExchangeList rdf:about="#getStockBookObj-2008-04-04">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <listdate>2008-04-04</listdate>
+        <listsStock rdf:resource="#getStockObj-664"/>
+    </StockExchangeList>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockBookObj-2008-04-05 -->
+
+    <owl:Thing rdf:about="#getStockBookObj-2008-04-05">
+        <rdf:type rdf:resource="#StockExchangeList"/>
+        <listdate>2008-04-05</listdate>
+        <listsStock rdf:resource="#getStockObj-665"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockBookObj-2008-04-06 -->
+
+    <owl:Thing rdf:about="#getStockBookObj-2008-04-06">
+        <rdf:type rdf:resource="#StockExchangeList"/>
+        <listdate>2008-04-06</listdate>
+        <listsStock rdf:resource="#getStockObj-666"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockBookObj-2008-04-07 -->
+
+    <StockExchangeList rdf:about="#getStockBookObj-2008-04-07">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <listdate>2008-04-07</listdate>
+        <listsStock rdf:resource="#getStockObj-667"/>
+    </StockExchangeList>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockBookObj-2008-04-08 -->
+
+    <StockExchangeList rdf:about="#getStockBookObj-2008-04-08">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <listdate>2008-04-08</listdate>
+        <listsStock rdf:resource="#getStockObj-668"/>
+    </StockExchangeList>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockBookObj-2008-04-09 -->
+
+    <owl:Thing rdf:about="#getStockBookObj-2008-04-09">
+        <rdf:type rdf:resource="#StockExchangeList"/>
+        <listdate>2008-04-09</listdate>
+        <listsStock rdf:resource="#getStockObj-669"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockObj-660 -->
+
+    <owl:Thing rdf:about="#getStockObj-660">
+        <rdf:type rdf:resource="#Stock"/>
+        <financialInstrumentID>660</financialInstrumentID>
+        <amountOfShares>100</amountOfShares>
+        <typeOfShares>f</typeOfShares>
+        <belongsToCompany rdf:resource="#getCompanyObj-211"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockObj-661 -->
+
+    <owl:Thing rdf:about="#getStockObj-661">
+        <rdf:type rdf:resource="#Stock"/>
+        <financialInstrumentID>661</financialInstrumentID>
+        <typeOfShares>f</typeOfShares>
+        <amountOfShares>100</amountOfShares>
+        <belongsToCompany rdf:resource="#getCompanyObj-211"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockObj-662 -->
+
+    <Stock rdf:about="#getStockObj-662">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <typeOfShares>f</typeOfShares>
+        <amountOfShares>100</amountOfShares>
+        <financialInstrumentID>662</financialInstrumentID>
+        <belongsToCompany rdf:resource="#getCompanyObj-211"/>
+    </Stock>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockObj-663 -->
+
+    <Stock rdf:about="#getStockObj-663">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <financialInstrumentID>663</financialInstrumentID>
+        <amountOfShares>100</amountOfShares>
+        <typeOfShares>f</typeOfShares>
+        <belongsToCompany rdf:resource="#getCompanyObj-211"/>
+    </Stock>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockObj-664 -->
+
+    <owl:Thing rdf:about="#getStockObj-664">
+        <rdf:type rdf:resource="#Stock"/>
+        <financialInstrumentID>664</financialInstrumentID>
+        <typeOfShares>f</typeOfShares>
+        <amountOfShares>100</amountOfShares>
+        <belongsToCompany rdf:resource="#getCompanyObj-211"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockObj-665 -->
+
+    <owl:Thing rdf:about="#getStockObj-665">
+        <rdf:type rdf:resource="#Stock"/>
+        <typeOfShares>t</typeOfShares>
+        <amountOfShares>100</amountOfShares>
+        <financialInstrumentID>665</financialInstrumentID>
+        <belongsToCompany rdf:resource="#getCompanyObj-211"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockObj-666 -->
+
+    <Stock rdf:about="#getStockObj-666">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <typeOfShares>t</typeOfShares>
+        <amountOfShares>100</amountOfShares>
+        <financialInstrumentID>666</financialInstrumentID>
+        <belongsToCompany rdf:resource="#getCompanyObj-211"/>
+    </Stock>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockObj-667 -->
+
+    <owl:Thing rdf:about="#getStockObj-667">
+        <rdf:type rdf:resource="#Stock"/>
+        <financialInstrumentID>667</financialInstrumentID>
+        <amountOfShares>100</amountOfShares>
+        <typeOfShares>t</typeOfShares>
+        <belongsToCompany rdf:resource="#getCompanyObj-211"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockObj-668 -->
+
+    <Stock rdf:about="#getStockObj-668">
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <financialInstrumentID>668</financialInstrumentID>
+        <amountOfShares>100</amountOfShares>
+        <typeOfShares>t</typeOfShares>
+        <belongsToCompany rdf:resource="#getCompanyObj-211"/>
+    </Stock>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getStockObj-669 -->
+
+    <owl:Thing rdf:about="#getStockObj-669">
+        <rdf:type rdf:resource="#Stock"/>
+        <amountOfShares>100</amountOfShares>
+        <typeOfShares>t</typeOfShares>
+        <financialInstrumentID>669</financialInstrumentID>
+        <belongsToCompany rdf:resource="#getCompanyObj-211"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getTransactionObj-3331 -->
+
+    <Transaction rdf:about="#getTransactionObj-3331">
+        <rdf:type rdf:resource="#Offer"/>
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <transactionDate>2008-04-01</transactionDate>
+        <transactionID>3331</transactionID>
+        <isExecutedFor rdf:resource="#getPersonObj-111"/>
+        <isExecutedBy rdf:resource="#getPersonObj-112"/>
+        <involvesInstrument rdf:resource="#getStockObj-661"/>
+    </Transaction>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getTransactionObj-3332 -->
+
+    <Offer rdf:about="#getTransactionObj-3332">
+        <rdf:type rdf:resource="#Transaction"/>
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <transactionDate>2008-04-02</transactionDate>
+        <transactionID>3332</transactionID>
+        <isExecutedFor rdf:resource="#getPersonObj-111"/>
+        <isExecutedBy rdf:resource="#getPersonObj-112"/>
+        <involvesInstrument rdf:resource="#getStockObj-662"/>
+    </Offer>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getTransactionObj-3333 -->
+
+    <owl:Thing rdf:about="#getTransactionObj-3333">
+        <rdf:type rdf:resource="#Offer"/>
+        <rdf:type rdf:resource="#Transaction"/>
+        <transactionID>3333</transactionID>
+        <transactionDate>2008-04-03</transactionDate>
+        <isExecutedFor rdf:resource="#getCompanyObj-212"/>
+        <isExecutedBy rdf:resource="#getPersonObj-112"/>
+        <involvesInstrument rdf:resource="#getStockObj-663"/>
+    </owl:Thing>
+    
+
+
+    <!-- http://www.owl-ontologies.com/Ontology1207768242.owl#getTransactionObj-3334 -->
+
+    <Transaction rdf:about="#getTransactionObj-3334">
+        <rdf:type rdf:resource="#Offer"/>
+        <rdf:type rdf:resource="&owl;Thing"/>
+        <transactionDate>2008-04-14</transactionDate>
+        <transactionID>3334</transactionID>
+    </Transaction>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 2.2.1.1138) http://owlapi.sourceforge.net -->
+

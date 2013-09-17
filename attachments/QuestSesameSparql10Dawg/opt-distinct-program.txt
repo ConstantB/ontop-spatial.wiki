@@ -1,0 +1,6 @@
+ans1(URI(t2_8)) :- LeftJoin(view_43(t1_6,t2_6),IS_NOT_NULL(t1_6),IS_NOT_NULL(t2_6),EQ(URI(t1_6),URI(http://example/x1)),view_2(t2_6,t2_8),IS_NOT_NULL(t2_6),IS_NOT_NULL(t2_8))
+ans1(URI(t2_9)) :- LeftJoin(view_42(t1_5,t2_5),IS_NOT_NULL(t1_5),IS_NOT_NULL(t2_5),EQ(URI(t1_5),URI(http://example/x1)),view_0(t2_5,t2_9),IS_NOT_NULL(t2_5),IS_NOT_NULL(t2_9))
+ans1(URI(t2_12)) :- LeftJoin(view_22(t1_4,t2_4),IS_NOT_NULL(t1_4),IS_NOT_NULL(t2_4),EQ(URI(t1_4),URI(http://example/x1)),view_2(t2_4,t2_12),IS_NOT_NULL(t2_4),IS_NOT_NULL(t2_12))
+ans1(URI(t2_13)) :- LeftJoin(view_21(t1_3,t2_3),IS_NOT_NULL(t1_3),IS_NOT_NULL(t2_3),EQ(URI(t1_3),URI(http://example/x1)),view_0(t2_3,t2_13),IS_NOT_NULL(t2_3),IS_NOT_NULL(t2_13))
+ans1(URI(t2_15)) :- LeftJoin(view_2(t1_2,t2_2),IS_NOT_NULL(t1_2),IS_NOT_NULL(t2_2),EQ(BNODE(t1_2),URI(http://example/x1)),view_0(t2_2,t2_15),IS_NOT_NULL(t2_2),IS_NOT_NULL(t2_15))
+ans1(URI(t2_17)) :- LeftJoin(view_0(t1_1,t2_1),IS_NOT_NULL(t1_1),IS_NOT_NULL(t2_1),EQ(URI(t1_1),URI(http://example/x1)),view_0(t2_1,t2_17),IS_NOT_NULL(t2_1),IS_NOT_NULL(t2_17))

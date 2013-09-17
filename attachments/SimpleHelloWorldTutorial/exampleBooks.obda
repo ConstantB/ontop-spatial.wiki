@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE OBDA [
+   <!ENTITY xsd: 'http://www.w3.org/2001/XMLSchema#'>
+   <!ENTITY owl: 'http://www.w3.org/2002/07/owl#'>
+   <!ENTITY owl2xml: 'http://www.w3.org/2006/12/owl2-xml#'>
+   <!ENTITY quest: 'http://obda.org/quest#'>
+   <!ENTITY : 'http://meraka/moss/exampleBooks.owl#'>
+   <!ENTITY rdf: 'http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
+   <!ENTITY rdfs: 'http://www.w3.org/2000/01/rdf-schema#'>
+]>
+<OBDA version="1.0" xml:base="http://meraka/moss/exampleBooks.owl#" xmlns="http://meraka/moss/exampleBooks.owl#" xmlns::="http://meraka/moss/exampleBooks.owl#" xmlns:owl2xml:="http://www.w3.org/2006/12/owl2-xml#" xmlns:owl:="http://www.w3.org/2002/07/owl#" xmlns:quest:="http://obda.org/quest#" xmlns:rdf:="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs:="http://www.w3.org/2000/01/rdf-schema#" xmlns:xsd:="http://www.w3.org/2001/XMLSchema#">
+  <mappings body="class it.unibz.krdb.obda.model.impl.SQLQueryImpl" headclass="class it.unibz.krdb.obda.model.impl.CQIEImpl" sourceuri="Books">
+    <mapping id="cl_Authors">
+      <CQ string=":Author(quest:uri(&quot;&lt;author/{}/>&quot;,$wr_code)), :name(quest:uri(&quot;&lt;author/{}/>&quot;,$wr_code),$wr_name)"/>
+      <SQLQuery string="select wr_code, wr_name from tb_affiliated_writers"/>
+    </mapping>
+    <mapping id="cl_Books">
+      <CQ string=":Book(quest:uri(&quot;&lt;book/{}/>&quot;,$bk_code)), :title(quest:uri(&quot;&lt;book/{}/>&quot;,$bk_code),$bk_title)"/>
+      <SQLQuery string="select bk_code, bk_title from tb_books"/>
+    </mapping>
+    <mapping id="cl_Editors">
+      <CQ string=":Editor(quest:uri(&quot;&lt;editor/{}/>&quot;,$ed_code)), :name(quest:uri(&quot;&lt;editor/{}/>&quot;,$ed_code),$ed_name)"/>
+      <SQLQuery string="select ed_code, ed_name from tb_editor"/>
+    </mapping>
+    <mapping id="cl_Editions">
+      <CQ string=":Edition(quest:uri(&quot;&lt;edition/{}/>&quot;,$ed_code)), :dateOfPublication(quest:uri(&quot;&lt;edition/{}/>&quot;,$ed_code),$pub_date), :editionNumber(quest:uri(&quot;&lt;edition/{}/>&quot;,$ed_code),$n_edt)"/>
+      <SQLQuery string="select ed_code,pub_date,n_edt from tb_edition"/>
+    </mapping>
+    <mapping id="cl_AudioBook">
+      <CQ string=":AudioBook(quest:uri(&quot;&lt;book/{}/>&quot;,$bk_code))"/>
+      <SQLQuery string="select bk_code, bk_title from tb_books where bk_type='A'"/>
+    </mapping>
+    <mapping id="cl_EmergingWriter">
+      <CQ string=":EmergingWriter(quest:uri(&quot;&lt;author/{}/>&quot;,$wr_code)), :name(quest:uri(&quot;&lt;author/{}/>&quot;,$wr_code),$wr_name)"/>
+      <SQLQuery string="select wr_code,wr_name from tb_on_prob_wr"/>
+    </mapping>
+    <mapping id="cl_SpecialEdition">
+      <CQ string=":SpecialEdition(quest:uri(&quot;&lt;edition/{}/>&quot;,$ed_code))"/>
+      <SQLQuery string="select ed_code,pub_date,n_edt from tb_edition where ed_type='S'"/>
+    </mapping>
+    <mapping id="dp_genre">
+      <CQ string=":genre(quest:uri(&quot;&lt;book/{}/>&quot;,$id_bk),$gen_name)"/>
+      <SQLQuery string="select id_bk,gen_name from tb_bk_gen"/>
+    </mapping>
+    <mapping id="op_writtenBy">
+      <CQ string=":writtenBy(quest:uri(&quot;&lt;book/{}/>&quot;,$bk_code),quest:uri(&quot;&lt;author/{}/>&quot;,$wr_id))"/>
+      <SQLQuery string="select bk_code,wr_id from tb_authors"/>
+    </mapping>
+    <mapping id="op_hasEdition">
+      <CQ string=":hasEdition(quest:uri(&quot;&lt;book/{}/>&quot;,$bk_id),quest:uri(&quot;&lt;edition/{}/>&quot;,$ed_code))"/>
+      <SQLQuery string="select ed_code,bk_id from tb_edition"/>
+    </mapping>
+  </mappings>
+  <dataSource URI="Books" databaseDriver="org.postgresql.Driver" databasePassword="" databaseURL="jdbc:postgresql://obdalin.inf.unibz.it/books" databaseUsername="postgres" isAboxDump="" ontouri="http://meraka/moss/exampleBooks.owl#"/>
+  <SavedQueries>
+    <Query id="case-01_1" text="PREFIX : &lt;http://meraka/moss/exampleBooks.owl#>&#xa;PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#>&#xa;select ?x ?y where {?x rdf:type :Author. ?x :name ?y}"/>
+    <Query id="case-01_2" text="PREFIX : &lt;http://meraka/moss/exampleBooks.owl#>&#xa;PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#>&#xa;select ?x ?y where {?x rdf:type :Book. ?x :title ?y}"/>
+    <Query id="case-01_3" text="PREFIX : &lt;http://meraka/moss/exampleBooks.owl#>&#xa;PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#>&#xa;select ?x ?y where {?x rdf:type :Editor. ?x :name ?y}"/>
+    <Query id="case-02_1" text="PREFIX : &lt;http://meraka/moss/exampleBooks.owl#>&#xa;PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#>&#xa;select ?x ?y where {?x rdf:type :AudioBook. ?x :title ?y}"/>
+    <Query id="case-02_2" text="PREFIX : &lt;http://meraka/moss/exampleBooks.owl#>&#xa;PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#>&#xa;select ?x ?y where {?x rdf:type :EmergingWriter. ?x :name ?y}"/>
+    <Query id="case-02_3" text="PREFIX : &lt;http://meraka/moss/exampleBooks.owl#>&#xa;PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#>&#xa;select ?x ?y ?z where {?x rdf:type :SpecialEdition. ?x :dateOfPublication ?y. ?x :editionNumber ?z}"/>
+    <Query id="case-03_1" text="PREFIX : &lt;http://meraka/moss/exampleBooks.owl#>&#xa;PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#>&#xa;PREFIX xsd: &lt;http://www.w3.org/2001/XMLSchema#>&#xa;select ?title where {?x rdf:type :Book. ?x :title ?title. ?x :writtenBy ?y. ?y rdf:type :Author. ?y :name &quot;L.C. Higgs&quot;^^xsd:string}"/>
+    <Query id="case-03_2a" text="PREFIX : &lt;http://meraka/moss/exampleBooks.owl#>&#xa;PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#>&#xa;select ?title ?author ?genre ?edition where {&#xa;  ?x rdf:type :Book. ?x :title ?title. ?x :genre ?genre. ?x :writtenBy ?y. ?x :hasEdition ?z. &#xa;  ?y rdf:type :Author. ?y :name ?author. &#xa;  ?z rdf:type :Edition. ?z :editionNumber ?edition}"/>
+    <Query id="case-03_2b" text="PREFIX : &lt;http://meraka/moss/exampleBooks.owl#>&#xa;PREFIX rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#>&#xa;select ?title ?author ?genre ?edition where {&#xa;  ?x a :Book; :title ?title; :genre ?genre; :writtenBy ?y; :hasEdition ?z. &#xa;  ?y a :Author; :name ?author. &#xa;  ?z a :Edition; :editionNumber ?edition}"/>
+  </SavedQueries>
+</OBDA>

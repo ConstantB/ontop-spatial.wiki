@@ -1,0 +1,120 @@
+Scale factor:           70812
+Number of warmup runs:  50
+Seed:                   808080
+Number of query mix runs (without warmups): 500 times
+min/max Querymix runtime: 0.1845s / 0.4000s
+Total runtime:          130.634 seconds
+QMpH:                   13778.98 query mixes per hour
+CQET:                   0.26127 seconds average runtime of query mix
+CQET (geom.):           0.25940 seconds geometric mean runtime of query mix
+
+Metrics for Query:      1
+Count:                  500 times executed in whole run
+AQET:                   0.014901 seconds (arithmetic mean)
+AQET(geom.):            0.014386 seconds (geometric mean)
+QPS:                    67.11 Queries per second
+minQET/maxQET:          0.00818626s / 0.02691776s
+Average result count:   5.19
+min/max result count:   0 / 10
+Number of timeouts:     0
+
+Metrics for Query:      2
+Count:                  3000 times executed in whole run
+AQET:                   0.011638 seconds (arithmetic mean)
+AQET(geom.):            0.011213 seconds (geometric mean)
+QPS:                    85.93 Queries per second
+minQET/maxQET:          0.00626868s / 0.02570088s
+Average result count:   21.47
+min/max result count:   7 / 40
+Number of timeouts:     0
+
+Metrics for Query:      3
+Count:                  500 times executed in whole run
+AQET:                   0.013804 seconds (arithmetic mean)
+AQET(geom.):            0.013275 seconds (geometric mean)
+QPS:                    72.44 Queries per second
+minQET/maxQET:          0.00794877s / 0.02500397s
+Average result count:   3.17
+min/max result count:   0 / 10
+Number of timeouts:     0
+
+Metrics for Query:      4
+Count:                  500 times executed in whole run
+AQET:                   0.024149 seconds (arithmetic mean)
+AQET(geom.):            0.023919 seconds (geometric mean)
+QPS:                    41.41 Queries per second
+minQET/maxQET:          0.01683641s / 0.03637533s
+Average result count:   4.69
+min/max result count:   0 / 10
+Number of timeouts:     0
+
+Metrics for Query:      5
+Count:                  1000 times executed in whole run
+AQET:                   0.055587 seconds (arithmetic mean)
+AQET(geom.):            0.051558 seconds (geometric mean)
+QPS:                    17.99 Queries per second
+minQET/maxQET:          0.00919308s / 0.14004759s
+Average result count:   5.00
+min/max result count:   5 / 5
+Number of timeouts:     0
+
+Metrics for Query:      7
+Count:                  0 times executed in whole run
+AQET:                   0.000000 seconds (arithmetic mean)
+AQET(geom.):            NaN seconds (geometric mean)
+QPS:                    Infinity Queries per second
+minQET/maxQET:          179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.00000000s / 0.00000000s
+Average result count:   0.00
+min/max result count:   2147483647 / -2147483648
+Number of timeouts:     0
+
+Metrics for Query:      8
+Count:                  0 times executed in whole run
+AQET:                   0.000000 seconds (arithmetic mean)
+AQET(geom.):            NaN seconds (geometric mean)
+QPS:                    Infinity Queries per second
+minQET/maxQET:          179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.00000000s / 0.00000000s
+Average result count:   0.00
+min/max result count:   2147483647 / -2147483648
+Number of timeouts:     0
+
+Metrics for Query:      9
+Count:                  0 times executed in whole run
+AQET:                   0.000000 seconds (arithmetic mean)
+AQET(geom.):            NaN seconds (geometric mean)
+QPS:                    Infinity Queries per second
+minQET/maxQET:          179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.00000000s / 0.00000000s
+Average result (Bytes): 0.00
+min/max result (Bytes): 2147483647 / -2147483648
+Number of timeouts:     0
+
+Metrics for Query:      10
+Count:                  1000 times executed in whole run
+AQET:                   0.004877 seconds (arithmetic mean)
+AQET(geom.):            0.004748 seconds (geometric mean)
+QPS:                    205.04 Queries per second
+minQET/maxQET:          0.00305513s / 0.01169437s
+Average result count:   1.88
+min/max result count:   0 / 9
+Number of timeouts:     0
+
+Metrics for Query:      11
+Count:                  500 times executed in whole run
+AQET:                   0.010577 seconds (arithmetic mean)
+AQET(geom.):            0.010288 seconds (geometric mean)
+QPS:                    94.54 Queries per second
+minQET/maxQET:          0.00751326s / 0.02235630s
+Average result count:   10.00
+min/max result count:   10 / 10
+Number of timeouts:     0
+
+Metrics for Query:      12
+Count:                  500 times executed in whole run
+AQET:                   0.007084 seconds (arithmetic mean)
+AQET(geom.):            0.006859 seconds (geometric mean)
+QPS:                    141.17 Queries per second
+minQET/maxQET:          0.00498973s / 0.03868183s
+Average result (Bytes): 2627.65
+min/max result (Bytes): 2586 / 2679
+Number of timeouts:     0
+

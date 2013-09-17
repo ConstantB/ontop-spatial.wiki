@@ -1,0 +1,242 @@
+<?xml version="1.0"?>
+
+
+<!DOCTYPE rdf:RDF [
+    <!ENTITY quest "http://obda.org/quest#" >
+    <!ENTITY owl "http://www.w3.org/2002/07/owl#" >
+    <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+    <!ENTITY owl2xml "http://www.w3.org/2006/12/owl2-xml#" >
+    <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#" >
+    <!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#" >
+]>
+
+
+<rdf:RDF xmlns="http://obda.inf.unibz.it/university/enrollment.owl#"
+     xml:base="http://obda.inf.unibz.it/university/enrollment.owl"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:owl2xml="http://www.w3.org/2006/12/owl2-xml#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:quest="http://obda.org/quest#">
+    <owl:Ontology rdf:about="http://obda.inf.unibz.it/university/enrollment.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="&xsd;date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#applies -->
+
+    <owl:ObjectProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#applies">
+        <rdfs:range rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Enrollment"/>
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Student"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#hasCourse -->
+
+    <owl:ObjectProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#hasCourse">
+        <rdfs:range rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Course"/>
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Enrollment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#hasSemester -->
+
+    <owl:ObjectProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#hasSemester">
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Enrollment"/>
+        <rdfs:range rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Semester"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#courseID -->
+
+    <owl:DatatypeProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#courseID">
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Course"/>
+        <rdfs:range rdf:resource="&xsd;integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#courseName -->
+
+    <owl:DatatypeProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#courseName">
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Course"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#firstName -->
+
+    <owl:DatatypeProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#firstName">
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Person"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#lastName -->
+
+    <owl:DatatypeProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#lastName">
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Person"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#score -->
+
+    <owl:DatatypeProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#score">
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#semesterCount -->
+
+    <owl:DatatypeProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#semesterCount">
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Semester"/>
+        <rdfs:range rdf:resource="&xsd;integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#semesterSeason -->
+
+    <owl:DatatypeProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#semesterSeason">
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Semester"/>
+        <rdfs:range rdf:resource="&xsd;string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#semesterStartDate -->
+
+    <owl:DatatypeProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#semesterStartDate">
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Semester"/>
+        <rdfs:range rdf:resource="&xsd;dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#semesterYear -->
+
+    <owl:DatatypeProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#semesterYear">
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Semester"/>
+        <rdfs:range rdf:resource="&xsd;integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#studentID -->
+
+    <owl:DatatypeProperty rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#studentID">
+        <rdfs:domain rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Student"/>
+        <rdfs:range rdf:resource="&xsd;integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#Course -->
+
+    <owl:Class rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#Course"/>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#Enrollment -->
+
+    <owl:Class rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#Enrollment">
+        <rdfs:subClassOf rdf:resource="&owl;Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#Person -->
+
+    <owl:Class rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#Person"/>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#Professor -->
+
+    <owl:Class rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#Professor">
+        <rdfs:subClassOf rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#Semester -->
+
+    <owl:Class rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#Semester"/>
+    
+
+
+    <!-- http://obda.inf.unibz.it/university/enrollment.owl#Student -->
+
+    <owl:Class rdf:about="http://obda.inf.unibz.it/university/enrollment.owl#Student">
+        <rdfs:subClassOf rdf:resource="http://obda.inf.unibz.it/university/enrollment.owl#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#Thing -->
+
+    <owl:Class rdf:about="&owl;Thing"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 3.3.1957) http://owlapi.sourceforge.net -->
+
