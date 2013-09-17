@@ -218,7 +218,7 @@ Bug Fixes:
 Known Issue:
 *Oracle still has some issues in classic mode.
 
-\\
+<br>
 === May 4, 2012 :: Version 1.7-alpha (rev 1446) ===
 
 Mapping language features (Quest and ontopCore): 
@@ -228,7 +228,7 @@ Mapping language features (Quest and ontopCore):
 Bug Fixes:
 *Fix the "Show Short URIs" feature in the query panel.
 
-\\
+<br>
 === May 2, 2012 :: Version 1.7-alpha (rev 1440) ===
 
 Mapping language features (Quest and ontopCore): 
@@ -241,7 +241,7 @@ Bug Fixes:
 *Fix the null pointer exception due to the old OBDA preferences.
 *Fix bugs related to vocabulary prefixes.
 
-\\
+<br>
 === April 17, 2012 :: Version 1.7-alpha (rev 1427) ===
 
 Quest performance and features:
@@ -283,11 +283,11 @@ Bug Fixes:
 *Fixed the "Attach Prefixes" feature in the OBDA Query panel (Issue: #211)
 *Fixed issue regarding xsd:dateTime (Issue: #199)
 
-\\                                                    
+<br>                                                    
 === October 19, 2011 :: Version 1.6.1 ===
 *Fast patch in the query translation module.
 
-\\
+<br>
 === October 18, 2011 :: Version 1.6 === 
 *Allow fast navigation using TAB key in the new mapping form (Issue: #92)
 *Allow SQL query execution in the mapping tree (Issue: #104)
@@ -303,7 +303,7 @@ Bug Fixes:
 *Fix import failure when storing very long record values (Issue: #95)
 *Fix import failure when storing records that contain single quotes (Issue: #96)
 
-\\
+<br>
 === July 15, 2011 :: Version 1.5.1-RC1 === 
 *Significant code refactoring in the plugin. This effort makes the code easier to debug and to extend, and is almost ready for Protege 4.1 and OWL-API 3.0 support.
 *Term renaming. Modified the term 'Mapping Head' to 'Target Query' and 'Mapping Body' to 'Source Query' to maintain the consistency with the literature.

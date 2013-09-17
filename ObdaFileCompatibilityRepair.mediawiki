@@ -213,7 +213,7 @@ usage: java ObdaFileCompatibiltyRepair [OPTIONS] FILE1 [FILE2]...
 </pre>
 
 '''Important Issues'''
-\\
+<br>
 *The usage of <tt>-D</tt> option is supported if <tt>-depreciated</tt> is not added to the command line. If both options are used then the DOCTYPE definition are not shown.
 *The <tt>-obdap</tt> and <tt>-owl2xml</tt> are actually DOCTYPE entities. If <tt>-depreciated</tt> is added then both references are shown as NAMESPACEs. If not, they are shown as DOCTYPE and not as NAMESPACE.
 *The <tt>-keepOriginal</tt> option copies the original file and renames it with an ending <tt>.old</tt> extension.

@@ -50,9 +50,9 @@ public class DataQueryReasonerTest {
 
       /** Input example */
       String input =
-            "base <http://base.org/stuff/1.0/> \n" +
- 	    "prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#> \n" +
-	    "prefix : <http://example.org/stuff/1.0/> \n" +
+            "base <http://base.org/stuff/1.0/> <br>n" +
+ 	    "prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#> <br>n" +
+	    "prefix : <http://example.org/stuff/1.0/> <br>n" +
 	    "abc:p($x, $y) :- :q($x), r($y)";
 
       Statement statement = reasoner.getStatement(input);

@@ -117,7 +117,7 @@ We are now ready to create a virtual database (VDB) for the two relational model
 
 Select "bookselling.vdb" in "Model Explorer" and do right-click <tt>Modeling > Execute VDB</tt>. This action will deploy the VDB to the server and Eclipse will switch to "Database Development" perspective.
 
-\\
+<br>
 ==== Step 4: Querying VDB ====
 
 After the VDB is successfully deployed to the server, we can treat it like an ordinary database using common SQL query language.

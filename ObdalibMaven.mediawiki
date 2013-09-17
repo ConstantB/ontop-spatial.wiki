@@ -148,7 +148,7 @@ You can create the links to the source folders in two ways. Try to use the first
 
 This method used a simple java program to create automatically all the src links using the information from obdalib's pom.xml file. The program and the sources to the program can be located [http://www.inf.unibz.it/~rodriguez/files/mvn-e-lnk.jar here] and [http://www.inf.unibz.it/~rodriguez/files/mvn-e-lnk-src.jar here]. Tested on Mac and Windows.
 
-Assuming the path to the obdalib folder is <tt>/workspace/obdalib</tt> (in windows this would be <tt>c:\workspace\obdalib</tt>
+Assuming the path to the obdalib folder is <tt>/workspace/obdalib</tt> (in windows this would be <tt>c:<br>workspace<br>obdalib</tt>
 
 *Make sure the '''obdalib-protege4''' project is closed.
 *Download the jar 'Maven Eclipse Source Link creator' from [http://www.inf.unibz.it/~rodriguez/files/mvn-e-lnk.jar here] put it in any temporal folder.

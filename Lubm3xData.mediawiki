@@ -36,7 +36,7 @@ chmod u+x $JENAROOT/bin/*
 
 With Jena configured, we can now process the original data and dump it as N-Triples with the command 
 <pre>
-find . -type f -name "University*.owl" -exec rdfcat -out N-TRIPLE -x {} >> University0-99.nt \;
+find . -type f -name "University*.owl" -exec rdfcat -out N-TRIPLE -x {} >> University0-99.nt <br>;
 </pre>
 
 We also need to remove imports and other non-data triples with the commands:
@@ -55,7 +55,7 @@ echo "Generating nt files"
 for i in {0..99}
   do
      echo "Doing uni $i"
-     find . -type f -name "University$i_*.owl" -exec rdfcat -out N-TRIPLE -x {} >> uni$i.nt \;
+     find . -type f -name "University$i_*.owl" -exec rdfcat -out N-TRIPLE -x {} >> uni$i.nt <br>;
  done  
 </pre>
 

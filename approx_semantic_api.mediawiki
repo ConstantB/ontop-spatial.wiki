@@ -35,12 +35,12 @@ public DLLiteApproximator(boolean fullChains,
 There are two approximation modes: simple and with full chains. In the
 case of simple approximation the output ontology is a ''DL-Lite<sub>A</sub>'' ontology
 that captures the basic concept hierarchy plus concept inclusions with
-qualified existential restrictions on the right hand side, e.g., <tt>A \ISA ER.A'</tt>.
+qualified existential restrictions on the right hand side, e.g., <tt>A <br>ISA ER.A'</tt>.
  
 Approximation with full chains returns a sound and complete ''DL-Lite<sub>A</sub>'' 
 approximation. More precisely, the output ontology is a ''DL-Lite<sub>A</sub>'' 
 ontology that contains the simple approximation and inclusions 
-of the form <tt>B \ISA ER</tt><sub>1</sub> ... <tt>ER</tt><sub>n</sub><tt>.B'</tt> with <tt>B, B'</tt> basic classes. The 
+of the form <tt>B <br>ISA ER</tt><sub>1</sub> ... <tt>ER</tt><sub>n</sub><tt>.B'</tt> with <tt>B, B'</tt> basic classes. The 
 result captures all existential chains implied by the original ontology.
 
 Providing a complete ''DL-Lite<sub>A</sub>'' approximation may require to extend the

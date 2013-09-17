@@ -106,7 +106,7 @@ Analysing our database we find that the following tables can be used to create m
 We can see that there is a one to one correspondance of the entities stored in the tables, and the classes we want to map. Likewise, the columns wr_name, ed_name and bk_title can be used for the data properties. To create the URI's for the book, editor and author entities we could use 
 the primary keys of these tables or the titles and names of these. In this case we will use the primary keys.
 
-**Step 2: Creating mappings**\\ \\
+**Step 2: Creating mappings**<br> <br>
 
 Having analysed the tables, now we express this analysis as the following mappings: 
 
@@ -161,7 +161,7 @@ To add these mappings open the "Mapping Manager" tab, select '''Books'''  as the
 Each of these mappings accomplishes three things at the same time, 1. they create URI's for individuals, 2. they state that this individual belongs to a class (is instance of a class) and 3. associate this individual with a value (the name or title). The URI for this individual is defined as a template that gets "filled" using the values that come from the columns in SQL query in the mapping.
 
  
-**Step 3: SPARQL queries **\\ \\
+**Step 3: SPARQL queries **<br> <br>
 The last step is starting Quest and asking SPARQL queries to verify their answers. To do this first start Quest (Reasoner's menu, click on ''Reasoner'' > ''Quest 1.7'' and then "Start reasoner"). Then switch to the Query tab and execute the following SPARQL queries:
 
 * **RE-001**: Query for all the author names (22 tuples)
@@ -183,7 +183,7 @@ PREFIX : <http://meraka/moss/exampleBooks.owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 select distinct ?x ?y where {?x rdf:type :Editor. ?x :name ?y}
 </pre>
-\\
+<br>
 
 <pre>
 #div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
@@ -213,7 +213,7 @@ Looking at the database we find that the following tables have data for the prev
 
 [[attachments/BookTutorial/Case02_db.png]]
 
-**Step 2: Creating mappings**\\ \\
+**Step 2: Creating mappings**<br> <br>
 Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then insert these following mappings.
 * **RE-004**: Present all the book titles that are a audio book.
 <pre>
@@ -249,7 +249,7 @@ select wr_code,wr_name from [[span(tb_on_prob_wr, style=color:#7E2217)]]
 </pre>
 *'''Note''' :
     > The [[span(EmergingWriter, style=font-family:monospace;color:#E9AB17)]] is a sub-class of [[span(Author, style=font-family:monospace;color:#E9AB17)]]. However, both's classes do '''NOT'''  share the same data source (i.e., one uses the table [[span(tb_on_prob_wr, style=font-family:monospace;color:#7E2217)]] another the table [[span(tb_affiliated_writers, style=font-family:monospace;color:#7E2217)]]). Thus, it is necessary to add new mappings to make sure that emerging writers also have a value for [[span(name, style=font-family:monospace;color:#4AA02C)]].
-\\
+<br>
 * **RE-006**: Present all the date of publication of a special edition.
 <pre>
 #td style="font-family:monospace;font-size:13px;" width=450px
@@ -277,7 +277,7 @@ select ed_code,pub_date,n_edt from [[span(tb_edition, style=color:#7E2217)]] whe
 :edition/{ed_code}/ a [[span(:SpecialEdition, style=color:#E9AB17)]] .
 </pre>
 
-**Step 3: SPARQL queries**\\ \\
+**Step 3: SPARQL queries**<br> <br>
 Open the "OBDA Query" tab and use the following SPARQL queries to get the answers to our requirements. 
 
 
@@ -306,7 +306,7 @@ PREFIX : <http://meraka/moss/exampleBooks.owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 select distinct ?x ?y ?z where {?x rdf:type :SpecialEdition. ?x :dateOfPublication ?y. ?x :editionNumber ?z}
 </pre>
-\\
+<br>
 
 <pre>
 #div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
@@ -342,7 +342,7 @@ We define the requirements for this example case as follows:
 
   [[attachments/BookTutorial/Case03_db.png]]
 
-**Step 2: Creating the mappings**\\ \\
+**Step 2: Creating the mappings**<br> <br>
 Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then insert these following mappings.
 * **RE-007**: Present all the book titles written by a specific author.
 <pre>
@@ -359,7 +359,7 @@ select bk_code,wr_id from [[span(tb_authors, style=color:#7E2217)]]
 </pre>
 *'''Note''' :
     > Mapping a relation requires that we create two URI's, one for each individual. To construct the URI's we use URI templates and use the values for the primary key or foreign key as the parameters for these templates. The [[span(writtenBy, style=font-family:monospace;color:#1569C7)]] property uses two foreign keys in [[span(tb_authors, style=font-family:monospace;color:#7E2217)]] table that relates books and writers with respect to authorship. It is important to use the same URI template that we used in the mappings for the classes [[span(Book, style=font-family:monospace;color:#E9AB17)]] and [[span(Author, style=font-family:monospace;color:#E9AB17)]], otherwise we would be introducing new individuals to our model instead of referencing to existing ones. See [[ObdalibQuestMappinglanguage#URIfunctions| URI templates for more information about URI construction]].
-\\
+<br>
 
 * **RE-008**: Present the complete information about a book, including its author, genre, publication date and edition number.
 <pre>
@@ -389,9 +389,9 @@ select id_bk,gen_name from  [[span(tb_bk_gen, style=color:#7E2217)]]
 </pre>
 *'''Note''' :
     > The [[span(hasEdition, style=font-family:monospace;color:#1569C7)]] property uses a foreign key and a primary key in [[span(tb_edition, style=font-family:monospace;color:#7E2217)]] table that relates books and editions with respect to the book publication. Additionally, we add one more data property for the book (i.e., [[span(genre, style=font-family:monospace;color:#4AA02C)]]) to meet the requirement.
-\\
+<br>
 
-**Step 3: SPARQL Queries**\\ \\
+**Step 3: SPARQL Queries**<br> <br>
 Go to the "OBDA Query" tab and use these individual ABox queries to fetch the result from the database. '''Note''' : Don't forget to '''synchronise the reasoner'''.
 * **RE-007**: Present all the book titles written by a specific author (2 tuples).
 <pre>
@@ -402,7 +402,7 @@ select distinct ?title where {?x rdf:type :Book. ?x :title ?title. ?x :writtenBy
 </pre>
 *'''Note''' :
     > We put "L.C. Higgs" as the author.
-\\
+<br>
 
 * **RE-008**: Present the complete information about a book, including its author, genre, publication date and edition number (31 tuples).
 <pre>
@@ -423,7 +423,7 @@ select distinct ?title ?author ?genre ?edition where {
 </pre>
 *'''Note''' :
     > Both queries are equivalent. However, we trimmed the latter query.
-\\
+<br>
 
 === Resources ===
 

@@ -11,7 +11,7 @@ It is important to configure the mode in which Quest is supposed to work, e.g., 
 
 [[attachments/ObdalibQuestUsing/quest-preference.png| 420px| margin-left=20)]]
 
-\\
+<br>
 ==== From Java Code ====
 
 You can use Quest from Java similar to a traditional OWLAPI 2 reasoner, however, with some small extensions to accomodate the OBDA requirements. The following is an example of a simple program that loads an ontology and OBDA model into Quest, to query in '''virtual OBDA''' mode. Refer to the inline comments of the Java example for more details.
@@ -75,8 +75,8 @@ public class QuestTest {
 			
 			// Now we are ready for querying.
 			String query = 
-				"PREFIX : <http://meraka/moss/exampleBooks.owl#>\n" +
-				"PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\n" +
+				"PREFIX : <http://meraka/moss/exampleBooks.owl#><br>n" +
+				"PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#><br>n" +
 				"select ?title ?author where { ?x :writtenBy ?y. ?x :title ?title. ?y :name ?author. }";
 
 			// To query, get an OBDAStatement from Quest, and execute the query using that statement

@@ -19,7 +19,7 @@ This can be done following these steps:
 * Open the <tt>univ-bench-dllite-import.owl</tt> file with a text editor.
 * Insert the correct path for importing the files defined in a tag called <tt><owl:imports rdf:resource="..."/></tt>
   * **UNIX system**: If the file location is at <tt>/home/files</tt> then the tag should be <tt><owl:imports rdf:resource="file:/home/files/University0_0.owl"/></tt>.
-  * **Windows system**: If the file location is at <tt>C:\Users\Smith\files</tt> then the tag should be <tt><owl:imports rdf:resource="file:/C:/Users/Smith/files/University0_0.owl"/></tt>. Notice that the path uses slash character instead of backslash.
+  * **Windows system**: If the file location is at <tt>C:<br>Users<br>Smith<br>files</tt> then the tag should be <tt><owl:imports rdf:resource="file:/C:/Users/Smith/files/University0_0.owl"/></tt>. Notice that the path uses slash character instead of backslash.
 * Save the changes.
 * Open the ontolgy with Protégé.
 

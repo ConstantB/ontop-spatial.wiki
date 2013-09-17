@@ -65,7 +65,7 @@ Concepts involved:
 *[attachment:query1-ref.sql SQL file]
 </pre>
 <pre>#td
-There was no CNF reformulation \\ since there is only one atom in the query.
+There was no CNF reformulation <br> since there is only one atom in the query.
 </pre>
 
 *DAGMan call: <tt>GET RAND SQL RESOURCE_INDEX.CT_ANN http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#Enzyme_Gene</tt>
@@ -185,7 +185,7 @@ ALTER TABLESPACE USERSPACE1 BUFFERPOOL BIGBUFFERPOOL;
 CREATE TABLE SEM_SKELETON (CONCEPT_ID INTEGER, PARENT_ID INTEGER);
 INSERT INTO SEM_SKELETON SELECT DISTINCT CONCEPT_ID, PARENT_CONCEPT_ID FROM OBS_RELATION WHERE level = 1; 
 </pre>
-and execute DAGMAN with the \c command to obtain the CSV files with the index data.
+and execute DAGMAN with the <br>c command to obtain the CSV files with the index data.
 *We load the semantic index data using [attachment:load-semantic-index-data.sql this script]
 *Create the CT_ANN table using the commands 
 <pre>

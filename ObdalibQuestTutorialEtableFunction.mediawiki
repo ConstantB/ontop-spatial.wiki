@@ -44,7 +44,7 @@ select ?title ?ed_number where {
 group by title
 </pre>
 
-\\
+<br>
 '''Important Note''':
 #The ETABLE function works well in both Virtual and Classic mode as long as the users use the generic aggregation functions (i.e., MAX, MIN, AVG, COUNT, SUM).
 2. Other functions that are not generic may fail in the Classic mode due to DBMS compatibility. We employ [http://www.h2database.com/html/main.html H2 database engine] for Classic mode.

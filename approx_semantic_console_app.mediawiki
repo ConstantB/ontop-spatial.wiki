@@ -18,8 +18,8 @@ Download the jar file [http://www.inf.unibz.it/~ebotoeva/files/approximation/app
  2. Prepare an OWL ontology.
  3. Run the program: 
 <pre>
-java -classpath approx-core-1.0-SNAPSHOT-jar-with-dependencies.jar;pellet\* inf.unibz.it.dllite.approximation.launch.ApproximationCmd file:///<path>/pizza.owl true 
-java -classpath approx-core-1.0-SNAPSHOT-jar-with-dependencies.jar;pellet\* inf.unibz.it.dllite.approximation.launch.ApproximationCmd file:///<path>/pizza.owl true false 3
+java -classpath approx-core-1.0-SNAPSHOT-jar-with-dependencies.jar;pellet<br>* inf.unibz.it.dllite.approximation.launch.ApproximationCmd file:///<path>/pizza.owl true 
+java -classpath approx-core-1.0-SNAPSHOT-jar-with-dependencies.jar;pellet<br>* inf.unibz.it.dllite.approximation.launch.ApproximationCmd file:///<path>/pizza.owl true false 3
 </pre>
 Here <tt>pellet</tt> is a folder with all jars that came in the distribution of pellet.
 

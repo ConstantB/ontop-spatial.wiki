@@ -322,7 +322,7 @@ Report on status of failed DAWG tests. These are tests that currently fail due t
 
 *regex-query-4 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Java RuntimeException: Error generating SQL
-**Cause: Unexpected function in the query: str. (Trigger: The pattern string <tt>example\\.com</tt> is read as <tt>example\.com</tt> by Jena).
+**Cause: Unexpected function in the query: str. (Trigger: The pattern string <tt>example<br>.com</tt> is read as <tt>example<br>.com</tt> by Jena).
 **Solution: --
 
 == i18n (0/5) : Minda ==
