@@ -1,9 +1,0 @@
-Notes on 2012's Resource Index experimentation. This experiments use data from Feb/04/2012.
-
-== Database preparation ==
-
-Restoring the schemas
-
-{{{
-gunzip -c resource_index_obs_*.gz | mysql -uXXX -pXXX resource_index
-}}}

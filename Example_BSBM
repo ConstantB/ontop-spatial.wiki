@@ -1,9 +1,0 @@
-= Berlin SPARQL Benchmark Scenario =
-
-[http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/ BSBM] offers a set of benchmarks for comparing the performance of storage systems that expose SPARQL endpoints. It presents a use case of e-commerce: a set of products offered by vendors and consumers. It is especially designed to test systems with large amounts of data. It comes with a scalable dataset and a data generator, three query mixes and a test driver.
-
-We created an optimized version of the mappings along with the original ontology and the query file. To use BSBM in Quest, download the following files:
-- [attachment:bsbm.owl bsbm.owl]: the original ontology 
-- [attachment:bsbm-optimized.obda bsbm.obda]: the optimized mapping file
-- [attachment:bsbm.q bsbm.q]: the queries file
-

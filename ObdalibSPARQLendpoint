@@ -1,7 +1,0 @@
-= Quest as a '''SPARQL end-point''' =
-
-Topics:
-* [wiki:ObdalibQuestSesameInstall Installing Quest in the Web Server]
-* [wiki:ObdalibQuestSesameVirtualWB Setting up a Quest Virtual RDF Repository]
-* [wiki:ObdalibQuestSesameClassicWB Setting up a Quest Classic RDF Repository]
-* [wiki:ObdalibQuestSesameFAQ FAQ-s and Troubleshooting]
