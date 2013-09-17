@@ -1,4 +1,3 @@
-
 == First steps ==
 
 
@@ -8,14 +7,14 @@
 </pre>
 
 The following is a list of tutorials that will introduce you to the core ideas behind OBDA and the main features of '''Quest''' and '''-ontopPro- (the Protege 4.x plugin).
-- [[ObdalibPluginInstallation| Requirements and Installation]]
-- [[InstallingTutorialDatabases| Prepare the tutorial databases]]
-- [[RunningFromCommandLite| Run Quest fast and easy from command line]]
+* [[ObdalibPluginInstallation| Requirements and Installation]]
+* [[InstallingTutorialDatabases| Prepare the tutorial databases]]
+* [[RunningFromCommandLite| Run Quest fast and easy from command line]]
 
 Making mapping with '''-ontopPro-''' and querying with SPARQL using '''Quest''' (in Protégé 4.x)
-- [[ObdalibObdaTurtlesyntax| Quest's mapping syntax]]. An explanation of mappings in Quest
-- [[SimpleHelloWorldTutorial| Tutorial: Hello World!]]. '''Key concepts''': creating simple mappings, using Quest in Virtual RDF Graph mode, saving/loading <tt>*.obda</tt> and <tt>*.q</tt> files, making queries using SPARQL.
-- [[BookTutorial| Tutorial: Mapping a database to an ontology]]. '''Key concepts''': creating complex mappings, utilizing a reasoner for inferences w.r.t. hierarchies, making more queries using SPARQL.
+* [[ObdalibObdaTurtlesyntax| Quest's mapping syntax]]. An explanation of mappings in Quest
+* [[SimpleHelloWorldTutorial| Tutorial: Hello World!]]. '''Key concepts''': creating simple mappings, using Quest in Virtual RDF Graph mode, saving/loading <tt>*.obda</tt> and <tt>*.q</tt> files, making queries using SPARQL.
+* [[BookTutorial| Tutorial: Mapping a database to an ontology]]. '''Key concepts''': creating complex mappings, utilizing a reasoner for inferences w.r.t. hierarchies, making more queries using SPARQL.
 - [[HandlingNArity| Tutorial: Reification]]. '''Key concepts''': introducing n-ary relations in mappings, using compound keys and relation-class reification.
 
 
