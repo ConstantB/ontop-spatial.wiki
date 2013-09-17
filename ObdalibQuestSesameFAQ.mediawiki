@@ -49,13 +49,13 @@ Deleting a repository necessitates that it can be created and queried. Hence, if
 connect http://localhost:8080/openrdf-sesame.
 show r.
 </pre>
-[[Image(console-delete.png)]]
+[[attachments/ObdalibQuestSesameFAQ/console-delete.png]]
 *You will see your list of repositories, remember the one you want to delete, and do next:
 <pre>
 drop <my_repo_to_delete>.
 yes
 </pre>
-[[Image(console-deleted.png)]]
+[[attachments/ObdalibQuestSesameFAQ/console-deleted.png]]
 
 For more information about the Sesame console, click [http://www.openrdf.org/doc/sesame2/users/ch07.html here].
 

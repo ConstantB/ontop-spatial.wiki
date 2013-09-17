@@ -7,21 +7,21 @@
 *Go to [http://localhost:8080/openrdf-workbench Sesame Workbench]
 *Click '''New repository'''
 *Select '''Quest In-memory RDF Store''' from the list.
-[[Image(create-classic.png)]]
+[[attachments/ObdalibQuestSesameClassicWB/create-classic.png]]
 *Give an ID to your new repository, optionally also a descriptive title
-[[Image(create-classic2.png)]]
+[[attachments/ObdalibQuestSesameClassicWB/create-classic2.png]]
 *Click '''Next'''
 
 On the next page:
 *Type in the path of your OWL file using ''''/' '''-es (ex: C:/Users/Me/Repo/MyOwl.owl)
 *Check if you want existentional reasoning (default: No)
 *Select the rewriting technique you wish to be used (default: TreeWitness)
-[[Image(create-classic3.png)]]
+[[attachments/ObdalibQuestSesameClassicWB/create-classic3.png]]
 *Click '''Create'''
 
 The Summary page contains your newly created repository's SPARQL endpoint URL (as Location): 
 
-[[Image(create-classic4.png)]]
+[[attachments/ObdalibQuestSesameClassicWB/create-classic4.png]]
 
 
 == Adding data triples ==
@@ -32,10 +32,10 @@ The data format is automatically detected and can be any of the following: RDF/X
 *From a data file 
 The baseURI and the Context is automatically detected.
 
-[[Image(add-file.png)]]
+[[attachments/ObdalibQuestSesameClassicWB/add-file.png]]
 
 *From RDF content
-[[Image(add-triple.png)]]
+[[attachments/ObdalibQuestSesameClassicWB/add-triple.png]]
 
 == Querying ==
 *The user can query the newly created repository by clicking on the '''Query''' submenu on the left-hand side:

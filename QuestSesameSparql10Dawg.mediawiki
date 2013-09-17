@@ -5,94 +5,94 @@ Report on status of failed DAWG tests. These are tests that currently fail due t
 
 == Basic test cases (22/27) : Timi ==
 
-*:base-prefix-1, -2 [[Image(check_mark.gif)]]
+*:base-prefix-1, -2 [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Assertion failed.
 **Cause: Quest produces more answer than expected.
 **Solution: SesameBindingSet appended xsd datatype to literal.
 
-*:base-prefix-3, -4, -5 [[Image(check_mark.gif)]]
+*:base-prefix-3, -4, -5 [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Assertion failed.
 **Cause: All the results from Quest append the datatype info "<literal>^^<datatype>"
 **Solution: SesameBindingSet appended xsd datatype to literal.
 
-*:list4 [[Image(check_mark.gif)]]
+*:list4 [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Java RuntimeException: java.lang.StackOverflowError
 **Cause: Query string is too big
 **Solution: Error doesn't appear anymore.
 
-*:term-4, :term-5, :term-6, :term-7 [[Image(error_icon.png)]]
+*:term-4, :term-5, :term-6, :term-7 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: missing binding
 **Cause: value inserted as decimal queries as integer. (ISSUE #1)
 **Solution: extend query translation to allow for more relaxed typing between integer-decimal and other "compatible" types.
 
-*:quotes-4 [[Image(error_icon.png)]]
+*:quotes-4 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: exception in query
 **Cause: we don't support user defined types yet (FEATURE #1)
 **Solution: new feature
 
 == triple-match (4/4) : Timi ==
 
-*:dawg-triple-pattern-004 [[Image(check_mark.gif)]]
+*:dawg-triple-pattern-004 [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Assertion failed.
 **Cause: All the results from Quest append the datatype info "<literal>^^<datatype>"
 **Solution: Fixed SesameBindingSet not to append datatype to literal.
 
 == Open world value testing tests (3/17) : Timi ==
-*:open-eq-01 [[Image(warning.gif)]]
+*:open-eq-01 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Unexpected bindings
 **Cause: Test expects exact lexical form match for "001"^^xsd:integer, we ALWAYS disregard lexical form and compare on domain values.
 **Solution: No action, this is a feature of Quest (ISSUE #2)
 
-*:open-eq-02, -05 [[Image(warning.gif)]]
+*:open-eq-02, -05 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Exception in query
 **Cause: We don't support user defined types yet (FEATURE #1)
 **Solution: New feature
 
-*:open-eq-06, [[Image(error_icon.png)]]
+*:open-eq-06, [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Java RuntimeException: Error generating SQL
 **Cause: Ignoring assertion including: "a"<sup><sup>UNSUPPORTED, "b"</sup></sup>UNSUPPORTED. Failed insertions: (REASON: datatype mismatch between the ontology and database).
 **Solution: -
 
-*:open-eq-07, -08, -10, -11, 12 [[Image(warning.gif)]]
+*:open-eq-07, -08, -10, -11, 12 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: missing bindings
 **Cause: expects unsupported datatype, expects datatype hierarchy ("xyz" == "xyz"@en) and FALSE == ("xyz" != "xyz"^^xsd:string) in open-eq-08 (ISSUE #1)
 **Solution: -
 
   '''NOTES''': open-eq-07 and open-eq-09 are the same query exept for the predicates of the joined triples. However, we pass open-eq-09. This means that they expect equalities across hierarchies to hold ONLY when the predicates of the triples match (this is the only differences in the queries).
 
-*:date-2, -3 [[Image(error_icon.png)]]
+*:date-2, -3 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Java RuntimeException: Unknown datatype.
 **Cause: In SparqlAlgebra.getConstantFunctionTerm expr is of type NodeValueDate, not NodeValueDateTime
 **Solution: extend method to handle NodeValueDate instances
 
-*:date-4 [[Image(error_icon.png)]]
+*:date-4 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Assertion failed.
 **Cause: Missing bindings for (?x, ?date).
 **Solution: implement support for xsd:date
 
-*:open-cmp-01, -02 [[Image(error_icon.png)]]
+*:open-cmp-01, -02 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Java RuntimeException: Error executing SQL query
 **Cause: Data conversion error converting "v2"
 **Solution: -
 
 == Algebra (4/14) : Mariano ==
 
-*:join-combo-1, -2, :filter-nested-2 [[Image(error_icon.png)]]
+*:join-combo-1, -2, :filter-nested-2 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Fail to parse the query.
 **Cause: The operator <tt>graph</tt> and <tt>table unit</tt> are not supported by Quest
 **Solution: -
 
-*:nested-opt-1, -2, :join-scope-1 [[Image(error_icon.png)]]
+*:nested-opt-1, -2, :join-scope-1 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Fail to execute the query.
 **Cause: The SQL string in not produced correctly: Syntax error in SQL statement.
 **Solution: -
 
-*:opt-filter-1, -2 [[Image(error_icon.png)]]
+*:opt-filter-1, -2 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Java RuntimeException: Error generating SQL
 **Cause: Unexpected function in the query: BNODE.
 **Solution: -
 
-*:opt-filter-3, :filter-scope-1 [[Image(error_icon.png)]]
+*:opt-filter-3, :filter-scope-1 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Java RuntimeException: Error generating SQL
 **Cause: Unbound variable found in WHERE clause.
 **Solution: -
@@ -103,240 +103,240 @@ Report on status of failed DAWG tests. These are tests that currently fail due t
 
 == optional (0/7) : Mariano ==
 
-*:dawg-optional-complex-2, -3, -4 [[Image(error_icon.png)]]
+*:dawg-optional-complex-2, -3, -4 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Fail to parse the query.
 **Cause: The operator <tt>graph</tt> is not supported by Quest
 **Solution: -
 
-*:dawg-optional-001, -002 [[Image(error_icon.png)]]
+*:dawg-optional-001, -002 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Fail to execute the query.
 **Cause: The SQL string in not produced correctly: Syntax error in SQL statement.
 **Solution: -
 
-*:dawg-optional-complex-1 [[Image(error_icon.png)]]
+*:dawg-optional-complex-1 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: The result set was null.
 **Cause: -
 **Solution: -
 
-*:dawg-union-001 [[Image(error_icon.png)]]
+*:dawg-union-001 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: The test received NullPointerException.
 **Cause: One(or more) elements in the binding map are null.
 **Solution: -
 
 == optional-filter (0/4) : Mariano ==
 
-*:dawg-optional-filter-001, -002, -003, -004 [[Image(error_icon.png)]]
+*:dawg-optional-filter-001, -002, -003, -004 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Java RuntimeException: Error generating SQL
 **Cause: Unexpected function in the query: BNODE.
 **Solution: -
 
 == <s>graph (1/12)</s> ==
 
-*:dawg-graph-03, -04, -06, -07, -08, -09, -10, -10b, -11 [[Image(error_icon.png)]]
+*:dawg-graph-03, -04, -06, -07, -08, -09, -10, -10b, -11 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Fail to parse the query.
 **Cause: The operator <tt>graph</tt> is not supported by Quest
 **Solution: -
 
-*:dawg-graph-02, -05 [[Image(error_icon.png)]]
+*:dawg-graph-02, -05 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Assertion failed.
 **Cause: Unexpected bindings.
 **Solution: -
 
 == <s>dataset (0/15)</s> ==
 
-*:dawg-dataset-01, -02, -03, -04, -05, -06, -07, -08, -09, -09b, -10, -10b, -11, -12, -12b [[Image(error_icon.png)]]
+*:dawg-dataset-01, -02, -03, -04, -05, -06, -07, -08, -09, -09b, -10, -10b, -11, -12, -12b [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: The test received NullPointerException.
 **Cause: -
 **Solution: -
 
 == type-promotion (11/30) : Timi ==
 
-*[ALL] [[Image(check_mark.gif)]]
+*[ALL] [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: The test received OBDAException during query evaluation.
 **Cause: - Datatype could not handle expressions inside.
 **Solution: - Handle expressions in (expr instanceof E_Datatype) in SparqlAlgebra.getBuiltInFunctionTerm
 
-*:tp-type1-type2-2, -4, -5, -7..-23 [[Image(warning.gif)]]
+*:tp-type1-type2-2, -4, -5, -7..-23 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Result false, expected true.
 **Cause: - Failed insertions: (REASON: datatype mismatch between the ontology and database)
 **Solution: - Implement new datatypes: long, short, byte, float, etc...
 
 == Casting (0/7) : Minda ==
 
-*[ALL] [[Image(error_icon.png)]]
+*[ALL] [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: The test received OBDAException during query evaluation.
 **Cause: -
 **Solution: -
 
 == boolean-effective-value (7/7) : Minda == 
 
-*[ALL] [[Image(check_mark.gif)]] 
+*[ALL] [[attachments/QuestSesameSparql10Dawg/check_mark.gif]] 
 
-*:dawg-boolean-literal [[Image(error_icon.png)]]
+*:dawg-boolean-literal [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Assertion failed.
 **Cause: Missing bindings.
 **Solution: - 
 
-*:dawg-bev-1, -5 [[Image(error_icon.png)]]
+*:dawg-bev-1, -5 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Error during query execution.
 **Cause: Cannot cast Variable to Function.
 **Solution: - 
 
-*:dawg-bev-2, -3, -4, -6 [[Image(error_icon.png)]]
+*:dawg-bev-2, -3, -4, -6 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Java RuntimeException: Error generating SQL
 **Cause: Unexpected function in the query: BNODE.
 **Solution: -
 
 == bound (0/1) : Minda ==
-*dawg-bound-query-001 [[Image(error_icon.png)]]
+*dawg-bound-query-001 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Error generating SQL string
 **Cause: The test includes an unbound variable in the function parameter.
 **Solution: --
 
 == expr-builtin (4/24) : Joe ==
-*isLiteral [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*isLiteral [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed.
 **Cause: Test failed when DISTINCT keyword is used (= problem of UNION ALL vs UNION)
 **Solution: --
 
-*str-1 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*str-1 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed.
 **Cause: (1) The query engine can't find the match because data with type double are stored with comma in DBMS (speculation). (2) The value "01"^^xsd:integer is stored as value "1" in DBMS thus we get this unexpected bindings.
 **Solution: --
 
-*str-2 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*str-2 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed.
 **Cause: The value "01"^^xsd:integer is stored as value "1" in DBMS thus it fails the query filter <tt>FILTER ( str(?v) = "01" )</tt>
 **Solution: --
 
-*str-3 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*str-3 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed.
 **Cause: Quest won't store data with unknown/custom dataype <tt>"zzz"^^:myType</tt>
 **Solution: --
 
-*datatype-2 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*datatype-2 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed.
 **Cause: (1)  Quest won't store data with unknown/custom dataype <tt>"lex"^^:unknownType</tt>, (2) Test failed when DISTINCT keyword is used (= problem of UNION ALL vs UNION)
 **Solution: --
 
-*datatype-3 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*datatype-3 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed.
 **Cause: Test failed when DISTINCT keyword is used (= problem of UNION ALL vs UNION)
 **Solution: --
 
-*lang-1 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*lang-1 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed.
 **Cause: (1) Quest won't store data with unknown/custom dataype <tt>"lex"^^:unknownType</tt>, (2) (speculation: has something to do with the Quest triple storage)
 **Solution: --
 
-*lang-2 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*lang-2 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed
 **Cause: <tt>FILTER(EQ(?var, ''))</tt> means get all data that have no LANG info. However, the SQL generator will translate it as <tt>[...] WHERE var = ''</tt> which has different meaning.
 **Solution: --
 
-*lang-3 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*lang-3 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed
 **Cause: Syntax mismatch. The language tag is stored as "en" and the query asks for tag "EN". Moreover the Sesame Repo always store the language tag in lowercase.
 **Solution: --
 
-*LangMatches-1 [[Image(warning.gif)]]
+*LangMatches-1 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed
 **Cause: Syntax mismatch. The language tag is stored as "en-GB" and the query asks for "en-gb"
 **Solution: --
 
-*LangMatches-2 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*LangMatches-2 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed
 **Cause: Hierarchical missing. The query asks for language tag "en" which means "en-*" (i.e., "en" and "en-gb")
 **Solution: --
 
-*sameTerm-* [[Image(warning.gif)]] [[Image(warning.gif)]]
+*sameTerm-* [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed
 **Cause: Data presentation mismatch.
 **Solution: --
 
 == expr-ops (7/7) : Joe ==
-*Unary Minus [[Image(check_mark.gif)]]
+*Unary Minus [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Error evaluating query
 **Cause: Unary operation is not supported yet!
 **Solution: Implement unary minus operator.
 
-*Addition, Substraction, Multiplication, Greater-than or equal, Less-than or equal [[Image(check_mark.gif)]]
+*Addition, Substraction, Multiplication, Greater-than or equal, Less-than or equal [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Java RuntimeException: Error generating SQL
 **Cause: Unexpected function in the query: BNODE.
 **Solution: -
 
 == expr-equals (2/10) : Joe ==
-*Equality 1-1: <tt>FILTER ( ?v = 1 )</tt> [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*Equality 1-1: <tt>FILTER ( ?v = 1 )</tt> [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Missing bindings
 **Cause: The data with datatype double doesn't pass the equality filter.
 **Solution: --
 
-*Equality 1-2: <tt>FILTER ( ?v = 1.0e0 )</tt> [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*Equality 1-2: <tt>FILTER ( ?v = 1.0e0 )</tt> [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Missing bindings
 **Cause: The data with datatype integer doesn't pass the equality filter.
 **Solution: --
 
-*Equality 1-3: <tt>FILTER ( ?v = "1" )</tt> [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*Equality 1-3: <tt>FILTER ( ?v = "1" )</tt> [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Missing bindings
 **Cause: Quest has a strict rule on doing equality such that the two parameters must be in the same datatype.
 **Solution: --
 
-*Equality 1-4: <tt>FILTER ( ?v = "zzz" )</tt> [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*Equality 1-4: <tt>FILTER ( ?v = "zzz" )</tt> [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Missing bindings
 **Cause: Quest has a strict rule on doing equality such that the two parameters must be in the same datatype.
 **Solution: --
 
-*Equality 1-5: <tt>FILTER ( ?v = :z  )</tt> [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*Equality 1-5: <tt>FILTER ( ?v = :z  )</tt> [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Missing bindings
 **Cause: Equality for a constant/object URI is not supported yet!
 **Solution: Implement it.
 
-*Equality 2 vars - test equals: <tt>FILTER ( ?v1 = ?v2 )</tt> [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*Equality 2 vars - test equals: <tt>FILTER ( ?v1 = ?v2 )</tt> [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Missing bindings
 **Cause: Quest has a strict rule on doing equality such that the two parameters must be in the same datatype.
 **Solution: --
 
-*Equality 2 vars - test not equals: <tt>FILTER ( ?v1 != ?v2 )</tt> [[Image(error_icon.png)]]
+*Equality 2 vars - test not equals: <tt>FILTER ( ?v1 != ?v2 )</tt> [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Error during SQL execution.
 **Cause: Mismatch in data conversion.
 **Solution: --
 
-*Equality 1-1 - graph: <tt>?x :p 1</tt> and Equality 1-2 - graph: <tt>?x :p 1.0e0</tt> [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*Equality 1-1 - graph: <tt>?x :p 1</tt> and Equality 1-2 - graph: <tt>?x :p 1.0e0</tt> [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Missing bindings
 **Cause: Syntactic mismatch. SPARQL expects equality using graph to be (1) datatype restricted and (2) using canonical form.
 **Solution: Implement this behavior.
 
-*Equality 1-5 - graph: <tt>FILTER ( ?v = :z  )</tt> [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*Equality 1-5 - graph: <tt>FILTER ( ?v = :z  )</tt> [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Missing bindings
 **Cause: Equality for a constant/object URI (as graph) is not supported yet!
 **Solution: Implement it.
 
 == regex (4/4) : Minda ==
 
-*ALL [[Image(check_mark.gif)]]
+*ALL [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 
-*regex-query-001, -002, -003 [[Image(error_icon.png)]]
+*regex-query-001, -002, -003 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Java RuntimeException: Error generating SQL
 **Cause: Unexpected function in the query: BNODE. (Trigger: Quest doesn't support regex() with 3 parameters (=column name, pattern, case-sensitivity))
 **Solution: -
 
-*regex-query-4 [[Image(error_icon.png)]]
+*regex-query-4 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Java RuntimeException: Error generating SQL
 **Cause: Unexpected function in the query: str. (Trigger: The pattern string <tt>example\\.com</tt> is read as <tt>example\.com</tt> by Jena).
 **Solution: --
 
 == i18n (0/5) : Minda ==
-*kanji-01 [[Image(error_icon.png)]]
+*kanji-01 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Missing bindings
 **Cause: The test case fails asserting the two strings are the same because the expected results print the Kanji characters.
 **Solution: Print the result using specific characters.
 
-*kanji-02, normalization-01 [[Image(warning.gif)]]
+*kanji-02, normalization-01 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Assertion failed
 **Cause: Quest prints also the datatype.
 **Solution: -
 
-*normalization-02, -03 [[Image(error_icon.png)]]
+*normalization-02, -03 [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Missing bindings
 **Cause: The parser fails to identify correctly the URI.
     <pre>
@@ -347,83 +347,83 @@ Report on status of failed DAWG tests. These are tests that currently fail due t
 **Solution: Fix the URI parser.
 
 == construct (2/5) : Timi ==
-*dawg-construct-1 [[Image(check_mark.gif)]]
+*dawg-construct-1 [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Error data casting.
 **Cause: BNodeConstantImpl cannot be casted to ValueConstant
 **Solution: deal with BNodeConstants as objects in constructing graph query result
 
-*dawg-construct-2 [[Image(check_mark.gif)]]
+*dawg-construct-2 [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Assertion failed.
 **Cause: wrong answers : literal xsd type still appended
 **Solution: removed appending literal type in creation of SesameStatement
 
-*dawg-construct-3, -4 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*dawg-construct-3, -4 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Results don't match.
 **Cause: Blank node names are not the same as expected.
 **Solution: -
 
-*dawg-construct-5 [[Image(warning.gif)]] [[Image(check_mark.gif)]]
+*dawg-construct-5 [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Different answers.
 **Cause: the result of a construct query is not a set (duplicates appear)
 **Solution: handle query result as a set
 
 == ASK (4/4) : Timi ==
 
-*:ask-7 [[Image(check_mark.gif)]]
+*:ask-7 [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Java RuntimeException: Error generating SQL
 **Cause: Unexpected function in the query: BNODE.
 **Solution: Error doesn't appear anymore.
 
 == DISTINCT (2/11) : Minda ==
-*Numbers: No distinct [[Image(warning.gif)]]
+*Numbers: No distinct [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: (a) Syntactic mismatch. SPARQL expects the output strings have the same syntax as they were from the original input, (b) N Actual < N Expected (21 < 22)
 **Cause: Quest does parsing to numerical-typed data to be compatible with DBMS. Thus, the original syntax might got lost due to this process.
 **Solution: N/A - This scenario might be irrelevant in OBDA-based system due to the fact that data comes from database (i.e., data are stored & retrieved in canonical form depending on their types).
 
-*Numbers: distinct [[Image(warning.gif)]]
+*Numbers: distinct [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: (a) Syntactic mismatch, (b) N Actual < N Expected (4 < 9)
 **Cause: (see above)
 **Solution: (see above)
 
-*Strings: No distinct [[Image(warning.gif)]]
+*Strings: No distinct [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: N Actual > N Expected (24 > 18)
 **Cause: Duplications in the SQL string (see [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/QuestSesameSparql10Dawg/strings-no-distinct.sql strings-no-distinct.sql]: line 23-39 and line 53-69).
 **Solution: -
 
-*Opt: No distinct, Opt: Distinct [[Image(warning.gif)]]
+*Opt: No distinct, Opt: Distinct [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: Unexpected function in the query: BNODE
 **Cause: The unfolding program contains BNODE function which triggers the exception during SQL generation (see [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/QuestSesameSparql10Dawg/opt-distinct-program.txt opt-distinct-program.txt]: line 5).
 **Solution: -
 
-*All: No distinct [[Image(warning.gif)]]
+*All: No distinct [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: (a) Syntactic mismatch, (b) N Actual > N Expected (49 > 44)
 **Cause: Duplications in the SQL string (see [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/QuestSesameSparql10Dawg/all-no-distinct.sql all-no-distinct.sql]: line 123-139 and line 153-169).
 **Solution: -
 
-*All: Distinct [[Image(warning.gif)]]
+*All: Distinct [[attachments/QuestSesameSparql10Dawg/warning.gif]]
 **Issue: (a) Syntactic mismatch, (b) N Actual < N Expected (15 < 20)
 **Cause: -
 **Solution: -
 
 == sort (2/13) : Joe ==
-*sort-1, -2, -3, -4, -5, -6, -7, -8 [[Image(check_mark.gif)]]
+*sort-1, -2, -3, -4, -5, -6, -7, -8 [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Assertion failed
 **Cause: Quest prints also the datatype.
 **Solution: -
 
-*Expression sort, Builtin sort, Function sort [[Image(error_icon.png)]]
+*Expression sort, Builtin sort, Function sort [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Error evaluating query
 **Cause: Function is not supported yet!
 **Solution:
 
 == Solution Sequence (13/13) : Joe ==
-*Limit-3 [[Image(check_mark.gif)]]
+*Limit-3 [[attachments/QuestSesameSparql10Dawg/check_mark.gif]]
 **Issue: Error during executing the query
 **Cause: Numeric out of range.
 **Solution: -
 
 == <s>REDUCED (0/2)</s> ==
-*SELECT REDUCED, SELECT REDUCED ?x with strings [[Image(error_icon.png)]]
+*SELECT REDUCED, SELECT REDUCED ?x with strings [[attachments/QuestSesameSparql10Dawg/error_icon.png]]
 **Issue: Error evaluating query
 **Cause: Quest doesn't support <tt>reduced</tt> operation.
 **Solution: -

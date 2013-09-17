@@ -11,7 +11,7 @@ This tutorial assumes that you are familiar with Protégé. If not, please check
 
 The HelloWorld database has a very simple structure where it consists of two tables with a small set of data in it.
 
-[[Image(HelloWorld_db.png)]]
+[[attachments/SimpleHelloWorldTutorial/HelloWorld_db.png]]
 
 The dummy data:
 
@@ -52,15 +52,15 @@ Now we will create a small ontology that will accommodate the database. We are u
 
 [[Image(protege-workspace.png, 600px, margin-left=20)]]
 
-We now start constructing the ontology by defining the '''Classes''' , **Object properties**, and **Data properties**. First, let's create a [[span(Person, style=font-family:monospace;color:#E9AB17)]] class. Go to the "Classes" tab and click on "Add subclass" icon [[Image(add-subclass.png)]] and type "Person" in the dialog box.
+We now start constructing the ontology by defining the '''Classes''' , **Object properties**, and **Data properties**. First, let's create a [[span(Person, style=font-family:monospace;color:#E9AB17)]] class. Go to the "Classes" tab and click on "Add subclass" icon [[attachments/SimpleHelloWorldTutorial/add-subclass.png]] and type "Person" in the dialog box.
 
 [[Image(create-class.png, 600px, margin-left=20)]]
 
-Then create a relation between objects by going to the next tab "Object properties". Click the "Add property" icon [[Image(add-obj-property.png)]] and type [[span(saysHello, style=font-family:monospace;color:#1569C7)]] in the dialog box.
+Then create a relation between objects by going to the next tab "Object properties". Click the "Add property" icon [[attachments/SimpleHelloWorldTutorial/add-obj-property.png]] in the dialog box.
 
 [[Image(create-object-properties.png, 600px, margin-left=20)]]
 
-Lastly create a class attribute by going again to the next tab "Data properties". Click on "Add property" icon [[Image(add-data-property.png)]] and [[span(pid, style=font-family:monospace;color:#4AA02C)]] in the dialog box. Create one more for [[span(fullName, style=font-family:monospace;color:#4AA02C)]] as our second attribute.
+Lastly create a class attribute by going again to the next tab "Data properties". Click on "Add property" icon [[attachments/SimpleHelloWorldTutorial/add-data-property.png]] as our second attribute.
 
 [[Image(create-data-properties.png, 600px, margin-left=20)]]
 

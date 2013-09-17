@@ -226,16 +226,16 @@ usage: java ObdaFileCompatibiltyRepair [OPTIONS] FILE1 [FILE2]...
 In this example, we are going to execute the tool using Eclipse.
 
 #Select "Run configuration..."
-[[Image(step01.png)]]
+[[attachments/ObdaFileCompatibilityRepair/step01.png]]
 
 2. In the Run Configurations window, create a new Java Application.
-[[Image(step02.png)]]
+[[attachments/ObdaFileCompatibilityRepair/step02.png]]
 
 3. In the next panel ("Main" tab), insert the "Name", "Project", and "Main class" as in the figure below.
-[[Image(step03.png)]]
+[[attachments/ObdaFileCompatibilityRepair/step03.png]]
 
 4. Go to the "Arguments" tab and insert the following options in the "Program arguments" text field (see the figure below). You can experiment the program execution by modifying the options explained previously. Briefly, the arguments in the figure create a setting where it defines the BASE prefix as <tt>http://www.owl-ontologies.com/onto.owl#</tt>, puts OWL, RDF, RDFS and XSD in the NAMESPACE and puts OBDAP in the DOCTYPE.  This setting is then applied to an input file located in <tt>src/test/java/resources/saved_stockexchange.obda</tt>. We also want to retain the original file so it doesn't get overridden. '''Note:''' we are going to create a OBDA file v3 since no <tt>-depreciated</tt> is added.
-[[Image(step04.png)]]
+[[attachments/ObdaFileCompatibilityRepair/step04.png]]
 
 
 

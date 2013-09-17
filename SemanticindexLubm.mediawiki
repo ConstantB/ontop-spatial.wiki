@@ -283,10 +283,10 @@ The following are the images of the DAGs used for computing the indexes and rang
 '''NOTE ABOUT ORDER''': Note that the order of the edges and nodes in this plot does not correspond to the actual order of the DAG. This is a flaw of our plotting tool. However, the plot is still illustrative of the result.
 
 '''The Class hierarchy:'''
-[[Image(simpleisaClasses.png)]]
+[[attachments/SemanticindexLubm/simpleisaClasses.png]]
 
 '''The Role hierarchy:'''
-[[Image(simpleisaRoles.png)]]
+[[attachments/SemanticindexLubm/simpleisaRoles.png]]
 
 === Reproducing the test ===
 

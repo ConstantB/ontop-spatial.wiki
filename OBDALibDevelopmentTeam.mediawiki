@@ -14,11 +14,11 @@ The OBDALib framework is developed in the [http://www.inf.unibz.it/krdb/ Knowled
 
 ==== Developed at ====
 
-[[Image(krdb-fub.png)]]
+[[attachments/OBDALibDevelopmentTeam/krdb-fub.png]]
 
 ==== Supported by ====
 
-[[Image(tones-logo.png)]]
+[[attachments/OBDALibDevelopmentTeam/tones-logo.png]]
 
 
 

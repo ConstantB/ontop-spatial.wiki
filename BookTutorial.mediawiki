@@ -14,7 +14,7 @@ The tutorial is organized by use-cases that have a specific objective in each sc
 
 The "books" database consists of 7 tables with some relations between them. The structure is shown as follows:
 
-[[Image(Books_db.png)]]
+[[attachments/BookTutorial/Books_db.png]]
 
 Follow the instructions [[InstallingTutorialDatabases| here]] to have the database installed in your local machine. You may also import the data to other database system as you desired using [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookTutorial/books.sql this SQL script]. 
 
@@ -101,7 +101,7 @@ From the ontology, we will need to map the following entities:
 
 Analysing our database we find that the following tables can be used to create mappings for these classes and properties: i.e., [[span(tb_affiliated_writers, style=font-family:monospace;color:#7E2217)]], [[span(tb_books, style=font-family:monospace;color:#7E2217)]] and [[span(tb_editor, style=font-family:monospace;color:#7E2217)]].
 
-  [[Image(Case01_db.png)]]
+  [[attachments/BookTutorial/Case01_db.png]]
 
 We can see that there is a one to one correspondance of the entities stored in the tables, and the classes we want to map. Likewise, the columns wr_name, ed_name and bk_title can be used for the data properties. To create the URI's for the book, editor and author entities we could use 
 the primary keys of these tables or the titles and names of these. In this case we will use the primary keys.
@@ -211,7 +211,7 @@ From the ontology we want to map the following entities:
 
 Looking at the database we find that the following tables have data for the previous entities: [[span(tb_on_prob_wr, style=font-family:monospace;color:#7E2217)]], [[span(tb_books, style=font-family:monospace;color:#7E2217)]] and [[span(tb_edition, style=font-family:monospace;color:#7E2217)]]. In one case, tb_books, we have used the rows in this table to already create Book individuals. However, in this new mappings we will refine our SQL query to identify a particular kind of book in this rows, AudioBooks. We know that a row in this table identifies an AudioBook based on the value of the bk_type column.
 
-[[Image(Case02_db.png)]]
+[[attachments/BookTutorial/Case02_db.png]]
 
 **Step 2: Creating mappings**\\ \\
 Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then insert these following mappings.
@@ -340,7 +340,7 @@ We define the requirements for this example case as follows:
 
 * From the database schema we have the corresponding tables, i.e., [[span(tb_affiliated_writers, style=font-family:monospace;color:#7E2217)]], [[span(tb_authors, style=font-family:monospace;color:#7E2217)]], [[span(tb_books, style=font-family:monospace;color:#7E2217)]], [[span(tb_bk_gen, style=font-family:monospace;color:#7E2217)]] and [[span(tb_edition, style=font-family:monospace;color:#7E2217)]].
 
-  [[Image(Case03_db.png)]]
+  [[attachments/BookTutorial/Case03_db.png]]
 
 **Step 2: Creating the mappings**\\ \\
 Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then insert these following mappings.

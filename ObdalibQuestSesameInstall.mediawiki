@@ -39,7 +39,7 @@ This are the instructions to setup a Quest SPARQL endpoint in an '''existing Web
 
 If everything went right, you should see the main page with the list of repositories. More importantly, if you try to create a new repository, the drop down menu will include Quest virtual and classic repositories. 
 
-[[Image(new-repo-menu.png)]]
+[[attachments/ObdalibQuestSesameInstall/new-repo-menu.png]]
 
 == Installing Quest in an arbitrary Sesame Workbench ==
 This are the instructions to create your own sesame workbench .war files from scratch. Use this if you cannot the pre-packed .war files (for example, because you need a different version of Sesame).

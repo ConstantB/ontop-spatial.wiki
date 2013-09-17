@@ -6,10 +6,10 @@
 *Go to [http://localhost:8080/openrdf-workbench Sesame Workbench]
 *Click '''New repository'''
 *Select '''Quest Virtual RDF Store''' from the list.
-[[Image(create-virtual.png)]]
+[[attachments/ObdalibQuestSesameVirtualWB/create-virtual.png]]
 
 *Give an ID to your new repository, optionally also a descriptive title
-[[Image(create-virtual2.png)]]
+[[attachments/ObdalibQuestSesameVirtualWB/create-virtual2.png]]
 *Click '''Next'''
 
 On the next page:
@@ -17,13 +17,13 @@ On the next page:
 *Type in the path of your obda file using ''''/' '''-es (ex: C:/Users/Me/Repo/MyObda.obda)
 *Check if you want existentional reasoning (default: No)
 *Select the rewriting technique you wish to be used (default: TreeWitness)
-[[Image(create-virtual3.png)]]
+[[attachments/ObdalibQuestSesameVirtualWB/create-virtual3.png]]
 *Click '''Create'''
 
 
 The Summary page contains your newly created repository's SPARQL endpoint URL (as Location):
 
-[[Image(create-virtual4.png)]]
+[[attachments/ObdalibQuestSesameVirtualWB/create-virtual4.png]]
 
 
 

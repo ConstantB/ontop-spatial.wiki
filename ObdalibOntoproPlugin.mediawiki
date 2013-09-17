@@ -2,7 +2,7 @@
 === -ontopPro- plugin ===
 * [[ObdalibPluginInstallation| Requirements and installation]]
 * [[ObdalibPluginModelTab| Declaring data source and creating mappings]]
-* [[ObdalibPluginMappingAssistant| Introducing Mapping Assistant]] [[Image(new.gif)]]
+* [[ObdalibPluginMappingAssistant| Introducing Mapping Assistant]] [[attachments/ObdalibOntoproPlugin/new.gif]]
 * [[ObdalibPluginPreference| Enabling Quest reasoner]]
 * [[ObdalibPluginQueryTab| Writing SPARQL queries]]
 * [[ObdalibPluginMenu| Reading statistics and data importing]]

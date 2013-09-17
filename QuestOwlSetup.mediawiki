@@ -13,19 +13,19 @@ Now you are ready to run queries against Quest from Java.
 
 Here goes the visual guide:
 
-[[Image(screen1.png)]]
+[[attachments/QuestOwlSetup/screen1.png]]
 
-[[Image(screen2.png)]]
+[[attachments/QuestOwlSetup/screen2.png]]
 
-[[Image(screen3.png)]]
+[[attachments/QuestOwlSetup/screen3.png]]
 
-[[Image(screen4.png)]]
+[[attachments/QuestOwlSetup/screen4.png]]
 
-[[Image(screen5.png)]]
+[[attachments/QuestOwlSetup/screen5.png]]
 
-[[Image(screen6.png)]]
+[[attachments/QuestOwlSetup/screen6.png]]
 
-[[Image(screen7.png)]]
+[[attachments/QuestOwlSetup/screen7.png]]
 
 
 

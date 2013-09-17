@@ -7,7 +7,7 @@ Is a console application for approximating OWL 2 ontologies. Takes as input four
 *the maximum chain length in the case the alphabet is not extended (by default 0)
 
 === Screenshots ===
-[[Image(11.png)]]
+[[attachments/approx_semantic_console_app/11.png]]
 
 === [[approx_console_install| Installation]] ===
 Download the jar file [http://www.inf.unibz.it/~ebotoeva/files/approximation/approx-core-1.0-SNAPSHOT-jar-with-dependencies.jar approx-core-1.0-SNAPSHOT-jar-with-dependencies.jar ]
