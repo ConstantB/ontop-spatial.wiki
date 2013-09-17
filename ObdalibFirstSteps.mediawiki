@@ -15,7 +15,7 @@ Making mapping with '''-ontopPro-''' and querying with SPARQL using '''Quest''' 
 * [[ObdalibObdaTurtlesyntax| Quest's mapping syntax]]. An explanation of mappings in Quest
 * [[SimpleHelloWorldTutorial| Tutorial: Hello World!]]. '''Key concepts''': creating simple mappings, using Quest in Virtual RDF Graph mode, saving/loading <tt>*.obda</tt> and <tt>*.q</tt> files, making queries using SPARQL.
 * [[BookTutorial| Tutorial: Mapping a database to an ontology]]. '''Key concepts''': creating complex mappings, utilizing a reasoner for inferences w.r.t. hierarchies, making more queries using SPARQL.
-- [[HandlingNArity| Tutorial: Reification]]. '''Key concepts''': introducing n-ary relations in mappings, using compound keys and relation-class reification.
+* [[HandlingNArity| Tutorial: Reification]]. '''Key concepts''': introducing n-ary relations in mappings, using compound keys and relation-class reification.
 
 
 
