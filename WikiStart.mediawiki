@@ -1,43 +1,48 @@
 
 
-[[TOC(heading=Table of Contents, WikiStart, depth=3)]]
 
-Current version [http://ontop.inf.unibz.it/?page_id=11 v1.8] and [wiki:ObdalibPluginChangeLog change log]. 
+__TOC__
 
-== Start here ==
-- [wiki:ObdalibFirstSteps First steps] 
+Current version [http://ontop.inf.unibz.it/?page_id=11 v1.8] and [[ObdalibPluginChangeLog| change log]]. 
 
-- [wiki:ObdalibExamples Examples]
+=== Start here ===
+- [[ObdalibFirstSteps| First steps]] 
 
-== Using -ontop- ==
+- [[ObdalibExamples| Examples]]
 
-- [wiki:ObdalibOwlApi Setup Quest for OWLAPI3]
+=== Using -ontop- ===
 
-- [wiki:ObdalibSPARQLendpoint Setup Quest as a SPARQL end-point]
+- [[ObdalibOwlApi| Setup Quest for OWLAPI3]]
 
-- [wiki:ObdalibSesameApi Setup Quest for Sesame] 
+- [[ObdalibSPARQLendpoint| Setup Quest as a SPARQL end-point]]
 
-- [wiki:ObdalibRdb2rdf Using R2RML]
+- [[ObdalibSesameApi| Setup Quest for Sesame]] 
 
-- [wiki:ObdalibMappingExtraction Mapping Extraction]
+- [[ObdalibRdb2rdf| Using R2RML]]
 
-- [wiki:RunningFromCommandLine Quest from command line] 
+- [[ObdalibMappingExtraction| Mapping Extraction]]
 
-== Learning more ==
+- [[RunningFromCommandLine| Quest from command line]] 
 
-- [wiki:ObdalibQuest Quest] 
+=== Learning more ===
 
-- [wiki:ObdalibMappings Mappings and connections] 
+- [[ObdalibQuest| Quest]] 
 
-- [wiki:ObdalibDataIntegration Multiple DBs, XML, XSLs, CSV, etc.] 
+- [[ObdalibMappings| Mappings and connections]] 
 
-- [wiki:ObdalibQuestPerformanceTuning Performance Tuning]
+- [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 
-- [wiki:ObdalibOntoproPlugin -ontopPro- plugin]
+- [[ObdalibQuestPerformanceTuning| Performance Tuning]]
 
-- [wiki:ObdalibQuestBenchmarks Performance Benchmarks] 
+- [[ObdalibOntoproPlugin| -ontopPro- plugin]]
+
+- [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
 
 == Troubleshooting
-- [wiki:ObdalibIssues Known Issues]
+- [[ObdalibIssues| Known Issues]]
 
-- [wiki:ObdalibPluginTroubleshooting Troubleshooting] 
+- [[ObdalibPluginTroubleshooting| Troubleshooting]] 
+
+
+
+{{TracNotice|{{PAGENAME}}}}
