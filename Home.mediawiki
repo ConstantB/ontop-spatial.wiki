@@ -1,6 +1,5 @@
 
 
-
 __TOC__
 
 Current version [http://ontop.inf.unibz.it/?page_id=11 v1.8] and [[ObdalibPluginChangeLog| change log]]. 
@@ -38,7 +37,8 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.8] and [[ObdalibPlugin
 
 - [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
 
-== Troubleshooting
+== Troubleshooting ==
+
 - [[ObdalibIssues| Known Issues]]
 
 - [[ObdalibPluginTroubleshooting| Troubleshooting]] 
