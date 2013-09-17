@@ -1,4 +1,3 @@
-
 == Introduction ==
 
 *What is OBDA
@@ -7,9 +6,6 @@
 
 Sample image
 
-[[Image(wiki:QuontoQuickstartguideIntroduction:QuontoquickstartGuideImage.png)]]
-
-
-
+[[attachments/QuontoQuickstartguideIntroduction/QuontoquickstartGuideImage.png]]
 
 {{TracNotice|{{PAGENAME}}}}
