@@ -1,4 +1,3 @@
-
 __TOC__
 
 == Requirements ==
@@ -21,7 +20,7 @@ If you choose this option you can skip to the JDBC Driver setup.
 
 If everything went fine you should see a new menu called "OBDA" in Protege, as in the picture.
 
-[[Image(wiki:ObdalibPluginMenu:obda-import-owl.png)]]
+[[attachments/ObdalibPluginMenu/obda-import-owl.png]]
 
 If you are '''updating''' your copy of -ontopPro- simply remove the old version jars and replace them with the new ones.
 
