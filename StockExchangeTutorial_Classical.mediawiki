@@ -17,7 +17,7 @@ Import the Individuals from the database through the plugin. [[LoadingDataDataba
 
 Configuring the reasoner is done by choosing the data modes in the Preference panel. By default, the ABox configuration is set to Virtual mode. Change this to Classic mode with DBType Direct. Load (or reload) the reasoner by choosing <tt>Reasoner > Quest 1.0</tt> in the Protégé menu bar.
 
-[[Image(preference-panel.png, 500px)]]
+[[attachments/StockExchangeTutorial_Classical/preference-panel.png| 500px)]]
 
 === Step 3: Query Answering ===
 

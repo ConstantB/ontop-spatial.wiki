@@ -3,7 +3,7 @@
 
 This ontology is intended for benchmark tests. It is based on the LUBM University ontolgy and depending one the version it contains 43 classes, 25 object properties, 7 data properties and over 17.000 inidviduals in the version with one university and over 80.000 and 500000 triples in the version with 5 universities.
 
-[[Image(ontology.png, 600px)]]
+[[attachments/UniversityBenchmarkTutorial_Classical/ontology.png| 600px)]]
 
 For benchmarking we provide two different versions of the ontology:
 * one with 1 university

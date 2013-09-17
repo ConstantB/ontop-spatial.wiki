@@ -61,12 +61,12 @@ The outputfile is optional, if none is given, the result will be written in the 
 
 === Examples ===
 *Windows, querySesame utility, booktutorial scenario
-[[Image(querySesameTerminal.png, 650px)]]
+[[attachments/RunningFromCommandLine/querySesameTerminal.png| 650px)]]
 
 *Windows, materializaOWL utility, booktutorial scenario, N3 output file
-[[Image(materializeOWLTerminal.png, 650px)]]
+[[attachments/RunningFromCommandLine/materializeOWLTerminal.png| 650px)]]
 
-[[Image(materializeResultN3.png, 750px)]]
+[[attachments/RunningFromCommandLine/materializeResultN3.png| 750px)]]
 
 *Linux, queryOWL utility, booktutorial scenario, output file
 In Linux, first you have to make the .sh files executable with the command:
@@ -75,12 +75,12 @@ chmod +x *.sh
 </pre>
 as shown on the following screenshot:
 
-[[Image(queryOWLTerminal.png, 750px)]]
+[[attachments/RunningFromCommandLine/queryOWLTerminal.png| 750px)]]
 
-[[Image(queryOWLResults.png, 750px)]]
+[[attachments/RunningFromCommandLine/queryOWLResults.png| 750px)]]
 
 *Linux, materializeSesame utility, booktutorial scenario, Turtle output
-[[Image(materializeSesameTerminal.png, 750px)]]
+[[attachments/RunningFromCommandLine/materializeSesameTerminal.png| 750px)]]
 
 
 

@@ -33,7 +33,7 @@ There is a couple of features that is available in Quest but not to the other OW
 '''NOTE:''' Any changes in the configuration require you to restart Quest.
 </pre>
 
-[[Image(quest-preference.png, 420px, margin-left=20)]]
+[[attachments/ObdalibPluginPreference/quest-preference.png| 420px| margin-left=20)]]
 
 ==== First Order Reformulation ====
 

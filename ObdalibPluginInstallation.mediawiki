@@ -43,7 +43,7 @@ Adding a new JDBC Driver
 
 If everything went fine you should see a dialog like the one in the screenshot.
 
-[[Image(ontoppro-jdbc-ok.png,450)]]
+[[attachments/ObdalibPluginInstallation/ontoppro-jdbc-ok.png|450)]]
 
 
 

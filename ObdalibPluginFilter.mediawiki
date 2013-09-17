@@ -24,7 +24,7 @@ Examples:
 book, editor
 </pre>
 
-[[Image(filter0.png, 700px)]]
+[[attachments/ObdalibPluginFilter/filter0.png| 700px)]]
 
 *To find mappings that has a mapping <tt>id</tt> "Book"
 
@@ -32,7 +32,7 @@ book, editor
 id:Book
 </pre>
 
-[[Image(filter1.png, 700px)]]
+[[attachments/ObdalibPluginFilter/filter1.png| 700px)]]
    
 *A combination of different filters.
 
@@ -40,7 +40,7 @@ id:Book
 book, author; pred:name
 </pre>
 
-[[Image(filter2.png, 700px)]]
+[[attachments/ObdalibPluginFilter/filter2.png| 700px)]]
 
 
 

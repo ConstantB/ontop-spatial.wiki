@@ -24,11 +24,11 @@ Making a source declaration requires you to click the "new..." button and enter 
 '''TIP:''' You can have access to non-relational data bases, e.g., '''XML, CSV, Excel, etc'''., by means of data federation tools, e.g., Teiid (see our tutorial), or JDBC bridges (e.g., the JDBC-ODBC bridges, and [http://www.javaprogrammingforums.com/jdbc-database-tutorials/356-how-connect-excel-spreadsheet-using-jdbc-java.html Excel ODBC]). Note that performance in these configuration will depend on the execution performance of the source of your choice.
 </pre>
 
-[[Image(obda-model-tab.png, 600px, margin-left=20)]]
+[[attachments/ObdalibPluginModelTab/obda-model-tab.png| 600px| margin-left=20)]]
 
 == Mapping Manager ==
 
-[[Image(obda-mapping-tab.png, 600px, margin-left=20)]]
+[[attachments/ObdalibPluginModelTab/obda-mapping-tab.png| 600px| margin-left=20)]]
 
 The Mapping Manager is where you will spent most time. Using the Mapping manager you can create and manage the mappings for your datasources. 
 
@@ -42,11 +42,11 @@ The Mapping Manager is where you will spent most time. Using the Mapping manager
 
 All mappings are composed by an ID, the target and the source.
 
-[[Image(mapping-component.png, margin-left=20)]]
+[[attachments/ObdalibPluginModelTab/mapping-component.png| margin-left=20)]]
 
 To create a new mapping for a data source simply select the data source and click the "Create Mapping" button. This will display the following dialog:
 
-  [[Image(modify-mapping.png, 400px, margin-left=20)]]
+  [[attachments/ObdalibPluginModelTab/modify-mapping.png| 400px| margin-left=20)]]
 
 Using this dialog you can edit all the components of the mapping. You may also test the SQL query you want to use for your mapping.
 
@@ -77,7 +77,7 @@ Note that the default prefix (:) is always pointing to your ontology's base URI 
 A '''right click''' over the mapping list will bring out a list of operations that you can execute over your. Included in these operations are:
 *'''Validate SQL''' This will validate the SQL queries in each of the selected mappings by executing each of them. A summary of the execution of the queries will be shown in the end. Note that the execution will be limited to make sure only one tuple is returned, however, this operation may take some time.
 
-  [[Image(validate-sql.png, 400px, margin-left=20)]]
+  [[attachments/ObdalibPluginModelTab/validate-sql.png| 400px| margin-left=20)]]
 
 *'''Execute SQL''' This will open a new dialog where the result of executing the SQL query of the selected mapping will be displayed.
 
@@ -106,7 +106,7 @@ A '''filter''' is an expression that indicates which mappings to show. There are
 
 '''Browsing''': If you want to browse mappings for specific Classes or Properties, you may use the Class and Property views on the sides of the tab. Clicking on these tabs will automatically add a filter string to the filter field. If you '''check the Enable filter''' checkbox you will see that the filter gets automatically applied.
 
-[[Image(model-browse.png, 600px, margin-left=20)]]
+[[attachments/ObdalibPluginModelTab/model-browse.png| 600px| margin-left=20)]]
 
 '''Searching'''. More sophisticated search is possible by creating the filter string manually. It is possible to put more than one search keyword by separating them using a comma. Users can also combine different filters to create a narrow result by separating them using a semi-colon. Use the check box "Apply Filters" to disable/enable this filtering feature.
 
@@ -132,7 +132,7 @@ book, author; pred:name
 
 Last, we also provide you with a tab where you can execute SQL queries over your database, directly. 
 
-[[Image(obda-sql-query-tab.png, 600px, margin-left=20)]]
+[[attachments/ObdalibPluginModelTab/obda-sql-query-tab.png| 600px| margin-left=20)]]
 
 
 

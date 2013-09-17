@@ -32,7 +32,7 @@ The Summary page contains your newly created repository's SPARQL endpoint URL (a
 
 *The user can query the newly created repository by clicking on the '''Query''' submenu on the left-hand side:
 
-[[Image(query2-virtual.png, 1000px)]]
+[[attachments/ObdalibQuestSesameVirtualWB/query2-virtual.png| 1000px)]]
 
 *Or view the entire set of triples by clicking on '''Export'''.
 

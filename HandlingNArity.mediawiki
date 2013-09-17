@@ -21,13 +21,13 @@ As usual, before we start, make sure you have the tutorial database, in this cas
 
 The usual case for having ''n''-ary relationship (n>2) is when a table introduces a [http://en.wikipedia.org/wiki/Compound_key compound key]. That is, when some components determine the value of others. For example, in the case of this example Student + Course + Semester determine the Score value (see the figure below).
 
-[[Image(compound-key.png, 400px)]]
+[[attachments/HandlingNArity/compound-key.png| 400px)]]
 
 === The Ontology ===
 
 In this particular case we will reify the enrollment relation as a new class called **: Enrollment**, where an individual of this class represents a tuple of the n-ary enrollment relation. Each Enrollment instance will be associated to one instance of Student, Course and Semester and to one value for the grade. To do this association we will use the object properties '':applies'', '':hasCourse'', and '':hasSemester'', respectively. Once the mappings are in place each tuple of the n-ary relationship will spawn a "virtual graph" composed by only binary relations, for example, the first row of the enrollment table will generate the following graph:
 
-[[Image(enrollment-ontology.png, 620px)]]
+[[attachments/HandlingNArity/enrollment-ontology.png| 620px)]]
 
 === The Mappings ===
 

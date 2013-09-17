@@ -3,7 +3,7 @@ __TOC__
 
 The '''OBDA query''' tab allows you to query Quest using SPARQL. 
 
-[[Image(obda-query-tab.png, 750px, margin-left=20)]]
+[[attachments/ObdalibPluginQueryTab/obda-query-tab.png| 750px| margin-left=20)]]
 
 The query tab features include:
 *Syntax coloring for SPARQL queries
@@ -27,7 +27,7 @@ The "Execute" button will answer the query using a reasoner.  The query answer i
 '''TIP:''' To execute a query you can also use the shortcut <tt>CONTROL + ENTER</tt>
 </pre>
 
-[[Image(save-dialog.png, 280px, margin-left=20)]]
+[[attachments/ObdalibPluginQueryTab/save-dialog.png| 280px| margin-left=20)]]
 
 === Query Manager ===
 

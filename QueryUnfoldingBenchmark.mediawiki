@@ -84,7 +84,7 @@ The data preparation consists of 4 steps (see the image below):
 3. Creating tables,
 4. Generating random sample data.
 
-[[Image(data_preparation_flow.png, 240px)]]
+[[attachments/QueryUnfoldingBenchmark/data_preparation_flow.png| 240px)]]
 
 '''1) Reading configuration files'''. The tool provides a flexible way to prepare the data by having the parameters in an external file as shown below.
 <pre>
@@ -127,7 +127,7 @@ The performance measurement consists of 4 steps (see the image below):
 3. Executing the query,
 4. Storing the statistics.
 
-[[Image(query_execution_flow.png, 240px)]]
+[[attachments/QueryUnfoldingBenchmark/query_execution_flow.png| 240px)]]
 
 '''1) Reading configuration files'''. Similar to our previous tool, the execution of this tool relies on an external configuration file as shown below.
 <pre>
@@ -155,19 +155,19 @@ In general, the configuration consists of two parts. The first part is the datab
 |- 
 |  <tt>{2, 1}</tt> 
 | <tt>RelationalAlgebraTreeCreator.create(2, 1)</tt>
-|  [[Image(2joins_1concept.png, 100px)]] 
+|  [[attachments/QueryUnfoldingBenchmark/2joins_1concept.png| 100px)]] 
 |- 
 |  <tt>{2, 3}</tt> 
 | <tt>RelationalAlgebraTreeCreator.create(2, 3)</tt>
-|  [[Image(2joins_3concepts.png, 140px)]] 
+|  [[attachments/QueryUnfoldingBenchmark/2joins_3concepts.png| 140px)]] 
 |- 
 |  <tt>{4, 1}</tt> 
 | <tt>RelationalAlgebraTreeCreator.create(4, 1)</tt>
-|  [[Image(4joins_1concept.png, 120px)]] 
+|  [[attachments/QueryUnfoldingBenchmark/4joins_1concept.png| 120px)]] 
 |- 
 |  <tt>{4, 3}</tt> 
 | <tt>RelationalAlgebraTreeCreator.create(4, 3)</tt>
-|  [[Image(4joins_3concepts.png, 200px)]] 
+|  [[attachments/QueryUnfoldingBenchmark/4joins_3concepts.png| 200px)]] 
 |}
 
 

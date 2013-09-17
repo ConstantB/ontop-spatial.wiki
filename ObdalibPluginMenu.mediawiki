@@ -1,7 +1,7 @@
 
 __TOC__
 
-[[Image(obda-import-owl.png, margin-left=20)]]
+[[attachments/ObdalibPluginMenu/obda-import-owl.png| margin-left=20)]]
 
 '''-ontopPro-''' offers two additional features that come handy in different situations. 
 
@@ -49,7 +49,7 @@ Using the '''model statistics''' feature you will be able to know how many tripl
 
 '''Performance:''' Collecting statistics requires to execute all SQL queries in your mappings and to count the results. The count operation is performed at the server side to be efficient, however, it may still take a long time depending on the complexity of your mappings.
 
-[[Image(obda-statistics.png, margin-left=20)]]
+[[attachments/ObdalibPluginMenu/obda-statistics.png| margin-left=20)]]
 
 
 

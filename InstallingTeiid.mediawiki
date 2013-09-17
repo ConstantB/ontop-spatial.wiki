@@ -25,7 +25,7 @@ We are now going to test running the server and to check if Teiid is properly in
 4. Execute the <tt>./standalone.bat</tt>.
 5. Open a web browser and type <tt>http://localhost:8080</tt> or <tt>http://127.0.0.1:8080</tt> and a welcome page should appear.
 
-[[Image(jboss-running.png, 600px, margin-left=20)]]
+[[attachments/InstallingTeiid/jboss-running.png| 600px| margin-left=20)]]
 
 6. Select "Administration Console" and enter the username and password. Note that a setup page will appear instead of the login page if you run JBOSS for the first time. Follow the instructions given by the setup page to create a new user.
 

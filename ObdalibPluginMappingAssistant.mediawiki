@@ -5,7 +5,7 @@ __TOC__
 
 Starting from version 1.7 (Build 2178), -ontopPro- plugin introduces a new mapping editor panel called the '''Mapping Assistant'''. This new feature is a utility tool to help users making mappings easier and faster. This wiki page will give you an overview to each component and a step-by-step guide how to create a mapping using this new tool.
 
-[[Image(mapping-assistant-main-panel.png, 800px, margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/mapping-assistant-main-panel.png| 800px| margin-left=20)]]
 
 There are four main components in the Mapping Assistant:
 #'''Data source selector''': Use the drop box to choose the data source that you are going to use.
@@ -28,30 +28,30 @@ This section will show you how to create a '''''class mapping''''' and '''''data
 
 But before we start, let me introduce some of the features for populating the data set. Point your mouse cursor to '''Data source selector''' and select a data source (see image below). The action will fill up the '''Data Set''' combo box immediately with table names from the data source. 
 
-[[Image(step1.png, 800px, margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step1.png| 800px| margin-left=20)]]
 
 If you select one of the table name then the editor will print a complete standard SQL SELECT query and the '''Data Preview''' panel immediately presents you the rows. You can adjust the number of previewed rows at the corner right side. By default, the data preview panel shows only the first 20 rows.
 
-[[Image(step2.png, 800px, margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step2.png| 800px| margin-left=20)]]
 
 Now let we start having the mapping for class <tt>Book</tt>. From the '''Data Set''' choose table <tt>tb_books</tt>.
 
 * '''Step 1-2''': Click on the <tt>bk_code</tt> column header in the data preview table. The name will be immediately copied to the '''Focus on URI''' field as part of the URI template. Please note that to make this action works, the cursor must be active inside the text field. \\
 * '''Step 3''': Type the name of the class <tt>Book</tt> in the '''Mapping for class''' text field.
 
-[[Image(step3.png, 800px, margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step3.png| 800px| margin-left=20)]]
 
 To create the data property mapping <tt>title</tt>, the step is similar:
 
-* '''Step 1''': Type the name of the property <tt>title</tt> and press [ENTER] (or click the [[Image(plus-icon.png, 16px)]] plus button). A new property mapping item will appear in the '''Current property mappings''' list. \\
+* '''Step 1''': Type the name of the property <tt>title</tt> and press [ENTER] (or click the [[attachments/ObdalibPluginMappingAssistant/plus-icon.png| 16px)]] plus button). A new property mapping item will appear in the '''Current property mappings''' list. \\
 * '''Step 2-3''': Again click on the <tt>bk_title</tt> column header and the name will be immediately copied to the property mapping item's text field. Notice that the item has an extra '''Data type selector''' component at the top right corner. We will use this component in the second mapping creation. \\
 * '''Step 4''': Select the '''Create Mapping''' button to store the new mapping.
 
-[[Image(step4.png, 800px, margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step4.png| 800px| margin-left=20)]]
 
 Go to the '''Mapping Manager''' tab to check the newly created mapping.
 
-[[Image(stored-mapping.png, 650px, margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/stored-mapping.png| 650px| margin-left=20)]]
 
 ----
 
@@ -66,11 +66,11 @@ We are going to link another '''''data property''''' <tt>genre</tt> and with spe
 * '''Step 7''': Select <tt>xsd:string</tt> in the '''Data type selector''' to specify the data type for this attribute. Using this option it will override the type of data provided both by the database schema and ontology. In this case, "xsd:string" will be the ultimate data type for object predicate <tt>gen_name</tt>.
 * '''Step 8''': Select '''Create Mapping''' button to finish creating the mapping.
 
-[[Image(step5.png, 800px, margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step5.png| 800px| margin-left=20)]]
 
 Go to the '''Mapping Manager''' tab and check the new mapping. There are two things to observe: (1) notice the class <tt>Book</tt> is not mentioned in the mapping and (2) the variable <tt>$gen_name</tt> has an additional data type tag <tt>xsd:string</tt>.
 
-[[Image(stored-mapping2.png, 650px, margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/stored-mapping2.png| 650px| margin-left=20)]]
 
 ----
 
@@ -84,11 +84,11 @@ Finally we are going to link an '''''object property''''' <tt>writtenBy</tt>.
 * '''Step 5-6''': Click on the <tt>wr_id</tt> column header to copy the name to property mapping item's field.
 * '''Step 7''': Select '''Create Mapping''' button to finish creating the mapping.
 
-[[Image(step6.png, 800px, margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step6.png| 800px| margin-left=20)]]
 
 The final result of the mappings can be checked (or edited) in the '''Mapping Manager''' panel.
 
-[[Image(stored-mapping3.png, 650px, margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/stored-mapping3.png| 650px| margin-left=20)]]
 
 
 

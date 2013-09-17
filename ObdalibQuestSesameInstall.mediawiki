@@ -76,7 +76,7 @@ Lastly, one can deploy the system by dropping the war files into the hosting ser
 
 If everything went right, you should see the main page with the list of repositories: 
 
-[[Image(main.png, 700px)]]
+[[attachments/ObdalibQuestSesameInstall/main.png| 700px)]]
 
 
 

@@ -50,19 +50,19 @@ This simple database will be the data source for our ''ontology-based data acces
 
 Now we will create a small ontology that will accommodate the database. We are using Protégé 4.1 to construct the ontology. On the splash screen, click "Create new OWL ontology" and leave the default Ontology IRI given by Protégé. Give our ontology a name <tt>HelloWorld.owl</tt> on the next screen and accept the format as RDF/XML. Click "Finish" and you will get the following open window:
 
-[[Image(protege-workspace.png, 600px, margin-left=20)]]
+[[attachments/SimpleHelloWorldTutorial/protege-workspace.png| 600px| margin-left=20)]]
 
 We now start constructing the ontology by defining the '''Classes''' , **Object properties**, and **Data properties**. First, let's create a [[span(Person, style=font-family:monospace;color:#E9AB17)]] class. Go to the "Classes" tab and click on "Add subclass" icon [[attachments/SimpleHelloWorldTutorial/add-subclass.png]] and type "Person" in the dialog box.
 
-[[Image(create-class.png, 600px, margin-left=20)]]
+[[attachments/SimpleHelloWorldTutorial/create-class.png| 600px| margin-left=20)]]
 
 Then create a relation between objects by going to the next tab "Object properties". Click the "Add property" icon [[attachments/SimpleHelloWorldTutorial/add-obj-property.png]] in the dialog box.
 
-[[Image(create-object-properties.png, 600px, margin-left=20)]]
+[[attachments/SimpleHelloWorldTutorial/create-object-properties.png| 600px| margin-left=20)]]
 
 Lastly create a class attribute by going again to the next tab "Data properties". Click on "Add property" icon [[attachments/SimpleHelloWorldTutorial/add-data-property.png]] as our second attribute.
 
-[[Image(create-data-properties.png, 600px, margin-left=20)]]
+[[attachments/SimpleHelloWorldTutorial/create-data-properties.png| 600px| margin-left=20)]]
 
 === Define the Data Source ===
 
@@ -77,7 +77,7 @@ Defining a data source using '''-ontopPro-''' works as follows:
 **Database Password: (blank)
 **Driver class: <tt>org.h2.Driver</tt>
 
-[[Image(define-data-source.png, 600px, margin-left=20)]]
+[[attachments/SimpleHelloWorldTutorial/define-data-source.png| 600px| margin-left=20)]]
 
 <pre>
 #div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
@@ -99,7 +99,7 @@ SELECT pid FROM person
 <"&:;Person-{$pid}"> a :Person .
 </pre>
 
-[[Image(new-mapping-dialog.png, 380px, margin-left=20)]]
+[[attachments/SimpleHelloWorldTutorial/new-mapping-dialog.png| 380px| margin-left=20)]]
 
 Repeat the above steps to create two additional mappings. '''Note''' : The table cells below indicate **Source (SQL Query)** --> **Target (Triple Template)**
 <pre>
@@ -128,7 +128,7 @@ select pid, full_name from [[span(person, style=color:#7E2217)]]
 :Person-{pid} [[span(:fullName, style=color:#4AA02C)]] {full_name} .
 </pre>
 
-[[Image(mappings.png, 600px, margin-left=20)]]
+[[attachments/SimpleHelloWorldTutorial/mappings.png| 600px| margin-left=20)]]
 
 <pre>
 #div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
@@ -166,7 +166,7 @@ select distinct ?x where {?x rdf:type :Person}
 </pre>
 4. Click "Execute" to retrieve the result.
 
-[[Image(simple-query.png, 700px, margin-left=20)]]
+[[attachments/SimpleHelloWorldTutorial/simple-query.png| 700px| margin-left=20)]]
 5. Click "Save Changes" to remember the query.
 
 <pre>

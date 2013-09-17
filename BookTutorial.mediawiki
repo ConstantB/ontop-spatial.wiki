@@ -22,7 +22,7 @@ Follow the instructions [[InstallingTutorialDatabases| here]] to have the databa
 
 We will use an existing ontology (download [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/BookTutorial/exampleBooks.owl exampleBooks.owl]). It is a simple ontology which consists of 12 classes, 3 object properties and 6 data properties. The ontology specifies a couple of hierarchies, domain and range axioms, mandatory participation axioms (e.g., name min 1 Literal), and other OWL 2 QL axioms.
 
-[[Image(books-ontology.png, 600px)]]
+[[attachments/BookTutorial/books-ontology.png| 600px)]]
 
 ==== Connect to the Data Source ====
 

@@ -7,7 +7,7 @@ This tutorial completes our introduction to the plugin and query answering in [[
 
 Before you start, you should already have the '''StockExchange'''  database installed. If you have not installed it, see [[InstallingTutorialDatabases| Installing the Tutorial Databases]] and return here when you've completed the installation.
 
-[[Image(stockexchange-onto.png, 800px)]]
+[[attachments/StockExchangeTutorial_Virtual/stockexchange-onto.png| 800px)]]
 
 === Instructions ===
 Nothing to see here :) We are confident that you have learned a lot about the plugin. Now try to browse our example project and do as many experiments as you like. 

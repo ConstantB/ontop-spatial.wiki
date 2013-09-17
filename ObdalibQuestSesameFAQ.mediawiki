@@ -3,7 +3,7 @@
 
 This section covers mostly the case when you recieve a RepositoryException seen as the following page:
 
-[[Image(error.png, 750px)]]
+[[attachments/ObdalibQuestSesameFAQ/error.png| 750px)]]
 
 This means something went wrong upon creating and connecting to a repository. In order to find the main cause of the problem, one has to '''check the hosting server's log'''. 
 This can usually be found in ''[Server_home]/logs''. Check for the latest entry, and scroll up from the bottom until you find the first lines of the stack trace. In the following we provide some useful hints on what could have gone wrong and how to fix it.
