@@ -1,0 +1,16 @@
+
+== Quest for Sesame ==
+
+In order to be able to use Quest through the Sesame API, first one has to install some libraries, then it can be used to create and manipulate repositories.
+- [[ObdalibQuestSesameInstallLibraries| Installing the Quest-Sesame libraries]].
+
+=== Code Example ===
+
+[https://github.com/ontop/ontop/tree/master/quest-sesame/src/main/java/sesameWrapper/example Examples] include:
+- How to setup Quest in virtual mode and perform query answering.
+- How to setup Quest in in-memory mode and perform query answering.
+- How to materialise data in database using mappings in OBDA model. 
+
+
+
+{{TracNotice|{{PAGENAME}}}}

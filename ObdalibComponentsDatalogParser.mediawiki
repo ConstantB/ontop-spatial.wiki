@@ -1,0 +1,275 @@
+
+== Introduction ==
+
+
+== Datalog grammar ==
+
+{| border=1 class="simple"
+!<tt>[1]</tt>
+!<tt>parse</tt>
+!<tt>::=</tt>
+!<tt>prog EOF</tt>
+|- 
+| <tt>[2]</tt>
+| <tt>prog</tt>
+| <tt>::=</tt>
+| <tt>base? directive* rule+</tt>
+|- 
+| <tt>[3]</tt>
+| <tt>directive</tt>
+| <tt>::=</tt>
+| <tt>'prefix' prefix '<'uriref'>'</tt>
+|- 
+| <tt>[4]</tt>
+| <tt>base</tt>
+| <tt>::=</tt>
+| <tt>'base' '<'uriref'>'</tt>
+|- 
+| <tt>[5]</tt>
+| <tt>rule</tt>
+| <tt>::=</tt>
+| <tt>datalog_syntax_rule</tt> / <tt>swirl_syntax_rule</tt>
+|- 
+| <tt>[6]</tt>
+| <tt>prefix</tt>
+| <tt>::=</tt>
+| <tt>STRING_PREFIX</tt>/':'
+|- 
+| <tt>[7]</tt>
+| <tt>uriref</tt>
+| <tt>::=</tt>
+| <tt>STRING_URI</tt>
+|- 
+| <tt>[8]</tt>
+| <tt>datalog_syntax_rule</tt>
+| <tt>::=</tt>
+| <tt>head? ':-' body?</tt>
+|- 
+| <tt>[9]</tt>
+| <tt>swirl_syntax_rule</tt>
+| <tt>::=</tt>
+| <tt>body? '->' head?</tt>
+|- 
+| <tt>[10]</tt>
+| <tt>head</tt>
+| <tt>::=</tt>
+| <tt>atom</tt>
+|- 
+| <tt>[11]</tt>
+| <tt>body</tt>
+| <tt>::=</tt>
+| <tt>atom ((','/'^') atom)*</tt>
+|- 
+| <tt>[12]</tt>
+| <tt>atom</tt>
+| <tt>::=</tt>
+| <tt>predicate '(' terms ')'</tt>
+|- 
+| <tt>[13]</tt>
+| <tt>predicate</tt>
+| <tt>::=</tt>
+| <tt>qualified_name</tt> / <tt>plain_name</tt>|<tt>full_name</tt>
+|- 
+| <tt>[14]</tt>
+| <tt>terms</tt>
+| <tt>::=</tt>
+| <tt>term (',' term)*</tt>
+|- 
+| <tt>[15]</tt>
+| <tt>qualified_name</tt>
+| <tt>::=</tt>
+| <tt>prefix id</tt>
+|- 
+| <tt>[16]</tt>
+| <tt>plain_name</tt>
+| <tt>::=</tt>
+| <tt>id</tt>
+|- 
+| <tt>[17]</tt>
+| <tt>full_name</tt>
+| <tt>::=</tt>
+| <tt>uriref</tt>
+|- 
+| <tt>[18]</tt>
+| <tt>term</tt>
+| <tt>::=</tt>
+| <tt>variable_term</tt> / <tt>literal_term</tt> | <tt>object_term</tt> | <tt>uri_term</tt>
+|- 
+| <tt>[19]</tt>
+| <tt>variable_term</tt>
+| <tt>::=</tt>
+| <tt>('$'</tt>/<tt>'?') id</tt> | <tt>'*'</tt>
+|- 
+| <tt>[20]</tt>
+| <tt>literal_term</tt>
+| <tt>::=</tt>
+| <tt>STRING_LITERAL</tt> / <tt>STRING_LITERAL2</tt>
+|- 
+| <tt>[21]</tt>
+| <tt>object_term</tt>
+| <tt>::=</tt>
+| <tt>function '(' terms ')'</tt>
+|- 
+| <tt>[22]</tt>
+| <tt>uri_term</tt>
+| <tt>::=</tt>
+| <tt>STRING_URI</tt>
+|- 
+| <tt>[23]</tt>
+| <tt>id</tt>
+| <tt>::=</tt>
+| <tt>ID_PLAIN</tt>
+|- 
+| <tt>[24]</tt>
+| <tt>function</tt>
+| <tt>::=</tt>
+| <tt>qualified_name</tt> / <tt>plain_name</tt>|<tt>full_name</tt>
+|- 
+| <tt>[25]</tt>
+| <tt>ID_PLAIN</tt>
+| <tt>::=</tt>
+| <tt>ID_START (ID_CORE)*</tt>
+|- 
+| <tt>[26]</tt>
+| <tt>ID_START</tt>
+| <tt>::=</tt>
+| <tt>ALPHA</tt> / <tt>'_'</tt>
+|- 
+| <tt>[27]</tt>
+| <tt>ID_CORE</tt>
+| <tt>::=</tt>
+| <tt>ID_START</tt> / <tt>DIGIT</tt>
+|- 
+| <tt>[28]</tt>
+| <tt>SCHEMA</tt>
+| <tt>::=</tt>
+| <tt>ALPHA (ALPHA/DIGIT|'+'|'-'|'.')*</tt>
+|- 
+| <tt>[29]</tt>
+| <tt>URI_PATH</tt>
+| <tt>::=</tt>
+| <tt>ALPHA/DIGIT|'_'|'-'|':'|'.'|'#'|'?'|'/'</tt>
+|- 
+| <tt>[30]</tt>
+| <tt>ALPHA</tt>
+| <tt>::=</tt>
+| <tt>[a-z]</tt> / <tt>[A-Z]</tt>
+|- 
+| <tt>[31]</tt>
+| <tt>DIGIT</tt>
+| <tt>::=</tt>
+| <tt>[0-9]</tt>
+|- 
+| <tt>[32]</tt>
+| <tt>STRING_URI</tt>
+| <tt>::=</tt>
+| <tt>SCHEMA '://' (URI_PATH)*</tt>
+|- 
+| <tt>[33]</tt>
+| <tt>STRING_LITERAL</tt>
+| <tt>::=</tt>
+| <tt>'"' .* '"'</tt>
+|- 
+| <tt>[34]</tt>
+| <tt>STRING_LITERAL2</tt>
+| <tt>::=</tt>
+| <tt>''' .* '''</tt>
+|- 
+| <tt>[35]</tt>
+| <tt>STRING_PREFIX</tt>
+| <tt>::=</tt>
+| <tt>ID':'</tt>
+|}
+
+<br>
+
+== Examples ==
+=== Input query using Datalog syntax ===
+<pre>
+base        <http://base.org/stuff/1.0/>
+prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#>
+prefix    : <http://example.org/stuff/1.0/>
+abc:p($x, $y) :- :q($x), r($y)
+</pre>
+
+=== Input query using SWIRL syntax ===
+<pre>
+base        <http://base.org/stuff/1.0/>
+prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#>
+prefix    : <http://example.org/stuff/1.0/>
+:q($x), r($y) -> abc:p($x, $y)
+</pre>
+
+=== Input query with caret symbol ===
+<pre>
+base        <http://base.org/stuff/1.0/>
+prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#>
+prefix    : <http://example.org/stuff/1.0/>
+abc:p($x, $y) :- :q($x) ^ r($y)
+</pre>
+
+=== Supported terms ===
+<pre>
+prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#>
+prefix    : <http://example.org/stuff/1.0/>
+abc:p($x, $y) :- :q($x, "Person"), :r(:obj($y, "Student"), http://example.org/stuff/1.1/FUB)
+</pre>
+
+=== Multiple rules ===
+<pre>
+prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#>
+prefix    : <http://example.org/stuff/1.0/>
+abc:p($x) :- :q($x, "Person")
+abc:r($y) :- :s($y, http://example.org/stuff/1.1/FUB)
+abc:t($z) :- :u($z, f(http://example.org/stuff/1.2/Occupation, "Student"))
+</pre>
+
+=== Recursive object term ===
+<pre>
+prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#>
+prefix    : <http://example.org/stuff/1.0/>
+abc:p($x) :- :q($x, :rec1(http://example.org/stuff/1.1/FUB, 
+                    :rec2(http://example.org/stuff/1.2/Occupation, 
+                    :rec3(http://example.org/stuff/1.3/Degree, "Master"))))
+</pre>
+
+=== No head ===
+<pre>
+prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#>
+prefix    : <http://example.org/stuff/1.0/>
+ :- :q($x)
+</pre>
+
+=== No body ===
+<pre>
+prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#>
+prefix    : <http://example.org/stuff/1.0/>
+abc:p($x) :-
+</pre>
+
+=== SELECT ALL input ===
+<pre>
+base        <http://base.org/stuff/1.0/>
+prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#>
+prefix    : <http://example.org/stuff/1.0/>
+abc:p(*) :- :q($x), r($y)
+</pre>
+
+=== Empty term in the head ===
+<pre>
+base        <http://base.org/stuff/1.0/>
+prefix abc: <http://www.abc.org/1999/02/22-abc-syntax-ns#>
+prefix    : <http://example.org/stuff/1.0/>
+abc:p() :- :q($x), r($y)
+</pre>
+
+=== Without prefix definitions ===
+<pre>
+http://www.abc.org/1999/02/22-abc-syntax-ns#p($x, $y) :- 
+      http://example.org/stuff/1.0/q($x), 
+      http://base.org/stuff/1.0/r(http://example.org/stuff/1.0/s($y, "Student"), http://example.org/stuff/1.1/FUB)
+</pre>
+
+
+
+{{TracNotice|{{PAGENAME}}}}

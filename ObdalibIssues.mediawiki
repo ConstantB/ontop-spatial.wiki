@@ -1,0 +1,94 @@
+
+ = Known Issues =
+
+In the following we present in a cathegorized manner the remaining open issues the user has to be aware of:
+
+=== RDF ===
+*'''Data types:''' at the moment we support only the following data types: integer, decimal, double, boolean, string, literal, dateTime.
+*'''GRAPH''' is not supported yet.
+*'''DateTime''' with timezone presents a problem.
+
+=== SPARQL ===
+*Quest can only process SPARQL queries that are well-designed graph patterns (Perez, Arenas & Gutierrez 2006).
+*'''OPTIONAL''' queries can give wrong answers when there are no mappings for a given class/property or when there are inferences (the ontology has axioms) and these participate in the OPTIONAL.
+*'''STR''' and '''LANG''' differ from the standard in that they type the returned constant as xsd:string instead of simple literal. This is to compensate for the fact that Jena returns "xxx"^^xsd:string when it parses the constants "xxx" or 'xxx', and that our equality evaluation doesn't allow for hierarchy of types.
+*'''Equality''' has a mislead comparison since it doesn't compare value space. Example:  "1"<sup><sup>xsd:double and "1.0e0"</sup></sup>xsd:double should be the same using equality, but Quest treats them as two different values.
+*'''Custom datatypes''' in Quest are not supported.  Example:
+  <pre>
+ SELECT ...
+   FILTER (?telp = "123-456-789"^^ex:telephonNumber)
+</pre>
+*'''Equality''' in the FILTER statement. Datatype mismatch error is generated because Quest recognizes VARCHAR column as a literal and the target constant as a string. Example:
+<pre>
+   SELECT ...
+   FILTER (?name = "John")
+</pre> 
+The datatype for variable ?name is rdfs:Literal and the value constant "John" is xsd:string. Both are treated as different datatypes.
+*'''ORDER BY''' doesn't support functions as parameters, accepts variables only.
+   Example:
+<pre>
+##SELECT ...
+      ORDER BY str(?o)
+   b. SELECT ...
+      ORDER BY xsd:integer(?o)
+   c. SELECT ...
+      ORDER BY (?o1 + ?o2)
+</pre>
+*'''FILTER(BOUND)''': does not work in some cases, when reasoning is involved and there are multiple mappings for the left side of Left Join table. Example:
+<pre>
+.....
+?something a :SomeClass 
+	OPTIONAL { ... conditions ....}
+FILTER (BOUND(..variable from conditions..))
+.....
+</pre> 
+This will sometimes not work, when SomeClass will have multiple mappings to reason from.
+*'''Complex nested FILTER-s''': there are cases in which it doesn't work. Users should note these cases and report it to us.
+*'''DISTINCT''': presents issues when selecting multiple datatypes (integer, double, decimal) into the same result. 
+*'''Expressions''' inside BOUND, isIRI, isURI, isBLANK, isLITERAL, STR are not supported.
+
+=== Protege plugin ===
+*'''Protege GUI''' is sometimes blocking in SPARQL queries. For some reason the plugin stops responding after executing some queries.
+
+=== Mapping ===
+*'''BNODES''' are not supported in the mapping language.
+*'''Date, time and hexBinary''' are missing from our default mappings from SQL to RDF values.
+*Mappings cannot involve '''subClassOf''' (BSBM uses them), that is the database cannot contain the ontology. If it does, rdf:type doesn't work appropriately. 
+
+
+=== Sesame API and Workbench ===
+*'''Update''' and '''Delete''' RDF data triples are not supported yet by the system.
+*'''Delete Repository''' fails for repositories that cannot be created. The workaround is to delete it from Sesame's console.
+
+=== OWL API ===
+*'''Implementation''' of most OWLReasoner methods is missing.
+
+=== Quest ===
+*'''The SQL parser''' cannot parse queries with paranthesis in the WHERE clause. This will give bad performance. Also, the parser at the moment cannot handle the keywords: COUNT, BETWEEN, string concat, and SQL built-in functions. (This will be included in the next release.)
+*'''Case sensitivity:''' correct SQL queries in mappings may fail because Quest registers the name with a different case.
+
+=== Databases and SQL===
+*'''CASTING''' is an issue in DB2 and MySQL. Apply normalization when matching column names and table names against JDBC metadata.
+*'''Double/real''' and other precision datatypes behave differently in each database.
+*'''ORDER BY''' in SQL Server: It is not possible to use LIMIT or OFFSET without an ORDER BY clause. Exceptions: OBDAException: Error executing SQL query: Incorrect syntax near 'OFFSET'. OBDAException: Error executing SQL query: Invalid usage of the option FIRST in the FETCH statement.
+*'''JDBCUtility''' and '''SQLAdapter''' are redundant, the former needs to be removed from the API used by SQLGenerator
+
+=== R2RML mappings ===
+*no support for '''inverseExpression'''
+*predicate cannot be uritemplate (column reference or template declaration)
+*object cannot be uritemplate (column reference or template declaration) when predicate is rdf:type
+*no support for '''bnode''' in Quest
+*no support for '''sqlversion'''
+*no support for '''graphMaps''' (hence context graphs)
+*duplicate rows from database get processed as '''duplicate statements'''
+*bnode naming is arbitrary 
+
+=== Performance ===
+*'''Classic RDF mode''' is suboptimal, the schema needs to be optmized. 
+
+=== References ===
+(Perez, Arenas & Gutierrez 2006) Semantics and Complexity of SPARQL. The Semantic Web - ISWC 2006, Vol. 4273 (2006), pp. 30-43, by Jorge Pérez, Marcelo Arenas, Claudio Gutierrez edited by Isabel Cruz, Stefan Decker, Dean Allemang, et al.
+
+
+
+{{TracNotice|{{PAGENAME}}}}

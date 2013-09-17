@@ -1,0 +1,25 @@
+
+== OBDALib Development Team ==
+
+The OBDALib framework is developed in the [http://www.inf.unibz.it/krdb/ Knowledge Representation meets Databases (KRDB) research group] at the [http://www.unibz.it Free University of Bozen-Bolzano]. It has been developed (partially) in the association of the European FET project: [http://www.tonesproject.org/ Thinking ONtologiES (TONES) project].
+
+==== Authors ====
+- Ph.D. Mariano Rodríguez-Muro ([http://www.inf.unibz.it/~rodriguez/ homepage]) - designer, developer, manager
+- Prof. Diego Calvanese ([http://www.inf.unibz.it/~calvanese/ homepage]) - scientific advisor
+- Josef Hardi ([http://www.inf.unibz.it/~johardi/ homepage]) - developer
+
+==== Contributors ====
+- Sergey Pugacs - developer of the first version of the Semantic Index and Dependency-based TBox optimization modules for Quest
+- Manfred Gerstgrasser - developer
+
+==== Developed at ====
+
+[[Image(krdb-fub.png)]]
+
+==== Supported by ====
+
+[[Image(tones-logo.png)]]
+
+
+
+{{TracNotice|{{PAGENAME}}}}

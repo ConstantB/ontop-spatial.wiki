@@ -1,0 +1,242 @@
+
+== OBDA File Compatibility Repair (v1.2) ==
+
+The ''OBDA File Compatibility Repair'' (OFCR; ''Officer'') is a small utility tool that is used to convert the old version of 
+OBDA file to a newer version that fits to the current API development. More specifically, the API is no longer support 
+the processing of the initial OBDA file (i.e., version 1) and only supports two versions, namely, the version 2 and 
+version 3. The comparison between these versions can be found in the next section "OBDA File History".
+
+The tool is written in JAVA and uses the command line as its interaction interface. It offers several options for 
+executing the conversion to create the valid versions. The details about the command and the options can be
+found in the section "The Commands".
+
+== OBDA File History ==
+
+=== Version 1 ===
+
+This is the earliest version of OBDA file. The document includes three important elements:
+- The <tt><mappings></tt> tag, which collects the mapping schema between the conjunctive query (CQ) strings and the database SQL query strings.
+- The <tt><dataSource></tt> tag, which contains the input strings necessary to make a connection to the data source, e.g., to a database.
+- The <tt><SavedQueries></tt> tag, which collects individual queries that are saved by users for later purposes.
+
+<pre>
+#xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<OBDA version="1.0">
+    <mappings
+        bodyclass="class inf.unibz.it.obda.api.mapping.RDBMSSQLQuery"
+        headclass="class inf.unibz.it.obda.api.domain.ucq.ConjunctiveQuery" 
+        sourceuri="StockExchange">
+        <mapping id="mapping-addresses">
+            <CQ string="Address(getAddress($id)), 
+                        inStreet(getAddress($id),$street), 
+                        inCity(getAddress($id),$city)"/>
+            <SQLQuery string="select id, street, city from address"/>
+        </mapping>
+        <mapping id="mapping-brokers">
+            <CQ string="StockBroker(getPerson($id)), 
+                        firstName(getPerson($id),$name), 
+                        lastName(getPerson($id),$lastname)"/>
+            <SQLQuery string="select id, name, lastname from broker"/>
+        </mapping>
+    </mappings>
+    <dataSource URI="StockExchange" databaseDriver="..."/>
+    <SavedQueries>
+        <QueryGroup id="Simple queries">
+            <Query id="Addresses" 
+                   text="SELECT * WHERE {$x rdf:type 'Address'.}"/>
+        </QueryGroup>
+    </SavedQueries>
+</OBDA>
+</pre>
+
+=== Version 2 ===
+
+The later version 2 comes with namespace definitions that help to create URI references to the atom's
+predicates and terms. Notice that there are three major differences in this version compared to the
+earlier. First, the <tt><OBDA></tt> tag now contains the namespace definitions.  Second, the <tt>headclass</tt> attribute
+of  the <tt><mappings></tt> tag uses a new implementation of <tt>org.obda.query.domain.imp.CQIEImpl</tt>. And
+lastly, the RDF type in the <tt>text</tt> attribute of the <tt><Query></tt> tag is no longer written as <tt>rdf:type 'Address'</tt>
+but instead it becomes <tt>rdf:type :Address</tt>.
+
+<pre>
+#xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<OBDA version="2.0"
+    xml:base="http://www.owl-ontologies.com/onto.owl#"
+    xmlns="http://www.owl-ontologies.com/onto.owl#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" 
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+    <mappings
+        bodyclass="class inf.unibz.it.obda.api.mapping.RDBMSSQLQuery"
+        headclass="class org.obda.query.domain.imp.CQIEImpl" 
+        sourceuri="StockExchange">
+        <mapping id="mapping-addresses">
+            <CQ string="Address(getAddress($id)), 
+                        inStreet(getAddress($id),$street), 
+                        inCity(getAddress($id),$city)"/>
+            <SQLQuery string="select id, street, city from address"/>
+        </mapping>
+        <mapping id="mapping-brokers">
+            <CQ string="StockBroker(getPerson($id)), 
+                        firstName(getPerson($id),$name), 
+                        lastName(getPerson($id),$lastname)"/>
+            <SQLQuery string="select id, name, lastname from broker"/>
+        </mapping>
+    </mappings> 
+    <dataSource URI="StockExchange" databaseDriver="..."/>
+    <SavedQueries>
+        <QueryGroup id="Simple queries">
+            <Query id="Addresses" 
+                   text="SELECT * WHERE {$x rdf:type :Address.}"/>
+        </QueryGroup>
+    </SavedQueries>
+</OBDA>
+</pre>
+
+=== Version 3 ===
+
+This is the latest version of OBDA file that includes the usage of DOCTYPE entities to read prefixes
+in the CQ string. Notice that this newest version includes the head <tt>&obdap;q(*)</tt> in the ``
+CQ string.
+
+<pre>
+#xml
+<?xml version="1.0" encoding="ISO-8859-1"?> <DOCTYPE OBDA[
+    <ENTITY obdap 'http://obda.org/mapping/predicates/'>
+]>
+<OBDA version="3.0"
+    xml:base="http://www.owl-ontologies.com/onto.owl#"
+    xmlns="http://www.owl-ontologies.com/onto.owl#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" 
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+    <mappings
+        bodyclass="class inf.unibz.it.obda.api.mapping.RDBMSSQLQuery"
+        headclass="class org.obda.query.domain.imp.CQIEImpl" 
+        sourceuri="StockExchange">
+        <mapping id="mapping-addresses">
+            <CQ string="&obdap;q(*) :- Address(getAddress($id)), 
+                        inStreet(getAddress($id),$street), 
+                        inCity(getAddress($id),$city)"/>
+            <SQLQuery string="select id, street, city from address"/>
+        </mapping>
+        <mapping id="mapping-brokers">
+            <CQ string="&obdap;q(*) :- StockBroker(getPerson($id)), 
+                        firstName(getPerson($id),$name), 
+                        lastName(getPerson($id),$lastname)"/>
+            <SQLQuery string="select id, name, lastname from broker"/>
+        </mapping>
+    </mappings> 
+    <dataSource URI="StockExchange" databaseDriver="..."/>
+    <SavedQueries>
+        <QueryGroup id="Simple queries">
+            <Query id="Addresses" 
+                   text="SELECT * WHERE {$x rdf:type :Address.}"/>
+        </QueryGroup>
+    </SavedQueries>
+</OBDA>
+</pre>
+
+=== Table comparison ===
+
+The table below summarizes the differences among the versions.
+
+{| border=1 class="simple"
+!= =
+!= Version 1 =
+!= Version 2 =
+!= Version 3 =
+|- 
+| =Has NAMESPACE? =
+|  No 
+|  Yes 
+|  Yes 
+|- 
+| =Has DOCTYPE? =
+|  No 
+|  No 
+|  Yes 
+|- 
+| =CQ Head is shown? =
+|  No 
+|  No 
+|  Yes 
+|- 
+| =The type term for <tt>rdf:type</tt> =
+|  enclosed by a single-quote (<tt>'X'</tt>)  
+|  started by a colon (<tt>:X</tt>) 
+|  started by a colon (<tt>:X</tt>) 
+|- 
+| =The class implementation for <tt>mapping-head</tt> =
+|  <tt>ConjunctiveQuery</tt> 
+|  <tt>CQIEImpl</tt> 
+|  <tt>CQIEImpl</tt> 
+|}
+
+
+<br>
+
+== The Commands ==
+
+Below is the available options provided by the tool.
+
+<pre>
+usage: java ObdaFileCompatibiltyRepair [OPTIONS] FILE1 [FILE2]...
+            Convert one or more old OBDA file (v1) to the newer standard.
+            Currently, the API accepts OBDA file v2 and v3 that support
+            namespace and doctype definitions. Thus, the conversion is
+            intended for creating the either version.
+
+ -base <URI>           Define the URI reference for the BASE namespace.
+ -D <prefix=uri,...>   Define one or more URI reference for custom
+                       doctype. Separate each doctype definition with a
+                       comma.
+ -depreciated          Convert to the depreciated OBDA file v2.
+ -keepOriginal         Retain the copy of the original file.
+ -N <prefix=uri,...>   Define one or more URI reference for custom
+                       namespace. Separate each namespace definition with
+                       a comma.
+ -obdap                Add the URI reference for the OBDAP namespace (only
+                       if -depreciated is added, or otherwise it becomes a
+                       DOCTYPE entity).
+ -owl                  Add the URI reference for the OWL namespace.
+ -owl2xml              Add the URI reference for the OWL2XML namespace
+                       (only if -depreciated is added, or otherwise it
+                       becomes a DOCTYPE entity).
+ -rdf                  Add the URI reference for the RDF namespace.
+ -rdfs                 Add the URI reference for the RDFS namespace.
+ -xsd                  Add the URI reference for the XSD namespace.
+</pre>
+
+'''Important Issues'''
+\\
+*The usage of <tt>-D</tt> option is supported if <tt>-depreciated</tt> is not added to the command line. If both options are used then the DOCTYPE definition are not shown.
+*The <tt>-obdap</tt> and <tt>-owl2xml</tt> are actually DOCTYPE entities. If <tt>-depreciated</tt> is added then both references are shown as NAMESPACEs. If not, they are shown as DOCTYPE and not as NAMESPACE.
+*The <tt>-keepOriginal</tt> option copies the original file and renames it with an ending <tt>.old</tt> extension.
+*The program can run recursively if the target FILE is a directory. Thus, the same conversion settings will be applied to all files within the directory tree.
+*Both <tt>-D</tt> and <tt>-N</tt> options support the insertion of multiple DOCTYPE and NAMESPACE definitions. The syntax is similar that each definition is separated by a comma (,) and it is written as a pair of <tt>prefix</tt> and <tt>uri</tt> separated by an equal sign (=). For example: <tt>-N bk=http://example.org/ns/books/,foaf=http://xmlns.com/foaf/0.1/</tt>.
+*The <tt>-obdap</tt> is used by default if <tt>-depreciated</tt> is not added. The reason is because in v3 the CQ string will always have head "<tt>&obdap;q(*)</tt>".
+
+== Examples ==
+
+In this example, we are going to execute the tool using Eclipse.
+
+#Select "Run configuration..."
+[[Image(step01.png)]]
+
+2. In the Run Configurations window, create a new Java Application.
+[[Image(step02.png)]]
+
+3. In the next panel ("Main" tab), insert the "Name", "Project", and "Main class" as in the figure below.
+[[Image(step03.png)]]
+
+4. Go to the "Arguments" tab and insert the following options in the "Program arguments" text field (see the figure below). You can experiment the program execution by modifying the options explained previously. Briefly, the arguments in the figure create a setting where it defines the BASE prefix as <tt>http://www.owl-ontologies.com/onto.owl#</tt>, puts OWL, RDF, RDFS and XSD in the NAMESPACE and puts OBDAP in the DOCTYPE.  This setting is then applied to an input file located in <tt>src/test/java/resources/saved_stockexchange.obda</tt>. We also want to retain the original file so it doesn't get overridden. '''Note:''' we are going to create a OBDA file v3 since no <tt>-depreciated</tt> is added.
+[[Image(step04.png)]]
+
+
+
+{{TracNotice|{{PAGENAME}}}}

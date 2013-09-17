@@ -1,0 +1,44 @@
+
+== The OBDA  tab ==
+
+The datasources tab is the core GUI component of the OBDA plugin. It allows you to define one or more data sources, specify their access parameters and give the mappings which relate the data in those data sources to the de Classes and Properties of the project’s ontology. 
+
+The OBDA plugin also adds facilities to inspect RDBMS data sources and to query them directly. These two features are intened to help users during the modeling process. We clarify that the reasoner doesnt intervene when using these featuers, instead the plugin will attempt to contact the RDBMS directly and execute the users query. This is helpfull to verify the connection parameters specified, to inspect to databases schema during or to test queries which later could be used for mappings.
+
+=== Syntax of RDBMs mappings ===
+
+RDBMS mappings are composed by a mapping body and a mapping head. 
+
+The mapping body accepted for RDBMS sources is any valid SQL query. Note that the plugin doesnt parse this query, therefore, the user must make sure that the query is really a valid SQL query in order to avoid problems during the synchronization or query answering stages. 
+
+The mapping head accepted for RDBMS sources is in the form of a Conjunctive Query over the ontology expressed in a datalog syntax. For the query to be valid, it must only refer to predicates (Classes or Properties) already defined in the ontology. 
+
+The semantics of the mappings is not defined in the plugin, these are defined by the reasoner you use to reasoning with the OBDA model you create. 
+
+==== Sample valid mappings ====
+
+The following are a few examples of valid mappings. We do not describe the ontolgies nor the schemas of the databases as they should be self explanatory by observing the intention of the mapping. We stress that the meaning of these mappings depends solely on the semantics implemented in the reasoner. 
+
+A simple class mapping 
+*HEAD: Concept('''object'''($table1.column1)) 
+*BODY: <tt>SELECT column1 FROM table1 </tt>
+
+A simple object property mapping 
+*HEAD: ObjectProperty('''object'''($table1.column1), '''object'''($table1.column2)) 
+*BODY: <tt>SELECT column1, column2 FROM table1 </tt>
+
+A simple datatype property mapping
+*HEAD: DatatypeProperty('''object'''($table1.column1), $table1.column2) 
+*BODY: <tt>SELECT column1, column2 FROM table1 </tt>
+
+A complex class/property mapping asserting membership in class and participation in an object property at the same time. 
+*HEAD: Woman('''person'''($childid)), Daugther('''person'''($childid)), DaughterOf('''person'''($childid), '''person'''($parentid)) 
+*BODY: <tt>SELECT childid, parentid FROM childof</tt>
+
+A complex class/property mapping asserting membership in class and participation in an object property at the same time. 
+*HEAD: Woman(person($id)), FirstName(person($id),$person.name), LastName('''person'''($id),$lastname) 
+*BODY: <tt>SELECT id, name, lastname FROM person WHERE sex=’female’</tt>
+
+
+
+{{TracNotice|{{PAGENAME}}}}

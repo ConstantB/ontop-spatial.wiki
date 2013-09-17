@@ -1,0 +1,28 @@
+
+== Querying the In-Memory Database ==
+
+[[ObdalibPluginTutorial| << Back to Tutorial Index]]
+
+__TOC__ 
+
+In Classic Mode with semantic index, Quest creates an in-memory database to store all the data instances for later processing. This in-memory database cannot be accessed through external tools because it is embedded in the application environment. We developed a feature that allows users to have the access and make queries from this database. This feature is intended for testing and debugging purposes when they are necessary. This feature is enabled by putting an annotation line <tt>/*direct*/</tt> (without any space) before the SQL query string.
+
+=== Example Queries ===
+
+Browsing the result from these queries can give you an idea of how our semantic index strategy works.
+
+#Querying the role table.
+<pre>
+/*direct*/
+select * from role
+</pre>
+
+2. Querying the class table.
+<pre>
+/*direct*/
+select * from class
+</pre>
+
+
+
+{{TracNotice|{{PAGENAME}}}}

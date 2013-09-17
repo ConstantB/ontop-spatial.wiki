@@ -1,0 +1,9 @@
+
+=== Mappings and connections ===
+- [[ObdalibObdaTurtlesyntax| Quest's mapping syntax]]
+- [[ObdalibObdaFile| OBDA file format]]
+- [[ObdalibPluginJDBC| About JDBC Drivers and JDBC connectivity]]
+
+
+
+{{TracNotice|{{PAGENAME}}}}

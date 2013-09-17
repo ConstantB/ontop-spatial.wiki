@@ -1,0 +1,47 @@
+
+== iLog Benchmark Scenario Performance == 
+
+Since our system doesn't support <tt>xsd:date</tt>, all casts in the original queries to <tt>xsd:date</tt> were removed or replaced by <tt>xsd:dateTime</tt>. 
+
+{| border=1 class="simple"
+! Query nr. 
+! Description 
+! Execution time (ms) 
+|- 
+|  1. 
+|  Orders arrived at destination late 
+|  47 
+|- 
+|  2. 
+|  Terminals and their operations before a specific date 
+|  78 
+|- 
+|  4. 
+|  All trains that arrived late 
+|  608 
+|- 
+|  5. 
+|  Terminals without passing trains in a time interval 
+|  3151 
+|- 
+|  6. 
+|  Customers with undelivered orders 
+|  61 
+|- 
+|  7. 
+|  Loaded and unloaded ITU-s in a time interval 
+|  46 
+|- 
+|  8. 
+|  Customers with at least N orders 
+|  47 
+|- 
+|  10. 
+|  All ITU-s on a certain route 
+|  16 
+|}
+
+
+
+
+{{TracNotice|{{PAGENAME}}}}

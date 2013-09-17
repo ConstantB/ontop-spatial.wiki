@@ -1,0 +1,110 @@
+
+== Expressive constraints: the CBox ==
+[[QuontoQuickstartguideQueriesManaging| << Prev]] - [[QuontoQuickstartguide| Index]] - [[QuontoQuickstartguideTBoxReasoning| Next >>]]
+
+The ''CBox'' (''Contraints Box'') represents the collections of constraints introduced to exstend expressive power of the OBDA system. 
+The system provides three different types of constraints:
+*Local Identification Constraints;
+*Denial Constraints;
+*EQL Constraints.
+
+User can define these constraints in the ''CBox'' tab. 
+
+[[Image(figCBoxTab.jpg)]]
+
+As shown in the figure above, the ''CBox'' tab contains three differents ''sub-tab'' that are used respectively for the definition of Identification Constrains, Denial Constraints and EQL Constraints.
+
+=== Local Identification Constraints ===
+
+The system includes modeling features for a powerful class of identification constraints, Local Identification Constraints (''LIdCs''), which allow for using roles, inverses, and paths, thus capturing sophisticated forms of identifications often needed in real-world applications.
+
+An ''LIdC'' is an assertion of the form:
+ 
+ ''KeyFor(path-1, path-2, ..., path-n '''C''')''
+
+where '''C''' is a class expression , ''n ≥ 1'', and ''path-1 ,…, path-n'' (called the components of the identifier) are paths such that 
+length(path-i) ≥ 1 for all i ∈ {1, …, n}.
+
+Intuitively, the above constraint asserts that for any two different instances ''a'' and ''b'' of '''C''', there is at least one ''path-i'' such that ''a'' and ''b'' differ in the set of their ''path-i-fillers''
+
+'''Example'''
+
+Suppose the user wants model the fact that two books with the same totle and the same authors can not exist. The indentification constraints which models such scenario is:
+<pre>
+KeyFor(writtenBy, title Book)
+</pre>
+'''NOTE:''' in order to refer to the inverse of an ObjectProperty use the function ''inverseObjectPropetyOf(propertyName)''.
+
+The constraints has to be written in the ''constraints editor''.
+
+[[Image(fig-defIDc.jpg)]]
+
+Pressing on the ''Check Logical Implcation'' button (placed on right side of the ''constraint editor'') it is possible verify if the constraint written in the editor is logically implied by the ontology.
+After processing the response appears.
+
+[[Image(figIdcLI.jpg)]]
+
+Clicking on the ''Add'' button, the constraints is added to the constraints collection.
+
+[[Image(figAddIDc.jpg)]]
+
+=== Denial Constraints ===
+
+Denial constraints are intensional assertions used to guarantee that a certain condition is ''not satisﬁed'' by the ontology. Speciﬁcally, the condition is expressed
+through a (boolean) UCQ. The syntax for the Denial constraints is the following: 
+
+''DCAxiom ::= Deny(q)''
+
+where ''q'' is a boolean union of conjunctive queries expressed in SPARQL. The semantics of denial constraints is given in terms of FOL interpretations. 
+
+'''Example'''
+
+Suppose we want model the fact that an audiobook can not be published in econimic edition. Such constraints is modelled using the following Denial constraint:
+<pre>
+deny( ASK { $bk rdf:type 'AudioBook'. $bk :hasEdition $ed. $ed rdf:type 'EconomicEdition'})
+</pre>
+
+The following fugure shows the Denial constraint above edited in the ''Denial Constraints'' tab. In order to add the constraint into the CBox of the ontology press the ''Add'' button positioned on the right side of the constraint editor. 
+
+Use the button ''Check Logical Implcation'' in oder to verify if the contraint written in the editor is logically implied by the ontology.
+
+[[Image(fig-defDC.jpg)]]
+
+
+
+=== EQL Constraints ===
+ 
+An EQL constraint is a CBox assertion used to guarantee that a certain condition is ''satisﬁed'' by the ontology. Speciﬁcally, the condition is expressed through a (boolean)
+SparSQL query. The syntax for the EQL constraints (or EQLCs) is the following: 
+
+''EQLCAxiom ::= EQLC(q)''
+
+where ''q'' is a boolean SparSQL query. The semantics of such constraints is given in terms of epistemic interpretations.
+
+'''Example'''
+
+Suppose we want to model the fact that an emerging writer can not have published more than one book. The EQL constraints which models such rule is:
+<pre>
+EQLC( verify not exists
+(SELECT temp.writer
+FROM sparqltable(
+	SELECT $writer $bk1 $bk2 $ed1 $ed2
+	WHERE {	$writer rdf:type 'EmergingWriter'.
+       		$bk1 :writtenBy $writer.
+       		$bk2 :writtenBy $writer.
+       		$bk1 :hasEdition $ed1.
+       		$bk2 :hasEdition $ed2}
+	)temp
+WHERE temp.bk1 <> temp.bk2
+))
+</pre>
+
+The following fugure shows the same EQL constraint edited in the ''EQL'' tab. In order to add the constraint into the CBox of the ontology press the ''Add'' button positioned on the right side of the constraint editor. 
+
+[[Image(figEditEQLc.jpg)]]
+
+[[QuontoQuickstartguideQueriesManaging| << Prev]] - [[QuontoQuickstartguide| Index]] - [[QuontoQuickstartguideTBoxReasoning| Next >>]]
+
+
+
+{{TracNotice|{{PAGENAME}}}}

@@ -1,0 +1,269 @@
+
+__TOC__
+
+== Sources and Mappings (OBDA) ==
+
+In the '''Virtual mode''' data is not given by means of '''individual assertions''' (e.g., <tt>:individual-mariano rdf:type :Person</tt>), but by means of a pair of '''Data source''' and a set of '''Mappings''' that tell Quest how to use the data from the data source to provide answers to the queries posed to the system.
+
+=== Data source ===
+
+Data sources in Quest are relational databases accessed by means of JDBC connections. At the moment, Quest supports only 1 data source definition. Support for multiple sources will be added in the future.
+
+{| border=1 class="simple"
+!</tt>, e.g., "Hello " <tt>
+!</tt> "World" = "Hello World" and the <tt>LIMIT</tt> SQL construct. In each release of Quest we will add support for sources that do not provide these constructs. The specific roadmap for RDBMS support is as follows:
+|}
+
+
+*MySQL. '''available'''
+*PostgreSQL. '''available'''
+*H2. '''available'''
+*DB2. '''available'''
+*Oracle. '''available'''
+*MSSQL. Only if requested by users.
+
+==== Using DB2 ====
+
+Using DB2 requires the DB2 Universal Driver, which can be downloaded from [http://www-933.ibm.com/support/fixcentral/swg/selectFixes?parent=ibm/Information+Management&product=ibm/Information+Management/IBM+Data+Server+Client+Packages&release=9.7.*&platform=All&function=fixId&fixids=*jdbc*&includeSupersedes=0 here]. The following is an example of the connection parameters for this driver:
+
+
+<pre>
+JDBC URL: jdbc:db2://192.168.8.130:50000/SAMPLE:currentSchema=DB2INST1;
+Username: user
+Password: password
+Driver: com.ibm.db2.jcc.DB2Driver
+</pre>
+
+==== Using Oracle ====
+
+We have tested Oracle using the thin driver. The following is an example of the connection parameters for this driver:
+
+<pre>
+JDBC URL: jdbc:oracle:thin:@192.168.8.131:1521
+Username: user
+Password: password
+Driver: oracle.jdbc.driver.OracleDriver
+</pre>
+
+
+=== Mappings in plain english ===
+
+Mappings in Quest are a pair of an SQL query over the data source (i.e., the ''source query'') and a query over the ontology (i.e., the ''target query'').
+
+The source query can be any SQL query. All attributes in the query signature must have a proper name, e.g., do not use the symbol "*" and if you use expressions, name these expressions (e.g., <tt>SELECT x + y AS column1 FROM ...</tt>).
+
+The target query is a conjunctive query with no constants whose arity has the same arity of the source query, and in which all variables appear in the head. More over, all atoms in the query's body are over Classes and Properties of the ontology and the atom in the head of the query is a predicate that is not mentioned in the ontology. 
+
+Example. Assume we have two tables in the database, i.e., <tt>employee</tt> with columns <tt>uri</tt>, <tt>name</tt> and <tt>project</tt> with columns <tt>personuri</tt>, <tt>projecturi</tt>. The table <tt>employee</tt> holds information about employee. The table <tt>project</tt> holds information about the projects in which employees work. If you ontology contained a Class <tt>Person</tt> a Object Property <tt>works-for</tt> and a Data property <tt>has-name</tt>, the following would be four valid mappings.
+
+<pre> 
+m1: SELECT uri, name FROM employee 
+        → q($uri, $name) :- :Person($uri)
+m2: SELECT uri, name FROM employee 
+        → q($uri, $name) :- :has-name($uri,$name)
+m3: SELECT uri, name FROM employee 
+        → q($uri, $name) :- :Person($uri), :has-name($uri,$name)
+m4: SELECT t1.uri as uri1, t2.projecturi as uri2  
+            FROM employee t1 JOIN project t2 ON t1.uri = t2.personuri
+        → q($uri1, $uri2) :- :Person($uri1), :works-for($uri1,$uri2)
+</pre>
+
+Examples of invalid mappings would be:
+<pre> 
+m5: SELECT * FROM employee → q($uri, $name) :- :Person($uri), :has-name($uri,$name)
+m6: SELECT uri FROM employee → q($uri,$name) :- :Person($uri), :has-name($uri,$name)
+m7: SELECT uri FROM employee → q($uri) :- :Person($uri), :has-name($uri,$name)
+</pre>
+
+*'''m5''' is invalid because the source query uses the symbol *
+*'''m6''' is invalid because the arity of the target query is bigger than the arity of the source query (i.e., 2 > 1, the number of columns in {{q}} is bigger than the number of columns in <tt>SELECT uri FROM employee</tt>). 
+*'''m7''' is invalid because the body of the target query contains variable, i.e., $name, that does not appear in the head of the query, i.e., q($uri).
+
+==== Meaning of mappings ====
+
+In the following we that the default prefix <tt>:</tt> is defined as <http://ontology.org/example#>.
+
+The mappings of an OBDA model define ''virtual assertions'' that are used for reasoning, e.g., query answering. These virtual assertions are defined by the answers to the source queries in the mappings and the body of the target queries in the mappings. Unary atoms define virtual Class assertions (e.g., <tt>:indvidual1 rdf:type :Person</tt>), and binary atoms define virtual Object or Data Property assertions (e.g., <tt>:individual1 :has-father :individual2</tt>). We will use an example to clarify this idea. Asume that the data for person is as follows:
+
+{| border=1 class="simple"
+!
+!= employee =
+|- 
+| = uri =
+| = name =
+|- 
+|  :person-1 
+|  Peter 
+|- 
+|  :person-2 
+|  Paul  
+|- 
+|  :person-3 
+|  Mary 
+|}
+
+
+and
+
+{| border=1 class="simple"
+!
+!= project =
+|- 
+| = personuri =
+| = projecturi =
+|- 
+|  :person-1 
+|  :project-10 
+|- 
+|  :person-2 
+|  :project-12 
+|}
+
+
+Then the mapping '''m3''' and '''m4''' define the following assertions 
+
+<pre>
+:person-1 rdf:type :Person. 
+:person-2 rdf:type :Person. 
+:person-3 rdf:type :Person. 
+:person-1 :has-name "Peter"^^rdfs:Literal.
+:person-2 :has-name "Paul"^^rdfs:Literal.
+:person-3 :has-name "Mary"^^rdfs:Literal.
+:person-1 rdf:type :Person. 
+:person-2 rdf:type :Person. 
+:person-1 :works-for :project-10.
+:person-2 :works-for :project-12.
+</pre>
+
+The first 6 triples are defined by m3, the last 4 triples are defined by m4.
+
+Note that these are virtual triples, they are never really generated and we present them here only to clarify the meaning of the mappings. 
+
+==== URI functions ====
+
+One of the most powerful features of mappings in Quest is the ability to define mappings for databases that do not hold object URI's. If your database has only data values and not URI, you can indicate Quest that it should construct a URI out of the values in your database using '''URI functions''' in the body of your target queries. A URI function is a term of the form 
+<pre> 
+BASEURI($variable1,...,$variablen) 
+</pre> 
+We can use base URI function in any position where URIs can be used, i.e., in Class atoms, as the first and second terms of Object Property atoms, and as first term of Data Property atoms. Given an assignment <tt>"c1",...,"cn"</tt> for <tt>$variable1,...,$variablen</tt>, the URI constructed by a URI function is exactly: 
+<pre>
+{| border=1 class="simple"
+!</tt> "-" <tt>
+!</tt> "c1" <tt>
+!</tt> ... <tt>
+!</tt> "cn"
+|}
+
+</pre>
+
+To clarify the meaning of URI function we will modify the previous example. Assume now that our tables are <tt>employee</tt>, with column <tt>id</tt> and <tt>name</tt>, and <tt>project</tt> with columns <tt>personid, projectid</tt>. Let the data be as follows:
+
+{| border=1 class="simple"
+!
+!= employee =
+|- 
+| = id =
+| = name =
+|- 
+|  1 
+|  Peter 
+|- 
+|  2 
+|  Paul  
+|- 
+|  3 
+|  Mary 
+|}
+
+
+and
+
+{| border=1 class="simple"
+!
+!= project =
+|- 
+| = personid =
+| = projectid =
+|- 
+|  1 
+|  10 
+|- 
+|  2 
+|  2 
+|}
+
+
+Then we can use the following mappings with URI functions to define '''exactly the same virtual triples as before'''.
+<pre> 
+m8: SELECT id, name FROM employee 
+        → q($id, $name) :- :Person(:person($id)), :has-name(:person($id),$name)
+m9: SELECT t1.id as id1, t2.projectid as id2  
+        FROM employee t1 JOIN project t2 ON t1.id = t2.personid
+        → q($id1, $id2) :- :Person(:person($id1)), :works-for(:person($id1),:project($id2))
+</pre>
+
+'''IMPORTANT''': If the form of the URI's produced by Quest is not good for you, please contact the authors about this and we will make sure that in future releases of Quest we will enable more flexible ways of constructing URIs.
+
+==== Creating new data with mappings ====
+
+In some cases, it might be useful to create data by means of the mappings. For example, you might have a data property <tt>:fullName</tt> and, in your database, three columns <tt>employeeuri</tt> <tt>firstname</tt> and <tt>lastname</tt>. Obviously, the data of this columns can be used to create <tt>:fullName</tt> triples, but we need to '''create data on the fly''' with SQL. In this case, we can use the string concatenation operation to create a full name out of the first name and last name. For example:
+<pre>
+{| border=1 class="simple"
+! ' ' 
+! lastname AS fullname FROM mytable
+|}
+
+→ q($personuri, $fullname) :- :fullName($personuri, $fullname)
+</pre>
+
+Since we do not restrict the SQL queries in the mappings, you can use any function that you see fit when creating this kind of mappings.
+
+'''Performance note''': Introducing data on-the-fly is ok for performance if no JOIN operations or WHERE clauses are applied to those values. Otherwise, the performance of query answering will degrade, severely if the volumes of data are high. If you absolutely must do this, then you should define FUNCTION INDEXES over your tables. Function indexes are indexes that are based on the result of an operation, most modern DBMS support these kind of indexes (sometimes with different names). The index you create must correspond to the operation that you introduced in your mapping.
+
+==== Restrictions ====
+
+*It is not possible to have mappings with URI functions and mappings without them in the same OBDA model. That is, either your database holds object URIs and none of your mappings use URI functions, or your database holds no object URIs and all your mappings use URI functions. We might relax this restriction in the future on user request.
+*All Classes and Properties mentioned in the target queries '''must appear in the Ontology'''.
+
+==== Typing ====
+
+At the moment, it is not possible to give fine grained types for the Literals that appear in the virtual triples and every Literal is assumed to be of type rdfs:Literal. In the near future we will extend typing support in the mappings to allow for more types, as well as for language tags.
+
+=== Data Integration and Non-RDBMS sources ===
+
+This responds to the question: '''Can I define multiple data sources in Quest?'''. It is not possible to do this. However, if you want to define multiple sources to be able to do '''data integration''' you can still do it using a database federation tool, e.g., Oracle's db_links. There is some tools that will even allow you to present non-RDBMS sources as if they were normal SQL databases.
+
+What you should do in this case is:
+*Define a virtual database schema with links to the tables of all the databases you want to integrate.
+*Define only one data source in your OBDA model pointing to the virtual database.
+*Create mappings over the virtual database as if it was a normal database.
+*You are done, query as usual.
+
+Performance of this setup depends on the capabilities of the data federation tool, the volumes of data involved in the queries and the performance of the real databases.
+
+=== Performance considerations ===
+
+'''UNDER CONSTRUCTION'''.
+
+Here we will add information about considerations to take while creating the mappings for a OBDA model to guarantee performance. Things we will discuss include:
+*NEVER use DISTINCT in a mapping.
+*NEVER use ORDER BY in a mapping.
+*Dont use UNION or UNION ALL in mappings, instead, add multiple mappings.
+*'Tough' SQL queries 
+*Avoiding the generation of duplicate virtual data, i.e., do not add mapping for A/R with the same SQL or with SQL that is contained in the answers to the SQL of an existing mapping for A/R.
+*Avoiding the use of nesting in SQL queries in mappings.
+*Avoiding the generation of values on the fly with SQL in the mappings, e.g., <tt>SELECT id, x + y as myvalue FROM t -> q(?myvalue) :- :has-age(:person($id), $myvalue)</tt>
+*Use of materialized views for performance
+*Indexes for performance
+
+=== LOD, Entity resolution and others ===
+
+TODO: Here we describe how to deal with these topics.
+
+=== Mappings (Theory) ===
+
+'''UNDER CONSTRUCTION'''. Here we describe the theory of the mappings and give references to the papers.
+
+
+
+{{TracNotice|{{PAGENAME}}}}

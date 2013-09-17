@@ -1,0 +1,74 @@
+
+== Quick Start Guide ==
+
+This is a guide that is should guide you setting up an environment in which you can experiment with the OBDA and Quonto plugins for Protege 4 in no time. The document is divided in the following 3 main sections: 
+
+*Setting up your database.
+*Setting up the OBDA plugin for Protege 4.
+*Setting up the Quonto plugin for Protege 4.
+*A "Hello World" OBDA model.
+
+Before starting make sure you have successfully installed and are able to run Protege 4.
+
+=== Database setup === #db-setup
+
+Now we give a very brief guide to setup postgresql to be used with our tools. Note that you don't need to follow this steps if you already have a running PostgreSQL, DB2 or Oracle installation that is accessible through TCP/IP.
+
+#Download the latest PostgreSQL distribution for your own platform. You can find binary distributions information at http://www.postgresql.org/download For Windows users the binaries offered at the official PostgreSQL site are best. If you are on Linux use your distros package manager to install the latests binaries. If you are using Mac OS X we recommend to install using either MacPorts (a guide [http://shifteleven.com/articles/2008/03/21/installing-postgresql-on-leopard-using-macports here]) or using one of the 1-click packages that are available (e.g., [http://www.postgresqlformac.com/ PostgreSQL for Mac] or [http://www.kyngchaos.com/software:postgres KyngChaos PostgreSQL].
+#Setup PostgreSQL to accept incoming TCP/IP connections. PostgreSQL comes with rather restricted security and allows no outside connections. In order to avoid any issues we need to enable them. This amounts to finding and editing parameters in the main configuration files, postgresql.conf and pg_hba.conf. 
+###Find the file postgresql.conf (normally in the main folder of your installation setup) and open it with any simple text editor (e.g., textedit, notepad, gedit, etc.).
+###Locate the line that read as follows:
+
+<pre>
+listen_addresses='localhost'
+</pre>
+
+And modify to be as follows:
+
+<pre>
+listen_addresses='*'
+</pre>
+###Find the file pg_hba.conf (normally in the same location as postgresql.conf), and open it with the same editor.
+###Append the following line to the end of the file to tell postgres to accept connections from any tcp/ip host using user authentication:
+<pre>
+host all all 0.0.0.0/0 md5
+</pre>
+
+#Save all changes and restart the server (or restart the computer).
+
+
+=== OBDA and Mastro-i plugin setup === #obda-setup
+
+==== Requirements ==== 
+ 
+#Java 1.6 Your system must be ready to run java applications, i.e., you need to be able to go into the console and execute the "java" command. If you haven't done so, please follow [http://www.java.com/en/download/manual.jsp these] instructions.
+#You will need to have a working copy of Protege 4.0 installed in your system. If you haven't done so, you can find download links and instructions on how to setup Protege 4 [http://protegewiki.stanford.edu/index.php/Protege-OWL_4_FAQ#How_do_I_install_Protege-OWL.3F here]. If you are new to Protege 4 we also recommend browsing trough the [http://protegewiki.stanford.edu/index.php/Protege4UserDocs#Protege-OWL_Editor Protege 4 documentation].
+
+==== Installing the plugins ====
+#First step is to download the plugins JAR files from the OBDA@FUB [http://www.yahoo.com download link] and from QuOnto's [http:// download repository].
+ 2. Put the downloaded jar files in the plugins folder of your Protege 4 installation.
+ 3. Start protege. Note that you can start protege clicking in the icon put in your system by the Protege installer, however, we recommend starting protege using the <tt>run.sh</tt> or <tt>run.bat</tt> files since this will allow you to see debugging messages in case there are problems.
+
+=== "Hello World" OBDA model === #hello-world
+
+Now we will create a simple OBDA model so that we can query it using Quonto and the OBDA plugins. 
+
+#Download and setup the database schema for the hello world example [http:// here]. This .sql file is a [http://www.postgresql.org/docs/8.1/interactive/backup.html#BACKUP-DUMP plain text dump] that you will need to restore into your own PostgreSQL installation. Instructions on how to restore a database dump with postgres can be found [http://www.postgresql.org/docs/8.1/interactive/backup.html#BACKUP-DUMP here]. Another option for interacting with your PostgreSQL database is using the [http://www.pgadmin.org/ pgAdmin] application which includes facilities to [http://www.pgadmin.org/docs/1.8/using.html easily restore backups].
+#Create a new ontology.
+#Define a class, and object property and a datatype property.
+#Enable the OBDA tab.
+#Define a new data source pointing to your database. Test your connection.
+#Create mappings for the newly defined class and properties.
+#Verify your SQL queries.
+#Save your model.
+
+We have finished setting up the model, now we will query our model using Mastro-i.
+
+#Classify using Mastro-i.
+#Enable the ABox query tab.
+#In the query pane, query for the content of all the entities as follows.
+
+
+
+
+{{TracNotice|{{PAGENAME}}}}

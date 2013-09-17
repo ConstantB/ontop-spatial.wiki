@@ -1,0 +1,16 @@
+
+The following is a description of the tools that we use for the development of the OBDALib and related systems.
+
+== Maven ==
+
+== Eclipse and Eclipse plugins ==
+
+#Java Code Test Coverage (see the [http://www.eclemma.org/installation.html instructions]).
+2. ANTLR grammar IDE (go to its [http://antlrv3ide.sourceforge.net/ website] and click on the 'Download/Install' tab for the installation instructions.).
+3. Subclipse (see the [http://subclipse.tigris.org/servlets/ProjectProcess;jsessionid=72228FB3C0CE0F6D856009D59723675C?pageID=p4wYuA instructions]).
+4. Maven for Eclipse (see the [http://m2eclipse.sonatype.org/installing-m2eclipse.html instructions]).
+
+
+
+
+{{TracNotice|{{PAGENAME}}}}

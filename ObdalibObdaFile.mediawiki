@@ -1,0 +1,154 @@
+
+== OBDA File Structure ==
+
+__TOC__
+
+Starting from version 1.7 (build 1599), -ontop- introduces a new format of OBDA text file which users can edit by hand.
+
+An OBDA file in full skeleton:
+<pre>
+[PrefixDeclaration]
+...
+
+[ClassDeclaration] @collection [[
+...
+]]
+
+[ObjectPropertyDeclaration] @collection [[
+...
+]]
+
+[DataPropertyDeclaration] @collection [[
+...
+]]
+
+[SourceDeclaration]
+...
+
+[MappingDeclaration] @collection [[
+...
+]]
+
+[SourceDeclaration]
+...
+
+[MappingDeclaration] @collection [[
+...
+]]
+</pre>
+
+'''*Note''': The <tt>[SourceDeclaration]</tt> and <tt>[MappingDeclaration]</tt> sections are repeatable if users have multiple datasources (as shown in the example above).
+
+\\
+The detail of the specification is as follows:
+
+=== Prefix Declaration ===
+
+This section is the place where users put all the prefix definitions used inside the system.
+
+Keyword header: <tt>[PrefixDeclaration]</tt>
+
+Each prefix is declared by a pair of its identifier (or name) and its URI definition. For example, to have the default prefix, XSD, OWL and RDF prefixes, the prefix declaration will contain:
+<pre>
+[PrefixDeclaration]
+:		http://www.example.org/ontology#
+xsd:		http://www.w3.org/2001/XMLSchema#
+owl:		http://www.w3.org/2002/07/owl#
+rdf:		http://www.w3.org/1999/02/22-rdf-syntax-ns#
+</pre>
+
+'''*Note''': there should be no newlines between each entry or the system will fail to read the declarations.
+
+=== Class, Data Property and Object Property Declaration ===
+
+-ontop- requires all the classes, data properties and object properties that are used in the mapping assertions to be declared in this section.
+
+'''2.1.''' For the class (concept) assertions, the keyword header is <tt>[ClassDeclaration]</tt>
+
+For example:
+<pre>
+[ClassDeclaration] @collection [[
+:Author, :EmergingWriter, :Book, :AudioBook, :E-Book, :IneditedBook,
+:PrintedBook, :Edition, :EconomicEdision, :SpecialEdition, :Editor
+]]
+</pre>
+
+'''2.2.''' For object property (role) assertions, the keyword header is <tt>[ObjectPropertyDeclaration]</tt>
+
+For example:
+<pre>
+[ObjectPropertyDeclaration] @collection [[
+:editedBy, :hasEdition, :writtenBy
+]]
+</pre>
+
+'''2.3.''' For data property (attribute) assertions, the keyword header is <tt>[DataPropertyDeclaration]</tt>
+
+For example:
+<pre>
+[DataPropertyDeclaration] @collection [[
+:dateOfFirstPublication, :dateOfPublication, :editionNumber, :genre, :name, :title
+]]
+</pre>
+
+'''*Notice''' the <tt>@collection[[ ... ]]</tt> flag to indicate the list of entity assertions.
+
+=== Source and Mapping Declaration ===
+
+This last section defines the data connection parameters and the mapping assertions. These two declaration sections are considered as one block where each mapping corresponds to the datasource defined at the beginning. Thus, to define different mappings that map to another datasource, users can add another block of source and mapping declaration subsequently and the system will treat them separately.
+
+Data source declaration keyword header: <tt>[SourceDeclaration]</tt>
+
+This part describes the connection parameters in order to access the database. There are five parameters users have to provide (no newlines should be introduced between each parameter).
+
+For example:
+<pre>
+[SourceDeclaration]
+sourceUri	book-connection
+connectionUrl	jdbc:postgresql://example.org/db/book
+username	jsmith
+password	12345
+driverClass	org.postgresql.Driver
+</pre>
+
+Mapping declaration keyword header: <tt>[MappingDeclaration]</tt>
+
+Each mapping is declared by writing its identifier, target and source and separated by a newline for the next mapping.
+
+For example:
+<pre>
+[MappingDeclaration] @collection [[
+mappingId     Book collection
+target        <"&:;BID_{$id}"> a :Book .
+source        SELECT id FROM books
+
+mappingId     Student list
+target        <"&:;{$fname}_{$lname}"> a :Student .
+source        SELECT 
+                 fname, lname 
+              FROM 
+                 students
+...
+]]
+</pre>
+
+<pre>
+#div class="important"
+Notice that the separator between parameter names and values is TAB instead of SPACE. For example (with whitespace characters visible, i.e., TAB symbol (») and SPACE symbol (•)):
+<pre>
+mappingId»  collection
+target»  »  <"&:;BID_{$id}"> a :Book .
+source»  »  SELECT id FROM books
+
+mappingId»  Student list
+target»  »  <"&:;{$fname}_{$lname}"> a :Student .
+source»  »  SELECT 
+»  »  »  »  •••fname, lname 
+»  »  »  »  FROM 
+»  »  »  »  •••students
+</pre>
+</pre>
+
+
+
+{{TracNotice|{{PAGENAME}}}}

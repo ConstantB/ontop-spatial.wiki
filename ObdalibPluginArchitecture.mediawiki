@@ -1,0 +1,10 @@
+
+== Architecture ==
+
+__TOC__
+
+''Put description about the architecture here.''
+
+
+
+{{TracNotice|{{PAGENAME}}}}

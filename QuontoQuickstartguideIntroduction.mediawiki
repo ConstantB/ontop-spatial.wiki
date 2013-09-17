@@ -1,0 +1,15 @@
+
+== Introduction ==
+
+*What is OBDA
+*What is Mastro
+*Ontology, mappings and queries
+
+Sample image
+
+[[Image(wiki:QuontoQuickstartguideIntroduction:QuontoquickstartGuideImage.png)]]
+
+
+
+
+{{TracNotice|{{PAGENAME}}}}

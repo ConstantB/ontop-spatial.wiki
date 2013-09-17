@@ -1,0 +1,53 @@
+
+== Managing Data Sources ==
+[[QuontoQuickstartguideConfiguration| << Prev]] - [[QuontoQuickstartguide| Index]] - [[QuontoQuickstartguideMappings| Next >>]]
+
+The capability of managing data sources is one of the most important features in OBDA, as data sources store data used by the system to build the estensional level of the ontology. In this section we explain how a data source can be created and connected to the ontology.
+
+=== Creating a new Data Source ===
+
+Before creating mappings linking data to ontology classes and properties, the users first need to create '''data sources'''. To this aim in the OBDA tab there are two panels: the ''Datasource selector'' panel and the ''Datasource parameter editor'' panel. The first allows the creation and managing of several data sources whereas the second allows the editing of the connection parameters for each data source. The connection to the data sources is based on [http://java.sun.com/docs/books/tutorial/jdbc/index.html JDBC]
+
+[[Image(1-add-new.png)]]
+
+To create a new data source, in the ''Datasource selector panel'' click on the '''Add a new datasource''' button: the system will ask for the name of the new data source, that must be unique, and will create a new data source with the given name. 
+
+[[Image(2-data-source-id.png)]]
+
+The newly created source must be associated to an active ontology, already loaded into Protege.
+
+[[Image(3-ontology-selection.png)]]
+
+Once the data source has been created, the user must supply the corresponding parameters in the Datasource parameter editor panel. In detail the user shall provide the following parameters:
+
+*'''JDBC URL''': the URL to use for the JDBC connection to the database
+*'''Database name''': the name of the database the connection refers to
+*'''Database username''': the username to use for the JDBC connection
+*'''Database password''': the password to use for the JDBC connection
+*'''JDBC Driver''': the JDBC driver class to use to instantiate the database connection
+
+Referring to the books example, the parameters to provide are the following
+
+[[Image(4-source-parameters.png)]]
+
+=== Testing the data source connection ===
+
+In order to test the newly created data source, move to the RDBMS source schema inspector tab, select the data source and click the Refresh button, if all the parameters are correct, a list of the tables available in the database will appear in the Relations pane. Due to the JDBC driver used for the specific data source, the Row count column may not be correctly populated, and may only show the '??' symbol.
+
+[[Image(5-data-source-inspector.png)]]
+
+By selecting one of the tables in the Relations pane, a detailed description of the selected table will appear in the Columns pane.
+
+[[Image(6-table-details.png)]]
+
+=== Directly Querying of data sources ===
+
+In the SQL query interface tab, is possible to directly pose queries to the source: type in a query in the SQL Query text field and press the Execute button: the answer to the query will appear in the pane below. As we will show in the following, such feature might be used to test mappings body queries before creating the mapping assertions.
+
+[[Image(7-direct-query.png)]]
+
+[[QuontoQuickstartguideConfiguration| << Prev]] - [[QuontoQuickstartguide| Index]] - [[QuontoQuickstartguideMappings| Next >>]]
+
+
+
+{{TracNotice|{{PAGENAME}}}}

@@ -1,0 +1,29 @@
+
+== Frequently Asked Questions ==
+
+==== Can I use the -ontop- components freely ====
+You can use '''-ontop-''' freely for non-profit use. If you need a license for for-profit use contact the authors.
+
+If you plan on benchmarking Quest for publication purposes we require that you contact the authors.
+
+==== Is it also open source? ====
+**Yes! ** However, we are tidying the code right now before publishing to the community.
+
+==== Which Protégé version does the plugin support? ====
+Now the plugin is compatible with the new Protege 4.1
+
+==== When does the new version regularly release? ====
+We tried to release the new version every 3-4 months. You can see our milestone and status here: https://babbage.inf.unibz.it/trac/obdapublic/roadmap
+
+==== What is the current version? ====
+Current version is 1.7-alpha-b1529
+
+==== I would like to contribute. Where do I sign in? ====
+Join our development mailing list by sending us an email to <tt>Obdalib-development-request@inf.unibz.it</tt> with title "Subscribe" in the email subject. 
+
+==== Bug report ====
+Please report the bug to us at the obdalib-development mailing list, we will add it to our ticket system and have it fix by the next release.
+
+
+
+{{TracNotice|{{PAGENAME}}}}

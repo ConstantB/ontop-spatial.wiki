@@ -1,0 +1,37 @@
+
+== Compiling with Eclipse ==
+
+These are the instructions to setup an Eclipse workspace to be able to compile and run the OBDALib, OWLAPI-OBDALib-bindings and OBDA for Protege 4 projects from Eclipse 3.4 and above. After following these instructions you should be ready to start coding on top of these libraries.
+
+#Install SVN for Eclipse. Follow the instructions http://subclipse.tigris.org/
+
+2. Setup Protege 4 in your Eclipse workspace. Follow the instructions http://www.cs.man.ac.uk/~iannonel/eclipseSetup/eclipseSetupMain.html and make sure you are able to run Protege 4 from within Eclipse before proceeding.
+
+3. Checkout the following projects with the SVN checkout wizard:
+
+<pre>
+http://babbage.inf.unibz.it/krdb/obda/obdalib/inf.unibz.it.obda.api/trunk
+http://babbage.inf.unibz.it/krdb/obda/obdalib/inf.unibz.it.obda.owlapi/trunk
+http://babbage.inf.unibz.it/krdb/obda/obdalib/inf.unibz.it.obda.protege4.obdaplugin/trunk
+</pre>
+
+4. Update the linked source folders in the obdalib-protege4 project using the local paths of the previously checked out projects. For doing this one can either remove the existing linked folders and add them again using the right paths or replace the paths in the .project file of the obdalib-protege4 project in the Eclipse workspace. The recommended way is editing the .project files (remember to close Eclipse before doing so).
+
+At the end there have to be three linked folders. One to the source folder of the obdalib project, one to the source folder of the obdalib-owlapi project and one to the lib folder of the obdalib project.
+
+5. Create a new Eclipse Launch file. Select the Protege4 project and choose <tt>org.eclipse.core.runtime.adaptor.EclipseStarter</tt> as main class.
+
+6. Add <tt>-Dorg.protege.plugin.extra="${workspace_loc:obdalib-protege4}/bin"</tt> to the virtual machine arguments of the Eclipse Launch Configuration for Protege 4. Go to "working directory", select "other" and put <tt>${workspace_loc:protege4/build/dist/equinox</tt>} in the textfield. 
+
+Also check whether the three projects appear in the the Source Tab of the Launch Configuration, if not add them.
+
+7. Launch Protege4
+
+8. If everything worked fine one can now select two new tabs, the OBDA Tab and the ABox Query Tab.
+ 
+Complete....
+ 	  	 
+
+
+
+{{TracNotice|{{PAGENAME}}}}

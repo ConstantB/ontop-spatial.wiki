@@ -1,0 +1,103 @@
+
+
+<pre>
+#div class="important"
+Please not that this page has been deprecated, please go to our [https://babbage.inf.unibz.it/trac/obdapublic/wiki/ Main index] for more recent material.
+</pre>
+
+
+== Installation ==
+[[QuontoQuickstartguide| Index]] - [[QuontoQuickstartguideConfiguration| Next >>]]
+
+We will now go through the steps needed to have a running environment for creating and querying ontologies with mappings with Quonto and the OBDA Plugin. We will also setup a small scenario that will be used later sections of this guide to show the main concepts of OBDA and the features of the Quonto reasoner and OBDA Plugin.
+
+'''Content'''
+#Database setup. 
+#Setting up the sample scenario
+#Installing the Quonto and OBDA Plugins
+#Testing your installation
+
+=== Database setup === #db-setup
+
+Now we give a very brief guide to setup PostgreSQL to be used with our tools. 
+
+'''Note''': You don't need to follow this steps if you already have a running
+installation of any of the DBMS supported by the system. At the moment these include PostgreSQL, DB, Oracle or MySQL. Note that MySQL has several bugs and design issues that limit it's use with our tools for which we discourage using this DBMS. Please see QuontoKnownissues for more information.
+
+#Download the latest PostgreSQL distribution for your own platform. You can find binary distributions information at http://www.postgresql.org/download For Windows users the binaries offered at the official PostgreSQL site are best. If you are on Linux use your distros package manager to install the latests binaries. If you are using Mac OS X we recommend to install using either MacPorts (a guide [http://shifteleven.com/articles/2008/03/21/installing-postgresql-on-leopard-using-macports here]) or using one of the 1-click packages that are available (e.g., [http://www.postgresqlformac.com/ PostgreSQL for Mac] or [http://www.kyngchaos.com/software:postgres KyngChaos PostgreSQL].
+ 
+ === Enabling TCP/IP connections ===
+ 
+ You might need to enable incomming TCP/IP connections in your system. If you do follows the next steps.
+ 
+#Setup PostgreSQL to accept incoming TCP/IP connections. PostgreSQL comes with rather restricted security and allows no outside connections. In order to avoid any issues we need to enable them. This amounts to finding and editing parameters in the main configuration files, postgresql.conf and pg_hba.conf. 
+###Find the file postgresql.conf (normally in the main folder of your installation setup) and open it with any simple text editor (e.g., textedit, notepad, gedit, etc.).
+###Locate the line that read as follows:
+
+<pre>
+listen_addresses='localhost'
+</pre>
+
+And modify to be as follows:
+
+<pre>
+listen_addresses='*'
+</pre>
+###Find the file pg_hba.conf (normally in the same location as postgresql.conf), and open it with the same editor.
+###Append the following line to the end of the file to tell postgres to accept connections from any tcp/ip host using user authentication:
+<pre>
+host all all 0.0.0.0/0 md5
+</pre>
+
+#Save all changes and restart the server (or restart the computer).
+
+==== Setting up the sample scenario ====
+
+Download and restore the database schema for the books example available [attachment:example-books.zip:wiki:QuontoQuickstartguide here]. This <tt>.sql</tt> file is a [http://www.postgresql.org/docs/8.1/interactive/backup.html#BACKUP-DUMP plain text dump] that you will need to restore into your own PostgreSQL installation. 
+
+To do this first locate the <tt>psql</tt>  or <tt>psql.exe</tt> executable for your postgresql installation. This is normally in the <tt>bin</tt> folder inside the location where you installed postgres (e.g., <tt>C:\Program Files\\PostgreSQL</tt>). Open a command line and do as follows:
+
+#<tt>cd 'C:\Program files\PostgreSQL\bin'</tt>
+ 2. <tt>psql -h localhost -U postgres -W < c:\example.sql</tt>
+ 
+ This will start the restore process. It will ask you for your password two times. By the end of the execution the schema and the data of the example database will be in your database. Remember to replace the path to example.sql to the appropriate location.
+ 
+Detailed instructions on how to restore a database dump with postgres can be found [http://www.postgresql.org/docs/8.1/interactive/backup.html#BACKUP-DUMP here]. 
+
+=== OBDA and Mastro-i plugin setup === #obda-setup
+
+==== Requirements ==== 
+ 
+#Java 1.6 Your system must be ready to run java applications, i.e., you need to be able to go into the console and execute the "java" command. If you haven't done so, please follow [http://www.java.com/en/download/manual.jsp these] instructions.
+#A working copy of Protege 4.0 installed in your system. You can find download links and instructions on how to setup Protege 4 [http://protegewiki.stanford.edu/index.php/Protege-OWL_4_FAQ#How_do_I_install_Protege-OWL.3F here]. If you are new to Protege 4 we also recommend browsing trough the [http://protegewiki.stanford.edu/index.php/Protege4UserDocs#Protege-OWL_Editor Protege 4 documentation].
+
+==== Installing  and updating the plugins ====
+
+To install the Quonto and OBDA Plugins do as follows:
+
+#First step is to extract the archive you downloaded in a local folder
+ 2. Put the extracted jar files in the <tt>plugins</tt> folder of your Protege 4 installation.
+ 3. Start protege. Note: we recommend starting protege using the <tt>run.sh</tt> or <tt>run.bat</tt> from the protege folder instead of only running the executable. Doing so will allow you to see debugging messages in case there are problems.
+ 
+To update the plugins simply remove the old <tt>jar</tt> files and replace them with the new ones.
+ 
+
+=== Testing the installation ===
+
+To test the installation do as follows:
+ 
+#Extract the ''books'' scenario into a folder.
+#Start protege and open the <tt>books.owl</tt> file located in the folder
+ where you extracted the files.
+#Verify that the protege menu bar contains the '''QuOnto''' menu. <br>
+[[Image(setup2.png)]]
+ 4. Verify that the Protege's ''Tabs'' menu contains the '''OBDA''' tab. <br>
+[[Image(setup1.png)]]
+ 5. Select the 3 Tabs and verfiy that they were added to the main view of Protege. <br>
+[[Image(setup3.png)]]
+
+[[QuontoQuickstartguide| Index]] - [[QuontoQuickstartguideConfiguration| Next >>]]
+
+
+
+{{TracNotice|{{PAGENAME}}}}

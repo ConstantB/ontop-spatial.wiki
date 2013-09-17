@@ -1,0 +1,28 @@
+
+== Keyboard Shortcut ==
+
+=== Windows, MacOS ===
+{| border=1 class="simple"
+!'''Keybord keys'''
+! '''Action''' 
+|- 
+|  <tt>Ctrl+R</tt> 
+|  Start reasoner 
+|- 
+|  <tt>Ctrl+S</tt> 
+|  Save file 
+|- 
+|  <tt>Space</tt> (when a mapping is selected) 
+|  Open mapping editor 
+|- 
+|  <tt>Delete</tt> (when a mapping is selected) 
+|  Remove a mapping 
+|- 
+|  <tt>Ctrl+Enter</tt> or <tt>Alt+X</tt> 
+|  Execute query 
+|}
+
+
+
+
+{{TracNotice|{{PAGENAME}}}}

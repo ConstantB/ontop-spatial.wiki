@@ -1,0 +1,20 @@
+
+=== Current language ===
+
+Quest supports [http://www.w3.org/TR/2008/WD-owl2-profiles-20081008/#OWL_2_QL OWL 2 QL] with some restrictions. We allow all OWL2QL subclass assertions except those involving negation.
+
+In general we disallow for:
+
+OWL 2 QL supports the following axioms, constrained so as to be compliant with the mentioned restrictions on class expressions:
+*class expression disjointness (<tt>DisjointClasses</tt>)
+*disjoint properties (<tt>DisjointObjectProperties</tt> and <tt>DisjointDataProperties</tt>)
+*symmetric properties (<tt>SymmetricObjectProperty</tt>)
+*<tt>DifferentIndividuals</tt>
+
+Most of these restrictions are relatively easy to lift and we will remove them very soon.
+
+
+
+
+
+{{TracNotice|{{PAGENAME}}}}

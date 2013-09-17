@@ -1,0 +1,16 @@
+
+== Technical Notes ==
+
+__TOC__
+
+=== Architecture ===
+
+''Write the description here''
+
+=== Interaction with Protégé and Reasoner ===
+
+''Write the description here''
+
+
+
+{{TracNotice|{{PAGENAME}}}}

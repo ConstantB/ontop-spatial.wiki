@@ -1,0 +1,9 @@
+
+== Quest Reasoner Known Issues ==
+
+[[TicketQuery(version=1.7&status=new|assigned|reopened&component=quest-core|quest-core-jdbc|quest-core-repositories|quest-core-rewriter|quest-core-sqlgeneration|quest-core-unfolder|quest-db|quest-owlapi2|quest-owlapi3|quest-sesame)]]
+
+
+
+
+{{TracNotice|{{PAGENAME}}}}

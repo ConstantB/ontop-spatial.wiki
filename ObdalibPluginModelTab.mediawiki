@@ -1,0 +1,139 @@
+
+__TOC__
+
+The main tab in '''-ontopPro-''' is the OBDA Model tab. The tab can be enabled using the menu item '''Window -> Tabs -> OBDA Model'''.
+
+== Datasources Selector ==
+
+The Datasources Selector is the first sub-tab of the OBDA Model tab. Using this tab you will be able to manage data source declarations. Your OBDA model will consists of one or more data source declarations. All sources must be JDBC data sources and you must provide the usual JDBC connection parameters for them: 
+
+- The JDBC URL string. 
+- The database username,
+- The database password, and 
+- The JDBC driver.
+
+Making a source declaration requires you to click the "new..." button and enter the parameters. Once the information is filled you may use the "Test Connection" button to check that the system can establish a connection to the database. Make sure the connection is correct before querying using Quest.
+
+<pre>
+#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' To become familiar with JDBC Drivers or JDBC connections please read the information we have in the [[ObdalibPluginJDBC| JDBC page]].
+</pre>
+
+<pre>
+#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' You can have access to non-relational data bases, e.g., '''XML, CSV, Excel, etc'''., by means of data federation tools, e.g., Teiid (see our tutorial), or JDBC bridges (e.g., the JDBC-ODBC bridges, and [http://www.javaprogrammingforums.com/jdbc-database-tutorials/356-how-connect-excel-spreadsheet-using-jdbc-java.html Excel ODBC]). Note that performance in these configuration will depend on the execution performance of the source of your choice.
+</pre>
+
+[[Image(obda-model-tab.png, 600px, margin-left=20)]]
+
+== Mapping Manager ==
+
+[[Image(obda-mapping-tab.png, 600px, margin-left=20)]]
+
+The Mapping Manager is where you will spent most time. Using the Mapping manager you can create and manage the mappings for your datasources. 
+
+
+<pre>
+#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' Here we only describe the functionality of '''-ontopPro-''' w.r.t. declaring sources and mappings. For a full description of the syntax and meaning of mappings [[ObdalibObdaTurtlesyntax| see our document on mappings]]. 
+</pre>
+
+=== Creating a new mapping ===
+
+All mappings are composed by an ID, the target and the source.
+
+[[Image(mapping-component.png, margin-left=20)]]
+
+To create a new mapping for a data source simply select the data source and click the "Create Mapping" button. This will display the following dialog:
+
+  [[Image(modify-mapping.png, 400px, margin-left=20)]]
+
+Using this dialog you can edit all the components of the mapping. You may also test the SQL query you want to use for your mapping.
+
+Note that the dialog will not allow you to write a '''wrong''' mapping, meaning that the syntax of the target template is wrong or if the target template refers to classes or properties that are not defined in the ontology. Note that the dialog will not validate the SQL query automatically.
+
+<pre>
+#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' You may use the shortcut <tt>CONTROL + ENTER</tt> instead of clicking the '''Accept''' button and <tt>CONTROL + T</tt> to test the SQL query.
+</pre>
+
+'''Updating/Editing/Modifying a mapping''': An existing mapping can be updated by double clicking on it, or selecting it and pressing the space bar.
+
+=== Prefixes ===
+
+When creating mapping you can use full URI's templates or abbreviated ones using prefix definitions, by default the mapping editor gives you the following prefixes:
+
+<pre>
+xsd:     http://www.w3.org/2001/XMLSchema#
+rdf:     http://www.w3.org/1999/02/22-rdf-syntax-ns#
+rdfs:    http://www.w3.org/2000/01/rdf-schema#
+:      YOUR_ONTOLOGYS_BASE_URI
+</pre>
+
+Note that the default prefix (:) is always pointing to your ontology's base URI as defined by Protege. In addition to these prefixes you may define any other prefixes in Protege's prefix manager tab, all of these will be available for you to use in your mappings. 
+
+=== Context menu ===
+
+A '''right click''' over the mapping list will bring out a list of operations that you can execute over your. Included in these operations are:
+*'''Validate SQL''' This will validate the SQL queries in each of the selected mappings by executing each of them. A summary of the execution of the queries will be shown in the end. Note that the execution will be limited to make sure only one tuple is returned, however, this operation may take some time.
+
+  [[Image(validate-sql.png, 400px, margin-left=20)]]
+
+*'''Execute SQL''' This will open a new dialog where the result of executing the SQL query of the selected mapping will be displayed.
+
+=== Managing mappings ===
+
+'''Deleting mappings:''' To delete a mapping(s) you should select it and click <tt>BACKSPACE</tt> or <tt>DEL</tt>. Note that there is no undo function for this operation.
+
+'''Copying a mapping:''' Sometimes it is convenient to duplicate a mapping, for example, when you want to create a new mapping that is a variation of an existing mapping. To do this, simply select the mapping you want to copy and click the "Copy" button. This will add the new mapping with a fresh id to the bottom of the list. 
+
+<pre>
+#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+'''TIP:''' You may '''select multiple mappings''' using the usual shortcuts (CONTROL + CLICK, SHIFT + CLICK).
+</pre>
+
+=== Searching and browsing ===
+
+When the list of mappings becomes large it may become difficult to manage. To ease this situation we offer '''browse''' and '''search''' functionality through '''filters'''. 
+
+A '''filter''' is an expression that indicates which mappings to show. There are six types of filters:
+*'''Text Filter''': Matches the given string to the text in the mapping id,  target query or source query (Expression: '''text''').
+*'''Target String Filter''': Matches the given string only in the target template (Expression: '''target''').
+*'''Source String Filter''': Matches the given string only in the source query (Expression: '''source''').
+*'''Function Filter''': Matches the given string only in the URI templates of your mappings (Expression: '''funct''').
+*'''Predicate Filter''': Matches the given string only in the Classes and Properties of the mappings (Expression: '''pred''').
+*'''ID Filter''': Matches the given string to the mapping id (Expression: '''id''').
+
+'''Browsing''': If you want to browse mappings for specific Classes or Properties, you may use the Class and Property views on the sides of the tab. Clicking on these tabs will automatically add a filter string to the filter field. If you '''check the Enable filter''' checkbox you will see that the filter gets automatically applied.
+
+[[Image(model-browse.png, 600px, margin-left=20)]]
+
+'''Searching'''. More sophisticated search is possible by creating the filter string manually. It is possible to put more than one search keyword by separating them using a comma. Users can also combine different filters to create a narrow result by separating them using a semi-colon. Use the check box "Apply Filters" to disable/enable this filtering feature.
+
+Examples:
+<pre>
+*To find arbitrary string in the mapping list (the '''text''' expression is optional here).
+book, editor
+
+*To find mappings that has a mapping <tt>id</tt> "Book"
+id:Book
+
+*A combination of different filters.
+book, author; pred:name
+</pre>
+
+=== Ontology events ===
+
+'''-ontopPro''' is aware of the changes you make to your ontology, since some of these affect your mappings. In particular, '''ontopPro''' listens to the following event:
+*'''Class/Property elimination'''. If you delete a Class or Property from your ontology, all the triple patterns in the target templates of your mappings that involve that Class or Property will be deleted too. Note that if as a consequence, the target template becomes empty, the affected mapping(s) will be completely removed.
+*'''Refactoring - Entity renaming'''. If you rename one or more entities in the ontology, all triple patterns in the target template of your mappings will be automatically updated.
+
+== SQL Query Interface ==
+
+Last, we also provide you with a tab where you can execute SQL queries over your database, directly. 
+
+[[Image(obda-sql-query-tab.png, 600px, margin-left=20)]]
+
+
+
+{{TracNotice|{{PAGENAME}}}}

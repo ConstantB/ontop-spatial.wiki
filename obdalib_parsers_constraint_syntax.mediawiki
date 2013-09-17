@@ -1,0 +1,88 @@
+
+== Data Constraints ==
+
+There are four types of data constraints supported by the API:
+#Check constraint,
+2. Unique constraint,
+3. Foreign key constraint,
+4. Primary key constraint.
+
+=== Check Constraint ===
+
+The syntax follows this rule:
+
+<pre>
+table_name 'CHECK' ($var op {$var|CONSTANTS}) {, ($var op {$var|CONSTANTS}) ...}
+</pre>
+
+A check constraint uses a keyword "check" (case insensitive) that applies to a <tt>table_name</tt> exists in the data source. The constraint works by defining one or more conditional statements that consist of a variable, an operator and a range.
+
+*A variable is a property in the table schema.
+*An operator: "<", ">", "=", "<=", ">=".
+*A range can be another variable or a constant. The API supports three kinds of constant, i.e., a string constant (enclosed by quotes), a numerical constant and a boolean constant (<tt>true</tt> or <tt>false</tt>).
+
+For example:
+
+<pre>
+Employee CHECK ($position = "Staff"), ($age < 30)
+</pre>
+
+=== Unique Constraint ===
+
+The syntax follows this rule:
+
+<pre>
+table_name 'UNIQUE' ($var {, $var ...})
+</pre>
+
+A unique constraint uses a keyword "unique" (case insensitive) that applies to a <tt>table_name</tt> exists in the data source. The constraint defines which one or more variables have a non-identical value (thus, unique).
+
+For example:
+
+<pre>
+Employee UNIQUE ($id, $tax_code)
+</pre>
+
+The example means that the employees have their own ID and tax code number, and no one has the same value for both properties.
+
+=== Foreign Key Constraint ===
+
+The syntax follows this rule:
+
+<pre>
+t1=table_name ($var {, $var ...}) 'REFERENCES' t2=table_name {($var {, $var ...})}
+</pre>
+
+The foreign key constraint uses a keyword "references" (case insensitive) that applies to two tables, <tt>t1=table_name</tt> and <tt>t2=table_name</tt>. The constraint defines the link between the two tables which is explicitly stated by the variables. Note that, in the second table, it is an optional to put the variable if both tables use the same property name.
+
+For example:
+
+<pre>
+Employee ($id) REFERENCES Department ($employee_id)
+
+Employee ($tax_code) REFERENCES Payroll
+</pre>
+
+The first examples shows that the table <tt>Employee</tt> and <tt>Department</tt> is linked together by the employee ID number that this property is known as the <tt>id</tt> and <tt>employee_id</tt>, respectively. The second example assumes both tables use the same property name called <tt>tax_code</tt> to create the link.
+
+=== Primary Key Constraint ===
+
+The syntax follows this rule:
+
+<pre>
+table_name 'PRIMARY KEY' ($var {, $var ...})
+</pre>
+
+The primary key constraint uses a keyword "primary key" (case insensitive) that applies to a <tt>table_name</tt>. The constraint defines the primary key that is used in the table.
+
+For example:
+
+<pre>
+Employee PRIMARY KEY ($id)
+</pre>
+
+== Creating a Data Constraint ==
+
+
+
+{{TracNotice|{{PAGENAME}}}}
