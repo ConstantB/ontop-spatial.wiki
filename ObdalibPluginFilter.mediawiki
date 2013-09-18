@@ -11,10 +11,9 @@ There are six types of filter in which each has a expression word.
 
 The filter works by typing the expression followed by the search keywords in the given text field. It is possible to put more than one search keyword by separating them using a comma. Users can also combine different filters to create a narrow result by separating them using a semi-colon. Use the check box "Apply Filters" to disable/enable this filtering feature.
 
-<pre>
-#div class="important" 
+<blockquote>'''
 Since version 1.7, the filter panel is located at the bottom of Mapping Manager tab.
-</pre>
+'''</blockquote>
 
 Examples:
 

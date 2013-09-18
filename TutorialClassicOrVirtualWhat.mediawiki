@@ -4,10 +4,9 @@ So far we have talked about OBDA models and practiced querying these models on-t
 == Virtual OBDA ==
 
 
-<pre>
-#div style="text-align: center;"
+<blockquote>'''
 [[attachments/TutorialClassicOrVirtualWhat/virtual-obda.png]]
-</pre>
+'''</blockquote>
 
 Virtual OBDA is the ''holy grail'' of data access and data integration with ontologies. In this architecture, data sources and data are ''sacred'', the sources cannot be manipulated, the '''data cannot be replicated''' or preprocessed and can only be accessed at query-time. Updates in the data in the source should be reflected immediately in the OBDA system. Changes in the structure of the source are also simple to handle, they only require updates to the mappings of the OBDA model. Space is use optimally, there is no duplication or redundancy, and the OBDA layer works on top of the real sources. All these features make the virtual OBDA an extremely dynamic and flexible architecture.
 
@@ -19,10 +18,9 @@ Systems that allow for a virtual OBDA architecture often resource to query rewri
 
 == Classic OBDA ==
 
-<pre>
-#div style="text-align: center;"
+<blockquote>'''
 [[attachments/TutorialClassicOrVirtualWhat/classic-obda.png]]
-</pre>
+'''</blockquote>
 
 Classic OBDA is the architecture that most of us semantic web developers/users are used to. There is an ontology '''with data''' and schema information, and we give it to a reasoner for query answering. The data might have come from a datasource by means of some mappings, or code that extracted it, however, the original source is forgotten. The key aspect of this architecture is that the reasoner is ''disconnected'' from the source, the reasoner takes the data from the source and stores this data in a way that is most suitable for the services provided.
 

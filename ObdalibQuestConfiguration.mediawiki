@@ -3,10 +3,9 @@
 
 The behavior of Quest, the way it deals with data and OBDA models, the optimizations it applies, and every aspect of the query answering process in Quest is configured by the user at initialization time.  Now we list the relevant configuration parameters.
 
-<pre>
-#div class="important"
+<blockquote>'''
 Note that the default configuration that ships with Quest generally offers the highest performance. You should only need to modify the mode in which Quest is working according to your needs, either virtual or classic OBDA modes. Changes in the rest of the parameters should only be done if you are experimenting with the reasoning techniques.
-</pre>
+'''</blockquote>
 
 === General configuration parameters ===
 

@@ -26,10 +26,9 @@ However, we already have the theory to optimize the system in virtual mode [1], 
 
 
 
-<pre>
-#div class="important"
+<blockquote>'''
 '''Benchmarking'''. Please contact the authors if you are going to perform benchmarks with Quest to make sure you are using it in the best possible way. Benchmarking Quest in virtual mode is not advised at the moment since the methods implemented for virtual mode are outdated.
-</pre>
+'''</blockquote>
 
 
 

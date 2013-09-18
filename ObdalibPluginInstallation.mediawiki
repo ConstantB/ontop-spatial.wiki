@@ -24,10 +24,9 @@ If everything went fine you should see a new menu called "OBDA" in Protege, as i
 
 If you are '''updating''' your copy of -ontopPro- simply remove the old version jars and replace them with the new ones.
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 It is recommended to '''start protege using the run.sh or run.bat''' scripts, so that you can see the log messages printed by the plugin. They will help you debug in case of problems.
-</pre>
+'''</blockquote>
 
 == Setting up the JDBC Drivers in Protege ==
 

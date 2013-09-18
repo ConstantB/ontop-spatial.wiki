@@ -37,10 +37,9 @@ Connecting a data source using '''-ontopPro-''' works as follows:
 **Database Password: (blank)
 **Driver class: <tt>org.h2.Driver</tt>
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' To become familiar with JDBC Drivers or JDBC connections please read the information we have in the [[ObdalibPluginJDBC| JDBC page]].
-</pre>
+'''</blockquote>
 
 === Use Cases ===
 
@@ -185,10 +184,9 @@ select distinct ?x ?y where {?x rdf:type :Editor. ?x :name ?y}
 </pre>
 <br>
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''NOTE:''' The value for ?x in these queries is always a URI. This URI was constructed in the way we specified in the "target" of each of the mappings we created in the previous step. In this case we used the Primary Key to create these URIs, however, you are free to use other values. To learn more about URI templates and '''-ontop-''' mappings [[ObdalibObdaTurtlesyntax| see our documentation on mappings]] 
-</pre>
+'''</blockquote>
 
 <pre>
 #html
@@ -229,10 +227,9 @@ select bk_code from [[span(tb_books, style=color:#7E2217)]] where bk_type='A'
 :book/{bk_code}/ a [[span(:AudioBook, style=color:#E9AB17)]] .
 </pre>
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' We exclude the [[span(title, style=font-family:monospace;color:#4AA02C)]] property from this mapping because all the URI's (individuals) created from the rows of this table already have been associated to a title. This is so because of the previous mappings we created in Case 1. We could still add ''name'' to the target of the mapping, however this would be redundant and could introduce inefficiency and is better to avoid it and create mappings with no redundancy.
-</pre>
+'''</blockquote>
 
 * **RE-005**: Present all the author names that are an emerging writer.
 <pre>
@@ -281,10 +278,9 @@ select ed_code,pub_date,n_edt from [[span(tb_edition, style=color:#7E2217)]] whe
 Open the "OBDA Query" tab and use the following SPARQL queries to get the answers to our requirements. 
 
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' The new mappings are treated as axioms by Protege, and hence, for the new mappings to take effect you need to '''synchronize''' them with the reasoner. To do this, click on the reasoners menu item "synchronize reasoner".
-</pre>
+'''</blockquote>
 
 * **RE-004**: Query for all the books that are audio book (5 tuples).
 <pre>
@@ -432,10 +428,9 @@ select distinct ?title ?author ?genre ?edition where {
 3. [attachment:exampleBooks.q exampleBooks.q]. The Q file.
 4. [attachment:books.sql]. The data source.
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' To immediately download the file click on the small "download-arrow" icon instead of clicking the file name.
-</pre>
+'''</blockquote>
 
 
 

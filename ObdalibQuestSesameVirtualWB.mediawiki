@@ -49,11 +49,10 @@ CONSTRUCT {?s ?p ?o}
 WHERE {?s ?p ?o}
 </pre>
 
-<pre>
-#div class="important"
+<blockquote>'''
 '''Important notice''': In Virtual mode RDF data triples are gathered from the data source, hence no addition ('''Add''') is possible!
 Any operation regarding update and removal ('''Update''', '''Remove''' or '''Clear''') of triples is not supported!
-</pre>
+'''</blockquote>
 
 
 

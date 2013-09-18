@@ -1,10 +1,9 @@
 == First steps ==
 
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''HINT:''' [http://www.youtube.com/watch?feature=player_embedded&v=KHtlARfex4c Watch the demonstration video first!]
-</pre>
+'''</blockquote>
 
 The following is a list of tutorials that will introduce you to the core ideas behind OBDA and the main features of '''Quest''' and '''-ontopPro- (the Protege 4.x plugin).
 * [[ObdalibPluginInstallation| Requirements and Installation]]

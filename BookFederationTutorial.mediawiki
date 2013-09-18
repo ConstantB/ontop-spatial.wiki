@@ -19,10 +19,9 @@ These steps will show you how to create a metadata model for our sample database
 5. Create a new Connection Profile by selecting <tt>New...</tt>.
 6. Choose '''PostgreSQL''' as the "Connection Profile Types" and type the value <tt>books</tt> in the "Name" field.
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #FFFF99"
+<blockquote>'''
 '''IMPORTANT:''' The input "Name" field in the Connection Profile MUST follow the target database name. The reason is because the value will become the namespace for each table across different databases.
-</pre>
+'''</blockquote>
 
 7. Select the JDBC driver for PostgreSQL from the selector field. You may add the driver JAR from the external directory. 
 8. Fill in all the connection parameters according to your settings. Perform test connection to ensure the parameters are typed correctly. Select "Finish".

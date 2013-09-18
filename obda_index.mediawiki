@@ -1,9 +1,8 @@
 
 
-<pre>
-#div class="important"
+<blockquote>'''
 Please not that this page has been deprecated, please go to our [https://babbage.inf.unibz.it/trac/obdapublic/wiki/ Main index] for more recent material.
-</pre>
+'''</blockquote>
 
 
 

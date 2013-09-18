@@ -112,10 +112,9 @@ As an exercise, try to create a query that retrieves a student report showing co
 3. [attachment:StudentEnrollment.q StudentEnrollment.q]. The sample queries file.
 4. [attachment:enrollment.sql enrollment.sql]. The data source
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' To immediately download the file click on the small "download-arrow" icon instead of clicking the file name.
-</pre>
+'''</blockquote>
 
 
 

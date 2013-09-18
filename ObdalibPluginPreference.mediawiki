@@ -28,10 +28,9 @@ In some cases you may need to stop Quest to restart it. To stop Quest do as foll
 
 There is a couple of features that is available in Quest but not to the other OWL reasoners. Users can configure some of the features using the preference window: "File" > "Preferences...". In the preference window select "Quest" tab.
 
-<pre>
-#div class="important"
+<blockquote>'''
 '''NOTE:''' Any changes in the configuration require you to restart Quest.
-</pre>
+'''</blockquote>
 
 [[attachments/ObdalibPluginPreference/quest-preference.png| 420px| margin-left=20)]]
 
@@ -45,10 +44,9 @@ Users may enable/disable the reasoning step to gain better performance in specia
 
 *'''Classic RDF Graph mode'''. In this mode, Quest will read individual assertions from the OWL file as well as "extract" individual assertions from the mappings of your OBDA model. 
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 For a full description of '''Virtual and Classic ABox''' mode, please refer to [https://babbage.inf.unibz.it/trac/obdapublic/wiki/ObdalibQuestIntro this document].
-</pre>
+'''</blockquote>
 
 
 

@@ -1,10 +1,9 @@
 
 == MovieOntology scenario ==
 
-<pre>
-#div class="important"
+<blockquote>'''
 '''NOTE:''' Please contact the authors if you would like to use this sample scenario in your publication. 
-</pre>
+'''</blockquote>
 
 The IMDB Movie Ontology is a sample scenario of using controlled vocabulary to semantically describe the movie domain in a OBDA system. The scenario uses IMDB data as its data source which contains comprehensive movie information such as title, genre, director and actor, e.g., "Finding Nemo", "Animation", "Andrew Stanton" and "Alexander Gould".
 

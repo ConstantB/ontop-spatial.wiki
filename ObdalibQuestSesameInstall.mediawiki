@@ -20,15 +20,13 @@ java -jar start.jar
 
 If you need to change the default port, or to you want to increase the memory available for the server ('''recommended for best performance''') you should modify the etc/jetty.xml and jetty.ini files respectively. For more information about Jetty and how to configure/run the web server [http://wiki.eclipse.org/Jetty#Getting_Started:_Download.2C_Install.2C_Run follow this link].
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' Increase your web-server's memory to get the best performance.
-</pre>
+'''</blockquote>
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' Keep in mind that the Jetty webserver and the Sesame workbench are systems that are independent from Quest, and hence we do not provide documentation on them. If you have any issues running the webserver/workbench please also check Jetty and Sesame's documentation.
-</pre>
+'''</blockquote>
 
 == Installing Quest using the prepacked Sesame Workbench ==
 This are the instructions to setup a Quest SPARQL endpoint in an '''existing Web Server''' such as Apache Tomcat (Version 6 only, version 7 seems to be incompatible with Sesame's workbench) or others. This is the second easiest option to install Quest. We have pre-packed Quest into the WAR files of Sesame 2.6.9 and you will simply need to drop this wars into the webapps folder of your web server as follows:

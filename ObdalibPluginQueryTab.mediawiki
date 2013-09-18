@@ -11,10 +11,9 @@ The query tab features include:
 *Ability to display SELECT-type result sets (row-based results)
 *Exporting results as CSV files
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' To know more about the SPARQL features available in Quest please [[ObdalibQuestSparql| see our page on the topic]].
-</pre>
+'''</blockquote>
 
 === Query editor  ===
 

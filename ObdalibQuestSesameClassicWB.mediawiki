@@ -56,10 +56,9 @@ CONSTRUCT {?s ?p ?o}
 WHERE {?s ?p ?o}
 </pre>
 
-<pre>
-#div class="important"
+<blockquote>'''
 '''Important notice''': Any operation regarding update and removal ('''Update''', '''Remove''' or '''Clear''') of triples is not supported!
-</pre>
+'''</blockquote>
 
 
 

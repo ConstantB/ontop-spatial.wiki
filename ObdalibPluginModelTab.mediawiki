@@ -14,15 +14,13 @@ The Datasources Selector is the first sub-tab of the OBDA Model tab. Using this 
 
 Making a source declaration requires you to click the "new..." button and enter the parameters. Once the information is filled you may use the "Test Connection" button to check that the system can establish a connection to the database. Make sure the connection is correct before querying using Quest.
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' To become familiar with JDBC Drivers or JDBC connections please read the information we have in the [[ObdalibPluginJDBC| JDBC page]].
-</pre>
+'''</blockquote>
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' You can have access to non-relational data bases, e.g., '''XML, CSV, Excel, etc'''., by means of data federation tools, e.g., Teiid (see our tutorial), or JDBC bridges (e.g., the JDBC-ODBC bridges, and [http://www.javaprogrammingforums.com/jdbc-database-tutorials/356-how-connect-excel-spreadsheet-using-jdbc-java.html Excel ODBC]). Note that performance in these configuration will depend on the execution performance of the source of your choice.
-</pre>
+'''</blockquote>
 
 [[attachments/ObdalibPluginModelTab/obda-model-tab.png| 600px| margin-left=20)]]
 
@@ -33,10 +31,9 @@ Making a source declaration requires you to click the "new..." button and enter 
 The Mapping Manager is where you will spent most time. Using the Mapping manager you can create and manage the mappings for your datasources. 
 
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' Here we only describe the functionality of '''-ontopPro-''' w.r.t. declaring sources and mappings. For a full description of the syntax and meaning of mappings [[ObdalibObdaTurtlesyntax| see our document on mappings]]. 
-</pre>
+'''</blockquote>
 
 === Creating a new mapping ===
 
@@ -87,10 +84,9 @@ A '''right click''' over the mapping list will bring out a list of operations th
 
 '''Copying a mapping:''' Sometimes it is convenient to duplicate a mapping, for example, when you want to create a new mapping that is a variation of an existing mapping. To do this, simply select the mapping you want to copy and click the "Copy" button. This will add the new mapping with a fresh id to the bottom of the list. 
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''TIP:''' You may '''select multiple mappings''' using the usual shortcuts (CONTROL + CLICK, SHIFT + CLICK).
-</pre>
+'''</blockquote>
 
 === Searching and browsing ===
 

@@ -7,10 +7,9 @@ https://drive.google.com/folderview?id=0B4DXwrYLJ2lvNXlpa3VhR0dxTzA&usp=sharing
 
 In the root folder you will find '''summaries''' and in the subfolders the raw results.
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+<blockquote>'''
 '''UPDATE (DB2 results):''' These results include an extension of those presented in the ISWC papers. In particular now we include results for '''ontop using DB2''' as backend.
-</pre>
+'''</blockquote>
 
 === BSBM and FishMark ===
 
