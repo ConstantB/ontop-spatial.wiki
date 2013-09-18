@@ -3,12 +3,12 @@ __TOC__
 
 Current version [http://ontop.inf.unibz.it/?page_id=11 v1.8] and [[ObdalibPluginChangeLog| change log]]. 
 
-=== Start here ===
+= Start here =
 * [[ObdalibFirstSteps| First steps]] 
 
 * [[ObdalibExamples| Examples]]
 
-=== Using -ontop- ===
+= Using -ontop- =
 
 * [[ObdalibOwlApi| Setup Quest for OWLAPI3]]
 
@@ -22,7 +22,7 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.8] and [[ObdalibPlugin
 
 * [[RunningFromCommandLine| Quest from command line]] 
 
-=== Learning more ===
+= Learning more =
 
 * [[ObdalibQuest| Quest]] 
 
@@ -36,7 +36,7 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.8] and [[ObdalibPlugin
 
 * [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
 
-=== Troubleshooting ===
+= Troubleshooting =
 
 * [[ObdalibIssues| Known Issues]]
 
