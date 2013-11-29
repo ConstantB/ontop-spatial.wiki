@@ -31,8 +31,8 @@ Once we have properly configured the preferences we are ready to start the reaso
 NOTE: Every time you change some preferences or you add or remove some individuals you have to restart the reasoner in order to apply the changes.
 
 === Step 3: Query answering ===
-The '''-ontopPro-''' allows you to send queries to the reasoner, which evaluates them over the in-memory database (H2) created in the previous step. For writing and executing queries we have to switch to the OBDA query tab. You can open it from the menu bar by selecting "OBDA Query" in the Tabs menu item. <tt>Tabs > OBDA Query</tt>.<br>
- 
+The '''-ontopPro-''' allows you to send queries to the reasoner, which evaluates them over the in-memory database (H2) created in the previous step. For writing and executing queries we have to switch to the OBDA query tab. You can open it from the menu bar by selecting "OBDA Query" in the Tabs menu item. <tt>Tabs > OBDA Query</tt>.
+
 The tutorial comes already with a set of predefined queries. However you can also try to define your own queries. A description and examples of the query language can be found [[ObdalibQuestQuerylanguage#Querylanguages | here]].<br>
 
 You can select one the available queries or write your own query. If you write your own query please ensure to include all needed prefix definitions. By hitting the "Attach Prefix" button the plugin gives you a list of currently used prefixes and you can select those, which are contained in you query. Once the query is finished, it can be excuted by hitting the "Execute" button and the returned results will be shwon in the area below. 
