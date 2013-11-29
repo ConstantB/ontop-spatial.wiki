@@ -6,7 +6,7 @@ For enabling connections to your source the JDBC driver must be available in Que
 
 === Virtual mode requirements ===
 
-
+The virtual mode in Quest requires the use of the string concatenation operator. The standard SQL 99 operator is the double bar.
 However not all databases support this operator. We have enabled Oracle's and DB2's concatenation operator in our code. If your database doesn't use the standard operator please contact the authors for support.
 
 
