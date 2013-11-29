@@ -11,6 +11,7 @@
 *Remove? https://github.com/ontop/ontop/wiki/ObdalibD2r
 * part 2? https://github.com/ontop/ontop/wiki/ObdalibDataIntegration
 *Old information in https://github.com/ontop/ontop/wiki/OBDALibFAQ
+*https://github.com/ontop/ontop/wiki/ObdalibPluginPellet
 
 ==Less Important ==
 *What to do? https://github.com/ontop/ontop/wiki/ObdalibPluginInteractions
