@@ -44,11 +44,11 @@ Translations:
 ****** '''OWLObjectExactCardinalityRestriction''' - no translation
 ****** '''OWLObjectMaxCardinalityRestriction''' - no translation
 ****** '''OWLObjectMinCardinalityRestriction''' - translated only in the case where <tt>R min 1 Thing</tt> as ExistentialConceptDescription, or in      the case of <tt>R min 1 OWLDescription</tt>, then translated as     QualifiedExistentialConceptDescription only if the OWLDescription      can be translated into a general concept description excluding       the negation (complement of).
-***'''OWLDataAllRestriction''' - no translation
-***'''OWLDataSomeRestriction''' - no translation 
-***'''OWLObjectAllRestriction''' - no translation
-***'''OWLObjectSomeRestriction''' - translated as ExistentialConceptDescription    in the case of <tt>R some Thing</tt>. Translated as QualifiedExistentialConceptDescription     in the case of <tt>R some OWLDescription</tt> and only if the OWLDescription     can be translated into a general concept description excluding     the negation (complement of).
-***'''OWLValueRestriction<P,V>''' - no translation
+****'''OWLDataAllRestriction''' - no translation
+****'''OWLDataSomeRestriction''' - no translation 
+****'''OWLObjectAllRestriction''' - no translation
+****'''OWLObjectSomeRestriction''' - translated as ExistentialConceptDescription    in the case of <tt>R some Thing</tt>. Translated as QualifiedExistentialConceptDescription     in the case of <tt>R some OWLDescription</tt> and only if the OWLDescription     can be translated into a general concept description excluding     the negation (complement of).
+***'''OWLValueRestriction''' - no translation
 ****'''OWLDataValueRestriction''' - no translation
 ****'''OWLObjectValueRestriction''' - no translation
 
