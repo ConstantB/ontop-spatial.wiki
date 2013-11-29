@@ -27,8 +27,8 @@ In the following we present in a cathegorized manner the remaining open issues t
 </pre> 
 </ol>
 The datatype for variable ?name is rdfs:Literal and the value constant "John" is xsd:string. Both are treated as different datatypes.
-*'''ORDER BY''' doesn't support functions as parameters, accepts variables only.
-   Example:
+*'''ORDER BY''' doesn't support functions as parameters, accepts variables only. Example:
+<ol>
 <pre>
 ##SELECT ...
       ORDER BY str(?o)
@@ -37,12 +37,13 @@ The datatype for variable ?name is rdfs:Literal and the value constant "John" is
    c. SELECT ...
       ORDER BY (?o1 + ?o2)
 </pre>
-*'''FILTER(BOUND)''': does not work in some cases, when reasoning is involved and there are multiple mappings for the left side of Left Join table. Example:
+</ol>
+*'''FILTER(!BOUND)''': does not work in some cases, when reasoning is involved and there are multiple mappings for the left side of Left Join table. Example:
 <pre>
 .....
 ?something a :SomeClass 
 	OPTIONAL { ... conditions ....}
-FILTER (BOUND(..variable from conditions..))
+FILTER (!BOUND(..variable from conditions..))
 .....
 </pre> 
 This will sometimes not work, when SomeClass will have multiple mappings to reason from.
