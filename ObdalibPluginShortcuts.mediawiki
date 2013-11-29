@@ -1,10 +1,9 @@
-
 == Keyboard Shortcut ==
 
 === Windows, MacOS ===
 {| border=1 class="simple"
-!'''Keybord keys'''
-! '''Action''' 
+|'''Keybord keys'''
+| '''Action''' 
 |- 
 |  <tt>Ctrl+R</tt> 
 |  Start reasoner 
