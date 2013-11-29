@@ -111,7 +111,7 @@ Now we will setup the protege4-plugin project in Eclipse so that it has a struct
 #Create linked sources for each source folder of the obdalib subprojects. Follow the instructions bellow.
 #Open the Build Path of the obdalib-protege4 project, go to the '''Source''' tab and make sure that there are no exclusion for the <tt>obdalib-protege4/src/main/resources</tt> source folder. By default all the files are excluded, i.e., remove this and click ok. Do the same for reformulation-core resources. 
 
- We have now a folder, namely <tt>target/classes</tt> inside the obdalib-protege4 project folder that holds all the classes, jars and resources (MANIFEST.MF etc) that are required to form a functional Protege 4 plugin. We can use this folder to create a Run Configuration for eclipse that allows for 'hot code replacement'. To do this, simply update your Protege 4 run configuration so that it also searches for plugins in the <tt>obdalib-protege4/target/classes</tt> folder. Do this as follows:
+We have now a folder, namely <tt>target/classes</tt> inside the obdalib-protege4 project folder that holds all the classes, jars and resources (MANIFEST.MF etc) that are required to form a functional Protege 4 plugin. We can use this folder to create a Run Configuration for eclipse that allows for 'hot code replacement'. To do this, simply update your Protege 4 run configuration so that it also searches for plugins in the <tt>obdalib-protege4/target/classes</tt> folder. Do this as follows:
 
 ==== Creating a run/debug configuration ====
  Once you have setup the workspace and and you see that there are no compilation errors you 
@@ -123,14 +123,16 @@ Now we will setup the protege4-plugin project in Eclipse so that it has a struct
 #Select the new configuration and rename it to ''obdalib-protege4''.
 #:
 #Go to the ''Arguments'' tab in the dialog and replace the current content with:
+<ol start="5">
 <pre>
 -Dosgi.clean=true
 -Dlog4j.configuration=file:log4j.xml
 -Dorg.protege.plugin.extra="${workspace_loc:obdalib-protege4}/target/classes"
 -Xmx2048m
 </pre> 
- 5. '''Optional'''. Go to the ''Source'' tab, click ''Add..'' and add all the projects in the workspace (this will allow you to easily inspect code).
- 6. Click ''Apply'' and ''Run'' or ''Debug''.
+<li>'''Optional'''. Go to the ''Source'' tab, click ''Add..'' and add all the projects in the workspace (this will allow you to easily inspect code).</li>
+<li> Click ''Apply'' and ''Run'' or ''Debug''. </li>
+</ol>
 
 The result of these steps is shown in the following figures:
 
@@ -146,15 +148,12 @@ You can create the links to the source folders in two ways. Try to use the first
 
 This method used a simple java program to create automatically all the src links using the information from obdalib's pom.xml file. The program and the sources to the program can be located [http://www.inf.unibz.it/~rodriguez/files/mvn-e-lnk.jar here] and [http://www.inf.unibz.it/~rodriguez/files/mvn-e-lnk-src.jar here]. Tested on Mac and Windows.
 
-Assuming the path to the obdalib folder is <tt>/workspace/obdalib</tt> (in windows this would be <tt>c:<br>workspace<br>obdalib</tt>
+Assuming the path to the obdalib folder is <tt>/workspace/obdalib</tt> (in windows this would be <tt>c:/workspace/obdalib</tt>)
 
 *Make sure the '''obdalib-protege4''' project is closed.
 *Download the jar 'Maven Eclipse Source Link creator' from [http://www.inf.unibz.it/~rodriguez/files/mvn-e-lnk.jar here] put it in any temporal folder.
 *Execute the command:
-
-<pre>
-java -jar mvn-e-lnk.jar /workspace/obdalib/pom.xml /workspace/obdalib/obdalib-protege4
-</pre>
+*:<pre>java -jar mvn-e-lnk.jar /workspace/obdalib/pom.xml /workspace/obdalib/obdalib-protege4</pre>
 *Open the project again, now the run configuration you made in one of the previous steps should work.
 
 ==== Option 2 ====
