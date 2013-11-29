@@ -197,13 +197,13 @@ The <font color="#E9AB17">EmergingWriter</font> is a sub-class of <font color="#
 
 * '''RE-006''': Present all the date of publication of a special edition.
 {|-
-|select ed_code,pub_date,n_edt from [[span(tb_edition, style=color:#7E2217)]]
+|select ed_code,pub_date,n_edt from <font color="#7E2217">tb_edition</font>
 |-->
-|:edition/{ed_code}/ a [[span(:Edition, style=color:#E9AB17)]] ; [[span(:dateOfPublication, style=color:#4AA02C)]] {pub_date} ; [[span(:editionNumber, style=color:#4AA02C)]] {n_edt} .
+|:edition/{ed_code}/ a <font color="#E9AB17">:Edition</font> ; <font color="#4AA02C">:dateOfPublication</font> {pub_date} ; <font color="#4AA02C">:editionNumber</font> {n_edt} .
 |-
-| select ed_code,pub_date,n_edt from [[span(tb_edition, style=color:#7E2217)]] where ed_type='S'
+| select ed_code,pub_date,n_edt from <font color="#7E2217">tb_edition</font> where ed_type='S'
 | -->
-| :edition/{ed_code}/ a [[span(:SpecialEdition, style=color:#E9AB17)]] .
+| :edition/{ed_code}/ a <font color="#E9AB17">:SpecialEdition</font> .
 |}
 
 '''Step 3: SPARQL queries'''<br> <br>
