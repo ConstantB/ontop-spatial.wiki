@@ -53,7 +53,7 @@ Each prefix is declared by a pair of its identifier (or name) and its URI defini
 xsd:		http://www.w3.org/2001/XMLSchema#
 owl:		http://www.w3.org/2002/07/owl#
 rdf:		http://www.w3.org/1999/02/22-rdf-syntax-ns#
-</p>
+</pre>
 
 '''*Note''': there should be no newlines between each entry or the system will fail to read the declarations.
 
