@@ -1,4 +1,3 @@
-
 __TOC__
 
 The '''OBDA query''' tab allows you to query Quest using SPARQL. 
