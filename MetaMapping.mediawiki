@@ -1,8 +1,23 @@
 == Meta Mapping ==
 Meta Mapping is a feature introduced in -ontop- 1.9. This feature allows users to put variables in the target of mapping without restriction. This implies that class and property names can be loaded from the database dynamically with meta mapping. For example, the following mapping, which was invalid before as a normal mapping, is now a valid meta mapping.
 
+<pre>
+?x rdf:type ?y
+SELECT x, y FROM table
+</pre>
+
 === Syntax of Meta Mappings ===
 The syntax of meta mapping is the same with the normal mapping, except that there is no restriction on the usage of variables. For example, the following two mappings are valid meta mappings.
+<pre>
+mappingId	mapping1
+target	{uri} a :{value}_{code} . 
+source	SELECT value, uri, code FROM table1 where code > 0
+</pre>
+<pre>
+mappingId	mapping2
+target	{uri} :{role}_{code} {value} . 
+source	SELECT value, uri, code, role FROM table1 where code > 0
+</pre>
 
 === Meaning of Meta Mappings ===
 With meta mappings, the class and property names can be constructed from the database, which is similar to the individuals in the normal mapping.
