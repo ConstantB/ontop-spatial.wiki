@@ -1,4 +1,3 @@
-
 == Database Engines ==
 
 Quest supports connections to any JDBC enabled database. '''Only one data source''' is allowed in Quest, if you have an OBDA file in which more than 1 datasources are defined, Quest will generate an exception. For integration of data from multiple databases see the section '''Virtual mode'''
@@ -8,7 +7,7 @@ For enabling connections to your source the JDBC driver must be available in Que
 === Virtual mode requirements ===
 
 {| border=1 class="simple"
-!), however not all databases support this operator. We have enabled Oracle's and DB2's concatenation operator in our code. If your database doesn't use the standard operator please contact the authors for support.
+However not all databases support this operator. We have enabled Oracle's and DB2's concatenation operator in our code. If your database doesn't use the standard operator please contact the authors for support.
 |}
 
 
