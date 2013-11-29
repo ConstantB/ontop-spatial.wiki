@@ -4,7 +4,8 @@
 
 __TOC__ 
 
-The OBDA plugin has a feature to import data from database to OWL file. It is located in the menu bar <tt>OBDA > Create OWL individuals from mappings...</tt>
+The OBDA plugin has a feature to import data from database to OWL file.
+It is located in the menu bar <tt>OBDA > Create OWL individuals from mappings...</tt>
 
 [[attachments/LoadingDataDatabaseToOwl/menu-create-individuals.png| 400px)]]
 
