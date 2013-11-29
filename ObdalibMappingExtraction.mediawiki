@@ -1,4 +1,3 @@
-
 __TOC__ 
 
 == Mapping Extraction ==
@@ -17,8 +16,7 @@ The following example is taken from the [https://www.ebi.ac.uk/chembldb/index.ph
 
 [[attachments/ObdalibMappingExtraction/bootstrap_datasource.png| margin-left=20)]]
 
-After the execution is finished, 
-The user has to make sure that there are no conflicts between the existing (if any) and the inserted vocabulary upon mapping extraction. If so, the ontology and mappings are editable after the extraction, and the problems can be corrected.
+After the execution is finished, the user has to make sure that there are no conflicts between the existing (if any) and the inserted vocabulary upon mapping extraction. If so, the ontology and mappings are editable after the extraction, and the problems can be corrected.
 
 The resulting ontology in an overview looks as follows:
 
