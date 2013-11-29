@@ -1,14 +1,13 @@
-
 == Benchmark Result Views ==
 
 Six views are used to populate the measures used in the result analysis (see table below).
 
-{| border=1 class="simple"
+{| class="wikitable"
 ! 
-!= Number of concept =
-!= Number of join =
-!= Number of tuple =
-!= Number of constant =
+!Number of concept 
+!Number of join 
+!Number of tuple 
+!Number of constant
 |- 
 |  '''View 1''' 
 |   ×  
