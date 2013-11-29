@@ -11,3 +11,4 @@
 *KroQueryanswering
 *KroRdfobda
 *KroXmlsources
+*Check https://github.com/ontop/ontop/wiki/ObdaFileCompatibilityRepair
