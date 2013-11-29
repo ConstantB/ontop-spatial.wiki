@@ -77,8 +77,8 @@ If you observe the query string, it is cluttered with the data organization insi
 # Select the new metadata "bookprices_view.xmi" and select <tt>New Child > Base Table</tt> action. Name the table "tb_prices".
 # Create three new columns: <tt>New Child > Column</tt>
 #* bk_code:int
-#* bk_price:double
- [[attachments/BookFederationTutorial_Part2/teiid-transformation-diagram.png| 500px)]]
+#* bk_price:double 
+[[attachments/BookFederationTutorial_Part2/teiid-transformation-diagram.png| 500px)]]
 # Double-click the table to open the "Transformation Editor" and type:
 <pre>
 SELECT
@@ -92,7 +92,8 @@ FROM
 <pre>
 select * from tb_prices
 </pre>
-  You should get the same result as in the previous.
+
+You should get the same result as in the previous.
 
 === Working with OBDA Plugin ===
 
@@ -105,7 +106,7 @@ Check the Resources section below to compare your work.
 
 === Resources ===
 
-[https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial_Part2/BookFederation-part2_Final.zip BookFederation-part2_Final.zip]: contains an example work.
+[https://github.com/ontop/ontop/wiki/attachments/BookFederationTutorial_Part2/BookFederation-part2_Final.zip BookFederation-part2_Final.zip]: contains an example work.
 
 === References ===
 
