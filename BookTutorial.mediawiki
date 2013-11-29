@@ -197,13 +197,13 @@ The <font color="#E9AB17">EmergingWriter</font> is a sub-class of <font color="#
 
 * '''RE-006''': Present all the date of publication of a special edition.
 {|-
-|select ed_code,pub_date,n_edt from <font color="#7E2217">tb_edition</font>
-|-->
-|:edition/{ed_code}/ a <font color="#E9AB17">:Edition</font> ; <font color="#4AA02C">:dateOfPublication</font> {pub_date} ; <font color="#4AA02C">:editionNumber</font> {n_edt} .
+| <tt>select ed_code,pub_date,n_edt from <font color="#7E2217">tb_edition</font></tt>
+| <tt>--></tt>
+| <tt>:edition/{ed_code}/ a <font color="#E9AB17">:Edition</font> ; <font color="#4AA02C">:dateOfPublication</font> {pub_date} ; <font color="#4AA02C">:editionNumber</font> {n_edt} .</tt>
 |-
-| select ed_code,pub_date,n_edt from <font color="#7E2217">tb_edition</font> where ed_type='S'
-| -->
-| :edition/{ed_code}/ a <font color="#E9AB17">:SpecialEdition</font> .
+| <tt>select ed_code,pub_date,n_edt from <font color="#7E2217">tb_edition</font> where ed_type='S'</tt>
+| <tt>--></tt>
+| <tt>:edition/{ed_code}/ a <font color="#E9AB17">:SpecialEdition</font> .</tt>
 |}
 
 '''Step 3: SPARQL queries'''<br> <br>
@@ -234,22 +234,16 @@ PREFIX : <http://meraka/moss/exampleBooks.owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 select distinct ?x ?y ?z where {?x rdf:type :SpecialEdition. ?x :dateOfPublication ?y. ?x :editionNumber ?z}
 </pre>
-<br>
 
-<pre>
-#div style="border: 1pt dotted #659D32; padding: 0 .5em 0 .5em; margin: .5em; background:  #DFFFDD"
+
 '''Reasoning:''' Note that you can now exploit the hierarchies of your ontology. For example, if you query for all writers, Quest will correctly use the data from tb_on_prob_wr AND tb_affiliated_writers to answer your query. The query is:
 <pre>
 PREFIX : <http://meraka/moss/exampleBooks.owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 select distinct ?x ?y where {?x rdf:type :Writer. ?x :name ?y}
 </pre>
-</pre>
 
-<pre>
-#html
-<hr />
-</pre>
+----
 
 ==== Case 3 ====
 
