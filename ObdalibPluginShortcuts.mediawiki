@@ -1,7 +1,8 @@
 == Keyboard Shortcut ==
 
 === Windows, MacOS ===
-{| border=1 class="simple"
+
+{| 
 |'''Keybord keys'''
 | '''Action''' 
 |- 
