@@ -24,19 +24,84 @@ With meta mappings, the class and property names can be constructed from the dat
 
 Continue with the example mappings. Suppose we have a table named <tt>table1</tt> as follows.
 
+{| class="wikitable"
+!'''uri'''  
+!'''value'''
+!'''code'''
+!'''role'''
+|-  
+|   'uri1'  
+|   'A'  
+|   '1' 
+|   'P'  
+|- 
+|  'uri2' 
+|   'B'  
+|   '2'  
+|   'P'   
+|- 
+|  'uri3' 
+|   'A'  
+|   '2'  
+|   'Q'  
+|- 
+|  'uri4' 
+|   'B'  
+|   '2'  
+|   'Q'     
+|}
 Then <tt>mapping1</tt> will generate triples:
 
+<pre>
+uri1 a :A_1 . ur12 a :B_2. url3 a :A_2 . uri4 a :B_2 .
+</pre>
+
 And <tt>mapping2</tt> will generate triples:
+
+<pre>
+uri1 :P_1 A . uri2 :P_2 B . uri3 :Q_2 A . uri4 :Q_2 B . 
+</pre>
 
 === Implementation by Meta Mappings Expansion ===
 The implementation of meta mappings is by '''meta mapping expansion''', which expands a given meta mapping as a template to a set of normal mappings based on the data in the database.
 
 For example, to expand <tt>mapping1</tt>
-
+<pre>
+mappingId	mapping1
+target	{uri} a :{value}_{code} . 
+source	SELECT value, uri, code FROM table1 where code > 0
+</pre>
 the expander first queries what can be replaced for value and code by the SQL query:
+<pre>
+SELECT DISTINCT uri, code FROM table1 where code > 0
+</pre>
 
 There are three results:
-
+{| class="wikitable" 
+!'''value'''
+!'''code'''
+|-   
+|   'A'  
+|   '1'  
+|-  
+|   'B'  
+|   '2'     
+|- 
+|   'A'  
+|   '2'       
+|}
 Then <tt>mapping1</tt> is expanded to three normal mappings by restricting value and code to these query results:
+<pre>
+target	{uri} a :A_1 . 
+source	SELECT uri  FROM table1 where code > 0 AND value = 'A' AND code = '1'
+</pre>
+<pre>
+target	{uri} a :B_2 . 
+source	SELECT uri  FROM table1 where code > 0 AND value = 'B' AND code = '2'
+</pre>
+<pre>
+target	{uri} a :A_2 . 
+source	SELECT uri  FROM table1 where code > 0 AND value = 'A' AND code = '2'
+</pre>
 
 Finally, the meta mapping is replaced by the normal mappings and the original meta mapping is removed internally. Quest then handle the expanded mappings as before.
