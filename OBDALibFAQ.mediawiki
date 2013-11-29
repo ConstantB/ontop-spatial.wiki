@@ -6,7 +6,7 @@ You can use '''-ontop-''' freely for non-profit use. If you need a license for f
 If you plan on benchmarking Quest for publication purposes we require that you contact the authors.
 
 ==== Is it also open source? ====
-**Yes! ** However, we are tidying the code right now before publishing to the community.
+'''Yes! ''' However, we are tidying the code right now before publishing to the community.
 
 ==== Which Protégé version does the plugin support? ====
 Now the plugin is compatible with the new Protege 4.1
