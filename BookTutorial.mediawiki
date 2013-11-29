@@ -1,4 +1,3 @@
-
 __TOC__ 
 
 == Book Publication ==
@@ -45,22 +44,23 @@ Connecting a data source using '''-ontopPro-''' works as follows:
 The table below lists the tutorial cases. Each case assumes that you have completed the previous cases.
 
 {|-
-| [[BookTutorial#Case1| Case1]]
+| [[BookTutorial#case-1| Case1]]
 | Start here. Simple mapping to handle basic queries (i.e., a simple data retrieval from a table without any conditions). 
 |-
-| [[BookTutorial#Case2| Case2]]
+| [[BookTutorial#case-2| Case2]]
 | Mappings for different levels of a hierarchy using SQL with conditions. Hierarchical inference.
 |-
-| [[BookTutorial#Case3| Case3]]
+| [[BookTutorial#case-3| Case3]]
 | Demonstrate how to create mappings for data properties and how to include these data properties in SPARQL queries. Demonstrates more advanced ABox queries using SPARQL.
 |}
 
-We are going to approach each case in **three steps**:
-* The first step looks for any relevant '''Classes'''  or **Object Properties** or **Data Properties** in the ontology, and any relevant '''Tables'''  in the database that match the requirement. 
+We are going to approach each case in '''three steps''':
+* The first step looks for any relevant '''Classes'''  or '''Object Properties''' or '''Data Properties''' in the ontology, and any relevant '''Tables'''  in the database that match the requirement. 
 * The second step constructs the OBDA model that maps the data in the database and the classes and properties in the ontology. 
 * Last, the third step tests the OBDA model by executing a query using a reasoner. The query is written using SPARQL.
 
 ----
+
 ==== Case 1 ====
 
 ''In this example case we map an ontology classes and properties to database tables. The exercise shows:''
@@ -68,9 +68,9 @@ We are going to approach each case in **three steps**:
 * ''Basic  ABox queries using SPARQL''
 
 We define the requirements for this example case as follows:
-* **RE-001**: Query for all the author names.
-* **RE-002**: Query for all the book titles.
-* **RE-003**: Query for all the editor names.
+* '''RE-001''': Query for all the author names.
+* '''RE-002''': Query for all the book titles.
+* '''RE-003''': Query for all the editor names.
 
 **Step 1: Analysis of sources and targets**
 From the ontology, we will need to map the following entities:
