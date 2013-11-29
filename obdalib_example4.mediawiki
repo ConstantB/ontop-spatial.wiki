@@ -1,12 +1,7 @@
-
 <pre>
-#java
-
 import java.net.URI;
-
 import org.semanticweb.owl.model.OWLOntology;
 import org.semanticweb.owl.model.OWLOntologyManager;
-
 import inf.unibz.it.obda.owlapi.OWLAPIController;
 import inf.unibz.it.obda.api.io.DataManager;
 import inf.unibz.it.obda.api.inference.reasoner.DataQueryReasoner;
@@ -74,7 +69,6 @@ public class DataQueryReasonerTest {
 }
 
 </pre>
-
 
 
 {{TracNotice|{{PAGENAME}}}}
