@@ -1,5 +1,4 @@
-
- = Known Issues =
+=== Known Issues ===
 
 In the following we present in a cathegorized manner the remaining open issues the user has to be aware of:
 
