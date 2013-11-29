@@ -4,7 +4,7 @@ We also included a obdalib-parent project in which shared dependencies are decla
 
 == Setting up the environment with Maven console ==
 
-These are the instructions to checkout and compile the OBDALib projects (obdalib-core, obdalib-owlapi and obdalib-protege4) using only Maven, for the Eclipse instructions look bellow in this same page.
+These are the instructions to checkout and compile the OBDALib projects (obdalib-core, obdalib-owlapi and obdalib-protege4) using only Maven, for the Eclipse instructions look below in this same page.
 
 === Requirements ===
 
