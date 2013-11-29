@@ -1,11 +1,10 @@
-
 == Data Constraints ==
 
 There are four types of data constraints supported by the API:
 #Check constraint,
-2. Unique constraint,
-3. Foreign key constraint,
-4. Primary key constraint.
+#Unique constraint,
+#Foreign key constraint,
+#Primary key constraint.
 
 === Check Constraint ===
 
