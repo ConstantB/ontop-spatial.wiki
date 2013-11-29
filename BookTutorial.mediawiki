@@ -1,5 +1,4 @@
 
-
 __TOC__ 
 
 == Book Publication ==
@@ -9,18 +8,18 @@ In this tutorial we are going to explore a more applicable exercise. We recommen
 The tutorial is organized by use-cases that have a specific objective in each scenario. Try to follow each of the steps and the instructions in your local machine.
 
 == Prerequisite ==
- 
+
 === The database ===
 
 The "books" database consists of 7 tables with some relations between them. The structure is shown as follows:
 
 [[attachments/BookTutorial/Books_db.png]]
 
-Follow the instructions [[InstallingTutorialDatabases| here]] to have the database installed in your local machine. You may also import the data to other database system as you desired using [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookTutorial/books.sql this SQL script]. 
+Follow the instructions [[InstallingTutorialDatabases| here]] to have the database installed in your local machine. You may also import the data to other database system as you desired using [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/books.sql this SQL script]. 
 
 === The Ontology ===
 
-We will use an existing ontology (download [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/BookTutorial/exampleBooks.owl exampleBooks.owl]). It is a simple ontology which consists of 12 classes, 3 object properties and 6 data properties. The ontology specifies a couple of hierarchies, domain and range axioms, mandatory participation axioms (e.g., name min 1 Literal), and other OWL 2 QL axioms.
+We will use an existing ontology (download [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.owl exampleBooks.owl]). It is a simple ontology which consists of 12 classes, 3 object properties and 6 data properties. The ontology specifies a couple of hierarchies, domain and range axioms, mandatory participation axioms (e.g., name min 1 Literal), and other OWL 2 QL axioms.
 
 [[attachments/BookTutorial/books-ontology.png| 600px)]]
 
@@ -29,13 +28,13 @@ We will use an existing ontology (download [https://babbage.inf.unibz.it/trac/ob
 Connecting a data source using '''-ontopPro-''' works as follows:
 
 #Select the "OBDA Model" tab. 
-2. Go to "Datasource Manager" sub-tab and click on the "Create New..." button.
-3. Type "BookPublication" as the ID for the data source (any name will do).
-4. Fill in the JDBC connection parameters according to our tutorial database configuration:
-**Connection URL: <tt>jdbc:h2:tcp://localhost/books;DATABASE_TO_UPPER=FALSE</tt>
-**Database Username: <tt>sa</tt>
-**Database Password: (blank)
-**Driver class: <tt>org.h2.Driver</tt>
+# Go to "Datasource Manager" sub-tab and click on the "Create New..." button.
+# Type "BookPublication" as the ID for the data source (any name will do).
+# Fill in the JDBC connection parameters according to our tutorial database configuration:
+#*Connection URL: <tt>jdbc:h2:tcp://localhost/books;DATABASE_TO_UPPER=FALSE</tt>
+#*Database Username: <tt>sa</tt>
+#*Database Password: (blank)
+#*Driver class: <tt>org.h2.Driver</tt>
 
 <blockquote>'''
 '''TIP:''' To become familiar with JDBC Drivers or JDBC connections please read the information we have in the [[ObdalibPluginJDBC| JDBC page]].
@@ -45,43 +44,23 @@ Connecting a data source using '''-ontopPro-''' works as follows:
 
 The table below lists the tutorial cases. Each case assumes that you have completed the previous cases.
 
-<pre>
-#td style="background: #eef" width=75px
-[[BookTutorial#Case1| Case 1]]
-</pre>
-<pre>
-#td width=625px
-Start here. Simple mapping to handle basic queries (i.e., a simple data retrieval from a table without any conditions). 
-</pre>
-|----------------------------------
-<pre>
-#td style="background: #eef" width=75px
-[[BookTutorial#Case2| Case 2]]
-</pre>
-<pre>
-#td width=625px
-Mappings for different levels of a hierarchy using SQL with conditions. Hierarchical inference.
-</pre>
-|----------------------------------
-<pre>
-#td style="background: #eef" width=75px
-[[BookTutorial#Case3| Case 3]]
-</pre>
-<pre>
-#td width=625px
-Demonstrate how to create mappings for data properties and how to include these data properties in SPARQL queries. Demonstrates more advanced ABox queries using SPARQL.
-</pre>
+{|-
+| [[BookTutorial#Case1| Case1]]
+| Start here. Simple mapping to handle basic queries (i.e., a simple data retrieval from a table without any conditions). 
+|-
+| [[BookTutorial#Case2| Case2]]
+| Mappings for different levels of a hierarchy using SQL with conditions. Hierarchical inference.
+|-
+| [[BookTutorial#Case3| Case3]]
+| Demonstrate how to create mappings for data properties and how to include these data properties in SPARQL queries. Demonstrates more advanced ABox queries using SPARQL.
+|}
 
 We are going to approach each case in **three steps**:
 * The first step looks for any relevant '''Classes'''  or **Object Properties** or **Data Properties** in the ontology, and any relevant '''Tables'''  in the database that match the requirement. 
 * The second step constructs the OBDA model that maps the data in the database and the classes and properties in the ontology. 
 * Last, the third step tests the OBDA model by executing a query using a reasoner. The query is written using SPARQL.
 
-<pre>
-#html
-<hr />
-</pre>
-
+----
 ==== Case 1 ====
 
 ''In this example case we map an ontology classes and properties to database tables. The exercise shows:''
