@@ -8,6 +8,7 @@
 *Check https://github.com/ontop/ontop/wiki/ObdaFileCompatibilityRepair
 *Remove? https://github.com/ontop/ontop/wiki/ObdalibD2r
 * part 2? https://github.com/ontop/ontop/wiki/ObdalibDataIntegration
+*Old information in https://github.com/ontop/ontop/wiki/OBDALibFAQ
 
 ==Less Important ==
 *https://github.com/ontop/ontop/wiki/approx_semantic_protege4_plugin_usage_basic
@@ -21,4 +22,3 @@
 *KroXmlsources
 *https://github.com/ontop/ontop/wiki/MappingDesignTips
 *https://github.com/ontop/ontop/wiki/ObdalibExamples
-* Old information in https://github.com/ontop/ontop/wiki/OBDALibFAQ
