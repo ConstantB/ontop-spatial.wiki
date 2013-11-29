@@ -9,11 +9,11 @@ There are two ways to setup the tutorial databases, the easy way using the pre-p
 This is the easiest and recommended way of using the tutorial databases. You will need to have Java JDK 1.6 installed. To use this option do as follows:
 
 #Download the [https://github.com/ontop/ontop/wiki/attachments/InstallingTutorialDatabases/h2-ontop-050213.zip pre-bundled H2 server from our download website].
-2. Unzip the file into any folder, e.g., h2/
-3. Start the server using the scripts <tt>h2.sh</tt> or <tt>h2.bat</tt>. To do this in windows simply double click on h2.bat. In Mac/Linux do as follows:
-##Open a terminal
-  2. do <tt>cd H2_FOLDER</tt> where H2_FOLDER is the location where you unzipped the package.
-  3. execute <tt>sh h2.sh</tt>
+# Unzip the file into any folder, e.g., h2/
+# Start the server using the scripts <tt>h2.sh</tt> or <tt>h2.bat</tt>. To do this in windows simply double click on h2.bat. In Mac/Linux do as follows:
+  ##Open a terminal
+  ## do <tt>cd H2_FOLDER</tt> where H2_FOLDER is the location where you unzipped the package.
+  ## execute <tt>sh h2.sh</tt>
 
 At this point a terminal window will be opened (nothing is printed there) but the database is now running. You will see a small yellow icon on your taskbar and now you will be able to do the tutorials.
 
