@@ -12,6 +12,7 @@
 * part 2? https://github.com/ontop/ontop/wiki/ObdalibDataIntegration
 *Old information in https://github.com/ontop/ontop/wiki/OBDALibFAQ
 *https://github.com/ontop/ontop/wiki/ObdalibPluginPellet
+*https://github.com/ontop/ontop/wiki/ObdalibMaven Setting up the environment with Eclipse to github
 
 ==Less Important ==
 *What to do? https://github.com/ontop/ontop/wiki/ObdalibPluginInteractions
