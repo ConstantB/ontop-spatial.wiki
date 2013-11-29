@@ -1,9 +1,8 @@
-
 This page describe the core architecture of the Quest system (not including OWLAPI, QuestDB or QuestSesame). The description concerns Quest in virtual and classic modes. 
 
 == Core architecture ==
 
-Quest core architecture is composed by 3 components that we now explain in  detail:
+Quest core architecture is composed by 4 components that we now explain in  detail:
 
 *'''Quest''': The Quest component is responsible for the initialization of all the internal components. It maintains the state of the systems and provides access to Quest connections (see bellow). The Quest component is also responsible for pre-processing the system's input to assure that the query answering process is optimal. 
 *'''QuestConnection''': Quest connections allow users to maintain transactions. A user may obtain many connections from any given Quest instance. Using connections it is possible to obtains QuestStatements (see bellow), and commit or roll-back changes to the repository, as with traditional SQL connections. 
@@ -17,7 +16,7 @@ At runtime, Quest maintains the following components:
 #Query pre-processor
 #Query rewriter
 #Query unfolder
-1.      
+
 
 === QuestConnection ===
 
