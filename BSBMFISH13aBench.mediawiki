@@ -372,12 +372,10 @@ Note: The <tt>rep:repositoryID</tt> and <tt>rdfs:label</tt> are changed accordin
 ! '''BSBM 25''' 
 ! '''BSBM 100''' 
 ! '''BSBM 200''' 
-|}
-
-{| border=1 class="simple"
-! [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/owlim-bsbm25.ttl owlim-bsbm25.ttl] 
-! [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/owlim-bsbm100.ttl owlim-bsbm100.ttl] 
-! [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/owlim-bsbm200.ttl owlim-bsbm200.ttl] 
+|-
+| [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/owlim-bsbm25.ttl owlim-bsbm25.ttl] 
+| [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/owlim-bsbm100.ttl owlim-bsbm100.ttl] 
+| [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/owlim-bsbm200.ttl owlim-bsbm200.ttl] 
 |}
 
 
