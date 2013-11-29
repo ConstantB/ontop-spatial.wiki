@@ -5,12 +5,11 @@ __TOC__
 Starting from version 1.7 (build 1599), -ontop- introduces a new format of OBDA text file which users can edit by hand.
 
 An OBDA file in full skeleton:
-
-<p>
-|[PrefixDeclaration]
+```
+[PrefixDeclaration]
 ...
 
-[ClassDeclaration] @collection &#91;&#91;
+[ClassDeclaration] @collection [[
 ...
 ]]
 
@@ -35,7 +34,7 @@ An OBDA file in full skeleton:
 [MappingDeclaration] @collection [[
 ...
 ]]
-</pre>
+```
 
 '''*Note''': The <tt>[SourceDeclaration]</tt> and <tt>[MappingDeclaration]</tt> sections are repeatable if users have multiple datasources (as shown in the example above).
 
@@ -66,30 +65,30 @@ rdf:		http://www.w3.org/1999/02/22-rdf-syntax-ns#
 
 For example:
 
-<pre>
+```
 [ClassDeclaration] @collection [[
 :Author, :EmergingWriter, :Book, :AudioBook, :E-Book, :IneditedBook,
 :PrintedBook, :Edition, :EconomicEdision, :SpecialEdition, :Editor
-]] </pre>
-
+]] 
+```
 
 '''2.2.''' For object property (role) assertions, the keyword header is <tt>[ObjectPropertyDeclaration]</tt>
 
 For example:
-<pre>
+```
 [ObjectPropertyDeclaration] @collection [[
 :editedBy, :hasEdition, :writtenBy
 ]]
-</pre>
+```
 
 '''2.3.''' For data property (attribute) assertions, the keyword header is <tt>[DataPropertyDeclaration]</tt>
 
 For example:
-<pre>
+```
 [DataPropertyDeclaration] @collection [[
 :dateOfFirstPublication, :dateOfPublication, :editionNumber, :genre, :name, :title
 ]]
-</pre>
+```
 
 '''*Notice''' the <code>@collection [[ ... ]]</code> flag to indicate the list of entity assertions.
 
@@ -116,7 +115,7 @@ Mapping declaration keyword header: <tt>[MappingDeclaration]</tt>
 Each mapping is declared by writing its identifier, target and source and separated by a newline for the next mapping.
 
 For example:
-<pre>
+```
 [MappingDeclaration] @collection [[
 mappingId     Book collection
 target        <"&:;BID_{$id}"> a :Book .
@@ -130,7 +129,7 @@ source        SELECT
                  students
 ...
 ]]
-</pre>
+```
 
 {|style="border-style: solid;"
 |Notice that the separator between parameter names and values is TAB instead of SPACE. For example (with whitespace characters visible, i.e., TAB symbol (») and SPACE symbol (•)):
