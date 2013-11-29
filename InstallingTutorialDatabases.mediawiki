@@ -16,9 +16,9 @@ This is the easiest and recommended way of using the tutorial databases. You wil
 ## execute <tt>sh h2.sh</tt>
 
 At this point a terminal window will be opened (nothing is printed there) but the database is now running. You will see a small yellow icon on your taskbar and now you will be able to do the tutorials.
-
+<center>
 [[attachments/InstallingTutorialDatabases/icon.png]]
-
+<\center>
 Additionally you can browse the content of the databases. After the server starts, a browser window will open, there you may explore the content of the databases by connecting to each of them. Just replace the connection string with one of the following connection strings:
 
 <pre>
