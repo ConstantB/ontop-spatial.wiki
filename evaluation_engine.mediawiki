@@ -1,7 +1,6 @@
-
 === Introduction ===
 
-To generate all the tests described in the previous page, we created a small program called <tt>TestFileGenerator.java</tt>. It generates different scenarios as JUnit test cases. The program can be found in the <tt>reformulation-core</tt> project in the package <tt>org.obda.reformulation.dllite.tests</tt>. An important note: this program requires an input text file that contains the tables of DL-Lite query answering (download [https://babbage.inf.unibz.it/trac/obdapublic/wiki/dllite_completness_test?format=txt here]).
+To generate all the tests described in the previous page, we created a small program called <tt>TestFileGenerator.java</tt>. It generates different scenarios as JUnit test cases. The program can be found in the <tt>reformulation-core</tt> project in the package <tt>org.obda.reformulation.dllite.tests</tt>. An important note: this program requires an input text file that contains the tables of DL-Lite query answering. 
 
 The program reads and parses the input file to create several output files for the purpose of the testing. There are four kinds of output files. The first is the ontology (<tt>.owl</tt>) files, which is generated using the specified A-Boxes and T-Boxes. The second is the query (<tt>.obda</tt>) files that contains the specified queries. The third is the expected results (<tt>.xml</tt>) files that are used to compare the actual results during the test execution. And lastly is the JUnit test file (i.e., <tt>ReformulationTest.java</tt>) which contains all the test cases. 
 
@@ -9,20 +8,29 @@ The program reads and parses the input file to create several output files for t
 === The parameters ===
 
 There are five parameters required to run the <tt>TestFileGenerator</tt> program:
-#the location path to store the generated OWL and OBDA files.
+
+1. the location path to store the generated OWL and OBDA files.
+
 2. the location path to store the generated XML files.
+
 3. the location path to put the JUnit test file.
+
 4. the location path to the input text file (i.e., the tables of DL-Lite query answering). 
+
 5. the type of query syntax (i.e., "sparql" and "datalog").
 
 
 === How to run the program ===
 
 Follow these steps to run the program in Eclipse:
-#Choose "Run" > "Run Configurations".
+1. Choose "Run" > "Run Configurations".
+
 2. Under "Java Application", crate a new run configuration.
+
 3. In the "Main" tab, pick <tt>reformulation-core</tt> as the "Project" name and <tt>org.obda.reformulation.dllite.tests.TestFileGenerator</tt> as the "Main class".
+
 4. Then, switch to the "Arguments" tab and insert the 5 parameters described previously in the "Program arguments" field.
+
 Example:
 <pre>
 /tmp/ontology/
@@ -32,12 +40,15 @@ Example:
 datalog
 </pre>
  
-Make sure you have created the corresponding directories and placed the <tt>dllite_completeness_test.txt</tt> file in the <tt>/tmp</tt> folder. This file can be downloaded [https://babbage.inf.unibz.it/trac/obdapublic/wiki/dllite_completness_test?format=txt here].
+Make sure you have created the corresponding directories and placed the <tt>dllite_completeness_test.txt</tt> file in the <tt>/tmp</tt> folder. This file can be downloaded [https://babbage.inf.unibz.it/trac/obdapublic/wiki/dllite_completness_test here].
 
 5. Click "Apply" and then click "Run" to execute the porgram.
+
 6. Browse on the <tt>/tmp</tt> folder to see the outputs.
+
 7. Execute the JUnit test file (by default is <tt>ReformulationTest.java</tt>). 
-Note: the JUnit test requires a simple configuration so first open the code and make some adjustments. Use the attached [attachment:test.properties test.properties] to locate the source file directories.
+
+Note: the JUnit test requires a simple configuration so first open the code and make some adjustments. 
 
 
 
