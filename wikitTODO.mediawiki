@@ -21,3 +21,4 @@
 *KroXmlsources
 *https://github.com/ontop/ontop/wiki/MappingDesignTips
 *https://github.com/ontop/ontop/wiki/ObdalibExamples
+* Old information in https://github.com/ontop/ontop/wiki/OBDALibFAQ
