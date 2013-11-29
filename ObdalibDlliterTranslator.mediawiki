@@ -28,35 +28,29 @@ Translations:
 *'''OWLClass''' - translated as AtomicConceptDescription
 *'''OWLAnonymousDescription''' - see below
 **'''OWLBooleanDescription''' - see below
-**'''OWLNaryBooleanDescription''' - in general no translation. See the logical  axioms section.
-***'''OWLObjectIntersectionOf'''
-***'''OWLObjectUnionOf'''
-**'''OWLObjectComplementOf''' - translatable only when OWLDescription is   a basic DLLite<sub>A</sub> concept description
+***'''OWLNaryBooleanDescription''' - in general no translation. See the logical  axioms section.
+****'''OWLObjectIntersectionOf'''
+****'''OWLObjectUnionOf'''
+***'''OWLObjectComplementOf''' - translatable only when OWLDescription is   a basic DLLite<sub>A</sub> concept description
 **'''OWLObjectOneOf''' - no translation
-**'''OWLRestriction<P> - partial translation, see below
-**'''OWLObjectSelfRestriction''' - no translation
-**'''OWLQuantifiedRestriction<P,F>''' - partial translation, see below
-***'''OWLCardinalityRestriction<P,F>''' - partial translation, see below
-***'''OWLDataCardinalityRestriction''' - partial translation, see below
-'''''' '''OWLDataExactCardinalityRestriction''' - no translation
-'''''' '''OWLDataMaxCardinalityRestriction''' - no translation
-'''''' '''OWLDataMinCardinalityRestriction''' - translated only in the case    of <tt>U min 1</tt> with no nested typing, e.g., <tt>U min 1 xsd:string</tt> has      no translation
-***'''OWLObjectCardinalityRestriction''' - partial translation, see below
-'''''' '''OWLObjectExactCardinalityRestriction''' - no translation
-'''''' '''OWLObjectMaxCardinalityRestriction''' - no translation
-'''''' '''OWLObjectMinCardinalityRestriction''' - translated only in the
-      case where <tt>R min 1 Thing</tt> as ExistentialConceptDescription, or in 
-      the case of <tt>R min 1 OWLDescription</tt>, then translated as 
-      QualifiedExistentialConceptDescription only if the OWLDescription
-      can be translated into a general concept description excluding 
-      the negation (complement of).
+**'''OWLRestriction'''  - partial translation, see below
+***'''OWLObjectSelfRestriction''' - no translation
+***'''OWLQuantifiedRestriction''' - partial translation, see below
+****'''OWLCardinalityRestriction''' - partial translation, see below
+*****'''OWLDataCardinalityRestriction''' - partial translation, see below ******'''OWLDataExactCardinalityRestriction''' - no translation
+****** '''OWLDataMaxCardinalityRestriction''' - no translation
+****** '''OWLDataMinCardinalityRestriction''' - translated only in the case    of <tt>U min 1</tt> with no nested typing, e.g., <tt>U min 1 xsd:string</tt> has      no translation
+*****'''OWLObjectCardinalityRestriction''' - partial translation, see below
+****** '''OWLObjectExactCardinalityRestriction''' - no translation
+****** '''OWLObjectMaxCardinalityRestriction''' - no translation
+****** '''OWLObjectMinCardinalityRestriction''' - translated only in the case where <tt>R min 1 Thing</tt> as ExistentialConceptDescription, or in      the case of <tt>R min 1 OWLDescription</tt>, then translated as     QualifiedExistentialConceptDescription only if the OWLDescription      can be translated into a general concept description excluding       the negation (complement of).
 ***'''OWLDataAllRestriction''' - no translation
 ***'''OWLDataSomeRestriction''' - no translation 
 ***'''OWLObjectAllRestriction''' - no translation
 ***'''OWLObjectSomeRestriction''' - translated as ExistentialConceptDescription    in the case of <tt>R some Thing</tt>. Translated as QualifiedExistentialConceptDescription     in the case of <tt>R some OWLDescription</tt> and only if the OWLDescription     can be translated into a general concept description excluding     the negation (complement of).
-**'''OWLValueRestriction<P,V>''' - no translation
-***'''OWLDataValueRestriction''' - no translation
-***'''OWLObjectValueRestriction''' - no translation
+***'''OWLValueRestriction<P,V>''' - no translation
+****'''OWLDataValueRestriction''' - no translation
+****'''OWLObjectValueRestriction''' - no translation
 
 
 === '''OWLLogicalAxiom''' translation ===
