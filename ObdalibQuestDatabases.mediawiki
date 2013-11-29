@@ -6,9 +6,8 @@ For enabling connections to your source the JDBC driver must be available in Que
 
 === Virtual mode requirements ===
 
-{| border=1 class="simple"
+
 However not all databases support this operator. We have enabled Oracle's and DB2's concatenation operator in our code. If your database doesn't use the standard operator please contact the authors for support.
-|}
 
 
 ==== Data integration of multiple sources in virtual mode ====
