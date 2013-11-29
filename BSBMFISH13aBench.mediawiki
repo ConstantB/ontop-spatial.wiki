@@ -210,7 +210,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 !
 !
 !
-!= '''Number of clients''' =
+! '''Number of clients''' 
 ! 
 |- 
 |  
@@ -291,7 +291,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 !
 !
 !
-!= '''Number of clients''' =
+! '''Number of clients''' 
 !  
 |- 
 |  
@@ -477,7 +477,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 !
 !
 !
-!= '''Number of clients''' 
+! '''Number of clients''' 
 ! 
 |- 
 |  
@@ -548,7 +548,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 !
 !
 !
-!= '''Number of clients''' 
+! '''Number of clients''' 
 ! 
 |- 
 |  
@@ -663,7 +663,7 @@ N/A
 !
 !
 !
-!= '''Number of clients''' 
+! '''Number of clients''' 
 ! 
 |- 
 | '''1''' 
@@ -712,7 +712,7 @@ The load time of a single N-TRIPLES dump files (in hh:mm:ss): 00:02:34
 !
 !
 !
-!= '''Number of clients''' 
+! '''Number of clients''' 
 ! 
 |- 
 | '''1''' 
