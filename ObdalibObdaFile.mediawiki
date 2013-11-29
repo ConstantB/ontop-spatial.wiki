@@ -5,7 +5,7 @@ __TOC__
 Starting from version 1.7 (build 1599), -ontop- introduces a new format of OBDA text file which users can edit by hand.
 
 An OBDA file in full skeleton:
-```
+```text
 [PrefixDeclaration]
 ...
 
@@ -65,7 +65,7 @@ rdf:		http://www.w3.org/1999/02/22-rdf-syntax-ns#
 
 For example:
 
-```
+```text
 [ClassDeclaration] @collection [[
 :Author, :EmergingWriter, :Book, :AudioBook, :E-Book, :IneditedBook,
 :PrintedBook, :Edition, :EconomicEdision, :SpecialEdition, :Editor
@@ -75,7 +75,7 @@ For example:
 '''2.2.''' For object property (role) assertions, the keyword header is <tt>[ObjectPropertyDeclaration]</tt>
 
 For example:
-```
+```text
 [ObjectPropertyDeclaration] @collection [[
 :editedBy, :hasEdition, :writtenBy
 ]]
@@ -84,7 +84,7 @@ For example:
 '''2.3.''' For data property (attribute) assertions, the keyword header is <tt>[DataPropertyDeclaration]</tt>
 
 For example:
-```
+```text
 [DataPropertyDeclaration] @collection [[
 :dateOfFirstPublication, :dateOfPublication, :editionNumber, :genre, :name, :title
 ]]
@@ -115,7 +115,7 @@ Mapping declaration keyword header: <tt>[MappingDeclaration]</tt>
 Each mapping is declared by writing its identifier, target and source and separated by a newline for the next mapping.
 
 For example:
-```
+```text
 [MappingDeclaration] @collection [[
 mappingId     Book collection
 target        <"&:;BID_{$id}"> a :Book .
