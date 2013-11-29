@@ -92,21 +92,16 @@ Having analysed the tables, now we express this analysis as the following mappin
 '''Note''' : We present the mapping as '''[Source]''' --> '''[Target]'''.
 
 * '''RE-001''': Query for all the author names. 
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=400px
-select wr_code,wr_name from [[span(tb_affiliated_writers, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=600px
-:author/{wr_code}/ a [[span(:Author, style=color:#E9AB17)]] ; [[span(:name, style=color:#4AA02C)]] {wr_name} .
-</pre>
+{|-
+|<tt>
+select wr_code,wr_name from <font color="#7E2217">tb_affiliated_writers</font>
+</tt>
+| <tt>--></tt>
+| <tt>:author/{wr_code}/ a <font color="#E9AB17">:Author</font> ; <font color="#4AA02C">:name</font> {wr_name} .</tt>
+|}
 
 
-* **RE-002**: Query for all the book titles.
+* '''RE-002''': Query for all the book titles.
 <pre>
 #td style="font-family:monospace;font-size:13px;" width=400px
 select bk_code,bk_title from [[span(tb_books, style=color:#7E2217)]]
