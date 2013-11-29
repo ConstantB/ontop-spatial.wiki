@@ -5,14 +5,10 @@ representing a DLLite<sub>A</sub> ontology. Note that the following thing are
 different from DLLite<sub>A</sub> ontologies as stated in the articles:
 *Disjointness is handled natively, not as a subclass assertion
 *Equivalence is handled natively.
-*<tt>A subclass of (R some (R some (R some B)))</tt> is handled natively
-*Attributes are supported, but typing is not yet available. For example,
-  the attribute <tt>name</tt> is available, but one can't say its range is a
-  <tt>string</tt> anywhere.
-*Disjunction (Or) and Conjunction (And) on the left and right of 
-  subclass axioms is supported as syntactic sugar and encoded appropriately.
-*Cardinality restrictions are supported as syntactic sugar only for the
-  case of {{min 1}}.
+* <tt>A subclass of (R some (R some (R some B)))</tt> is handled natively
+* Attributes are supported, but typing is not yet available. For example,  the attribute <tt>name</tt> is available, but one can't say its range is a  <tt>string</tt> anywhere.
+* Disjunction (Or) and Conjunction (And) on the left and right of  subclass axioms is supported as syntactic sugar and encoded appropriately.
+* Cardinality restrictions are supported as syntactic sugar only for the  case of {{min 1}}.
  
 === '''OWLDescription''' translation ===
 
@@ -61,34 +57,21 @@ assertions into assertions in our own API.
 *'''OWLClassAxiom''' - handled with restrictions see below
 **'''OWLDeprecatedClassAxiom''' - ignored
 **'''OWLNaryClassAxiom''' - handled with restrictions
-**'''OWLDisjointClassesAxiom''' - handled when the classes are basic DLLite<sub>A</sub> descriptions, else ignored. Translates into n instances of the DisjointAssertion class.
-**'''OWLDisjointUnionAxiom''' - ignored
-**'''OWLEquivalentClassesAxiom''' - handled when the classes are basic DLLite<sub>A</sub> descriptions, else ignored. Translates into n instances of the EquivalentAssertion class.
-**'''OWLSubClassAxiom''' - handled when the subclass is a DLLite<sub>A</sub> basic description and the superclass is a DLLite<sub>A</sub> general concept description, 
-    else ignored. Translates into a subclass assertion. The following 
-    approximations should be taken into account:
-***Number restrictions. Number restrictions are in general not supported
-      except in the case were the restriction are:
-'''''' <tt>R min 1 Thing</tt>. Valid as subsumer or subsumed. This gets translated as <tt>ExistentialConceptDescription</tt>
-'''''' <tt>R min 1 OWLDescription </tt> Valid only as subsumer. This gets translated as 
-        <tt>QualifiedExistentialConceptDescription</tt> only if the OWLDescription can be
-        translated into a general concept description.
-***OWLObjectIntersectionOf is only allowed to appear as subsumer, in which 
-    case the assertion is split. Each of the conjuncts must be a valid 
-    '''general''' DLLite<sub>A</sub> concept description. For example <tt>A subclassof B and D</tt>, get's 
-    translated into two assertions: <tt>A subclassof B</tt> and <tt>A subclassof D</tt>
-***OWLUnionOf is only allowed to appear as subsumed, in which 
-    case the assertion is split. Each of the disjuncts must be a valid 
-    '''basic''' DLLite<sub>A</sub> concept description. For example <tt>A or B subclassof D</tt>, get's 
-    translated into two assertions: <tt>A subclassof D</tt> and <tt>B subclassof D</tt>
-***'''ComplementOf''' only allowed to appear as subsumer and when the
-     <tt>OWLDescription</tt> is a basic DLLite<sub>A</sub> concept description. Translated
-     as a DisjointAxiom. For example <tt>A subclass of not (R some Thing)</tt>
-     gets translated as Disjoint(A, exists R) (using our API). 
-  
+***'''OWLDisjointClassesAxiom''' - handled when the classes are basic DLLite<sub>A</sub> descriptions, else ignored. Translates into n instances of the DisjointAssertion class.
+***'''OWLDisjointUnionAxiom''' - ignored
+***'''OWLEquivalentClassesAxiom''' - handled when the classes are basic DLLite<sub>A</sub> descriptions, else ignored. Translates into n instances of the EquivalentAssertion class.
+***'''OWLSubClassAxiom''' - handled when the subclass is a DLLite<sub>A</sub> basic description and the superclass is a DLLite<sub>A</sub> general concept description,     else ignored. Translates into a subclass assertion. The following     approximations should be taken into account:
+****Number restrictions. Number restrictions are in general not supported     except in the case were the restriction are:
+***** <tt>R min 1 Thing</tt>. Valid as subsumer or subsumed. This gets translated as <tt>ExistentialConceptDescription</tt>
+***** <tt>R min 1 OWLDescription </tt> Valid only as subsumer. This gets translated as   <tt>QualifiedExistentialConceptDescription</tt> only if the OWLDescription can be        translated into a general concept description.
+****OWLObjectIntersectionOf is only allowed to appear as subsumer, in which     case the assertion is split. Each of the conjuncts must be a valid     '''general''' DLLite<sub>A</sub> concept description. For example <tt>A subclassof B and D</tt>, get's     translated into two assertions: <tt>A subclassof B</tt> and <tt>A subclassof D</tt>
+****OWLUnionOf is only allowed to appear as subsumed, in which    case the assertion is split. Each of the disjuncts must be a valid     '''basic''' DLLite<sub>A</sub> concept description. For example <tt>A or B subclassof D</tt>, get's     translated into two assertions: <tt>A subclassof D</tt> and <tt>B subclassof D</tt>
+****'''ComplementOf''' only allowed to appear as subsumer and when the  <tt>OWLDescription</tt> is a basic DLLite<sub>A</sub> concept description. Translated     as a DisjointAxiom. For example <tt>A subclass of not (R some Thing)</tt>     gets translated as Disjoint(A, exists R) (using our API).  
+
+
 *'''OWLDataPropertyAxiom''' - handled with restriction
 **'''OWLDataPropertyCharacteristicAxiom''' - handled, see below
-**'''OWLFunctionalDataPropertyAxiom''' - handled natively with a functionality assertion 
+***'''OWLFunctionalDataPropertyAxiom''' - handled natively with a functionality assertion 
 **'''OWLDataPropertyDomainAxiom''' - handled when the domain is a DLLite<sub>A</sub> basic description
 **'''OWLDataPropertyRangeAxiom''' - '''ignored'''
 **'''OWLDataSubPropertyAxiom'''- handled when the subproperty and the superproperty are basic DLLite<sub>A</sub> role descriptions
@@ -106,40 +89,40 @@ assertions into assertions in our own API.
   
 *'''OWLPropertyAxiom''' - handled with restrictions
 **'''OWLNaryPropertyAxiom'''<P> - handled with restrictions 
-**'''OWLDisjointDataPropertiesAxiom''' - handled natively
-**'''OWLDisjointObjectPropertiesAxiom''' - handled natively when the properties are handled when all the properties are basic DLLite<sub>A</sub> role descriptions
-**'''OWLEquivalentDataPropertiesAxiom''' - handled as if it was a double subproperty axiom (see subproperty axiom)
-**'''OWLEquivalentObjectPropertiesAxiom''' - handled as if it was a double subproperty axiom (see subproperty axiom)
-**'''OWLInverseObjectPropertiesAxiom''' - handled as two subproperty axioms
+***'''OWLDisjointDataPropertiesAxiom''' - handled natively
+***'''OWLDisjointObjectPropertiesAxiom''' - handled natively when the properties are handled when all the properties are basic DLLite<sub>A</sub> role descriptions
+***'''OWLEquivalentDataPropertiesAxiom''' - handled as if it was a double subproperty axiom (see subproperty axiom)
+***'''OWLEquivalentObjectPropertiesAxiom''' - handled as if it was a double subproperty axiom (see subproperty axiom)
+***'''OWLInverseObjectPropertiesAxiom''' - handled as two subproperty axioms
 **'''OWLObjectPropertyAxiom''' - handled with restrictions
-**'''OWLDeprecatedObjectPropertyAxiom''' - ignored
-**'''OWLDisjointObjectPropertiesAxiom'''- see above
-**'''OWLEquivalentObjectPropertiesAxiom''' - see above
-**'''OWLInverseObjectPropertiesAxiom''' - see above
-**'''OWLObjectPropertyChainSubPropertyAxiom''' - ignored
-**'''OWLObjectPropertyCharacteristicAxiom''' - handled with restrictions
-***'''OWLAntiSymmetricObjectPropertyAxiom''' - ignored (we need to review the current state of the definition)
-***'''OWLFunctionalObjectPropertyAxiom''' - handled natively when the property description is a basic DLLite<sub>A</sub> role description
-***'''OWLInverseFunctionalObjectPropertyAxiom''' - as above
-***'''OWLIrreflexiveObjectPropertyAxiom''' - ignored
-***'''OWLReflexiveObjectPropertyAxiom''' - ignored
-***'''OWLSymmetricObjectPropertyAxiom''' - handled natively when the property description is a basic DLLite<sub>A</sub> role description
-***'''OWLTransitiveObjectPropertyAxiom''' - ignored
-**'''OWLObjectPropertyDomainAxiom''' - handled natively when the property description is a basic DLLite<sub>A</sub> role description and the domain is a general DLLite<sub>A</sub> concept description
-**'''OWLObjectPropertyRangeAxiom''' - handled natively when the property description is a basic DLLite<sub>A</sub> role description and the range is a general DLLite<sub>A</sub> concept description
-**'''OWLObjectSubPropertyAxiom''' - - handled natively when both property descriptions are basic DLLite<sub>A</sub> role descriptions
-**'''OWLSubPropertyAxiom'''<P> - handled with restrictions
-**'''OWLDataSubPropertyAxiom''' - see above
-**'''OWLObjectSubPropertyAxiom''' - see above
-**'''OWLUnaryPropertyAxiom'''<P> - handled with restrictions
-**'''OWLDataPropertyCharacteristicAxiom''' (see above)
-**'''OWLObjectPropertyCharacteristicAxiom''' (see above)
-**'''OWLPropertyDomainAxiom'''<P> - ignored
-***'''OWLDataPropertyDomainAxiom''' (see above)
-***'''OWLObjectPropertyDomainAxiom''' (see above)
-**'''OWLPropertyRangeAxiom'''<P,R> - ignored
-***'''OWLDataPropertyRangeAxiom''' (see above)
-***'''OWLObjectPropertyRangeAxiom''' (see above)      
+***'''OWLDeprecatedObjectPropertyAxiom''' - ignored
+***'''OWLDisjointObjectPropertiesAxiom'''- see above
+***'''OWLEquivalentObjectPropertiesAxiom''' - see above
+***'''OWLInverseObjectPropertiesAxiom''' - see above
+***'''OWLObjectPropertyChainSubPropertyAxiom''' - ignored
+***'''OWLObjectPropertyCharacteristicAxiom''' - handled with restrictions
+****'''OWLAntiSymmetricObjectPropertyAxiom''' - ignored (we need to review the current state of the definition)
+****'''OWLFunctionalObjectPropertyAxiom''' - handled natively when the property description is a basic DLLite<sub>A</sub> role description
+****'''OWLInverseFunctionalObjectPropertyAxiom''' - as above
+****'''OWLIrreflexiveObjectPropertyAxiom''' - ignored
+****'''OWLReflexiveObjectPropertyAxiom''' - ignored
+****'''OWLSymmetricObjectPropertyAxiom''' - handled natively when the property description is a basic DLLite<sub>A</sub> role description
+****'''OWLTransitiveObjectPropertyAxiom''' - ignored
+***'''OWLObjectPropertyDomainAxiom''' - handled natively when the property description is a basic DLLite<sub>A</sub> role description and the domain is a general DLLite<sub>A</sub> concept description
+***'''OWLObjectPropertyRangeAxiom''' - handled natively when the property description is a basic DLLite<sub>A</sub> role description and the range is a general DLLite<sub>A</sub> concept description
+***'''OWLObjectSubPropertyAxiom''' - - handled natively when both property descriptions are basic DLLite<sub>A</sub> role descriptions
+**'''OWLSubPropertyAxiom''' - handled with restrictions
+***'''OWLDataSubPropertyAxiom''' - see above
+***'''OWLObjectSubPropertyAxiom''' - see above
+**'''OWLUnaryPropertyAxiom''' - handled with restrictions
+***'''OWLDataPropertyCharacteristicAxiom''' (see above)
+***'''OWLObjectPropertyCharacteristicAxiom''' (see above)
+***'''OWLPropertyDomainAxiom''' - ignored
+****'''OWLDataPropertyDomainAxiom''' (see above)
+****'''OWLObjectPropertyDomainAxiom''' (see above)
+***'''OWLPropertyRangeAxiom''' - ignored
+****'''OWLDataPropertyRangeAxiom''' (see above)
+****'''OWLObjectPropertyRangeAxiom''' (see above)      
 
 *'''SWRLRule''' - ignored
 
