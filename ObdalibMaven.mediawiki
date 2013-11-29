@@ -69,17 +69,18 @@ Using these instructions you will be able to a) compile and pack the <tt>obdalib
 === Instructions for the basic setup  ===
 
 #Add a <tt>settings.xml</tt> to your ~/.m2/ folder as follows:
+<ol start="2">
+<p>
 <pre>
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
                       http://maven.apache.org/xsd/settings-1.0.0.xsd">
 </settings>
-</pre>
-
- 2. Define a new repository location {{https://babbage.inf.unibz.it/krdb/obda/obdalib/</pre>
- 3. Select the <tt>trunk/obdalib</tt> folder in the trunk folder and do a ''checkout as maven project''
-
+</pre> </p>
+<li>Define a new repository location {{https://babbage.inf.unibz.it/krdb/obda/obdalib/}}</li>
+<li>Select the <tt>trunk/obdalib</tt> folder in the trunk folder and do a ''checkout as maven project''</li>
+</ol>
 Now you will have an Eclipse workspace in which you can edit code of these projects and create new JAR distributions of these projects with Maven and launch Protege 4 with the latest version of the plugin for protege. Instructions for these task are bellow:
 
 === To generate jars for the projects inside Eclipse ===
@@ -91,9 +92,9 @@ To create JAR packages of these projects you need to right click on the main pom
 Steps:
 
 #Select the pom.xml file in the '''obdalib''' project. Right click on it and do 'Run as -> Maven build ...'
- 2. In the next screen, set as Goal <tt>install</tt>
- 3. In the JRE tab add the VM argument '''-Xmx1024m'''
- 4. Click on ''apply'' and ''Run''
+#In the next screen, set as Goal <tt>install</tt>
+#In the JRE tab add the VM argument '''-Xmx1024m'''
+#Click on ''apply'' and ''Run''
 
 Now use that run configuration whenever you want to build the OBDA Plugin.
 
@@ -101,14 +102,14 @@ Now use that run configuration whenever you want to build the OBDA Plugin.
 
 Now we will setup the protege4-plugin project in Eclipse so that it has a structure that allows for the definition of a Run Configuration for Eclipse that is compatible with Protege 4 plugin architecture and that allow us to use '''hot code replacement''' for debugging of our project. In order to do this, we need to setup the obdalib-protege4 project so that it places all classes and resources required to describe the plugin in a single folder. We will achieve this by creating links to the sources of the obdalib, obdalib-owlapi as well as creating a folder that will contain these resources.
 
-#Setup Protege 4.0 in your Eclipse workspace. Follow the instructions http://www.cs.man.ac.uk/~iannonel/eclipseSetup/eclipseSetupMain.html and make sure you are able to run Protege 4 from within Eclipse before proceeding. Preferably name the project in your workspace '''protege4'''.
- 2. Run '''maven install''' for the main pom.xml file as explained above. This will generate a .jar file in the <tt>obdalib-protege4/target</tt> folder, if you don't see it do a refresh in your target folder or verify that the build completed successfully. Afterwards run '''maven bundle:bundle''' (you can also add -DskipTests) in the obdalib-protege4 folder. This will add some .jar files to the jar generated before.
- 3. Unpack the generated jar file
- 4. Create a folder named 'plugin-runtime'
- 5. Copy all the contents of the unpacked jar to the 'plugin-runtime' folder '''except''' the <tt>it org samples</tt> folders. You will have copied many jar files, XML files, the META-INF folder, etc.
- 6. Right click on the 'plugin-runtime' folder and do 'Build Path -> Use as source folder'
- 7. Create linked sources for each source folder of the obdalib subprojects. Follow the instructions bellow.
- 8. Open the Build Path of the obdalib-protege4 project, go to the '''Source''' tab and make sure that there are no exclusion for the <tt>obdalib-protege4/src/main/resources</tt> source folder. By default all the files are excluded, i.e., **, remove this and click ok. Do the same for reformulation-core resources. 
+#Setup Protege 4.0 in your Eclipse workspace. Follow the instructions [http://www.cs.man.ac.uk/~iannonel/eclipseSetup/eclipseSetupMain.html] and make sure you are able to run Protege 4 from within Eclipse before proceeding. Preferably name the project in your workspace '''protege4'''.
+#Run '''maven install''' for the main pom.xml file as explained above. This will generate a .jar file in the <tt>obdalib-protege4/target</tt> folder, if you don't see it do a refresh in your target folder or verify that the build completed successfully. Afterwards run '''maven bundle:bundle''' (you can also add -DskipTests) in the obdalib-protege4 folder. This will add some .jar files to the jar generated before.
+#Unpack the generated jar file
+#Create a folder named 'plugin-runtime'
+#Copy all the contents of the unpacked jar to the 'plugin-runtime' folder '''except''' the <tt>it org samples</tt> folders. You will have copied many jar files, XML files, the META-INF folder, etc.
+#Right click on the 'plugin-runtime' folder and do 'Build Path -> Use as source folder'
+#Create linked sources for each source folder of the obdalib subprojects. Follow the instructions bellow.
+#Open the Build Path of the obdalib-protege4 project, go to the '''Source''' tab and make sure that there are no exclusion for the <tt>obdalib-protege4/src/main/resources</tt> source folder. By default all the files are excluded, i.e., remove this and click ok. Do the same for reformulation-core resources. 
 
  We have now a folder, namely <tt>target/classes</tt> inside the obdalib-protege4 project folder that holds all the classes, jars and resources (MANIFEST.MF etc) that are required to form a functional Protege 4 plugin. We can use this folder to create a Run Configuration for eclipse that allows for 'hot code replacement'. To do this, simply update your Protege 4 run configuration so that it also searches for plugins in the <tt>obdalib-protege4/target/classes</tt> folder. Do this as follows:
 
@@ -116,12 +117,12 @@ Now we will setup the protege4-plugin project in Eclipse so that it has a struct
  Once you have setup the workspace and and you see that there are no compilation errors you 
 
 #Go to the menu "Debug configurations" dialog.
- 
- 2. Duplicate your existing protege4 configuration (the one that you created in step 3 of the guide) using the duplicate item in the contextual menu. 
-
- 3. Select the new configuration and rename it to ''obdalib-protege4''.
-
- 4. Go to the ''Arguments'' tab in the dialog and replace the current content with:
+#: 
+#Duplicate your existing protege4 configuration (the one that you created in step 3 of the guide) using the duplicate item in the contextual menu. 
+#:
+#Select the new configuration and rename it to ''obdalib-protege4''.
+#:
+#Go to the ''Arguments'' tab in the dialog and replace the current content with:
 <pre>
 -Dosgi.clean=true
 -Dlog4j.configuration=file:log4j.xml
