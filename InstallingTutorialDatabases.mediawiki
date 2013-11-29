@@ -39,7 +39,7 @@ In all these cases the login is <tt>sa</tt> and the password field is empty.
 
 === Using Postgres ===
 
-Alternatively you can install the databases in your existing local system by executing the <tt>SQL</tt> scripts we [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/InstallingTutorialDatabases/tutorial.sqlfiles.zip provide in this page]. Each database uses a slightly different procedure to accomplish this. Here we explain how to do it in PostgreSQL, for MySQL users please see MySQL documentation, also there are [http://php.about.com/od/learnmysql/ss/mysql_backup_2.htm many sites describing this operation]. 
+Alternatively you can install the databases in your existing local system by executing the <tt>SQL</tt> scripts we [https://github.com/ontop/ontop/wiki/attachments/InstallingTutorialDatabases/tutorial.sqlfiles.zip provide in this page]. Each database uses a slightly different procedure to accomplish this. Here we explain how to do it in PostgreSQL, for MySQL users please see MySQL documentation, also there are [http://php.about.com/od/learnmysql/ss/mysql_backup_2.htm many sites describing this operation]. 
 
 We assume that you're familiar with PostgreSQL and have it installed to your computer. If not, see [http://www.postgresql.org/ PostgreSQL website] for detail information. We provide the SQL dump file so you can import the data instantly. Use this command line in your terminal:
 
@@ -55,12 +55,10 @@ Password for user postgres:
 
 An alternative way is to use pgAdmin tool (see [http://www.pgadmin.org/ pgAdmin website]). After you create an empty database, right-click on that database and select "Restore...". A dialog box will open and asks you the backup file. Select the dump file (*.sql) and click "OK". The restoration process will begin shortly and it is done automatically.
 
-<pre>#html
-<hr />
-</pre>
+
 
 === Resources ===
-#[attachment:tutorial.sqlfiles.zip tutorial.sqlfiles.zip]. A zip with the SQL scripts that create all the databases
+#[https://github.com/ontop/ontop/wiki/attachments/InstallingTutorialDatabases/tutorial.sqlfiles.zip tutorial.sqlfiles.zip]. A zip with the SQL scripts that create all the databases
 
 
 
