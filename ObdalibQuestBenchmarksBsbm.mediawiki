@@ -6,9 +6,9 @@ The [http://www4.wiwiss.fu-berlin.de/bizer/BerlinSPARQLBenchmark/ Berlin SPARQL 
 This document presents the results of running the Berlin SPARQL Benchmark against:
 
 <pre>
- * Virtuoso Opensource 6.1.6 Triple Store
+ *Virtuoso Opensource 6.1.6 Triple Store
  * D2RQ Server 0.8.1
- * Virtuoso Opensource 6.1.6 RDF Views
+ *Virtuoso Opensource 6.1.6 RDF Views
  * Quest
 </pre>
 
@@ -71,7 +71,7 @@ General changes to software:
 
 === 4. Benchmark test procedure ===
 
-The load performance of the systems was measured by loading the Turtle representation of the BSBM datasets into the Virtuoso triple store and by loading the relational representation in the form of MySQL dumps into MySQL behind D2RQ Server. Virtuoso specific SQL dumps were generated and loaded into Virtuoso RDBMS for Virtuoso RDF Views. 
+The load performance of the systems was measured by loading the Turtle representation of the BSBM datasets into theVirtuoso triple store and by loading the relational representation in the form of MySQL dumps into MySQL behind D2RQ Server.Virtuoso specific SQL dumps were generated and loaded intoVirtuoso RDBMS forVirtuoso RDF Views. 
 
 We applied the following test procedure to each store:
 
@@ -98,7 +98,7 @@ This section presents detailed results of running the Berlin SPARQL Benchmark ag
 </pre>
 
 
-==== 5.1. Virtuoso Opensource 6.1.6 Triple Store ====
+==== 5.1.Virtuoso Opensource 6.1.6 Triple Store ====
 
 '''Configuration:'''
 
@@ -244,34 +244,34 @@ The table below summarizes the load times of turtle files (in mm:ss) :
 
 '''Result summaries:'''
 
- Virtuoso '''250k''': 
+Virtuoso '''250k''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_250k.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_250k.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_250k_run.log.zip zipped log]
 
- Virtuoso '''1M''': 
+Virtuoso '''1M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_1M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_1M.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_1M_run.log.zip zipped log]
 
- Virtuoso '''5M''': 
+Virtuoso '''5M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_5M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_5M.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_5M_run.log.zip zipped log] 
 
- Virtuoso '''25M''': 
+Virtuoso '''25M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_25M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_25M.xml xml]
- Detailed run log: 
+Detailed run log: 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_25M_run.log.zip zipped log]
 
- Virtuoso '''100M''': 
+Virtuoso '''100M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_100M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_100M.xml xml]
- Detailed run log: 
+Detailed run log: 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/virtuoso_100M_run.log.zip zipped log]
 
 
@@ -394,22 +394,22 @@ The table below summarizes the load times of sql files into MySQL 5.5.24 (in mm:
  D2RQ Server '''250k''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/d2rq_250k.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/d2rq_250k.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/d2rq_250k_run.log.zip zipped log]
 
  D2RQ Server '''1M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/d2rq_1M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/d2rq_1M.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/d2rq_1M_run.log.zip zipped log]
 
  D2RQ Server '''5M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/d2rq_5M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/d2rq_5M.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/d2rq_5M_run.log.zip zipped log] 
 
-==== 5.3. Virtuoso Opensource 6.1.6 RDF Views ====
+==== 5.3.Virtuoso Opensource 6.1.6 RDF Views ====
 
 '''Configuration:'''
 
@@ -423,7 +423,7 @@ Changes to ''virtuoso.ini'':
 
 The following script provided by BSBM website was used to create tables and views: http://www4.wiwiss.fu-berlin.de/bizer/BerlinSPARQLBenchmark/V2/results/store_config_files/create_tables_and_rdf_view.sql
 
-Virtuoso SQL dumps were generated and then imported into Virtuoso RDBMS via '''isql-vt'''.
+Virtuoso SQL dumps were generated and then imported intoVirtuoso RDBMS via '''isql-vt'''.
 
 '''Load Time:'''
 
@@ -556,38 +556,38 @@ The table below summarizes the load times of SQL files (in mm:ss) :
 |}
 
 
-''Note:'' All runs were executed without queries 7,8 and 9, because they were producing Virtuoso query translation errors. 
+''Note:'' All runs were executed without queries 7,8 and 9, because they were producingVirtuoso query translation errors. 
 
 '''Result summaries:'''
 
- Virtuoso Views '''250k''': 
+Virtuoso Views '''250k''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_250k.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_250k.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_250k_run.log.zip zipped log]
 
- Virtuoso Views '''1M''': 
+Virtuoso Views '''1M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_1M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_1M.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_1M_run.log.zip zipped log]
 
- Virtuoso Views '''5M''': 
+Virtuoso Views '''5M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_5M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_5M.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_5M_run.log.zip zipped log] 
 
- Virtuoso Views '''25M''': 
+Virtuoso Views '''25M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_25M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_25M.xml xml]
- Detailed run log: 
+Detailed run log: 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_25M_run.log.zip zipped log]
 
- Virtuoso Views '''100M''': 
+Virtuoso Views '''100M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_100M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_100M.xml xml]
- Detailed run log: 
+Detailed run log: 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/vv_100M_run.log.zip zipped log]
 
 
@@ -741,25 +741,25 @@ The table below summarizes the load times of sql files into MySQL 5.5 (in mm:ss)
  Quest '''1M''':  
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_1M.txt txt]
   
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_1M_run.log.zip zipped log]
 
  Quest '''5M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_5M.txt txt]
 
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_5M_run.log.zip zipped log] 
 
  Quest '''25M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_25M.txt txt]
  
- Detailed run log: 
+Detailed run log: 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_25M_run.log.zip zipped log]
 
  Quest '''100M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_100M.txt txt]
  
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_100M_run.log.zip zipped log]
 
 
@@ -906,31 +906,31 @@ The table below summarizes the load times of sql files into MySQL 5.5 (in mm:ss)
  MySQL '''250k''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_250k.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_250k.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_250k_run.log.zip zipped log]
 
  MySQL '''1M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_1M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_1M.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_1M_run.log.zip zipped log]
 
  MySQL '''5M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_5M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_5M.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_5M_run.log.zip zipped log] 
 
  MySQL '''25M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_25M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_25M.xml xml]
- Detailed run log: 
+Detailed run log: 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_25M_run.log.zip zipped log]
 
  MySQL '''100M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_100M.txt txt]
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_100M.xml xml]
- Detailed run log:
+Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/mysql_100M_run.log.zip zipped log]
 
 
@@ -946,7 +946,7 @@ The table below summarizes the load times of sql files into MySQL 5.5 (in mm:ss)
 !   '''25M'''   
 !   '''100M'''   
 |- 
-|  Virtuoso TS         
+| Virtuoso TS         
 |      5,330    
 |   5,120       
 |    5,030      
@@ -960,7 +960,7 @@ The table below summarizes the load times of sql files into MySQL 5.5 (in mm:ss)
 |    -           
 |      -          
 |- 
-|  Virtuoso RDF Views<sup>(1)</sup>    
+| Virtuoso RDF Views<sup>(1)</sup>    
 |      22,200   
 |   21,300      
 |    19,500     
@@ -983,7 +983,7 @@ The table below summarizes the load times of sql files into MySQL 5.5 (in mm:ss)
 |}
 
 
-//<sup>(1)</sup> Virtuoso RDF Views test was run without queries 7,8 and 9. Excluding queries from the query mix, increases QMpH number, therefore the results are not directly comparable. When the issues are resolved, we will update the results.  //
+//<sup>(1)</sup>Virtuoso RDF Views test was run without queries 7,8 and 9. Excluding queries from the query mix, increases QMpH number, therefore the results are not directly comparable. When the issues are resolved, we will update the results.  //
 //<sup>(2)</sup> Although the corresponding MySQL queries give similar results, they are semantically not as complex as the SPARQL queries. Thus the MySQL results should just be used for general orientation. 
 
 
