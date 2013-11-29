@@ -1,4 +1,3 @@
-
 __TOC__
 
 == JDBC Connections and Drivers ==
@@ -16,12 +15,12 @@ Note that '''there often are be many drivers suitable for any DB''', e.g., there
 The following is the list of drivers that we have used, and for which we provide support in '''-ontop-''' and '''Quest''':
 
 {| border=1 class="simple"
-!= Database =
-!= Driver name =
-!= Version =
-!= Class =
-!= Download link =
-!= Notes =
+! Database 
+! Driver name 
+! Version 
+! Class 
+! Download link 
+! Notes 
 |- 
 |  MySQL 
 |  Connector/J 
