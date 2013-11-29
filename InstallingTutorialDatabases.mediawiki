@@ -32,11 +32,11 @@ jdbc:h2:tcp://localhost/helloworld;DATABASE_TO_UPPER=FALSE
 </pre>
 
 In all these cases the login is <tt>sa</tt> and the password field is empty.
-
+<center>
 [[attachments/InstallingTutorialDatabases/login-screen.png]]
 
 [[attachments/InstallingTutorialDatabases/content.png]]
-
+</center>
 === Using Postgres ===
 
 Alternatively you can install the databases in your existing local system by executing the <tt>SQL</tt> scripts we [https://github.com/ontop/ontop/wiki/attachments/InstallingTutorialDatabases/tutorial.sqlfiles.zip provide in this page]. Each database uses a slightly different procedure to accomplish this. Here we explain how to do it in PostgreSQL, for MySQL users please see MySQL documentation, also there are [http://php.about.com/od/learnmysql/ss/mysql_backup_2.htm many sites describing this operation]. 
