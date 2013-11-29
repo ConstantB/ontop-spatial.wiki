@@ -1,4 +1,3 @@
-
 __TOC__
 
 == User Manual ==
@@ -6,13 +5,13 @@ __TOC__
 In this pages you will find all information about using the plugin features. This documentation is changing constantly and might contain mistakes. Please, if you find any issues or would like more information about specific topics feel free to contact us.
 
 *[[ObdalibPluginModelTab| Model Tab]]. The Model tab is the central control for building an OBDA model. The interface consists of four panels:
- * [[ObdalibPluginModelTab#DatasourceSelector| Datasource Selector]]
- * [[ObdalibPluginModelTab#MappingManager| Mapping Manager]]
- * [[ObdalibPluginModelTab#RDBMSSourceSchemaSelector| RDBMS Source Schema Selector]]
- * [[ObdalibPluginModelTab#SQLQueryInterface| SQL Query Interface]]
+** [[ObdalibPluginModelTab#DatasourceSelector| Datasource Selector]]
+** [[ObdalibPluginModelTab#MappingManager| Mapping Manager]]
+** [[ObdalibPluginModelTab#RDBMSSourceSchemaSelector| RDBMS Source Schema Selector]]
+** [[ObdalibPluginModelTab#SQLQueryInterface| SQL Query Interface]]
 *[[ObdalibPluginQueryTab| Query Tab]].  The Query tab provides a query editor to test an OBDA model. The interface consists of two panels:
- * [[ObdalibPluginQueryTab#QueryEditorInterface| Query Editor Interface]]
- * [[ObdalibPluginQueryTab#QueryManager| Query Manager]]
+** [[ObdalibPluginQueryTab#QueryEditorInterface| Query Editor Interface]]
+** [[ObdalibPluginQueryTab#QueryManager| Query Manager]]
 *[[ObdalibPluginMenu| Menus]]. Menus provide access to tools and functions that help you work with OBDA models. See the details [[ObdalibPluginMenu| here]].
 *[[ObdalibPluginPreference| Preferences]]. Preferences allow you to customize the appearance and behavior of the OBDA plugin. See the details [[ObdalibPluginPreference| here]].
 
