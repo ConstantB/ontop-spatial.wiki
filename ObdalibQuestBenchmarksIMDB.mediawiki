@@ -1,4 +1,3 @@
-
 == IMDB Benchmark scenario performance == 
 
 Note that the MO-IMDB scenario is  challenging one given that the mappings used are relatively complex. Our algorithms still have some issues optimizing of the generated queries.  We expect these numbers to improve with each release of the system, as we improve our optimisation techniques.
@@ -6,7 +5,7 @@ Note that the MO-IMDB scenario is  challenging one given that the mappings used 
 The following tables give you the performance values that we obtained running this scenario on an ''average'' desktop PC with 8 gb of RAM. We ran a couple of warm up queries before compiling these numbers as of January 2013.
 
 ==== Simple Queries ====
-{| border=1 class="simple"
+{| 
 ! Query ID 
 ! Time execution (in ms) 
 |- 
@@ -82,7 +81,7 @@ The following tables give you the performance values that we obtained running th
 
 
 ==== Complex Queries ====
-{| border=1 class="simple"
+{| 
 ! Query ID 
 ! Time execution (in ms) 
 |- 
@@ -110,7 +109,7 @@ The following tables give you the performance values that we obtained running th
 
 
 ==== ISWC Queries ====
-{| border=1 class="simple"
+{| 
 ! Query ID 
 ! Time execution (in ms) 
 |- 
@@ -132,7 +131,7 @@ The following tables give you the performance values that we obtained running th
 
 
 ==== Interesting Query ====
-{| border=1 class="simple"
+{|
 ! Query ID 
 ! Time execution (in ms) 
 |- 
@@ -142,5 +141,3 @@ The following tables give you the performance values that we obtained running th
 
 
 
-
-{{TracNotice|{{PAGENAME}}}}
