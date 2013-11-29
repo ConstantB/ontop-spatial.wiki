@@ -162,7 +162,7 @@ We define the requirements for this example case as follows:
 '''Step 1: Analysing the sources and targets'''
 From the ontology we want to map the following entities:
 * '''Classes''' , i.e., <font color="#E9AB17">EmergingWriter</font>, <font color="#E9AB17">AudioBook</font> and <font color="#E9AB17">SpecialEdition</font>. Notice that these are sub-classes of other classes (see the [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/books-ontology.png ontology schema]).
-* '''Data properties''', i.e.,  <font color="color:#4AA02C">name</font>,  <font color="#4AA02C">title</font>, <font color="#4AA02C">dateOfPublication</font> and <font color="#4AA02C">editionNumber</font>. Notice that some of these properties are shared between objects belonging to different classes. You will see that we will map them differently, depending on the kind of object attached to the values retrieved from the source (i.e., is it the name of a book, or the name of an author?).
+* '''Data properties''', i.e.,  <font color="#4AA02C">name</font>,  <font color="#4AA02C">title</font>, <font color="#4AA02C">dateOfPublication</font> and <font color="#4AA02C">editionNumber</font>. Notice that some of these properties are shared between objects belonging to different classes. You will see that we will map them differently, depending on the kind of object attached to the values retrieved from the source (i.e., is it the name of a book, or the name of an author?).
 
 Looking at the database we find that the following tables have data for the previous entities: <font color="#7E2217">tb_on_prob_wr</font>, <font color="#7E2217">tb_books</font> and <font color="#7E2217">tb_edition</font>. In one case, tb_books, we have used the rows in this table to already create Book individuals. However, in this new mappings we will refine our SQL query to identify a particular kind of book in this rows, AudioBooks. We know that a row in this table identifies an AudioBook based on the value of the bk_type column.
 
@@ -172,15 +172,9 @@ Looking at the database we find that the following tables have data for the prev
 Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then insert these following mappings.
 * '''RE-004''': Present all the book titles that are a audio book.
 {|-
-| <tt>
-select bk_code from <font color="#7E2217">tb_books</font> where bk_type='A'
-</tt>
-|<tt>
--->
-</tt>
-|<tt>
-:book/{bk_code}/ a <font color="#E9AB17">:AudioBook</font> .
-</tt>
+| <tt>select bk_code from <font color="#7E2217">tb_books</font> where bk_type='A'</tt>
+|<tt>--></tt>
+|<tt>:book/{bk_code}/ a <font color="#E9AB17">:AudioBook</font> .</tt>
 |}
 
 <blockquote>'''
@@ -189,45 +183,28 @@ select bk_code from <font color="#7E2217">tb_books</font> where bk_type='A'
 
 * '''RE-005''': Present all the author names that are an emerging writer.
 {|-
-| <tt>
-select wr_code,wr_name from <font color="#7E2217">tb_on_prob_wr</font>
-</tt>
-|
- <tt>--></tt>
-|
-:author/{wr_code}/ a <font color="#E9AB17">:EmergingWriter</font> ; <font color="#4AA02C">:name</font> {wr_name} .
+| <tt>select wr_code,wr_name from <font color="#7E2217">tb_on_prob_wr</font></tt>
+|<tt>--></tt>
+|:author/{wr_code}/ a <font color="#E9AB17">:EmergingWriter</font> ; <font color="#4AA02C">:name</font> {wr_name} .
 |}
 
 
 *'''Note''' :
-    > The [[span(EmergingWriter, style=font-family:monospace;color:#E9AB17)]] is a sub-class of [[span(Author, style=font-family:monospace;color:#E9AB17)]]. However, both's classes do '''NOT'''  share the same data source (i.e., one uses the table [[span(tb_on_prob_wr, style=font-family:monospace;color:#7E2217)]] another the table [[span(tb_affiliated_writers, style=font-family:monospace;color:#7E2217)]]). Thus, it is necessary to add new mappings to make sure that emerging writers also have a value for [[span(name, style=font-family:monospace;color:#4AA02C)]].
-<br>
+<blockquote>'''
+The <font color="#E9AB17">EmergingWriter</font> is a sub-class of <font color="#E9AB17">Author</font>. However, both's classes do '''NOT'''  share the same data source (i.e., one uses the table <font color="#7E2217">tb_on_prob_wr</font> another the table <font color="#7E2217">tb_affiliated_writers</font>). Thus, it is necessary to add new mappings to make sure that emerging writers also have a value for 
+<font color="#4AA02C">name</font>.
+'''</blockquote>
+
 * '''RE-006''': Present all the date of publication of a special edition.
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=450px
-select ed_code,pub_date,n_edt from [[span(tb_edition, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=620px
-:edition/{ed_code}/ a [[span(:Edition, style=color:#E9AB17)]] ; [[span(:dateOfPublication, style=color:#4AA02C)]] {pub_date} ; [[span(:editionNumber, style=color:#4AA02C)]] {n_edt} .
-</pre>
-|-------------------
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=450px
-select ed_code,pub_date,n_edt from [[span(tb_edition, style=color:#7E2217)]] where ed_type='S'
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=620px
-:edition/{ed_code}/ a [[span(:SpecialEdition, style=color:#E9AB17)]] .
-</pre>
+{|-
+|select ed_code,pub_date,n_edt from [[span(tb_edition, style=color:#7E2217)]]
+|-->
+|:edition/{ed_code}/ a [[span(:Edition, style=color:#E9AB17)]] ; [[span(:dateOfPublication, style=color:#4AA02C)]] {pub_date} ; [[span(:editionNumber, style=color:#4AA02C)]] {n_edt} .
+|-
+| select ed_code,pub_date,n_edt from [[span(tb_edition, style=color:#7E2217)]] where ed_type='S'
+| -->
+| :edition/{ed_code}/ a [[span(:SpecialEdition, style=color:#E9AB17)]] .
+|}
 
 '''Step 3: SPARQL queries'''<br> <br>
 Open the "OBDA Query" tab and use the following SPARQL queries to get the answers to our requirements. 
