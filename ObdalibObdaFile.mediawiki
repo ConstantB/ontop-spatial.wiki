@@ -6,7 +6,8 @@ Starting from version 1.7 (build 1599), -ontop- introduces a new format of OBDA 
 
 An OBDA file in full skeleton:
 
-{|style="border-style: solid;"[PrefixDeclaration]
+<p>
+|[PrefixDeclaration]
 ...
 
 [ClassDeclaration] @collection &#91;&#91;
@@ -53,7 +54,7 @@ Each prefix is declared by a pair of its identifier (or name) and its URI defini
 xsd:		http://www.w3.org/2001/XMLSchema#
 owl:		http://www.w3.org/2002/07/owl#
 rdf:		http://www.w3.org/1999/02/22-rdf-syntax-ns#
-|}
+</p>
 
 '''*Note''': there should be no newlines between each entry or the system will fail to read the declarations.
 
