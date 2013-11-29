@@ -736,7 +736,7 @@ The table below summarizes the load times of sql files into MySQL 5.5 (in mm:ss)
 
 
 '''Result summaries:'''
-  
+
 Quest '''1M''':  
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_1M.txt txt] 
 Detailed run log:
