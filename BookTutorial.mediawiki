@@ -279,33 +279,18 @@ Mapping a relation requires that we create two URI's, one for each individual. T
 <br>
 
 * '''RE-008''': Present the complete information about a book, including its author, genre, publication date and edition number.
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=400px
-select ed_code,bk_id from [[span(tb_edition, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=600px
-:book/{bk_id}/ [[span(:hasEdition, style=color:#1569C7)]] :edition/{ed_code}/ .
-</pre>
-|--------
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=400px
-select id_bk,gen_name from  [[span(tb_bk_gen, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=600px
-:book/{id_bk}/ [[span(:genre, style=color:#4AA02C)]] {gen_name} .
-</pre>
+{|-
+| select ed_code,bk_id from <font color="#7E2217">tb_edition</font>
+| -->
+|:book/{bk_id}/ <font color="#1569C7">:hasEdition</font> :edition/{ed_code}/ .
+|-
+| select id_bk,gen_name from  <font color="#7E2217">tb_bk_gen</font>
+| -->
+| :book/{id_bk}/ <font color="#4AA02C">:genre</font> {gen_name} .
+|}
+
 *'''Note''' :
-    > The [[span(hasEdition, style=font-family:monospace;color:#1569C7)]] property uses a foreign key and a primary key in [[span(tb_edition, style=font-family:monospace;color:#7E2217)]] table that relates books and editions with respect to the book publication. Additionally, we add one more data property for the book (i.e., [[span(genre, style=font-family:monospace;color:#4AA02C)]]) to meet the requirement.
+The <font color="#1569C7">hasEdition</font> property uses a foreign key and a primary key in <font color="#7E2217">tb_edition</font> table that relates books and editions with respect to the book publication. Additionally, we add one more data property for the book (i.e., <font color="#4AA02C">genre</font>) to meet the requirement.
 <br>
 
 '''Step 3: SPARQL Queries'''<br> <br>
@@ -353,6 +338,3 @@ select distinct ?title ?author ?genre ?edition where {
 '''TIP:''' To immediately download the file click on the small "download-arrow" icon instead of clicking the file name.
 '''</blockquote>
 
-
-
-{{TracNotice|{{PAGENAME}}}}
