@@ -85,9 +85,9 @@ for i in {0..99}
 To load the triples we are going to use Quest <tt>.load(Iterator<Assertion>)</tt> and we will implement and N-triple reader that is able to generate an Iterator<Assertion> for the data it reads. The reader is very simple, and doesn't support all features of N-triple. Specifically, typing and blanknodes and literal typing are not supported yet.
 
 Requirements
-*One triple per line, finished with "."
-*URI's delimited by <>
-*Literals delimited by ""
+*One triple per line, finished with <code>"."</code>
+*URI's delimited by <code><></code>
+*Literals delimited by <code>""</code>
 *No other content in the file.
 
 Example:
