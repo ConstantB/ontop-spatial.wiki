@@ -22,17 +22,23 @@ java -cp classes/ edu.lehigh.swat.bench.uba.Generator -univ 1000 -onto http://ww
 To do this we will use Jena, in particular the command <tt>rdfcat</tt>.
 
 *Setting up Jena. Download Jena and setup your environment as follows:
-*Add the following to your <tt>.bashrc</tt> file. 
+**Add the following to your <tt>.bashrc</tt> file. 
+<ol><ol>
+<li>
 <pre>
 export JENAROOT=~/Documents/OBDA/related_software/Jena-2.6.4
 export PATH=$JENAROOT/bin:$PATH
 </pre>
-
-**Execute the command
+</li>
+</ol></ol>
+*Execute the command
+<ol>
+<li>
 <pre>
 chmod u+x $JENAROOT/bin/*
 </pre>
-
+</li>
+</ol>
 With Jena configured, we can now process the original data and dump it as N-Triples with the command 
 <pre>
 find . -type f -name "University*.owl" -exec rdfcat -out N-TRIPLE -x {} >> University0-99.nt <br>;
