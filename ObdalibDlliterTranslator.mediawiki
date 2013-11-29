@@ -1,4 +1,3 @@
-
 == OWLAPI 2.0 to OBDALib-DLLiter ==
 
 Now we describe the translation from OWLAPI 2 objects into internal objects
@@ -29,12 +28,10 @@ Translations:
 *'''OWLClass''' - translated as AtomicConceptDescription
 *'''OWLAnonymousDescription''' - see below
 **'''OWLBooleanDescription''' - see below
-**'''OWLNaryBooleanDescription''' - in general no translation. See the logical
-    axioms section.
+**'''OWLNaryBooleanDescription''' - in general no translation. See the logical  axioms section.
 ***'''OWLObjectIntersectionOf'''
 ***'''OWLObjectUnionOf'''
-**'''OWLObjectComplementOf''' - translatable only when OWLDescription is
-   a basic DLLite<sub>A</sub> concept description
+**'''OWLObjectComplementOf''' - translatable only when OWLDescription is   a basic DLLite<sub>A</sub> concept description
 **'''OWLObjectOneOf''' - no translation
 **'''OWLRestriction<P> - partial translation, see below
 **'''OWLObjectSelfRestriction''' - no translation
@@ -43,9 +40,7 @@ Translations:
 ***'''OWLDataCardinalityRestriction''' - partial translation, see below
 '''''' '''OWLDataExactCardinalityRestriction''' - no translation
 '''''' '''OWLDataMaxCardinalityRestriction''' - no translation
-'''''' '''OWLDataMinCardinalityRestriction''' - translated only in the case 
-      of <tt>U min 1</tt> with no nested typing, e.g., <tt>U min 1 xsd:string</tt> has
-      no translation
+'''''' '''OWLDataMinCardinalityRestriction''' - translated only in the case    of <tt>U min 1</tt> with no nested typing, e.g., <tt>U min 1 xsd:string</tt> has      no translation
 ***'''OWLObjectCardinalityRestriction''' - partial translation, see below
 '''''' '''OWLObjectExactCardinalityRestriction''' - no translation
 '''''' '''OWLObjectMaxCardinalityRestriction''' - no translation
@@ -58,11 +53,7 @@ Translations:
 ***'''OWLDataAllRestriction''' - no translation
 ***'''OWLDataSomeRestriction''' - no translation 
 ***'''OWLObjectAllRestriction''' - no translation
-***'''OWLObjectSomeRestriction''' - translated as ExistentialConceptDescription 
-     in the case of <tt>R some Thing</tt>. Translated as QualifiedExistentialConceptDescription
-     in the case of <tt>R some OWLDescription</tt> and only if the OWLDescription
-     can be translated into a general concept description excluding
-     the negation (complement of).
+***'''OWLObjectSomeRestriction''' - translated as ExistentialConceptDescription    in the case of <tt>R some Thing</tt>. Translated as QualifiedExistentialConceptDescription     in the case of <tt>R some OWLDescription</tt> and only if the OWLDescription     can be translated into a general concept description excluding     the negation (complement of).
 **'''OWLValueRestriction<P,V>''' - no translation
 ***'''OWLDataValueRestriction''' - no translation
 ***'''OWLObjectValueRestriction''' - no translation
