@@ -1,0 +1,27 @@
+== Meta Mapping ==
+Meta Mapping is a feature introduced in -ontop- 1.9. This feature allows users to put variables in the target of mapping without restriction. This implies that class and property names can be loaded from the database dynamically with meta mapping. For example, the following mapping, which was invalid before as a normal mapping, is now a valid meta mapping.
+
+=== Syntax of Meta Mappings ===
+The syntax of meta mapping is the same with the normal mapping, except that there is no restriction on the usage of variables. For example, the following two mappings are valid meta mappings.
+
+=== Meaning of Meta Mappings ===
+With meta mappings, the class and property names can be constructed from the database, which is similar to the individuals in the normal mapping.
+
+Continue with the example mappings. Suppose we have a table named <tt>table1</tt> as follows.
+
+Then <tt>mapping1</tt> will generate triples:
+
+And <tt>mapping2</tt> will generate triples:
+
+=== Implementation by Meta Mappings Expansion ===
+The implementation of meta mappings is by '''meta mapping expansion''', which expands a given meta mapping as a template to a set of normal mappings based on the data in the database.
+
+For example, to expand <tt>mapping1</tt>
+
+the expander first queries what can be replaced for value and code by the SQL query:
+
+There are three results:
+
+Then <tt>mapping1</tt> is expanded to three normal mappings by restricting value and code to these query results:
+
+Finally, the meta mapping is replaced by the normal mappings and the original meta mapping is removed internally. Quest then handle the expanded mappings as before.
