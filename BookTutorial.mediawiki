@@ -267,20 +267,15 @@ We define the requirements for this example case as follows:
 '''Step 2: Creating the mappings'''<br> <br>
 Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then insert these following mappings.
 * '''RE-007''': Present all the book titles written by a specific author.
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=400px
-select bk_code,wr_id from [[span(tb_authors, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=600px
-:book/{bk_code}/ [[span(:writtenBy, style=color:#1569C7)]] :author/{wr_id}/ .
-</pre>
+
+{|-
+| <tt>select bk_code,wr_id from <font color="#7E2217">tb_authors</font></tt>
+| <tt>--></tt>
+| <tt>:book/{bk_code}/ <font color="#1569C7">:writtenBy</font> :author/{wr_id}/ .</tt>
+|}
+
 *'''Note''' :
-    > Mapping a relation requires that we create two URI's, one for each individual. To construct the URI's we use URI templates and use the values for the primary key or foreign key as the parameters for these templates. The [[span(writtenBy, style=font-family:monospace;color:#1569C7)]] property uses two foreign keys in [[span(tb_authors, style=font-family:monospace;color:#7E2217)]] table that relates books and writers with respect to authorship. It is important to use the same URI template that we used in the mappings for the classes [[span(Book, style=font-family:monospace;color:#E9AB17)]] and [[span(Author, style=font-family:monospace;color:#E9AB17)]], otherwise we would be introducing new individuals to our model instead of referencing to existing ones. See [[ObdalibQuestMappinglanguage#URIfunctions| URI templates for more information about URI construction]].
+Mapping a relation requires that we create two URI's, one for each individual. To construct the URI's we use URI templates and use the values for the primary key or foreign key as the parameters for these templates. The <font color="#1569C7">writtenBy</font> property uses two foreign keys in <font color="#7E2217">tb_authors</font> table that relates books and writers with respect to authorship. It is important to use the same URI template that we used in the mappings for the classes <font color="#E9AB17">Book</font> and <font color="#E9AB17">Author</font>, otherwise we would be introducing new individuals to our model instead of referencing to existing ones. See [[ObdalibQuestMappinglanguage#URIfunctions| URI templates for more information about URI construction]].
 <br>
 
 * '''RE-008''': Present the complete information about a book, including its author, genre, publication date and edition number.
