@@ -1,9 +1,0 @@
-
-
-<blockquote>'''
-This page has been deprecated, please go to our [https://babbage.inf.unibz.it/trac/obdapublic/wiki/ Main index]
-'''</blockquote>
-
-
-
-{{TracNotice|{{PAGENAME}}}}
