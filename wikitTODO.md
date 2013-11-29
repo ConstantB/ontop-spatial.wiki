@@ -1,0 +1,3 @@
+# Things to Fix in the Wiki
+
+*https://github.com/ontop/ontop/wiki/approx_semantic_protege4_plugin_usage_basic
