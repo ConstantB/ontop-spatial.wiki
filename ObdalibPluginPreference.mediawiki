@@ -1,4 +1,3 @@
-
 __TOC__
 
 == Using Quest in Protégé 4.x ==
@@ -10,8 +9,8 @@ __TOC__
 In order to be enable Quest in Protégé 4.1, you need to ''start'' it first by doing as follows:
 
 #Select the "Reasoner" in the menu bar,
-2. Select "Quest 1.7-alpha" as the reasoner,
-3. And immediately click "Start reasoner"
+# Select "Quest x.x (ontop)" as the reasoner,
+# And immediately click "Start reasoner"
 
 Once Quest is started you will be able to send SPARQL queries and retrieve the answers. This facility can be found under "OBDA Query" tab.
 
