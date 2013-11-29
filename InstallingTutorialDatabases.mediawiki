@@ -19,7 +19,7 @@ At this point a terminal window will be opened (nothing is printed there) but th
 
 <center>
 [[attachments/InstallingTutorialDatabases/icon.png]]
-<\center>
+</center>
 
 Additionally you can browse the content of the databases. After the server starts, a browser window will open, there you may explore the content of the databases by connecting to each of them. Just replace the connection string with one of the following connection strings:
 
