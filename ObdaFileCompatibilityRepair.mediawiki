@@ -1,4 +1,3 @@
-
 == OBDA File Compatibility Repair (v1.2) ==
 
 The ''OBDA File Compatibility Repair'' (OFCR; ''Officer'') is a small utility tool that is used to convert the old version of 
@@ -15,12 +14,11 @@ found in the section "The Commands".
 === Version 1 ===
 
 This is the earliest version of OBDA file. The document includes three important elements:
-* The <tt><mappings></tt> tag, which collects the mapping schema between the conjunctive query (CQ) strings and the database SQL query strings.
-* The <tt><dataSource></tt> tag, which contains the input strings necessary to make a connection to the data source, e.g., to a database.
-* The <tt><SavedQueries></tt> tag, which collects individual queries that are saved by users for later purposes.
+* The ''mappings'' tag, which collects the mapping schema between the conjunctive query (CQ) strings and the database SQL query strings.
+* The ''dataSource'' tag, which contains the input strings necessary to make a connection to the data source, e.g., to a database.
+* The ''SavedQueries'' tag, which collects individual queries that are saved by users for later purposes.
 
-<pre>
-#xml
+```
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <OBDA version="1.0">
     <mappings
@@ -48,19 +46,22 @@ This is the earliest version of OBDA file. The document includes three important
         </QueryGroup>
     </SavedQueries>
 </OBDA>
-</pre>
+```
 
 === Version 2 ===
 
 The later version 2 comes with namespace definitions that help to create URI references to the atom's
-predicates and terms. Notice that there are three major differences in this version compared to the
-earlier. First, the <tt><OBDA></tt> tag now contains the namespace definitions.  Second, the <tt>headclass</tt> attribute
-of  the <tt><mappings></tt> tag uses a new implementation of <tt>org.obda.query.domain.imp.CQIEImpl</tt>. And
-lastly, the RDF type in the <tt>text</tt> attribute of the <tt><Query></tt> tag is no longer written as <tt>rdf:type 'Address'</tt>
-but instead it becomes <tt>rdf:type :Address</tt>.
+predicates and terms. 
+Notice that there are three major differences in this version compared to the
+earlier. 
 
-<pre>
-#xml
+First, the ''OBDA'' tag now contains the namespace definitions.
+
+Second, the ''headclass'' attribute of  the ''mappings'' tag uses a new implementation of ''org.obda.query.domain.imp.CQIEImpl''. 
+
+And lastly, the RDF type in the ''text'' attribute of the ''Query'' tag is no longer written as ''rdf:type 'Address' '' but instead it becomes ''rdf:type :Address''
+
+```
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <OBDA version="2.0"
     xml:base="http://www.owl-ontologies.com/onto.owl#"
@@ -94,16 +95,14 @@ but instead it becomes <tt>rdf:type :Address</tt>.
         </QueryGroup>
     </SavedQueries>
 </OBDA>
-</pre>
+```
 
 === Version 3 ===
 
 This is the latest version of OBDA file that includes the usage of DOCTYPE entities to read prefixes
-in the CQ string. Notice that this newest version includes the head <tt>&obdap;q(*)</tt> in the ``
-CQ string.
+in the CQ string. Notice that this newest version includes the head <tt>&obdap;q(*)</tt> in the ''CQ string''.
 
-<pre>
-#xml
+```
 <?xml version="1.0" encoding="ISO-8859-1"?> <DOCTYPE OBDA[
     <ENTITY obdap 'http://obda.org/mapping/predicates/'>
 ]>
@@ -139,7 +138,7 @@ CQ string.
         </QueryGroup>
     </SavedQueries>
 </OBDA>
-</pre>
+```
 
 === Table comparison ===
 
@@ -147,44 +146,43 @@ The table below summarizes the differences among the versions.
 
 {| border=1 class="simple"
 != =
-!= Version 1 =
-!= Version 2 =
-!= Version 3 =
+! Version 1 
+! Version 2 
+! Version 3 
 |- 
-| =Has NAMESPACE? =
+| Has NAMESPACE? 
 |  No 
 |  Yes 
 |  Yes 
 |- 
-| =Has DOCTYPE? =
+| Has DOCTYPE? 
 |  No 
 |  No 
 |  Yes 
 |- 
-| =CQ Head is shown? =
+| CQ Head is shown?
 |  No 
 |  No 
 |  Yes 
 |- 
-| =The type term for <tt>rdf:type</tt> =
+| The type term for <tt>rdf:type</tt> 
 |  enclosed by a single-quote (<tt>'X'</tt>)  
 |  started by a colon (<tt>:X</tt>) 
 |  started by a colon (<tt>:X</tt>) 
 |- 
-| =The class implementation for <tt>mapping-head</tt> =
+| The class implementation for <tt>mapping-head</tt> 
 |  <tt>ConjunctiveQuery</tt> 
 |  <tt>CQIEImpl</tt> 
 |  <tt>CQIEImpl</tt> 
 |}
 
 
-<br>
 
 == The Commands ==
 
 Below is the available options provided by the tool.
 
-<pre>
+```
 usage: java ObdaFileCompatibiltyRepair [OPTIONS] FILE1 [FILE2]...
             Convert one or more old OBDA file (v1) to the newer standard.
             Currently, the API accepts OBDA file v2 and v3 that support
@@ -210,7 +208,7 @@ usage: java ObdaFileCompatibiltyRepair [OPTIONS] FILE1 [FILE2]...
  -rdf                  Add the URI reference for the RDF namespace.
  -rdfs                 Add the URI reference for the RDFS namespace.
  -xsd                  Add the URI reference for the XSD namespace.
-</pre>
+```
 
 '''Important Issues'''
 <br>
