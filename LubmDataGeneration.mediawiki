@@ -62,7 +62,7 @@ echo "Generating nt files"
 for i in {0..99}
   do
      echo "Doing uni $i"
-     find . -type f -name "University$i_*.owl" -exec rdfcat -out N-TRIPLE -x {} >> uni$i.nt <br>;
+     find . -type f -name "University$i_*.owl" -exec rdfcat -out N-TRIPLE -x {} >> uni$i.nt \;
  done  
 </pre>
 
