@@ -78,10 +78,10 @@ Using these instructions you will be able to a) compile and pack the <tt>obdalib
                       http://maven.apache.org/xsd/settings-1.0.0.xsd">
 </settings>
 </pre> </p>
-<li>Define a new repository location {{https://babbage.inf.unibz.it/krdb/obda/obdalib/}}</li>
+<li>Define a new repository location [https://babbage.inf.unibz.it/krdb/obda/obdalib/]</li>
 <li>Select the <tt>trunk/obdalib</tt> folder in the trunk folder and do a ''checkout as maven project''</li>
 </ol>
-Now you will have an Eclipse workspace in which you can edit code of these projects and create new JAR distributions of these projects with Maven and launch Protege 4 with the latest version of the plugin for protege. Instructions for these task are bellow:
+Now you will have an Eclipse workspace in which you can edit code of these projects and create new JAR distributions of these projects with Maven and launch Protege 4 with the latest version of the plugin for protege. Instructions for these task are below:
 
 === To generate jars for the projects inside Eclipse ===
 
