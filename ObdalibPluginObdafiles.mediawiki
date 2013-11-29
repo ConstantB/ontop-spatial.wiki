@@ -1,4 +1,3 @@
-
 == Saving Mappings and Queries. ==
 
 All information and definitions entered using '''-ontopPro-''' are immediately saved when you do save file in Protégé. The data source and mapping declarations are saved into a <tt>*.obda</tt> file and the SPARQL queries are in <tt>*.q</tt> file. Both are saved in the same folder location as the ontology and use the same name as the ontology does. For example, you have an existing OWL ontology file:
@@ -17,7 +16,7 @@ When you load an ontology using Protégé, '''-ontopPro-''' will search any corr
 
 For more information about the mapping and query file and their syntax, please refer to these pages:
 #[[ObdalibObdaFile| OBDA Mapping File Structure]]
-2. [[ObdalibObdaQueryFile| OBDA Query File Structure]]
+# [[ObdalibObdaQueryFile| OBDA Query File Structure]]
 
 
 
