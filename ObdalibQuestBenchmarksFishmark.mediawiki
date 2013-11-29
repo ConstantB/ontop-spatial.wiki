@@ -25,7 +25,7 @@ The benchmarks were run on a machine with the following specification:
 
 Hardware:
 
-<pre>#td style="background: #ffd"
+<pre>
  Intel Core i5 CPU 650 @ 3.20GHz × 4<br>
  16 GB RAM<br>
  320 GB (7200rpm) HDD<br>
@@ -70,7 +70,7 @@ General changes to software:
 
 Benchmark application has several modes for query generation and execution. In our experiment we generated 22 queries, checking that each of them had result sets (no query has 0 results). 
 Then we ran the exact same queries for each system under test. 
-You can find the queries in this [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/ObdalibQuestBenchmarksFishmark/testqueries.zip Zipped file] 
+You can find the queries in this [https://github.com/ontop/ontop/wiki/attachments/ObdalibQuestBenchmarksFishmark/testqueries.zip Zipped file] 
 
 === 5. Benchmark results ===
 
@@ -88,7 +88,7 @@ This section presents detailed results of running the Fishmark benchmark against
 
 This mapping file was produced and used by our team for the benchmark:
 
-[https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/ObdalibQuestBenchmarksFishmark/fishmap_virtuoso_final.sql SQL File]
+[https://github.com/ontop/ontop/wiki/attachments/ObdalibQuestBenchmarksFishmark/fishmap_virtuoso_final.sql SQL File]
 
 ==== Quest 1.7alpha ====
 
@@ -96,8 +96,8 @@ This mapping file was produced and used by our team for the benchmark:
 
 These mapping files were produced and used by our team for the benchmark:
 
-[https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/ObdalibQuestBenchmarksFishmark/fishdelish.owl OWL File]
-[https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/ObdalibQuestBenchmarksFishmark/fishdelish.obda OBDA File]
+[https://github.com/ontop/ontop/wiki/attachments/ObdalibQuestBenchmarksFishmark/fishdelish.owl OWL File]
+[https://github.com/ontop/ontop/wiki/attachments/ObdalibQuestBenchmarksFishmark/fishdelish.obda OBDA File]
 
 '''Benchmark Query results: QpS (Queries per Second)'''
 
