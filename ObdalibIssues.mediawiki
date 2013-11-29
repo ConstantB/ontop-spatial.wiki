@@ -39,13 +39,15 @@ The datatype for variable ?name is rdfs:Literal and the value constant "John" is
 </pre>
 </ol>
 *'''FILTER(!BOUND)''': does not work in some cases, when reasoning is involved and there are multiple mappings for the left side of Left Join table. Example:
+<ol>
 <pre>
 .....
 ?something a :SomeClass 
 	OPTIONAL { ... conditions ....}
 FILTER (!BOUND(..variable from conditions..))
 .....
-</pre> 
+</pre>
+</ol> 
 This will sometimes not work, when SomeClass will have multiple mappings to reason from.
 *'''Complex nested FILTER-s''': there are cases in which it doesn't work. Users should note these cases and report it to us.
 *'''DISTINCT''': presents issues when selecting multiple datatypes (integer, double, decimal) into the same result. 
