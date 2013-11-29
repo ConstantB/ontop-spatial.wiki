@@ -257,12 +257,12 @@ We define the requirements for this example case as follows:
 
 '''Step 1: Analysis of sources and targets'''
 * From the ontology we need to create mappings for:
-  * '''Object properties''', i.e., [[span(writtenBy, style=font-family:monospace;color:#1569C7)]] and [[span(hasEdition, style=font-family:monospace;color:#1569C7)]].
-  * '''Data properties''', i.e.,  [[span(name, style=font-family:monospace;color:#4AA02C)]], [[span(title, style=font-family:monospace;color:#4AA02C)]], [[span(genre, style=font-family:monospace;color:#4AA02C)]], [[span(dateOfPublication, style=font-family:monospace;color:#4AA02C)]] and [[span(editionNumber, style=font-family:monospace;color:#4AA02C)]]
+** '''Object properties''', i.e., <font color="#1569C7">writtenBy</font> and <font color="#1569C7">hasEdition</font>.
+** '''Data properties''', i.e.,  <font color="#4AA02C">name</font>, <font color="#4AA02C">title</font>, <font color="#4AA02C">genre</font>, <font color="#4AA02C">dateOfPublication</font> and <font color="#4AA02C">editionNumber</font>
 
-* From the database schema we have the corresponding tables, i.e., [[span(tb_affiliated_writers, style=font-family:monospace;color:#7E2217)]], [[span(tb_authors, style=font-family:monospace;color:#7E2217)]], [[span(tb_books, style=font-family:monospace;color:#7E2217)]], [[span(tb_bk_gen, style=font-family:monospace;color:#7E2217)]] and [[span(tb_edition, style=font-family:monospace;color:#7E2217)]].
+* From the database schema we have the corresponding tables, i.e., <font color="#7E2217">tb_affiliated_writers</font>, <font color="#7E2217">tb_authors</font>, <font color="#7E2217">tb_books</font>, <font color="#7E2217">tb_bk_gen</font> and <font color="#7E2217">tb_edition</font>.
 
-  [[attachments/BookTutorial/Case03_db.png]]
+[[attachments/BookTutorial/Case03_db.png]]
 
 '''Step 2: Creating the mappings'''<br> <br>
 Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then insert these following mappings.
