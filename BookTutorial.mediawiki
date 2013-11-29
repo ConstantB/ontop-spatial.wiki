@@ -188,17 +188,17 @@ select bk_code from <font color="#7E2217">tb_books</font> where bk_type='A'
 '''</blockquote>
 
 * '''RE-005''': Present all the author names that are an emerging writer.
-<pre>
+{|-
+| <tt>
 select wr_code,wr_name from <font color="#7E2217">tb_on_prob_wr</font>
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=620px
-:author/{wr_code}/ a [[span(:EmergingWriter, style=color:#E9AB17)]] ; [[span(:name, style=color:#4AA02C)]] {wr_name} .
-</pre>
+</tt>
+|
+ <tt>--></tt>
+|
+:author/{wr_code}/ a <font color="#E9AB17">:EmergingWriter</font> ; <font color="#4AA02C">:name</font> {wr_name} .
+|}
+
+
 *'''Note''' :
     > The [[span(EmergingWriter, style=font-family:monospace;color:#E9AB17)]] is a sub-class of [[span(Author, style=font-family:monospace;color:#E9AB17)]]. However, both's classes do '''NOT'''  share the same data source (i.e., one uses the table [[span(tb_on_prob_wr, style=font-family:monospace;color:#7E2217)]] another the table [[span(tb_affiliated_writers, style=font-family:monospace;color:#7E2217)]]). Thus, it is necessary to add new mappings to make sure that emerging writers also have a value for [[span(name, style=font-family:monospace;color:#4AA02C)]].
 <br>
