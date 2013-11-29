@@ -303,7 +303,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 select distinct ?title where {?x rdf:type :Book. ?x :title ?title. ?x :writtenBy ?y. ?y rdf:type :Author. ?y :name "L.C. Higgs"^^xsd:string}
 </pre>
 *'''Note''' :
-    > We put "L.C. Higgs" as the author.
+We put "L.C. Higgs" as the author.
 <br>
 
 * '''RE-008''': Present the complete information about a book, including its author, genre, publication date and edition number (31 tuples).
@@ -324,15 +324,15 @@ select distinct ?title ?author ?genre ?edition where {
   ?z a :Edition; :editionNumber ?edition}
 </pre>
 *'''Note''' :
-    > Both queries are equivalent. However, we trimmed the latter query.
+Both queries are equivalent. However, we trimmed the latter query.
 <br>
 
 === Resources ===
 
-#[attachment:exampleBooks.owl exampleBooks.owl]. The OWL ontology file.
-2. [attachment:exampleBooks.obda exampleBooks.obda]. The OBDA file.
-3. [attachment:exampleBooks.q exampleBooks.q]. The Q file.
-4. [attachment:books.sql]. The data source.
+# [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.owl exampleBooks.owl]. The OWL ontology file.
+# [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.obda exampleBooks.obda]. The OBDA file.
+# [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.q exampleBooks.q]. The Q file.
+# [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/books.sql]. The data source.
 
 <blockquote>'''
 '''TIP:''' To immediately download the file click on the small "download-arrow" icon instead of clicking the file name.
