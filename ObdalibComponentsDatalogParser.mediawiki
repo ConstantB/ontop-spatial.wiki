@@ -1,14 +1,13 @@
-
 == Introduction ==
 
 
 == Datalog grammar ==
 
 {| border=1 class="simple"
-!<tt>[1]</tt>
-!<tt>parse</tt>
-!<tt>::=</tt>
-!<tt>prog EOF</tt>
+|<tt>[1]</tt>
+|<tt>parse</tt>
+|<tt>::=</tt>
+|<tt>prog EOF</tt>
 |- 
 | <tt>[2]</tt>
 | <tt>prog</tt>

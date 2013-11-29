@@ -1,10 +1,9 @@
-
 == Dependency Assertion ==
 
 There are three types of dependency assertion supported in the API:
 #Inclusion dependency (def?)
-2. Disjointness dependency (def?)
-3. Functional dependency (def?)
+# Disjointness dependency (def?)
+# Functional dependency (def?)
 
 === Inclusion Dependency ===
 
