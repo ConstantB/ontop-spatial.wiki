@@ -332,9 +332,7 @@ Both queries are equivalent. However, we trimmed the latter query.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.owl exampleBooks.owl]. The OWL ontology file.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.obda exampleBooks.obda]. The OBDA file.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.q exampleBooks.q]. The Q file.
-# [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/books.sql]. The data source.
+# [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/books.sql books.sql]. The data source.
 
-<blockquote>'''
-'''TIP:''' To immediately download the file click on the small "download-arrow" icon instead of clicking the file name.
-'''</blockquote>
+
 
