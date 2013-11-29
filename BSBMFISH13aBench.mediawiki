@@ -1,4 +1,3 @@
-
 __TOC__
 
 The full datasets for these tests can be found at: https://drive.google.com/folderview?id=0B4DXwrYLJ2lvNXlpa3VhR0dxTzA&usp=sharing
@@ -16,14 +15,14 @@ All the systems were test in the April-May 2013 experiment.
 
 The tests were run on the same machine with the following specification:
 * Hardware
-   * Processors: 24 units Intel Xeon 6 cores @3.47GHz
-   * Memory: 106GB DDR3
-   * Hard Disks: 1TB (15,000 rpm) SCSI and 200GB (15,000 rpm) SCSI
+** Processors: 24 units Intel Xeon 6 cores @3.47GHz
+** Memory: 106GB DDR3
+** Hard Disks: 1TB (15,000 rpm) SCSI and 200GB (15,000 rpm) SCSI
 * Software
-   * Operating System: Ubuntu 12.04 64-bit, Kernel 3.2.0
-      * Filesystem: ext3
-      * Separate partitions for application (on 200GB HDD) and databases (on 1TB HDD)
-   * Java Version and JVM: Version 1.6.0_27, OpenJDK 64-Bit Server VM (build 20.0-b12, mixed mode)
+** Operating System: Ubuntu 12.04 64-bit, Kernel 3.2.0
+*** Filesystem: ext3
+*** Separate partitions for application (on 200GB HDD) and databases (on 1TB HDD)
+** Java Version and JVM: Version 1.6.0_27, OpenJDK 64-Bit Server VM (build 20.0-b12, mixed mode)
 
 === 2. BSBM Benchmark ===
 
@@ -130,18 +129,18 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 !
 !
 !
-!= '''Number of clients''' =
+!  '''Number of clients''' 
 ! 
 |- 
 |  
-| = '''1''' =
-| = '''4''' =
-| = '''8''' =
-| = '''16''' =
-| = '''25''' =
-| = '''Return Triples''' =
+|  '''1''' 
+|  '''4''' 
+|  '''8''' 
+|  '''16''' 
+|  '''25''' 
+|  '''Return Triples''' 
 |- 
-| = BSBM 25 =
+|  BSBM 25 
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-1c-bsbm25.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-4c-bsbm25.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-8c-bsbm25.csv csv]  
@@ -149,7 +148,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-64c-bsbm25.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-bsbm25.csv csv]  
 |- 
-| = BSBM 100 =
+|  BSBM 100 
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-1c-bsbm100.csv csv]   
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-4c-bsbm100.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-8c-bsbm100.csv csv]  
@@ -157,7 +156,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-64c-bsbm100.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-bsbm100.csv csv]   
 |- 
-| = BSBM 200 =
+|  BSBM 200 
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-1c-bsbm200.csv csv]   
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-4c-bsbm200.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-8c-bsbm200.csv csv]  
@@ -215,14 +214,14 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 ! 
 |- 
 |  
-| = '''1''' =
-| = '''4''' =
-| = '''8''' =
-| = '''16''' =
-| = '''25''' =
-| = '''Return Triples''' =
+|  '''1''' 
+|  '''4''' 
+|  '''8''' 
+|  '''16''' 
+|  '''25''' 
+|  '''Return Triples''' 
 |- 
-| = BSBM 25 =
+|  BSBM 25 
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-1c-bsbm25.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-4c-bsbm25.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-8c-bsbm25.csv csv]  
@@ -230,7 +229,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-64c-bsbm25.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-db2-bsbm25.csv csv]  
 |- 
-| = BSBM 100 =
+|  BSBM 100 
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-1c-bsbm100.csv csv]   
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-4c-bsbm100.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-8c-bsbm100.csv csv]  
@@ -238,7 +237,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-64c-bsbm100.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-db2-bsbm100.csv csv]   
 |- 
-| = BSBM 200 =
+|  BSBM 200 
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-1c-bsbm200.csv csv]   
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-4c-bsbm200.csv csv]  
 |    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-8c-bsbm200.csv csv]  
