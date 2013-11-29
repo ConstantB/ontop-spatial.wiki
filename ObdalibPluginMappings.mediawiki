@@ -1,4 +1,3 @@
-
 __TOC__
 
 == OBDA Models ==
@@ -14,7 +13,7 @@ Mappings in '''-ontopPro-''' can be seen as "rules" that indicate how to constru
 For example, a mapping for a given database and ontology could look like this:
 
 <pre>
-<"http://example.org/object-{$id}"> rdf:type :Employee; :name ?name^^xsd:string; :country "Italy" . 
+<http://example.org/object-{id}> rdf:type :Employee; :name ?name^^xsd:string; :country "Italy" . 
 SELECT id, name FROM employee
 </pre>
 
@@ -24,8 +23,8 @@ Also note, '''the triple pattern must end with a final space and dot, e.g., ' .'
 The meaning of the mapping is determined by the tuples in the database. In particular, each row returned by the SQL query implies a set of ABox assertions/RDF triples. For example, if the answer to the previous SQL query was:
 
 {| border=1 class="simple"
-!= id =
-!= name =
+! id 
+! name 
 |- 
 |   22  
 |  John 
