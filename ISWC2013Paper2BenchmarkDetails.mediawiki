@@ -1,4 +1,3 @@
-
 == ISWC 2013 Paper 2 Benchmark Details ==
 
 This page presents the test configurations and the detailed results in the paper submitted for ISWC 2013 entitled: "Ontology-Based Data Access: Ontop of Databases".
@@ -174,21 +173,6 @@ Create less index by adding "--index-triples-only" in the loading command.
       ]
    ].
 </pre>
-
-  Note: The <tt>rep:repositoryID</tt> and <tt>rdfs:label</tt> are changed accordingly for '''LUBM 50''' and '''LUBM 100'''.
-
-{| border=1 class="simple"
-! '''LUBM 50''' 
-! '''LUBM 100''' 
-! '''LUBM 200''' 
-|}
-
-{| border=1 class="simple"
-! [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper2BenchmarkDetails/owlim-lubm50.ttl owlim-lubm50.ttl] 
-! [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper2BenchmarkDetails/owlim-lubm100.ttl owlim-lubm100.ttl] 
-! [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper2BenchmarkDetails/owlim-lubm200.ttl owlim-lubm200.ttl] 
-|}
-
 
 ==== 2.4.2 Load Time ====
 
