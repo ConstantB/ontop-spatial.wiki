@@ -11,9 +11,9 @@ This is the easiest and recommended way of using the tutorial databases. You wil
 #Download the [https://github.com/ontop/ontop/wiki/attachments/InstallingTutorialDatabases/h2-ontop-050213.zip pre-bundled H2 server from our download website].
 # Unzip the file into any folder, e.g., h2/
 # Start the server using the scripts <tt>h2.sh</tt> or <tt>h2.bat</tt>. To do this in windows simply double click on h2.bat. In Mac/Linux do as follows:
-  ##Open a terminal
-  ## do <tt>cd H2_FOLDER</tt> where H2_FOLDER is the location where you unzipped the package.
-  ## execute <tt>sh h2.sh</tt>
+##Open a terminal
+## do <tt>cd H2_FOLDER</tt> where H2_FOLDER is the location where you unzipped the package.
+## execute <tt>sh h2.sh</tt>
 
 At this point a terminal window will be opened (nothing is printed there) but the database is now running. You will see a small yellow icon on your taskbar and now you will be able to do the tutorials.
 
