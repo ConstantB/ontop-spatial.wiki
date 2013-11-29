@@ -1,4 +1,3 @@
-
 === 1. Introduction ===
 
 The [http://www4.wiwiss.fu-berlin.de/bizer/BerlinSPARQLBenchmark/ Berlin SPARQL Benchmark] (BSBM) is a benchmark for comparing the performance of storage systems that expose SPARQL endpoints. Such systems include native RDF stores, Named Graph stores, systems that map relational databases into RDF, and SPARQL wrappers around other kinds of data sources. The benchmark is built around an e-commerce use case, where a set of products is offered by different vendors and consumers have posted reviews about products.
@@ -980,6 +979,7 @@ Detailed run log:
 
 
 //<sup>(1)</sup>Virtuoso RDF Views test was run without queries 7,8 and 9. Excluding queries from the query mix, increases QMpH number, therefore the results are not directly comparable. When the issues are resolved, we will update the results.  //
+
 //<sup>(2)</sup> Although the corresponding MySQL queries give similar results, they are semantically not as complex as the SPARQL queries. Thus the MySQL results should just be used for general orientation. 
 
 
