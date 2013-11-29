@@ -50,7 +50,7 @@ Legend: • = A variable value, × = A fixed value
 
 Each view corresponds to a specific database system (e.g., MySQL) and the experiment type (e.g., <tt>universal-semantic</tt> benchmark) by filtering based on the <tt>test_id</tt>. To construct the different views from the table, users can follow these guidelines:
 #For the fixed values, assign them as the filtering criteria in the WHERE clause.
-2. For the variable values, assign them as the grouping criteria in the GROUP BY clause.
+#For the variable values, assign them as the grouping criteria in the GROUP BY clause.
 
 Users then have to change each fixed value to get the necessary coverage of the benchmark results. The specification of the test can be found in the <tt>Test</tt> table by selecting the appropriate <tt>test_id</tt>. For example, in one analysis scenario, we are focusing on a <tt>test_id: 20110318093451</tt> (see image below).
 
