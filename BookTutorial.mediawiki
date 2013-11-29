@@ -72,10 +72,10 @@ We define the requirements for this example case as follows:
 * '''RE-002''': Query for all the book titles.
 * '''RE-003''': Query for all the editor names.
 
-**Step 1: Analysis of sources and targets**
+'''Step 1: Analysis of sources and targets'''
 From the ontology, we will need to map the following entities:
-  * '''Classes''' , i.e., [[span(Author, style=font-family:monospace;color:#E9AB17)]],  [[span(Book, style=font-family:monospace;color:#E9AB17)]] and  [[span(Editor, style=font-family:monospace;color:#E9AB17)]].
-  * **Data properties**, i.e.,  [[span(name, style=font-family:monospace;color:#4AA02C)]] and [[span(title, style=font-family:monospace;color:#4AA02C)]].
+* '''Classes''' , i.e., <font monospace color="#E9AB17">Author</font>,  [[span(Book, style=font-family:monospace;color:#E9AB17)]] and  [[span(Editor, style=font-family:monospace;color:#E9AB17)]].
+* '''Data properties''', i.e.,  [[span(name, style=font-family:monospace;color:#4AA02C)]] and [[span(title, style=font-family:monospace;color:#4AA02C)]].
 
 Analysing our database we find that the following tables can be used to create mappings for these classes and properties: i.e., [[span(tb_affiliated_writers, style=font-family:monospace;color:#7E2217)]], [[span(tb_books, style=font-family:monospace;color:#7E2217)]] and [[span(tb_editor, style=font-family:monospace;color:#7E2217)]].
 
