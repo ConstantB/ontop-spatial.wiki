@@ -1,4 +1,3 @@
-
 __TOC__
 
 [[attachments/ObdalibPluginMenu/obda-import-owl.png| margin-left=20)]]
@@ -29,8 +28,8 @@ SELECT uri, name FROM tbl_person
 and the SQL query of this mapping returns 2 rows as follows:
 
 {| border=1 class="simple"
-!= uri =
-!= name =
+! uri 
+! name 
 |- 
 |  :mariano 
 |  "Mariano" 
