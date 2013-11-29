@@ -36,8 +36,3 @@ Example:<br>
 
 '''Step 4: Lauch the test'''
 *Press the Run button and the test will start.
-
-
-
- 
-
