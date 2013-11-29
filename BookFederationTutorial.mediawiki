@@ -144,18 +144,18 @@ Download these resources for the tutorial:
 #Launch Protégé and open the downloaded files.
 #Go to "Datasource Selector" tab and select the "Books" data source.
 #Take a brief look at the connection parameters for Teiid:
-#: * JDBC URL: "jdbc:teiid:bookselling@mm://localhost:31000"
-#: * Database Username: "user"
-#: * Database Password: "user"
-#: * JDBC Driver: "org.teiid.jdbc.TeiidDriver"
+#* JDBC URL: "jdbc:teiid:bookselling@mm://localhost:31000"
+#* Database Username: "user"
+#* Database Password: "user"
+#* JDBC Driver: "org.teiid.jdbc.TeiidDriver"
 
 You might need to setup Teiid JDBC driver in the Protégé preferences:
 #[http://sourceforge.net/projects/teiid/files/teiid-8.3.0.Final-jdbc.jar/download Download] the JDBC driver.
 #Select "File > Preferences..." in Protégé main menu and go to "JDBC Drivers" tab. Select "Add" 
 #Fill the parameters as follow:
-#: * Description: "Teiid Driver"
-#: * Class Name: "org.teiid.jdbc.TeiidDriver"
-#: * Driver File (jar): (The JDBC jar location).
+#* Description: "Teiid Driver"
+#* Class Name: "org.teiid.jdbc.TeiidDriver"
+#* Driver File (jar): (The JDBC jar location).
 #Select "OK" and close the Preference window.
 
 ==== Execute queries ====
