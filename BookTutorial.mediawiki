@@ -80,18 +80,18 @@ From the ontology, we will need to map the following entities:
 Analysing our database we find that the following tables can be used to create mappings for these classes and properties: i.e., 
 <font color="#7E2217">tb_affiliated_writers</font>, <font color="#7E2217">tb_books</font> and <font color="#7E2217">tb_editor</font>.
 
-  [[attachments/BookTutorial/Case01_db.png]]
+[[attachments/BookTutorial/Case01_db.png]]
 
 We can see that there is a one to one correspondance of the entities stored in the tables, and the classes we want to map. Likewise, the columns wr_name, ed_name and bk_title can be used for the data properties. To create the URI's for the book, editor and author entities we could use 
 the primary keys of these tables or the titles and names of these. In this case we will use the primary keys.
 
-**Step 2: Creating mappings**<br> <br>
+'''Step 2: Creating mappings'''<br> <br>
 
 Having analysed the tables, now we express this analysis as the following mappings: 
 
-'''Note''' : We present the mapping as **[Source]** --> **[Target]**.
+'''Note''' : We present the mapping as '''[Source]''' --> '''[Target]'''.
 
-* **RE-001**: Query for all the author names. 
+* '''RE-001''': Query for all the author names. 
 <pre>
 #td style="font-family:monospace;font-size:13px;" width=400px
 select wr_code,wr_name from [[span(tb_affiliated_writers, style=color:#7E2217)]]
