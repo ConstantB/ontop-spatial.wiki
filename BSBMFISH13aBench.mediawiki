@@ -136,28 +136,28 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 |  '''Return Triples''' 
 |- 
 |  BSBM 25 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-1c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-4c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-8c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-16c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-64c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-1c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-4c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-8c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-16c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-64c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-bsbm25.csv csv]  
 |- 
 |  BSBM 100 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-1c-bsbm100.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-4c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-8c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-16c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-64c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-1c-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-4c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-8c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-16c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-64c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-bsbm100.csv csv]   
 |- 
 |  BSBM 200 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-1c-bsbm200.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-4c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-8c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-16c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-64c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-1c-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-4c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-8c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-16c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-64c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-bsbm200.csv csv]   
 |}
 
 
@@ -213,28 +213,28 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 |  '''Return Triples''' 
 |- 
 |  BSBM 25 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-1c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-4c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-8c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-16c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-64c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-db2-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-1c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-4c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-8c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-16c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-64c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-db2-bsbm25.csv csv]  
 |- 
 |  BSBM 100 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-1c-bsbm100.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-4c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-8c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-16c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-64c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-db2-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-1c-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-4c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-8c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-16c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-64c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-db2-bsbm100.csv csv]   
 |- 
 |  BSBM 200 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-1c-bsbm200.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-4c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-8c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-16c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-db2-64c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-db2-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-1c-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-4c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-8c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-16c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-db2-64c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-db2-bsbm200.csv csv]   
 |}
 
 
@@ -290,28 +290,28 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 | '''Return Triples''' 
 |- 
 | BSBM 25 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-1c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-4c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-8c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-16c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-64c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-stardog-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-1c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-4c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-8c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-16c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-64c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-stardog-bsbm25.csv csv]  
 |- 
 | BSBM 100 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-1c-bsbm100.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-4c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-8c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-16c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-64c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-stardog-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-1c-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-4c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-8c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-16c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-64c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-stardog-bsbm100.csv csv]   
 |- 
 | BSBM 200 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-1c-bsbm200.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-4c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-8c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-16c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-64c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-stardog-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-1c-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-4c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-8c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-16c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-64c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-stardog-bsbm200.csv csv]   
 |}
 
 
@@ -360,9 +360,9 @@ Note: The <tt>rep:repositoryID</tt> and <tt>rdfs:label</tt> are changed accordin
 ! '''BSBM 100''' 
 ! '''BSBM 200''' 
 |-
-| [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/owlim-bsbm25.ttl owlim-bsbm25.ttl] 
-| [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/owlim-bsbm100.ttl owlim-bsbm100.ttl] 
-| [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/owlim-bsbm200.ttl owlim-bsbm200.ttl] 
+| [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/owlim-bsbm25.ttl owlim-bsbm25.ttl] 
+| [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/owlim-bsbm100.ttl owlim-bsbm100.ttl] 
+| [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/owlim-bsbm200.ttl owlim-bsbm200.ttl] 
 |}
 
 
@@ -401,28 +401,28 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 | '''Return Triples''' 
 |- 
 | BSBM 25 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-1c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-4c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-8c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-16c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-64c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-owlim-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-1c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-4c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-8c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-16c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-64c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-owlim-bsbm25.csv csv]  
 |- 
 | BSBM 100 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-1c-bsbm100.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-4c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-8c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-16c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-64c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-owlim-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-1c-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-4c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-8c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-16c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-64c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-owlim-bsbm100.csv csv]   
 |- 
 | BSBM 200 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-1c-bsbm200.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-4c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-8c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-16c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-64c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-owlim-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-1c-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-4c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-8c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-16c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-64c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-owlim-bsbm200.csv csv]   
 |}
 
 
@@ -431,7 +431,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 ==== 2.5.1 Configuration ====
 
 * Virtuoso OpenSource Version 6.1
-* Changes in the configuration file [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/virtuoso.ini virtuoso.ini]
+* Changes in the configuration file [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/virtuoso.ini virtuoso.ini]
 
 ==== 2.5.2 Load Time ====
 
@@ -466,28 +466,28 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 | '''Return Triples''' 
 |- 
 | BSBM 25 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-1c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-4c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-8c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-16c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-64c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-virtrdf-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-1c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-4c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-8c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-16c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-64c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-virtrdf-bsbm25.csv csv]  
 |- 
 | BSBM 100 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-1c-bsbm100.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-4c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-8c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-16c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-64c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-virtrdf-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-1c-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-4c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-8c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-16c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-64c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-virtrdf-bsbm100.csv csv]   
 |- 
 | BSBM 200 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-1c-bsbm200.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-4c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-8c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-16c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-64c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-virtrdf-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-1c-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-4c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-8c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-16c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-64c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-virtrdf-bsbm200.csv csv]   
 |}
 
 
@@ -496,7 +496,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 ==== 2.6.1 Configuration ====
 
 * Virtuoso OpenSource Version 6.1
-* Changes in the configuration file [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/virtuoso.ini virtuoso.ini]
+* Changes in the configuration file [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/virtuoso.ini virtuoso.ini]
 
 ==== 2.6.2 Load Time ====
 
@@ -533,28 +533,28 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 | '''Return Triples''' 
 |- 
 | BSBM 25 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-1c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-4c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-8c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-16c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-64c-bsbm25.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-virtview-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-1c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-4c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-8c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-16c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-64c-bsbm25.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-virtview-bsbm25.csv csv]  
 |- 
 | BSBM 100 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-1c-bsbm100.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-4c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-8c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-16c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-64c-bsbm100.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-virtview-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-1c-bsbm100.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-4c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-8c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-16c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-64c-bsbm100.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-virtview-bsbm100.csv csv]   
 |- 
 | BSBM 200 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-1c-bsbm200.csv csv]   
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-4c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-8c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-16c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtview-64c-bsbm200.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-virtview-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-1c-bsbm200.csv csv]   
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-4c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-8c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-16c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtview-64c-bsbm200.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-virtview-bsbm200.csv csv]   
 |}
 
 
@@ -642,12 +642,12 @@ N/A
 | '''25''' 
 | '''Return Triples''' 
 |- 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-mysql-1c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-mysql-4c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-mysql-8c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-mysql-16c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-mysql-64c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-mysql-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-mysql-1c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-mysql-4c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-mysql-8c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-mysql-16c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-mysql-64c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-mysql-fishmark.csv csv]  
 |}
 
 
@@ -687,12 +687,12 @@ The load time of a single N-TRIPLES dump files (in hh:mm:ss): 00:02:34
 | '''25''' 
 | '''Return Triples''' 
 |- 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-1c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-4c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-8c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-16c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-stardog-64c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-stardog-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-1c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-4c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-8c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-16c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-stardog-64c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-stardog-fishmark.csv csv]  
 |}
 
 
@@ -702,7 +702,7 @@ The load time of a single N-TRIPLES dump files (in hh:mm:ss): 00:02:34
 ==== 3.3.1 Configuration ====
 
 * OWLIM-SE Version 5.3.5849
-* Repository configuration template (i.e., [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/owlim-fish.ttl owlim-fish.ttl]):
+* Repository configuration template (i.e., [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/owlim-fish.ttl owlim-fish.ttl]):
 <pre>
 #
 # Sesame configuration template for a owlim repository
@@ -758,12 +758,12 @@ The load time of a single N-TRIPLES dump files (in hh:mm:ss): 00:06:32
 | '''25''' 
 | '''Return Triples''' 
 |- 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-1c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-4c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-8c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-16c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-owlim-64c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-owlim-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-1c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-4c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-8c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-16c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-owlim-64c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-owlim-fishmark.csv csv]  
 |}
 
 
@@ -774,7 +774,7 @@ Note: OWLIM produced more results for Query 2 compare to the other systems.
 ==== 3.4.1 Configuration ====
 
 * Virtuoso OpenSource Version 6.1
-* Changes in the configuration file [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/virtuoso.ini virtuoso.ini]
+* Changes in the configuration file [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/virtuoso.ini virtuoso.ini]
 
 ==== 3.4.2 Load Time ====
 
@@ -797,12 +797,12 @@ The load time of a single N-TRIPLES dump files (in hh:mm:ss): 00:12:21
 | '''25''' 
 | '''Return Triples''' 
 |- 
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-1c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-4c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-8c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-16c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-64c-fishmark.csv csv]  
-|    [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ISWC2013Paper1BenchmarkDetails/triples-virtrdf-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-1c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-4c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-8c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-16c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/allrun-virtrdf-64c-fishmark.csv csv]  
+|    [https://github.com/ontop/ontop/wiki/attachments/ISWC2013Paper1BenchmarkDetails/triples-virtrdf-fishmark.csv csv]  
 |}
 
 
