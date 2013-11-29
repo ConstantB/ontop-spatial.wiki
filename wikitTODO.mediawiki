@@ -2,6 +2,7 @@
 ==Important==
 * Update!! https://github.com/ontop/ontop/wiki/ObdalibPluginChangeLog
 * Update!! https://github.com/ontop/ontop/wiki/ObdalibDlliterTranslator/
+*Complete ! https://github.com/ontop/ontop/wiki/ObdalibPluginTechnicalNotes
 *Remove ObdaLib things!!
 * Important!! https://github.com/ontop/ontop/wiki/Searching-in-this-Wiki
 *https://github.com/ontop/ontop/wiki/BookFederationTutorial_Part2 Numbers 
