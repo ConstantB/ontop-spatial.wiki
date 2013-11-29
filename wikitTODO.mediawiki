@@ -12,3 +12,4 @@
 *KroRdfobda
 *KroXmlsources
 *Check https://github.com/ontop/ontop/wiki/ObdaFileCompatibilityRepair
+*https://github.com/ontop/ontop/wiki/obdalib_parsers_constraint_syntax  <-- Creating a Data Constraint missing
