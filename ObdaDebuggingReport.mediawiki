@@ -41,6 +41,3 @@ Example:<br>
 
  
 
-
-
-{{TracNotice|{{PAGENAME}}}}
