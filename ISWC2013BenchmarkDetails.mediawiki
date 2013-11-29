@@ -1,9 +1,8 @@
-
 == ISWC 2013 Benchmark Details ==
 
 For the full results of the experiments with LUBMex20, IMDB, BSBM and FishMark can be found in:
 
-https://drive.google.com/folderview?id=0B4DXwrYLJ2lvNXlpa3VhR0dxTzA&usp=sharing
+[https://drive.google.com/folderview?id=0B4DXwrYLJ2lvNXlpa3VhR0dxTzA&usp=sharing Google Drive link]
 
 In the root folder you will find '''summaries''' and in the subfolders the raw results.
 
@@ -15,13 +14,13 @@ In the root folder you will find '''summaries''' and in the subfolders the raw r
 
 This page provides the system configuration for BSBM and FishMark benchmark:
 
-https://babbage.inf.unibz.it/trac/obdapublic/wiki/ISWC2013Paper1BenchmarkDetails
+[/ontop/ontop/wiki/ISWC2013Paper1BenchmarkDetails Benchmark Details]
 
 === LUBM and IMDB ===
 
 This page provides the system configuration for LUBM and IMDB benchmark.
 
-https://babbage.inf.unibz.it/trac/obdapublic/wiki/ISWC2013Paper2BenchmarkDetails
+[/ontop/ontop/wiki/ISWC2013Paper2BenchmarkDetails Benchmark Details]
 
 
 
