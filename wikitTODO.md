@@ -2,3 +2,4 @@
 
 *https://github.com/ontop/ontop/wiki/approx_semantic_protege4_plugin_usage_basic
 *https://github.com/ontop/ontop/wiki/approx_semantic_protege4_plugin_usage_ext
+*https://github.com/ontop/ontop/wiki/approx_semantic_scenarios/_edit
