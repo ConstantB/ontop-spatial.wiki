@@ -17,8 +17,6 @@ This is a common practice in OWL and RDF, and is also possible in '''-ontop-''' 
 === The database ===
 
 As usual, before we start, make sure you have the tutorial database, in this case the '''StudentEnrollment'''  database. The StudentEnrollment database consists of 3 tables with a many-to-many relation. Download [https://github.com/ontop/ontop/wiki/InstallingTutorialDatabases/enrollment.sql enrollment.sql].
- 
-
 If you have not installed it, see [https://github.com/ontop/ontop/wiki/InstallingTutorialDatabases#StudentEnrollment  Installing the Tutorial Databases] and return here when you've completed the installation. 
 
 The usual case for having ''n''-ary relationship (n>2) is when a table introduces a [http://en.wikipedia.org/wiki/Compound_key compound key]. That is, when some components determine the value of others. For example, in the case of this example Student + Course + Semester determine the Score value (see the figure below).
@@ -34,59 +32,36 @@ In this particular case we will reify the enrollment relation as a new class cal
 === The Mappings ===
 
 The mapping that will generate the Enrollment instances is as follows:
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=420px
-select co_code, st_code, sm_code, gr_score from [[span(grade, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=750px
-:enrollment/{sm_code}/{co_code}/{st_code}/ a [[span(:Enrollment, style=color:#E9AB17)]] ;  [[span(:score, style=color:#4AA02C)]] {gr_score} .
-</pre>
+
+{|
+|select co_code, st_code, sm_code, gr_score from <font color="#ff0000">grade</font>
+<!--#td style="font-family:monospace;font-size:13px;" width=420px -->
+<!--#td width=30px align=center -->
+|&rarr;
+|<!--#td style="font-family:monospace;font-size:13px;" width=750px
+:enrollment/{sm_code}/{co_code}/{st_code}/ a [[span(:Enrollment, style=color:#E9AB17)]] ;  
+[[span(, style=color:#4AA02C)]] 
+ -->
+:enrollment/{sm_code}/{co_code}/{st_code}/ a <font color="#ff0000">:Enrollment</font> ;  <font color="#4AA02C">:score</font> <font color="#E9AB17">{gr_score} </font>.
+|-
+|}
+
 
 Notice that we use all the components of the compound key to create the URI for the individual, that is, <tt>co_code</tt>, <tt>st_code</tt> and <tt>sm_cod</tt>. We will now connect this URI to each of the components of the n-ary relation by mapping the appropriate object properties.
 
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=420px
-select co_code, st_code, sm_code from [[span(grade, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=750px
-:student-{st_code} [[span(:applies, style=color:#1569C7)]] :enrollment/{sm_code}/{co_code}/{st_code}/ .
-</pre>
-|----------------
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=420px
-select co_code, st_code, sm_code from [[span(grade, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=750px
-:enrollment/{sm_code}/{co_code}/{st_code}/ [[span(:hasCourse, style=color:#1569C7)]] :course-{co_code} .
-</pre>
-|----------------
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=420px
-select co_code, st_code, sm_code from [[span(grade, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=750px
-:enrollment/{sm_code}/{co_code}/{st_code}/ [[span(:hasSemester, style=color:#1569C7)]] :semester-{sm_code} .
-</pre>
+{|
+|select co_code, st_code, sm_code from <font color="#7E2217">grade</font>
+|&rarr;
+|:student-{st_code}  <font color="#1569C7">:applies </font> :enrollment/{sm_code}/{co_code}/{st_code}/ .
+|-
+|select co_code, st_code, sm_code from <font color="#7E2217">grade </font>
+|&rarr;
+|:enrollment/{sm_code}/{co_code}/{st_code}/ <font color="#1569C7">:hasCourse  </font>:course-{co_code} .
+|-
+|select co_code, st_code, sm_code from  <font color="#7E2217">grade  </font>
+|&rarr;
+|:enrollment/{sm_code}/{co_code}/{st_code}/<font color="#1569C7">:hasSemester  </font> :semester-{sm_code} .
+|}
 
 The mappings for the Student, Course and Semester class, as well as the studentName, studentID, courseName, etc., are defined as in the previous tutorials.
 
@@ -109,14 +84,15 @@ As an exercise, try to create a query that retrieves a student report showing co
 
 === Resources ===
 
-#[attachment:StudentEnrollment.owl StudentEnrollment.owl]. The ontology file.
-2. [attachment:StudentEnrollment.obda StudentEnrollment.obda]. The mappings file.
-3. [attachment:StudentEnrollment.q StudentEnrollment.q]. The sample queries file.
-4. [attachment:enrollment.sql enrollment.sql]. The data source
+#[/ontop/ontop/wiki/attachments/HandlingNArity/StudentEnrollment.owl StudentEnrollment.owl]. The ontology file.
+#[/ontop/ontop/wiki/attachments/HandlingNArity/StudentEnrollment.obda StudentEnrollment.obda]. The mappings file.
+#[/ontop/ontop/wiki/attachments/HandlingNArity/StudentEnrollment.q StudentEnrollment.q]. The sample queries file.
+#[/ontop/ontop/wiki/attachments/HandlingNArity/enrollment.sql enrollment.sql]. The data source
 
 <blockquote>'''
 '''TIP:''' To immediately download the file click on the small "download-arrow" icon instead of clicking the file name.
-'''</blockquote>
+'''
+</blockquote>
 
 
 
