@@ -1,12 +1,4 @@
-
-Complete this page with explanation of each step....
-
-Use the attached [attachment:config.properties config.properties]
-
 <pre>
-#java
-
-
 import inf.unibz.it.dl.domain.NamedConcept;
 import inf.unibz.it.obda.owlapi.OWLAPIController;
 import inf.unibz.it.obda.owlapi.sparql.SPARQLPrefixBuilder;
@@ -109,10 +101,5 @@ public class example1 {
 
 	}
 }
-
 </pre>
- 	  	 
-
-
-
 {{TracNotice|{{PAGENAME}}}}
