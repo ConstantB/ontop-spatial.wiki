@@ -122,7 +122,7 @@ The table below summarises the load time of the CSV dump files (in hh:mm:ss). It
 The summary of the benchmark can be found in the [https://docs.google.com/spreadsheet/ccc?key=0Al3T8WsgEbGtdGRyLXFDLUxfZ09TQnUxaEFWbjlvVkE&usp=sharing Google Doc public spreadsheet].
 
 ==== 2.1.4 Execution Details ====
- 
+
 {| border=1 class="simple"
 ! 
 !
