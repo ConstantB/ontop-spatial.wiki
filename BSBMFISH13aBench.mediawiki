@@ -366,7 +366,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
    ].
 </pre>
 
-  Note: The <tt>rep:repositoryID</tt> and <tt>rdfs:label</tt> are changed accordingly for '''BSBM 100''' and '''BSBM 200'''.
+Note: The <tt>rep:repositoryID</tt> and <tt>rdfs:label</tt> are changed accordingly for '''BSBM 100''' and '''BSBM 200'''.
 
 {| border=1 class="simple"
 ! '''BSBM 25''' 
