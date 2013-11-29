@@ -1,15 +1,14 @@
-
 == Using '''Quest''' in classic ABox mode ==
 
 This tutorial is working with a bigger amount of data and gives you a "hands-on" introduction to the real application of ontology mapping. The tutorial shows the usage of the '''Quest''' reasoner with the so-called "classic Abox" configuration. In this configuration the reasoner will take all individuals in the ontolgy and store them in a inmemory data base, which then will be used for evalutating the queries. You should follow each steps and try by yourself to gradually get familiar with the plugin environment.  
 
 When you are finished with the tutorial, you will have created a functioning OBDA layer module and will have learned many of the most important concepts in ontology mapping. You can then experiment a bit and add more complex mappings by discovering more requirements (and, thus, creating more cases). 
 
-Before you start, you should already have the Book database installed and downloaded the book.owl and the book.obda files. If you have not installed it, see [https://babbage.inf.unibz.it/trac/obdapublic/wiki/InstallingTutorialDatabases Installing the Tutorial Databases] and return here when you've completed the installation. The obda file already contains a set of predefined mappings and queries. If you want to add your own mappings you can find a tutorial [https://babbage.inf.unibz.it/trac/obdapublic/wiki/BookTutorial here].
+Before you start, you should already have the Book database installed and downloaded the book.owl and the book.obda files. If you have not installed it, see [InstallingTutorialDatabases Installing the Tutorial Databases] and return here when you've completed the installation. The obda file already contains a set of predefined mappings and queries. If you want to add your own mappings you can find a tutorial [BookTutorial here].
 
 === Looking at the Ontology ===
 
-We are going to use an existing Books ontology (download [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/BookTutorial/exampleBooks.owl exampleBooks.owl]). The ontology consists of 12 classes, 3 object properties and 6 data properties.
+We are going to use an existing Books ontology (download [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.owl exampleBooks.owl]). The ontology consists of 12 classes, 3 object properties and 6 data properties.
 
 [[attachments/BookTutorial_Classical/books-ontology.png| 600px)]]
 
@@ -24,7 +23,7 @@ In order to configure the reasoner we follows these steps:
 * Open the preference panel of Portégé. It is locate in the menu bar under <tt>File > Preference</tt>.
 * Switch to the '''Quest''' tab.
 * Change the Abox configuration to "Classic Abox".
-* Select one of the available DBTypes. A description of the different options can be found [https://babbage.inf.unibz.it/trac/obdapublic/wiki/ObdalibQuestModes#Datamodes here].
+* Select one of the available DBTypes. A description of the different options can be found [ObdalibQuestModes#Datamodes here].
 * Confirm the selection by hitting the OK button.
 
 Once we have properly configured the preferences we are ready to start the reasoner. Select <tt>Reasoner > Quest</tt> to start the reasoner.
@@ -34,7 +33,7 @@ NOTE: Every time you change some preferences or you add or remove some individua
 === Step 3: Query answering ===
 The '''-ontopPro-''' allows you to send queries to the reasoner, which evaluates them over the in-memory database (H2) created in the previous step. For writing and executing queries we have to switch to the OBDA query tab. You can open it from the menu bar by selecting "OBDA Query" in the Tabs menu item. <tt>Tabs > OBDA Query</tt>.<br>
  
-The tutorial comes already with a set of predefined queries. However you can also try to define your own queries. A description and examples of the query language can be found [https://babbage.inf.unibz.it/trac/obdapublic/wiki/ObdalibQuestQuerylanguage#Querylanguages here].<br>
+The tutorial comes already with a set of predefined queries. However you can also try to define your own queries. A description and examples of the query language can be found [ObdalibQuestQuerylanguage#Querylanguages here].<br>
 
 You can select one the available queries or write your own query. If you write your own query please ensure to include all needed prefix definitions. By hitting the "Attach Prefix" button the plugin gives you a list of currently used prefixes and you can select those, which are contained in you query. Once the query is finished, it can be excuted by hitting the "Execute" button and the returned results will be shwon in the area below. 
 On the left of the execute button you will see the final execution time and the number of retrieved answers. By default only the first 100 answers are shown, by scrolling down the remaining answers will be retrieved. By right clicking in the results you can open a popup menu, which allows you to count all tuples in the resultset without scrolling to the end.
