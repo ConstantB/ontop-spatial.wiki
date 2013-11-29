@@ -739,26 +739,22 @@ The table below summarizes the load times of sql files into MySQL 5.5 (in mm:ss)
 '''Result summaries:'''
   
 Quest '''1M''':  
-[https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_1M.txt txt]
-  
+[https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_1M.txt txt] 
 Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_1M_run.log.zip zipped log]
 
 Quest '''5M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_5M.txt txt]
-
 Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_5M_run.log.zip zipped log] 
 
 Quest '''25M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_25M.txt txt]
- 
 Detailed run log: 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_25M_run.log.zip zipped log]
 
 Quest '''100M''': 
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_100M.txt txt]
- 
 Detailed run log:
 [https://github.com/ontop/ontop/wiki/attachments//ObdalibQuestBenchmarksBsbm/quest_100M_run.log.zip zipped log]
 
