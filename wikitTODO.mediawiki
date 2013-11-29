@@ -14,3 +14,4 @@
 *Check https://github.com/ontop/ontop/wiki/ObdaFileCompatibilityRepair
 *https://github.com/ontop/ontop/wiki/obdalib_parsers_constraint_syntax  <-- Creating a Data Constraint missing
 *Remove? https://github.com/ontop/ontop/wiki/ObdalibD2r
+* part 2? https://github.com/ontop/ontop/wiki/ObdalibDataIntegration
