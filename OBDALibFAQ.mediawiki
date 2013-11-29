@@ -1,7 +1,6 @@
-
 == Frequently Asked Questions ==
 
-==== Can I use the -ontop- components freely ====
+==== Can I use the -ontop- components freely? ====
 You can use '''-ontop-''' freely for non-profit use. If you need a license for for-profit use contact the authors.
 
 If you plan on benchmarking Quest for publication purposes we require that you contact the authors.
