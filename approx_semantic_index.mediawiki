@@ -1,4 +1,3 @@
-
 == Semantic Approximator ==
 This project is dedicated to semantic approximation from OWL 2 to ''DL-Lite<sub>A</sub>'' ontologies. 
 
@@ -46,7 +45,7 @@ over simpler, but data intensive, DL-LiteA OBDA applications.
  Please note, the techniques implemented in these tools are based on the theoretical aspects of semantic approximations, they are ''not optimized in anyway''. In practice this means that the output of the tools will often be unnecessarily large and inaccessible for human consumption. As mentioned in ![1], the next steps for this work is coming up with techniques that maintain the properties of the current technique and that provide optimality guarantees with respect to size and shape of the output so as to allow the result to be managed by users.
 
 === Related Publications ===
-*![1] Expressive Approximations in DL-Lite Ontologies
+*[1] Expressive Approximations in DL-Lite Ontologies
 	'''Elena Botoeva''', '''Diego Calvanese''', and '''Mariano Rodriguez-Muro'''. <br>
 	In ''Proc. of the 14th International Conference on Artificial Intelligence: Methodology, Systems, Applications (AIMSA 2010)'', 2010.
 					
