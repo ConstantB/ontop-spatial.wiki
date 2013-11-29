@@ -14,15 +14,12 @@ These are the instructions to checkout and compile the OBDALib projects (obdalib
 === Installation steps ===
 
 #Checkout the source of the obdalib projects with:
-
-<pre>
-svn co https://babbage.inf.unibz.it/krdb/obda/obdalib/trunk/obdalib obdalib
-</pre>
-
-This will download the root project and all the children. 
-
- 2. Do a <tt> mvn install </tt> for the '''parent''' project. The output of executing these tasks will be similar to the one shown in the following example: 
-
+#:<pre>svn co https://babbage.inf.unibz.it/krdb/obda/obdalib/trunk/obdalib obdalib</pre>
+#:
+#:This will download the root project and all the children. 
+#:
+#Do a <tt> mvn install </tt> for the '''parent''' project. The output of executing these tasks will be similar to the one shown in the following example: 
+<ol>
 <pre>
 ~> cd obdalib/
 obdalib> mvn install
@@ -43,6 +40,7 @@ obdalib> mvn install
 [INFO] Final Memory: 42M/249M
 [INFO] ------------------------------------------------------------------------
 </pre>
+</ol>
 
 You will have now compiled and packed each of these projects. You will also have installed the resulting JARs into your local Maven repository (normally located at ~/.m2/) and they will be available for other dependent projects. Each of these JARs is also located in the <tt>target</tt> folder, including the OBDA Plugin's JAR which you can deploy in you Protege 4.0 installation.
 
