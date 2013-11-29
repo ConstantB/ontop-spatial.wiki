@@ -1,12 +1,11 @@
 
-
 === 1. Introduction ===
 
 The [http://www4.wiwiss.fu-berlin.de/bizer/BerlinSPARQLBenchmark/ Berlin SPARQL Benchmark] (BSBM) is a benchmark for comparing the performance of storage systems that expose SPARQL endpoints. Such systems include native RDF stores, Named Graph stores, systems that map relational databases into RDF, and SPARQL wrappers around other kinds of data sources. The benchmark is built around an e-commerce use case, where a set of products is offered by different vendors and consumers have posted reviews about products.
 
 This document presents the results of running the Berlin SPARQL Benchmark against:
 
-<pre>#td style="background: #ffd"
+<pre>
  * Virtuoso Opensource 6.1.6 Triple Store
  * D2RQ Server 0.8.1
  * Virtuoso Opensource 6.1.6 RDF Views
@@ -29,7 +28,7 @@ The benchmarks were run on a machine with the following specification:
 
 Hardware:
 
-<pre>#td style="background: #ffd"
+<pre>
  Intel Core i5 CPU 650 @ 3.20GHz × 4<br>
  16 GB RAM<br>
  320 GB (7200rpm) HDD<br>
@@ -38,7 +37,7 @@ Hardware:
  
 Software:
 
-<pre>#td style="background: #ffd"
+<pre>
  
  Operating System: Ubuntu 12.04 64bit, Linux kernel 3.2.0-30-generic<br>
  Java version "1.7.0_07"<br>
@@ -90,7 +89,7 @@ We applied the following test procedure to each store:
 This section presents detailed results of running the Berlin SPARQL Benchmark against:
 
 
-<pre>#td style="background: #ffd"
+<pre>
 *Virtuoso Opensource 6.1.6 Triple Store
 *D2RQ Server 0.8.1
 *Virtuoso Opensource 6.1.6 RDF Views
@@ -280,7 +279,7 @@ The table below summarizes the load times of turtle files (in mm:ss) :
 
 '''Configuration:'''
 
-<pre>#td style="background: #ffd"
+<pre>
  Java Max Heap size set to //8G//<br>
  //--fast// option was set to allow optimizations
 </pre>
