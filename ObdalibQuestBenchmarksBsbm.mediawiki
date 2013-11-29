@@ -75,11 +75,11 @@ The load performance of the systems was measured by loading the Turtle represent
 We applied the following test procedure to each store:
 
 
-<pre>#td style="background: #ffd"
+<pre>
 #Load data into the store
- 2. Restart store
- 3. Run rampup phase (-rampup option of the test driver)
- 4. Run single-client test run (50 mixes warm-up, 500 mixes performance measurement, randomizer seed: 808080)
+# Restart store
+# Run rampup phase (-rampup option of the test driver)
+# Run single-client test run (50 mixes warm-up, 500 mixes performance measurement, randomizer seed: 808080)
 </pre>
 
 
