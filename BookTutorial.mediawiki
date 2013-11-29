@@ -102,33 +102,18 @@ select wr_code,wr_name from <font color="#7E2217">tb_affiliated_writers</font>
 
 
 * '''RE-002''': Query for all the book titles.
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=400px
-select bk_code,bk_title from [[span(tb_books, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=600px
-:book/{bk_code}/ a [[span(:Book, style=color:#E9AB17)]] ; [[span(:title, style=color:#4AA02C)]] {bk_title} .
-</pre>
+{|-
+| <tt>select bk_code,bk_title from <font color="#7E2217">tb_books</font></tt>
+| <tt>--></tt>
+| <tt>:book/{bk_code}/ a <font color="#E9AB17">:Book</font> ; <font color="#4AA02C">:title</font> {bk_title} .</tt>
+|}
+* '''RE-003''': Query for all the editor names.
 
-* **RE-003**: Query for all the editor names.
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=400px
-select ed_code,ed_name from [[span(tb_editor, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=600px
-:editor/{ed_code}/ a [[span(:Editor, style=color:#E9AB17)]] ; [[span(:name, style=color:#4AA02C)]] {ed_name} .
-</pre>
-
+{|-
+| <tt>select ed_code,ed_name from <font color="#7E2217">tb_editor</font></tt>
+|<tt>--></tt>
+| <tt>:editor/{ed_code}/ a <font color="#E9AB17">:Editor</font> ; <font color="#4AA02C"> :name</font> {ed_name} .</tt>
+|}
 
 To add these mappings open the "Mapping Manager" tab, select '''Books'''  as the data source and then insert the mappings one by one, clicking on the "create new mapping" button.
 
