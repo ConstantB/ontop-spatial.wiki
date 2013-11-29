@@ -1,4 +1,3 @@
-
 == Data Federation Tutorial (Part 1) ==
 
 __TOC__ 
@@ -13,26 +12,21 @@ Before we start, follow [[InstallingTeiid| these instructions]] first to have Te
 
 These steps will show you how to create a metadata model for our sample databases using Teiid Designer in Eclipse.
 #Select <tt>File > New > Others...</tt> from the menu bar.
-2. Create a new project <tt>Teiid Designer > Teiid Model Project</tt> and name the project <tt>BookFederation</tt>. Accept all the default settings by clicking "Finish".
-3. Select <tt>File > Import...</tt> from the menu bar.
-4. Select <tt>Teiid Designer > JDBC Database</tt> in the Import window.
-5. Create a new Connection Profile by selecting <tt>New...</tt>.
-6. Choose '''PostgreSQL''' as the "Connection Profile Types" and type the value <tt>books</tt> in the "Name" field.
-
-<blockquote>'''
-'''IMPORTANT:''' The input "Name" field in the Connection Profile MUST follow the target database name. The reason is because the value will become the namespace for each table across different databases.
-'''</blockquote>
-
-7. Select the JDBC driver for PostgreSQL from the selector field. You may add the driver JAR from the external directory. 
-8. Fill in all the connection parameters according to your settings. Perform test connection to ensure the parameters are typed correctly. Select "Finish".
-
-[[attachments/BookFederationTutorial/teiid-connection-details.png| 400px)]]
-
-9. Proceed to "Next" to "Select Database Metadata" dialog. Choose '''TABLE''' in "Table Types" list. Select "Next".
-10. In the next dialog, put a check mark on '''public''' schema that will mark all the tables in <tt>books</tt> database. Select "Next"
-10. Accept all the default values in the "Specify Import Options" dialog. Select "Finish".
-11. Once the import operation finishes, the plugin will create an XMI metadata file called `books.xmi. You should be able to find it in the "Model Explorer" tab under BookFederation project folder.
-12. Repeat the above steps for creating the metadata for the <tt>bookstores</tt> database.
+#Create a new project <tt>Teiid Designer > Teiid Model Project</tt> and name the project <tt>BookFederation</tt>. Accept all the default settings by clicking "Finish".
+#Select <tt>File > Import...</tt> from the menu bar.
+#Select <tt>Teiid Designer > JDBC Database</tt> in the Import window.
+#Create a new Connection Profile by selecting <tt>New...</tt>.
+#Choose '''PostgreSQL''' as the "Connection Profile Types" and type the value <tt>books</tt> in the "Name" field. <p> <blockquote>''' '''IMPORTANT:''' The input "Name" field in the Connection Profile MUST follow the target database name. The reason is because the value will become the namespace for each table across different databases. '''</blockquote></p>
+#Select the JDBC driver for PostgreSQL from the selector field. You may add the driver JAR from the external directory. 
+#Fill in all the connection parameters according to your settings. Perform test connection to ensure the parameters are typed correctly. Select "Finish".
+#:
+#:[[attachments/BookFederationTutorial/teiid-connection-details.png| 400px)]]
+#:
+#Proceed to "Next" to "Select Database Metadata" dialog. Choose '''TABLE''' in "Table Types" list. Select "Next".
+#In the next dialog, put a check mark on '''public''' schema that will mark all the tables in <tt>books</tt> database. Select "Next"
+#Accept all the default values in the "Specify Import Options" dialog. Select "Finish".
+#Once the import operation finishes, the plugin will create an XMI metadata file called `books.xmi. You should be able to find it in the "Model Explorer" tab under BookFederation project folder.
+#Repeat the above steps for creating the metadata for the <tt>bookstores</tt> database.
 
 [[attachments/BookFederationTutorial/xmi-modelling.png| 1000px)]]
 
@@ -41,36 +35,36 @@ These steps will show you how to create a metadata model for our sample database
 These steps will show you to create a server instance in Eclipse for data source deployment:
 
 #Click on the "No default server defined" link at the bottom of "Model Explorer" tab. A dialog window will pop out to create a new Teiid server connection.
-2. Put the "Display Name": <tt>BookFederationServer</tt>
-3. Click on "New..." link for the "JBoss Server" and another dialog window will pop out.
-4. Select "JBoss AS 7.1"
-5. Put the server's host name according to your server installation (by default, use <tt>localhost</tt> for local installation). Accept the other default values by selecting "Next".
-6. Adjust the "Home Directory" to your <tt>JBOSS_HOME</tt> location.
-7. Adjust the "Configuration file" to <tt>JBOSS_HOME/standalone/configuration/standalone-teiid.xml</tt>. Accept all the default values until it reaches "Finish".
-8. Optional: You can create security questions for password protection.
-9. Put the "User name" and "Password" according to your initial server installation. Select "Finish".
+#Put the "Display Name": <tt>BookFederationServer</tt>
+#Click on "New..." link for the "JBoss Server" and another dialog window will pop out.
+#Select "JBoss AS 7.1"
+#Put the server's host name according to your server installation (by default, use <tt>localhost</tt> for local installation). Accept the other default values by selecting "Next".
+#Adjust the "Home Directory" to your <tt>JBOSS_HOME</tt> location.
+#Adjust the "Configuration file" to <tt>JBOSS_HOME/standalone/configuration/standalone-teiid.xml</tt>. Accept all the default values until it reaches "Finish".
+#Optional: You can create security questions for password protection.
+#Put the "User name" and "Password" according to your initial server installation. Select "Finish".
 
 '''Testing server instance'''
 
 #Run the server by clicking the start icon in "Servers" tab. If the tab doesn't show, go to <tt>Window > Show View > Other...</tt> in the Eclipse main menu. Select <tt>Server > Servers</tt>.
-2. Look at the "Console" tab and make sure the server runs properly (i.e., no error messages).
+#Look at the "Console" tab and make sure the server runs properly (i.e., no error messages).
 
 '''Testing JDBC connection'''
 
 [[attachments/BookFederationTutorial/teiid-server-instance.png| 800px)]]
 
 #Go to "Teiid Server" tab (see image above). If the tab doesn't show, go to "Servers" tab, expand "Teiid Server Configuration" and do double-click on "BookFederationServer".
-2. Go to "JDBC Connection" section and modify the "User name" as <tt>user</tt> and "Password" as <tt>user</tt>. Those are the default values.
-3. Click on "Test JDBC Connection" link and "Test Administration Connection". Both must return OK.
+#Go to "JDBC Connection" section and modify the "User name" as <tt>user</tt> and "Password" as <tt>user</tt>. Those are the default values.
+#Click on "Test JDBC Connection" link and "Test Administration Connection". Both must return OK.
 
 '''Data preview'''
 
 You can perform data preview through your metadata models without creating VDBs. To preview the records of <tt>Books</tt> database:
 #Select "books.xmi" in "Model Explorer' tab and do right-click followed by selecting <tt>Modeling > Set Connection Profile</tt>. 
-2. Expand the "Database Connections" and select "books". Select "OK".
-3. Expand "books.xmi" and select a table (e.g., "tb_books").
-4. Do a right-click and select <tt>Modeling > Preview Data</tt>.
-5. Browse the "SQL Results View" tab to see the returned data.
+#Expand the "Database Connections" and select "books". Select "OK".
+#Expand "books.xmi" and select a table (e.g., "tb_books").
+#Do a right-click and select <tt>Modeling > Preview Data</tt>.
+#Browse the "SQL Results View" tab to see the returned data.
 
   [[attachments/BookFederationTutorial/teiid-record-preview.png| 520px)]]
 
@@ -91,10 +85,10 @@ The <tt>BookStores</tt> database consists of 2 tables. This database has a relat
 In order for a VDB to be executable, a Data Source (or, Connection Factory) needs to be deployed in the server instance.
 
 #Select "books.xmi" in "Model Explorer" tab.
-2. Do a right click and then select <tt>Modelling > Create Data Source</tt>
-3. Put the "Data Source Name": <tt>books</tt>
-4. Select the "Connection Source" by selecting "Use Connection Profile Info" option and choose <tt>books</tt> in the drop menu. Select "Finish".
-5. Repeat all the steps to setup the data source for "bookstores.xmi" model.
+#Do a right click and then select <tt>Modelling > Create Data Source</tt>
+#Put the "Data Source Name": <tt>books</tt>
+#Select the "Connection Source" by selecting "Use Connection Profile Info" option and choose <tt>books</tt> in the drop menu. Select "Finish".
+#Repeat all the steps to setup the data source for "bookstores.xmi" model.
 
   [[attachments/BookFederationTutorial/teiid-data-source.png| 400px)]]
 
@@ -103,14 +97,14 @@ In order for a VDB to be executable, a Data Source (or, Connection Factory) need
 We are now ready to create a virtual database (VDB) for the two relational models.
 
 #Select both "books.xmi" and "bookstores.xmi" in Model Explorer and do right-click <tt>New > Teiid VDB</tt>
-2. Put the "VDB Name": <tt>bookselling</tt>. Select "Finish"
-3. The VDB Editor will open and it displays your model description (see image below)
-
-  [[attachments/BookFederationTutorial/teiid-vdb-editor.png| 550px)]]
-
-4. Select one of the models (e.g., "books.xmi") and check the "Translator Name" and "JNDI Name" are properly given (Note: both properties are available in "Source Binding Definition" tab).
-5. If the "Translator Name" is empty, enter the appropriate value based on the target DBMS. In this case select <tt>postgresql</tt> from the combo box.
-6. Save the VDB if any modification occurs.
+#Put the "VDB Name": <tt>bookselling</tt>. Select "Finish"
+#The VDB Editor will open and it displays your model description (see image below)
+#:
+#:[[attachments/BookFederationTutorial/teiid-vdb-editor.png| 550px)]]
+#:
+#Select one of the models (e.g., "books.xmi") and check the "Translator Name" and "JNDI Name" are properly given (Note: both properties are available in "Source Binding Definition" tab).
+#If the "Translator Name" is empty, enter the appropriate value based on the target DBMS. In this case select <tt>postgresql</tt> from the combo box.
+#Save the VDB if any modification occurs.
 
 ==== Step 3: Deploying VDB ====
 
@@ -122,8 +116,8 @@ Select "bookselling.vdb" in "Model Explorer" and do right-click <tt>Modeling > E
 After the VDB is successfully deployed to the server, we can treat it like an ordinary database using common SQL query language.
 
 #Expand "Database Connections" in "Data Source Explorer" tab ans select "bookselling".
-2. Do a right click and select "Open SQL Scrapbook"
-3. Enter an example query:
+#Do a right click and select "Open SQL Scrapbook"
+#Enter an example query:
 <pre>
 select st_name, bk_title 
 from tb_books, 
