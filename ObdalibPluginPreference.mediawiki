@@ -16,12 +16,12 @@ Once Quest is started you will be able to send SPARQL queries and retrieve the a
 
 Note that '''changes in the mappings or ontology are not automatically detected by Quest'''. If you change any of these, you need to rerun the reasoner by doing '''synchronization''' as follows:
 #Select the "Reasoner" in menu bar,
-2. Click on "Synchronize reasoner".
+# Click on "Synchronize reasoner".
 
 In some cases you may need to stop Quest to restart it. To stop Quest do as follows:
 #Select the "Reasoner" in menu bar,
-2. Click on "None"
-3. Restart Quest by selecting again "Quest 1.7-alpha" and "Start reasoner".
+# Click on "None"
+# Restart Quest by selecting again "Quest x.x (ontop)" and "Start reasoner".
 
 === Quest Configuration ===
 
