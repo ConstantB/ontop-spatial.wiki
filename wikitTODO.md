@@ -4,3 +4,10 @@
 *https://github.com/ontop/ontop/wiki/approx_semantic_protege4_plugin_usage_ext
 *https://github.com/ontop/ontop/wiki/approx_semantic_scenarios/_edit
 *https://github.com/ontop/ontop/wiki/BookFederationTutorial_Part2 Numbers 
+
+Mariano project pages: 
+KroIndex
+KroObdascenario
+KroQueryanswering
+KroRdfobda
+KroXmlsources
