@@ -125,12 +125,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 
 {| border=1 class="simple"
 ! 
-!
-!
-!
-!
-!  '''Number of clients''' 
-! 
+!colspan="5" |'''Number of clients'''  
 |- 
 |  
 |  '''1''' 
@@ -206,11 +201,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 
 {| border=1 class="simple"
 ! 
-!
-!
-!
-!
-! '''Number of clients''' 
+!colspan="5" |'''Number of clients''' 
 ! 
 |- 
 |  
@@ -287,11 +278,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 
 {| border=1 class="simple"
 ! 
-!
-!
-!
-!
-! '''Number of clients''' 
+!colspan="5" |'''Number of clients''' 
 !  
 |- 
 |  
@@ -402,11 +389,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
 
 {| border=1 class="simple"
 ! 
-!
-!
-!
-!
-!= '''Number of clients''' 
+!colspan="5" |'''Number of clients''' 
 ! 
 |- 
 |  
@@ -471,11 +454,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
  
 {| border=1 class="simple"
 ! 
-!
-!
-!
-!
-! '''Number of clients''' 
+!colspan="5" |'''Number of clients''' 
 ! 
 |- 
 |  
@@ -542,11 +521,7 @@ The summary of the benchmark can be found in the [https://docs.google.com/spread
  
 {| border=1 class="simple"
 ! 
-!
-!
-!
-!
-! '''Number of clients''' 
+!colspan="5" |'''Number of clients''' 
 ! 
 |- 
 |  
@@ -657,11 +632,7 @@ N/A
 ==== 3.1.4 Execution Details ====
  
 {| border=1 class="simple"
-! 
-!
-!
-!
-! '''Number of clients''' 
+!colspan="5" |'''Number of clients''' 
 ! 
 |- 
 | '''1''' 
@@ -706,11 +677,7 @@ The load time of a single N-TRIPLES dump files (in hh:mm:ss): 00:02:34
 ==== 3.2.4 Execution Details ====
  
 {| border=1 class="simple"
-!
-!
-!
-!
-! '''Number of clients''' 
+!colspan="5" |'''Number of clients'''  
 ! 
 |- 
 | '''1''' 
@@ -781,11 +748,7 @@ The load time of a single N-TRIPLES dump files (in hh:mm:ss): 00:06:32
 ==== 3.3.4 Execution Details ====
  
 {| border=1 class="simple"
-!
-!
-!
-!
-! '''Number of clients''' 
+!colspan="5" |'''Number of clients''' 
 ! 
 |- 
 | '''1''' 
@@ -824,11 +787,7 @@ The load time of a single N-TRIPLES dump files (in hh:mm:ss): 00:12:21
 ==== 3.4.4 Execution Details ====
 
 {| border=1 class="simple"
-!
-!
-!
-!
-!  '''Number of clients''' 
+!colspan="5" |'''Number of clients''' 
 !  
 |- 
 | '''1''' 
