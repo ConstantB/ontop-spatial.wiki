@@ -13,8 +13,8 @@ In the following we present in a cathegorized manner the remaining open issues t
 *'''STR''' and '''LANG''' differ from the standard in that they type the returned constant as xsd:string instead of simple literal. This is to compensate for the fact that Jena returns "xxx"^^xsd:string when it parses the constants "xxx" or 'xxx', and that our equality evaluation doesn't allow for hierarchy of types.
 *'''Equality''' has a mislead comparison since it doesn't compare value space. Example:  <code>"1"xsd:double</code> and <code>"1.0e0"xsd:double </code> should be the same using equality, but Quest treats them as two different values.
 *'''Custom datatypes''' in Quest are not supported.  Example:
-  <pre>
- SELECT ...
+<pre>
+   SELECT ...
    FILTER (?telp = "123-456-789"^^ex:telephonNumber)
 </pre>
 *'''Equality''' in the FILTER statement. Datatype mismatch error is generated because Quest recognizes VARCHAR column as a literal and the target constant as a string. Example:
