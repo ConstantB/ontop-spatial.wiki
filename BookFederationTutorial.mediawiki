@@ -72,10 +72,7 @@ You can perform data preview through your metadata models without creating VDBs.
 
 There might be a deployment issue when you try to preview data for other different databases. To solve it, you have to delete all the deployment files in the <tt>JBOSS_HOME/standalone/data/teiid-data/</tt> folder, i.e., all files begin with <tt>PREVIEW_</tt> prefix. This action will force Designer to redeploy the files and redo the connection to the new database.
 
-<pre>
-#html
-<hr />
-</pre>
+-----
 === Book Federation ===
 
 The <tt>BookStores</tt> database consists of 2 tables. This database has a relationship with the <tt>BookPublication</tt>. This section will show you how to integrate both databases into a single Virtual Database (VDB).
@@ -126,15 +123,13 @@ from tb_books,
 where tb_books.bk_code = tb_seller.bk_code and 
       tb_seller.st_code = tb_stores.st_code order by st_name
 </pre>
-4. Do a right-click inside the editor and select <tt>Execute All</tt>.
-5. Check the results in the "SQL Results" tab.
-
+<ol start="4">
+<li>Do a right-click inside the editor and select <tt>Execute All</tt>.</li>
+<li>Check the results in the "SQL Results" tab.</li>
+</ol>
   [[attachments/BookFederationTutorial/teiid-query-result.png| 500px)]]
 
-<pre>
-#html
-<hr />
-</pre>
+-----
 === Working with Ontop ===
 
 This section will guide you how to access VDB data using Ontop.
@@ -147,21 +142,21 @@ Download these resources for the tutorial:
 ==== Define data source connection ====
 
 #Launch Protégé and open the downloaded files.
-2. Go to "Datasource Selector" tab and select the "Books" data source.
-3. Take a brief look at the connection parameters for Teiid:
-  * JDBC URL: "jdbc:teiid:bookselling@mm://localhost:31000"
-  * Database Username: "user"
-  * Database Password: "user"
-  * JDBC Driver: "org.teiid.jdbc.TeiidDriver"
+#Go to "Datasource Selector" tab and select the "Books" data source.
+#Take a brief look at the connection parameters for Teiid:
+#: * JDBC URL: "jdbc:teiid:bookselling@mm://localhost:31000"
+#: * Database Username: "user"
+#: * Database Password: "user"
+#: * JDBC Driver: "org.teiid.jdbc.TeiidDriver"
 
 You might need to setup Teiid JDBC driver in the Protégé preferences:
 #[http://sourceforge.net/projects/teiid/files/teiid-8.3.0.Final-jdbc.jar/download Download] the JDBC driver.
-2. Select "File > Preferences..." in Protégé main menu and go to "JDBC Drivers" tab. Select "Add" 
-3. Fill the parameters as follow:
-  * Description: "Teiid Driver"
-  * Class Name: "org.teiid.jdbc.TeiidDriver"
-  * Driver File (jar): (The JDBC jar location).
-4. Select "OK" and close the Preference window.
+#Select "File > Preferences..." in Protégé main menu and go to "JDBC Drivers" tab. Select "Add" 
+#Fill the parameters as follow:
+#: * Description: "Teiid Driver"
+#: * Class Name: "org.teiid.jdbc.TeiidDriver"
+#: * Driver File (jar): (The JDBC jar location).
+#Select "OK" and close the Preference window.
 
 ==== Execute queries ====
 
