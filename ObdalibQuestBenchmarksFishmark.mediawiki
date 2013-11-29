@@ -6,7 +6,7 @@ Fishmark is a benchmark for comparing the performance of storage systems that ex
 
 This document presents the results of running the Fishmark benchmark against:
 
-<pre>#td style="background: #ffd"
+<pre>
  * Virtuoso Opensource 6.1.6 RDF Views
  * Quest 1.7alpha
 </pre>
@@ -26,19 +26,19 @@ The benchmarks were run on a machine with the following specification:
 Hardware:
 
 <pre>
- Intel Core i5 CPU 650 @ 3.20GHz × 4<br>
- 16 GB RAM<br>
- 320 GB (7200rpm) HDD<br>
- 1 TB (7200rpm) HDD<br>
+ Intel Core i5 CPU 650 @ 3.20GHz × 4
+ 16 GB RAM
+ 320 GB (7200rpm) HDD
+ 1 TB (7200rpm) HDD
 </pre>
  
 Software:
 
 <pre>#td style="background: #ffd"
  
- Operating System: Ubuntu 12.04 64bit, Linux kernel 3.2.0-30-generic<br>
- Java version "1.7.0_07"<br>
- Java HotSpot(TM) 64-Bit Server VM (build 23.3-b01)<br>
+ Operating System: Ubuntu 12.04 64bit, Linux kernel 3.2.0-30-generic
+ Java version "1.7.0_07"
+ Java HotSpot(TM) 64-Bit Server VM (build 23.3-b01)
  
 </pre>
 
@@ -48,18 +48,18 @@ General changes to software:
 
 <pre>#td style="background: #ffd"
  
- key_buffer		= 819M<br>
- innodb_buffer_pool_size = 11192M<br>
- max_allowed_packet	= 16M<br>
- thread_stack		= 1M<br>
- thread_cache_size       = 64<br>
- thread_concurrency     = 20<br>//
+ key_buffer		= 819M
+ innodb_buffer_pool_size = 11192M
+ max_allowed_packet	= 16M
+ thread_stack		= 1M
+ thread_cache_size       = 64
+ thread_concurrency     = 20//
  
- sort_buffer_size = 16M<br>
- read_buffer_size = 8M<br>
- read_rnd_buffer_size = 16M<br>
- bulk_insert_buffer_size = 128M<br>
- thread_cache = 64<br>
+ sort_buffer_size = 16M
+ read_buffer_size = 8M
+ read_rnd_buffer_size = 16M
+ bulk_insert_buffer_size = 128M
+ thread_cache = 64
  
 </pre>
 
