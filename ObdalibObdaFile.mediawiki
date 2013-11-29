@@ -1,4 +1,3 @@
-
 == OBDA File Structure ==
 
 __TOC__
@@ -6,11 +5,12 @@ __TOC__
 Starting from version 1.7 (build 1599), -ontop- introduces a new format of OBDA text file which users can edit by hand.
 
 An OBDA file in full skeleton:
-<pre>
+
+{|
 [PrefixDeclaration]
 ...
 
-[ClassDeclaration] @collection [[
+[ClassDeclaration] @collection &#91;&#91;
 ...
 ]]
 
@@ -39,7 +39,6 @@ An OBDA file in full skeleton:
 
 '''*Note''': The <tt>[SourceDeclaration]</tt> and <tt>[MappingDeclaration]</tt> sections are repeatable if users have multiple datasources (as shown in the example above).
 
-<br>
 The detail of the specification is as follows:
 
 === Prefix Declaration ===
@@ -55,7 +54,7 @@ Each prefix is declared by a pair of its identifier (or name) and its URI defini
 xsd:		http://www.w3.org/2001/XMLSchema#
 owl:		http://www.w3.org/2002/07/owl#
 rdf:		http://www.w3.org/1999/02/22-rdf-syntax-ns#
-</pre>
+|}
 
 '''*Note''': there should be no newlines between each entry or the system will fail to read the declarations.
 
@@ -66,12 +65,13 @@ rdf:		http://www.w3.org/1999/02/22-rdf-syntax-ns#
 '''2.1.''' For the class (concept) assertions, the keyword header is <tt>[ClassDeclaration]</tt>
 
 For example:
+
 <pre>
 [ClassDeclaration] @collection [[
 :Author, :EmergingWriter, :Book, :AudioBook, :E-Book, :IneditedBook,
 :PrintedBook, :Edition, :EconomicEdision, :SpecialEdition, :Editor
-]]
-</pre>
+]] </pre>
+
 
 '''2.2.''' For object property (role) assertions, the keyword header is <tt>[ObjectPropertyDeclaration]</tt>
 
@@ -91,7 +91,7 @@ For example:
 ]]
 </pre>
 
-'''*Notice''' the <tt>@collection[[ ... ]]</tt> flag to indicate the list of entity assertions.
+'''*Notice''' the <code>@collection [[ ... ]]</code> flag to indicate the list of entity assertions.
 
 === Source and Mapping Declaration ===
 
@@ -132,9 +132,8 @@ source        SELECT
 ]]
 </pre>
 
-<pre>
-#div class="important"
-Notice that the separator between parameter names and values is TAB instead of SPACE. For example (with whitespace characters visible, i.e., TAB symbol (») and SPACE symbol (•)):
+{|style="border-style: solid;"
+|Notice that the separator between parameter names and values is TAB instead of SPACE. For example (with whitespace characters visible, i.e., TAB symbol (») and SPACE symbol (•)):
 <pre>
 mappingId»  collection
 target»  »  <"&:;BID_{$id}"> a :Book .
@@ -147,7 +146,8 @@ source»  »  SELECT
 »  »  »  »  FROM 
 »  »  »  »  •••students
 </pre>
-</pre>
+|}
+
 
 
 
