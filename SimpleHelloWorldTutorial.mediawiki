@@ -1,4 +1,3 @@
-
 == Hello, World! ==
 
 __TOC__
@@ -15,7 +14,7 @@ The HelloWorld database has a very simple structure where it consists of two tab
 
 The dummy data:
 
-**Table: person**
+'''Table: person'''
 {| border=1 class="simple"
 ! ''pid'' 
 ! ''full_name'' 
@@ -31,7 +30,7 @@ The dummy data:
 |}
 
 
-**Table: says_hello**
+'''Table: says_hello'''
 {| border=1 class="simple"
 ! ''pid_1'' 
 ! ''pid_2'' 
@@ -52,7 +51,7 @@ Now we will create a small ontology that will accommodate the database. We are u
 
 [[attachments/SimpleHelloWorldTutorial/protege-workspace.png| 600px| margin-left=20)]]
 
-We now start constructing the ontology by defining the '''Classes''' , **Object properties**, and **Data properties**. First, let's create a [[span(Person, style=font-family:monospace;color:#E9AB17)]] class. Go to the "Classes" tab and click on "Add subclass" icon [[attachments/SimpleHelloWorldTutorial/add-subclass.png]] and type "Person" in the dialog box.
+We now start constructing the ontology by defining the '''Classes''' , '''Object properties''', and '''Data properties'''. First, let's create a '''Person''', class. Go to the "Classes" tab and click on "Add subclass" icon [[attachments/SimpleHelloWorldTutorial/add-subclass.png]] and type "Person" in the dialog box.
 
 [[attachments/SimpleHelloWorldTutorial/create-class.png| 600px| margin-left=20)]]
 
@@ -68,10 +67,10 @@ Lastly create a class attribute by going again to the next tab "Data properties"
 
 Defining a data source using '''-ontopPro-''' works as follows:
 
-#Select the "OBDA Model" tab. 
-2. Go to "Datasource Manager" sub-tab and click on the "Create New..." button.
-3. Type "HelloWorld" as the ID for the data source (any name will do).
-4. Fill in the JDBC connection parameters according to our tutorial database configuration:
+*Select the "OBDA Model" tab. 
+*Go to "Datasource Manager" sub-tab and click on the "Create New..." button.
+*Type "HelloWorld" as the ID for the data source (any name will do).
+*Fill in the JDBC connection parameters according to our tutorial database configuration:
 **Connection URL: <tt>jdbc:h2:tcp://localhost/helloworld;DATABASE_TO_UPPER=FALSE</tt>
 **Database Username: <tt>sa</tt>
 **Database Password: (blank)
@@ -87,44 +86,34 @@ Defining a data source using '''-ontopPro-''' works as follows:
 
 Now we will define the mapping assertions that will tell the reasoner how the data in the data source relates to the classes and properties in the ontology. Creating mappings  using '''-ontopPro-''' works as follows:
 
-#Still inside the "OBDA Model" tab, go to the "Mappings Manager" sub-tab and select the data source we just defined.
-2. Click the "Create" button. This action will launch a new dialog window.
-3. Type the following SQL query in the '''Source (SQL Query)''' field that returns all PID entries from table Person. You can check the returned date by clicking the "Test SQL Query" button (shortcut CTRL+T).
+*Still inside the "OBDA Model" tab, go to the "Mappings Manager" sub-tab and select the data source we just defined.
+*Click the "Create" button. This action will launch a new dialog window.
+*Type the following SQL query in the '''Source (SQL Query)''' field that returns all PID entries from table Person. You can check the returned date by clicking the "Test SQL Query" button (shortcut CTRL+T).
 <pre>
 SELECT pid FROM person
 </pre>
-4. Next, type the following '''triple graph''' in the '''Target (Triple Template)''' field. The string indicates how to construct triples using the data returned by the SQL query. Notice the <tt>$pid</tt> variable that refers to the <tt>pid</tt> column name in the previous SQL query.
+*Next, type the following '''triple graph''' in the '''Target (Triple Template)''' field. The string indicates how to construct triples using the data returned by the SQL query. Notice the <tt>$pid</tt> variable that refers to the <tt>pid</tt> column name in the previous SQL query.
 <pre>
 <"&:;Person-{$pid}"> a :Person .
 </pre>
 
 [[attachments/SimpleHelloWorldTutorial/new-mapping-dialog.png| 380px| margin-left=20)]]
 
-Repeat the above steps to create two additional mappings. '''Note''' : The table cells below indicate **Source (SQL Query)** --> **Target (Triple Template)**
+Repeat the above steps to create two additional mappings. '''Note''' : The table cells below indicate ''Source (SQL Query)'' --> ''Target (Triple Template)''
 <pre>
-#td style="font-family:monospace;font-size:13px;" width=300px
-select pid_1, pid_2 from [[span(says_hello, style=color:#7E2217)]]
+select pid_1, pid_2 from says_hello
+</pre>
+
+<pre>
+
+:Person-{pid_1} :saysHello :Person-{pid_2} .
+</pre>
+
+<pre>
+select pid, full_name from person
 </pre>
 <pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=500px
-:Person-{pid_1} [[span(:saysHello, style=color:#1569C7)]] :Person-{pid_2} .
-</pre>
-|----------
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=300px
-select pid, full_name from [[span(person, style=color:#7E2217)]]
-</pre>
-<pre>
-#td width=30px align=center
--->
-</pre>
-<pre>
-#td style="font-family:monospace;font-size:13px;" width=500px
-:Person-{pid} [[span(:fullName, style=color:#4AA02C)]] {full_name} .
+:Person-{pid} :fullName {full_name} .
 </pre>
 
 [[attachments/SimpleHelloWorldTutorial/mappings.png| 600px| margin-left=20)]]
@@ -140,13 +129,13 @@ The plugin -ontopPro- uses '''Quest''' to answer SPARQL queries over the OBDA mo
 ==== Preparations ====
 
 We are going to execute the query using the '''Virtual RDF Graph''' mode. Put this setting as follows:
-#Open Protégé preferences window: File > Preferences...
-2. Select "Quest" tab
-3. On the "Data Configuration" panel, select 'Virtual ABox mode (virtual RDF graph)'
+*Open Protégé preferences window: File > Preferences...
+*Select "Quest" tab
+*On the "Data Configuration" panel, select 'Virtual ABox mode (virtual RDF graph)'
 
 Now we can start Quest reasoner as follows:
-#Select "Reasoner" on the Protégé menu bar and select "Quest 1.7-alpha",
-2. Select "Start reasoner" immediately.
+*Select "Reasoner" on the Protégé menu bar and select "Quest 1.7-alpha",
+*Select "Start reasoner" immediately.
 
 <blockquote>'''
 '''TIP:''' Once Quest is started, any changes in the ontology or mappings can only take its effect after you rerun the reasoner. Use "Synchronize reasoner" to do so.
@@ -155,16 +144,16 @@ Now we can start Quest reasoner as follows:
 ==== Execution ====
 
 Go to "OBDA Query" tab and create a new query as follows:
-#In the "OBDA query editor" panel, click the "Attach Prefixes" button. This action will bring out a dialog box to add any relevant prefix definitions in the query. 
-2. Select the <tt>:</tt> and the <tt>rdf</tt> prefix and click "Accept".
-3. Type the query string as shown below and put it after the prefix definitions.
+*In the "OBDA query editor" panel, click the "Attach Prefixes" button. This action will bring out a dialog box to add any relevant prefix definitions in the query. 
+*Select the <tt>:</tt> and the <tt>rdf</tt> prefix and click "Accept".
+*Type the query string as shown below and put it after the prefix definitions.
 <pre>
 select distinct ?x where {?x rdf:type :Person}
 </pre>
-4. Click "Execute" to retrieve the result.
+#Click "Execute" to retrieve the result.
 
 [[attachments/SimpleHelloWorldTutorial/simple-query.png| 700px| margin-left=20)]]
-5. Click "Save Changes" to remember the query.
+*Click "Save Changes" to remember the query.
 
 <blockquote>'''
 '''TIP:''' Quest answers SPARQL queries by translating them into SQL query and then executing it through the DBMS system. If you would like to see the SQL string generated by Quest, do a right click over the query. Select "Get expended/unfolded query for this UCQ" on the pop-up menu.
@@ -172,14 +161,14 @@ select distinct ?x where {?x rdf:type :Person}
 
 Some other query suggestions:
 
-#Get all DISTINCT full names.
+*Get all DISTINCT full names.
 <pre>
 PREFIX : <http://www.semanticweb.org/ontologies/2011/4/HelloWorld.owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 SELECT DISTINCT ?x ?y WHERE {?x rdf:type :Person. ?x :fullName ?y}
 </pre>
 
-2. Get the full name of people who greets whom.
+*Get the full name of people who greets whom.
 <pre>
 PREFIX : <http://www.semanticweb.org/ontologies/2011/4/HelloWorld.owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -200,15 +189,10 @@ If you would like to learn more about the syntax of <tt>.obda</tt> and <tt>.q</t
 
 === Resources ===
 
-#[attachment:HelloWorld.owl HelloWorld.owl]. The OWL HelloWorld ontology file.
-2. [attachment:HelloWorld.obda HelloWorld.obda]. The OBDA file.
-3. [attachment:HelloWorld.q HelloWorld.q]. The Q file.
-4. [attachment:helloworld.sql helloworld.sql]. The source data.
-
-<blockquote>'''
-'''TIP:''' To immediately download the file click on the small "download-arrow" icon instead of clicking the file name.
-'''</blockquote>
-
+#[/ontop/ontop/wiki/attachments/SimpleHelloWorldTutorial/HelloWorld.owl HelloWorld.owl]. The OWL HelloWorld ontology file.
+#[/ontop/ontop/wiki/attachments/SimpleHelloWorldTutorial/HelloWorld.obda HelloWorld.obda]. The OBDA file.
+#[/ontop/ontop/wiki/attachments/SimpleHelloWorldTutorial/HelloWorld.q HelloWorld.q]. The Q file.
+#[/ontop/ontop/wiki/attachments/SimpleHelloWorldTutorial/helloworld.sql helloworld.sql]. The source data.
 
 
 {{TracNotice|{{PAGENAME}}}}
