@@ -22,7 +22,7 @@ This can be done following these steps:
 * Save the changes.
 * Open the ontolgy with Protégé.
 
-The example contains already a set of queries, which can be used for testing. If you need to create your own queries, [/ObdalibQuestQuerylanguage here] you can be found a descripion of the query language.
+The example contains already a set of queries, which can be used for testing. If you need to create your own queries, [ontop/ontop/wiki/ObdalibQuestQuerylanguage here] you can be found a descripion of the query language.
 
 Note: You probably have to increase the given max memory of Protégé. Typically it is done by increasing the -Xmx parameter in the run.sh or run.bat file located in the Protègé folder. We recommand to give it 1 GB of memory (-Xmx1024M);
 
