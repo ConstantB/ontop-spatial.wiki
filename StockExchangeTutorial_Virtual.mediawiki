@@ -15,6 +15,7 @@ We are open for  your inputs in our [http://obda.inf.unibz.it/protege-plugin/pag
 
 === Resources ===
 1. [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/StockExchangeTutorial_Virtual/StockExchange.owl StockExchange.owl]. The OWL ontology file.
+
 2. [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/StockExchangeTutorial_Virtual/StockExchange.obda StockExchange.obda]. The OBDA workspace file.
 
 
