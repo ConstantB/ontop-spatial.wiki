@@ -1,9 +1,8 @@
-
 == Compiling with Eclipse ==
 
 These are the instructions to setup an Eclipse workspace to be able to compile and run the OBDALib, OWLAPI-OBDALib-bindings and OBDA for Protege 4 projects from Eclipse 3.4 and above. After following these instructions you should be ready to start coding on top of these libraries.
 
-#Install SVN for Eclipse. Follow the instructions http://subclipse.tigris.org/
+1. Install SVN for Eclipse. Follow the instructions http://subclipse.tigris.org/
 
 2. Setup Protege 4 in your Eclipse workspace. Follow the instructions http://www.cs.man.ac.uk/~iannonel/eclipseSetup/eclipseSetupMain.html and make sure you are able to run Protege 4 from within Eclipse before proceeding.
 
@@ -28,10 +27,5 @@ Also check whether the three projects appear in the the Source Tab of the Launch
 7. Launch Protege4
 
 8. If everything worked fine one can now select two new tabs, the OBDA Tab and the ABox Query Tab.
- 
-Complete....
- 	  	 
-
-
 
 {{TracNotice|{{PAGENAME}}}}
