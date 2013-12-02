@@ -1,5 +1,4 @@
 
-
 == MySQL parameters ==
 
 For the benchmark tests we use as base the default values from the <tt>my-huge.cnf</tt> configuration that comes with MySQL server. Additionally we modified the following parameters:
@@ -65,8 +64,8 @@ stmt.setFetchSize(Integer.MIN_VALUE);
 === Bibliography ===
 
 [1] http://dev.mysql.com/doc/refman/5.5/en/cursor-restrictions.html
-* http://dev.mysql.com/doc/refman/5.5/en/connector-j-reference-implementation-notes.html
-* http://dev.mysql.com/doc/refman/5.5/en/connector-j-reference-configuration-properties.html
+[2] http://dev.mysql.com/doc/refman/5.5/en/connector-j-reference-implementation-notes.html
+[3] http://dev.mysql.com/doc/refman/5.5/en/connector-j-reference-configuration-properties.html
 
 
 
