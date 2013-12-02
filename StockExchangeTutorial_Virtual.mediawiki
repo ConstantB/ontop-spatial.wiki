@@ -14,9 +14,9 @@ Nothing to see here :) We are confident that you have learned a lot about the pl
 We are open for  your inputs in our [http://obda.inf.unibz.it/protege-plugin/page9/page9.html mailing lists].
 
 === Resources ===
-1. [[attachments/StockExchangeTutorial_Virtual/StockExchange.owl StockExchange.owl]]. The OWL ontology file.
+1. [attachments/StockExchangeTutorial_Virtual/StockExchange.owl StockExchange.owl]. The OWL ontology file.
 
-2. [[attachments/StockExchangeTutorial_Virtual/StockExchange.obda StockExchange.obda]]. The OBDA workspace file.
+2. [attachments/StockExchangeTutorial_Virtual/StockExchange.obda StockExchange.obda]. The OBDA workspace file.
 
 
 
