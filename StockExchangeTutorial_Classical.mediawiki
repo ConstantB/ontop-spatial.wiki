@@ -25,13 +25,13 @@ Perform the query answering as usual in the "OBDA query" tab. Up to this point, 
 Repeat Step 2 by selecting the DBType Semantic-Index and reload the reasoner. In this mode, the performance may jump to its maximum as the results are produced even faster.
 
 === Resources ===
-1. [/ontop/ontop/wiki/attachment/StockExchangeTutorial_Classical/StockExchange.owl StockExchange.owl]. The OWL ontology file.
+1. [/ontop/ontop/wiki/attachments/StockExchangeTutorial_Classical/StockExchange.owl StockExchange.owl]. The OWL ontology file.
 
-2. [/ontop/ontop/wiki/attachment/StockExchangeTutorial_Classical/StockExchange.obda StockExchange.obda]. The OBDA file.
+2. [/ontop/ontop/wiki/attachments/StockExchangeTutorial_Classical/StockExchange.obda StockExchange.obda]. The OBDA file.
 
-3. [/ontop/ontop/wiki/attachment/StockExchangeTutorial_Classical/StockExchange_withIndividuals.owl StockExchange_withIndividuals.owl]. The OWL ontology file with Individuals saved already. Use this file in case you fail on importing the data.
+3. [/ontop/ontop/wiki/attachments/StockExchangeTutorial_Classical/StockExchange_withIndividuals.owl StockExchange_withIndividuals.owl]. The OWL ontology file with Individuals saved already. Use this file in case you fail on importing the data.
 
-4. [/ontop/ontop/wiki/attachment/StockExchangeTutorial_Classical/StockExchange_withIndividuals.obda StockExchange_withIndividuals.obda]. There is no difference between this OBDA file and the former. But since the plugin recognizes the OBDA settings based on the similarity of filename, we add this for your convenience.
+4. [/ontop/ontop/wiki/attachments/StockExchangeTutorial_Classical/StockExchange_withIndividuals.obda StockExchange_withIndividuals.obda]. There is no difference between this OBDA file and the former. But since the plugin recognizes the OBDA settings based on the similarity of filename, we add this for your convenience.
 
 
 
