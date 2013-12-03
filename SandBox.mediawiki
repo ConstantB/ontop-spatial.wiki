@@ -8,7 +8,7 @@ List a = <font color="red">Person</font>();
 </tt>
 
 ```java
-List a = <font color="red">Person</font>();
+List a = Person();
 ```
 <font color="red">RED</font>
 
