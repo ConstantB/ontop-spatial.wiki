@@ -5,8 +5,7 @@ To setup your environment do as follows:
 *Download the '''QuestOWL''' distributable.
 *Unzip it into a location of your choice.
 *Create a new Java project using the context menu
-*Add all the .jars located in the JDBC and LIB folders from the unpacked zip, '''EXCEPT slf4j-log4j12-1.5.8.jar''' it is important not to
-include this file otherwise you will get exceptions about multiple SLF4J bindings (we will remove this file from the zip in later releases).
+*Add all the .jars located in the JDBC and LIB folders from the unpacked zip, '''EXCEPT slf4j-log4j12-1.5.8.jar''' it is important not to include this file otherwise you will get exceptions about multiple SLF4J bindings (we will remove this file from the zip in later releases).
 
 Now you are ready to run queries against Quest from Java.
 
