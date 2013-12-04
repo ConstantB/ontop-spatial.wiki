@@ -1,4 +1,3 @@
-
 == Query Unfolding Benchmark ==
 
 === Background ===
@@ -149,9 +148,9 @@ use.select.count=true
 </pre>
 In general, the configuration consists of two parts. The first part is the database settings in which we define the database names, the server address, the username and the password. Note that the format for defining the database is <tt><db_id>:<db_name></tt>. The second part is the experiment setting. The first two lines define the type of query tree we are going to use based on the number of joins and concepts. If you define multiple numbers in these parameters, the tool will create a complete combination. Using the example above, the tool will generate 4 different trees, i.e., {2, 1}, {2, 3}, {4, 1}, {4, 3}. The table below demonstrates the generated trees:
 {| border=1 class="simple"
-!= '''Configuration {n joins, m concepts}''' =
-!= '''Query Tree (JAVA code)''' =
-!= '''Illustration''' =
+!'''Configuration {n joins, m concepts}'''
+!'''Query Tree (JAVA code)''' 
+!'''Illustration''' 
 |- 
 |  <tt>{2, 1}</tt> 
 | <tt>RelationalAlgebraTreeCreator.create(2, 1)</tt>
@@ -184,146 +183,146 @@ These whole steps are repeated until the tool read all the configuration files.
 === USER GUIDE: Data preparation ===
 
 '''General usage'''
-<pre>
+```
 usage: java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClient [OPTIONS] PROPERTIES_DIR
             The sample data generator.
  -D <mysql, pgsql, db2>   Specify the database system.
  -O <csv, db>             Specify the output recording mechanism.
  -P <key=value,...>       Define the parameters for the output writer.
-</pre>
+```
 
 '''Generating data for MySQL server'''
 * CSV Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Dmysql 
      -Ocsv 
      -PdbOut=mysql-db.csv 
      conf/database/mysql/innodb/
-</pre>
+```
 
 * Database Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Dmysql 
      -Odb 
      -PdbConfig=obdalin.inf.unibz.it:5432;Benchmark;jsmith;jsmith 
      conf/database/mysql/innodb/
-</pre>
+```
 
 '''Generating data for PostgreSQL server'''
 * CSV Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Dpgsql 
      -Ocsv 
      -PdbOut=pgsql-db.csv 
      conf/database/pgsql/
-</pre>
+```
 
 * Database Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Dpgsql 
      -Odb 
      -PdbConfig=obdalin.inf.unibz.it:5432;Benchmark;jsmith;jsmith 
      conf/database/pgsql/
-</pre>
+```
 
 '''Generating data for DB2 server'''
 * CSV Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:db2cc.jar:db2cc4.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Ddb2
      -Ocsv 
      -PdbOut=db2-db.csv 
      conf/database/db2/
-</pre>
+```
 
 * Database Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:db2cc.jar:db2cc4.jar:. inf.unibz.it.benchmark.data.DataCreatorClient
      -Ddb2
      -Odb 
      -PdbConfig=obdalin.inf.unibz.it:5432;Benchmark;jsmith;jsmith 
      conf/database/db2/
-</pre>
+```
 '''Note:''' DB2 requires proprietary JDBC drivers (i.e., <tt>db2cc.jar</tt> and <tt>db2cc4.jar</tt>) that have to be included in the classpath.
 
 === USER GUIDE: Benchmarking ===
 
 '''General usage'''
-<pre>
+```
 usage: java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient [OPTIONS] PROPERTIES_FILE
             CNF-DNF Benchmark tool.
  -T                  Specify the test type, i.e., 'direct', 'semantic', 'alphanum', 'integer'.
  -D                  Specify the database system, i.e., 'mysql', 'pgsql', 'db2'.
  -O                  Specify the output recording mechanism, i.e., 'csv', 'db'.
  -P <key=value,...>  Define the parameters for the output writer.
-</pre>
+```
 
 '''Measuring performance for MySQL server'''
 * CSV Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient
      -Tdirect
      -Dmysql 
      -Ocsv 
      -PtestOut=mysql-test.csv,resultOut=mysql-result.csv 
      conf/observation/mysql_innodb.properties
-</pre>
+```
 
 * Database Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient
      -Tdirect
      -Dmysql 
      -Odb 
      -PdbConfig=obdalin.inf.unibz.it:5432;Benchmark;jsmith;jsmith 
      conf/observation/mysql_innodb.properties
-</pre>
+```
 
 '''Measuring performance for PostgreSQL server'''
 * CSV Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient
      -Tdirect
      -Dpgsql 
      -Ocsv 
      -PtestOut=pgsql-test.csv,resultOut=pgsql-result.csv 
      conf/observation/pgsql.properties
-</pre>
+```
 
 * Database Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:. inf.unibz.it.benchmark.BenchmarkClient 
      -Tdirect
      -Dpgsql 
      -Odb 
      -PdbConfig=obdalin.inf.unibz.it:5432;Benchmark;jsmith;jsmith 
      conf/observation/pgsql.properties
-</pre>
+```
 
 '''Measuring performance for DB2 server'''
 * CSV Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:db2cc.jar:db2cc4.jar:. inf.unibz.it.benchmark.BenchmarkClient 
      -Tdirect
      -Ddb2
      -Ocsv 
      -PtestOut=db2-test.csv,resultOut=db2-result.csv 
      conf/observation/db2.properties
-</pre>
+```
 
 * Database Output:
-<pre>
+```
 java -classpath sqlnfbench-1.1.jar:db2cc.jar:db2cc4.jar:. inf.unibz.it.benchmark.BenchmarkClient 
      -Tdirect
      -Ddb2
      -Odb 
      -PdbConfig=obdalin.inf.unibz.it:5432;Benchmark;jsmith;jsmith 
      conf/observation/db2.properties
-</pre>
+```
 '''Note:''' DB2 requires proprietary JDBC drivers (i.e., <tt>db2cc.jar</tt> and <tt>db2cc4.jar</tt>) that have to be included in the classpath.
 
 === Results ===
@@ -345,20 +344,6 @@ We execute our experiment in a machine with the following specifications:
 | '''Memory size''' 
 | 8 GB 
 |}
-
-
-Download link:
-* <tt>mysql_output.csv</tt>,
-* <tt>postgres_output.csv</tt>
-
-We also have stored both results in a database.
-* SQL dump for MySQL.
-* SQL dump for PostgreSQL. 
-
-=== Conclusion ===
-
-(pending)
-
 
 
 {{TracNotice|{{PAGENAME}}}}
