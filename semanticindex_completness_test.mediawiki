@@ -1,17 +1,14 @@
-
 The following page contains test cases for the SemanticIndex algorithm.
-
-----
 
 
 {| border=1 class="simple"
-!=Test (M)=
-!=Test (m)=
-!= TBox =
-!= ABox 
-!= Query=
-!= Result  =
-!= Notes =
+!Test (M)
+!Test (m)
+! TBox 
+! ABox 
+! Query
+! Result 
+! Notes 
 |- 
 | 200 
 |  a 
