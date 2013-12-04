@@ -1,12 +1,9 @@
 
-
 ==== Quest Reasoner ====
 * [[ObdalibQuestIntro| Quest introduction]]
-* [[ObdalibQuestInstallation| Installation and Requirements]]
 * [[ObdalibQuestConfiguration| Quest configuration parameters]]
 * [[ObdalibQuestUsing| Using Quest]]
 * [[ObdalibQuestOntology| Ontology language in Quest]]
-* [[ObdalibQuestObda| OBDA models in Quest]]
 * [[ObdalibQuestSparql| SPARQL queries]]
 * [[ObdalibQuestEtables| Epistemic queries (Etables)]]
 * [[ObdalibQuestDb| Direct DB queries]]
