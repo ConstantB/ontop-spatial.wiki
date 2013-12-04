@@ -1,4 +1,3 @@
-
 The following are our experiments with different systems and LUBM3X-lite
 
 == LUBM3X-lite benchmarks ==
@@ -6,21 +5,6 @@ The following are our experiments with different systems and LUBM3X-lite
 *[[Lubm3xData| Generation of the data set]].
 
 == Query execution ==
-*[[Quest161Lubm3xPg91| Quest 1.6.1 with PostgreSQL91]].
-*[[Quest161Lubm3xDb297| Quest 1.6.1 with Db2 9.7]].
-*[[Quest161Lubm3xMysql55| Quest 1.6.1 with MySQL55]].
 *[[OwlgresLubm3x| Owlgres]].
-*[[Sesame261Lubm3x| Sesame 2.6.1]].
-*[[Jena264Lubm3x| Jena 2.6.4]].
-*[[OwlimLubm3x| Owlim]].
-
-== Query rewriting ==
-*[[Quest161Lubm3x| Quest 1.6.1]].
-*[[RequiemLubm3x| Requiem]].
-*[[PrestoLubm3x| Presto]].
-
-
-
-
 
 {{TracNotice|{{PAGENAME}}}}
