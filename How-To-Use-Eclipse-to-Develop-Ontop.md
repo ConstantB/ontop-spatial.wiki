@@ -1,4 +1,4 @@
-prerequisites:
+= prerequisites =
 
 * Git: http://git-scm.com/
 * Eclipse: http://www.eclipse.org/
