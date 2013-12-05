@@ -73,7 +73,7 @@ source	SELECT value, uri, code FROM table1 where code > 0
 </pre>
 the expander first queries what can be replaced for value and code by the SQL query:
 <pre>
-SELECT DISTINCT uri, code FROM table1 where code > 0
+SELECT DISTINCT value, code FROM table1 where code > 0
 </pre>
 
 There are three results:
