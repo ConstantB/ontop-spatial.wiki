@@ -43,6 +43,11 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.8] and [[ObdalibPlugin
 
 * [[ObdalibPluginTroubleshooting| Troubleshooting]] 
 
+= For Developers =
+
+* [[ HowToEclipse | How to use Eclipse to develop Ontop ]]
+
+* [[ HowToRelease | How to Make a new release ]]
 
 
 {{TracNotice|{{PAGENAME}}}}
