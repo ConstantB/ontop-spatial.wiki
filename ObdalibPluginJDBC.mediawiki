@@ -100,7 +100,7 @@ jdbc:mysql://10.7.20.39/si_test?sessionVariables=sql_mode='ANSI'
 === ANSI MODE, QUOTEs and MySQL ===
 
 MySQL uses quotes and double quotes in a non-standard way which can give problems to ontop. Please connect ONLY using ANSI mode, to do this, just use
-the following connection string (replace with your server, port and database
+the following connection string (replace with your server, port and database)
 
 <pre>
 jdbc:mysql://myserver:port/mydatabase?sessionVariables=sql_mode='ANSI'
