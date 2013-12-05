@@ -53,7 +53,7 @@ Continue with the example mappings. Suppose we have a table named <tt>table1</tt
 Then <tt>mapping1</tt> will generate triples:
 
 <pre>
-uri1 a :A_1 . ur12 a :B_2. url3 a :A_2 . uri4 a :B_2 .
+uri1 a :A_1 . uri2 a :B_2. uri3 a :A_2 . uri4 a :B_2 .
 </pre>
 
 And <tt>mapping2</tt> will generate triples:
