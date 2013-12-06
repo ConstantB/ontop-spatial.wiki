@@ -2,7 +2,7 @@ __TOC__
 
 == JDBC Connections and Drivers ==
 
-In Java, database connections are established using the **Java DataBase Connectivity Framework**, (JDBC). Quest and '''ontop''' use JDBC connections to connect to data sources, and so, they require JDBC parameters. 
+In Java, database connections are established using the '''Java DataBase Connectivity Framework''', (JDBC). Quest and '''ontop''' use JDBC connections to connect to data sources, and so, they require JDBC parameters. 
 
 In particular, for each data source you will need to define 4 parameters:  '''Driver class''', '''JDBC URL''',  '''username''' and '''password'''. The last two are self explanatory, we now elaborate on the first two.
 
