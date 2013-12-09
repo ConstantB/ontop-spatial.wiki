@@ -31,13 +31,13 @@ However, we already have the theory to optimize the system in virtual mode [1], 
 
 
 
-=== Virtual mode performance ====
+== Virtual mode performance ==
 
 Here we will add information about considerations to take while creating the mappings for a OBDA model to guarantee performance. Things we will discuss include:
 *NEVER use DISTINCT in a mapping.
 *NEVER use ORDER BY in a mapping.
 *Dont use UNION or UNION ALL in mappings, instead, add multiple mappings.
-*'Tough' SQL queries 
+*"Tough" SQL queries 
 *Avoiding the generation of duplicate virtual data, i.e., do not add mapping for A/R with the same SQL or with SQL that is contained in the answers to the SQL of an existing mapping for A/R.
 *Avoiding the use of nesting in SQL queries in mappings.
 *Avoiding the generation of values on the fly with SQL in the mappings, e.g., <tt>SELECT id, x + y as myvalue FROM t -> q(?myvalue) :- :has-age(:person($id), $myvalue)</tt>
