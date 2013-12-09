@@ -1,4 +1,3 @@
-
 == Performance Tuning ==
 
 In order to get the best performance, we recommend the following general tips by categories:
@@ -24,19 +23,12 @@ In particular, when you have a set of queries on which you would like to obtain 
 Example: having a database table about train logistics event ([[Example_iLog| iLog scenario]])
 {| border=1 class="simple"
 ! ituevent 
-|- 
 |  ID 
-|- 
 |  ITUEventNumber 
-|- 
 |  eventTime 
-|- 
 |  terminalID 
-|- 
 |  trainID 
-|- 
 |  ITUID 
-|- 
 |  ITUEventTypeID 
 |}
 
