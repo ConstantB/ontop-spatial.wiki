@@ -1,4 +1,3 @@
-
 == Querying the In-Memory Database ==
 
 [[ObdalibPluginTutorial| << Back to Tutorial Index]]
