@@ -116,7 +116,7 @@ and
 
 Then the mapping '''m3''' and '''m4''' define the following assertions 
 
-<pre>
+```
 :person-1 rdf:type :Person. 
 :person-2 rdf:type :Person. 
 :person-3 rdf:type :Person. 
@@ -127,7 +127,7 @@ Then the mapping '''m3''' and '''m4''' define the following assertions
 :person-2 rdf:type :Person. 
 :person-1 :works-for :project-10.
 :person-2 :works-for :project-12.
-</pre>
+```
 
 The first 6 triples are defined by m3, the last 4 triples are defined by m4.
 
