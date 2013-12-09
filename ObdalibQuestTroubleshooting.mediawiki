@@ -3,7 +3,7 @@
 ==== I want to debug the reasoner but the message log doesn't provide a complete information. How do I change it? ====
 As you already aware, the Quest module produces operational log messages that appear in the console window. Currently, we set the logging level into minimum for simple debugging. However, if you're interested to know the details, follow these instructions below.
 
-#In your working directory, find an XML file called [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ObdalibQuestTroubleshooting/logback.xml logback.xml]. This file should be located in the same directory as the code file.
+#In your working directory, find an XML file called logback.xml. This file should be located in the same directory as the code file.
 
 ```xml
 <configuration>
