@@ -1,4 +1,3 @@
-
 == Quest Troubleshooting ==
 
 ==== I want to debug the reasoner but the message log doesn't provide a complete information. How do I change it? ====
@@ -6,7 +5,7 @@ As you already aware, the Quest module produces operational log messages that ap
 
 #In your working directory, find an XML file called [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/ObdalibQuestTroubleshooting/logback.xml logback.xml]. This file should be located in the same directory as the code file.
 
-<pre>#xml
+```xml
 <configuration>
    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
       <encoder>
@@ -52,11 +51,11 @@ As you already aware, the Quest module produces operational log messages that ap
       <appender-ref ref="STDOUT" />
    </root>
 </configuration>
-</pre>
+```
 
-2. Generally, the logback file contains all the components of the reasoner (e.g., rewriting, unfolding, etc.). Remove the comment symbols <tt><!-- --></tt> to enable logging for a certain part.
+*Generally, the logback file contains all the components of the reasoner (e.g., rewriting, unfolding, etc.). Remove the comment symbols <tt><!-- --></tt> to enable logging for a certain part.
 
-3. Additionally, if you want to enable logging for ALL components of the reasoner then change the root level into <tt>DEBUG</tt>.  
+*Additionally, if you want to enable logging for ALL components of the reasoner then change the root level into <tt>DEBUG</tt>.  
 
 
 
