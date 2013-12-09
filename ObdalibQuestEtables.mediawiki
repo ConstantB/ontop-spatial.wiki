@@ -1,4 +1,3 @@
-
 == Embedded Query (a.k.a. EQL-Lite, Epistemic Query) ==
 
 A powerful feature of Quest is the support for embedded queries, i.e., general SQL queries that use '''embedded SPARQL or UCQ queries''' as tables in the FROM clause of the SQL query. The SQL is not restricted, and any SQL constructs allowed by the RDBMS that you use are supported. The embedded SPARQL or UCQ queries are restricted as described in the previous sections.
@@ -6,11 +5,8 @@ A powerful feature of Quest is the support for embedded queries, i.e., general S
 An embedded table in the FROM clause is given with the following syntax:
 
 <pre>
-{| border=1 class="simple"
 ! ($SPARQL/ $UCQ) 
 ! ')' $NAME
-|}
-
 </pre>
 
 Where $SPARQL and $UCQ are SPARQL and UCQ queries respectively (as defined in Quest documentation)  and $NAME is a the temporal name for the result of the nested query. Variables outside of the embedded table must be references using the syntax <tt>$NAME.VARIABLENAME</tt>. For example, the following is a valid embedded query:
