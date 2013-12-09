@@ -4,10 +4,10 @@ A powerful feature of Quest is the support for embedded queries, i.e., general S
 
 An embedded table in the FROM clause is given with the following syntax:
 
-<pre>
+```
 ! ($SPARQL/ $UCQ) 
 ! ')' $NAME
-</pre>
+```
 
 Where $SPARQL and $UCQ are SPARQL and UCQ queries respectively (as defined in Quest documentation)  and $NAME is a the temporal name for the result of the nested query. Variables outside of the embedded table must be references using the syntax <tt>$NAME.VARIABLENAME</tt>. For example, the following is a valid embedded query:
 
