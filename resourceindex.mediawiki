@@ -1,4 +1,3 @@
-
 __TOC__
 
 This page contains information about our experimentation with the Semantic Index technique and the data from the Resource Index. This page will be updated with more data about his experimentation as soon as it becomes available. Future directions of this experimentation include the use of alternative DBMS, i.e., PostgreSQL and MySQL; experimentation with redundancy elimination in the data; experimentation with performance with advanced RDBMS optimizations such as table partitioning.
@@ -46,27 +45,17 @@ The query is <tt>q(x) :- Enzyme_Gene(x) </tt>. Total distinct records: '''8454''
 Concepts involved: 
 *'''Enzyme Gene''' from ''NCI Thesaurus'' [http://bioportal.bioontology.org/visualize/45400/?conceptid=Enzyme_Gene info]
 
-{| border=1 class="simple"
-!= Semantic Index =
-!= DNF =
-!= CNF =
-|}
-
-<pre>#td 
 *Ranges involved: 1
 *Mean Execution time (cold): 3.848s  (STD: 0.323s)
 *Mean Execution time (warm): 0.154s (STD: 0.061s)
-*[attachment:query1-si.sql SQL file]
-</pre>
-<pre>#td
+
 *Disjunctions involved: 934
 *Mean Execution time (cold): 4.871s (STD: 0.258s)
 *Mean Execution time (warm): 0.956s (STD: 0.100s)
-*[attachment:query1-ref.sql SQL file]
-</pre>
-<pre>#td
+
+
 There was no CNF reformulation <br> since there is only one atom in the query.
-</pre>
+
 
 *DAGMan call: <tt>GET RAND SQL RESOURCE_INDEX.CT_ANN http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#Enzyme_Gene</tt>
 
@@ -78,30 +67,19 @@ Concepts involved:
 *'''melanoma''' from ''Human Disease ontology'' [http://bioportal.bioontology.org/visualize/45561/?conceptid=DOID:1909 info]
 *'''Breast_Cancer''' from ''Human Phenotype Ontology'' [http://bioportal.bioontology.org/visualize/44000/?conceptid=HP:0003002 info]
 
-{| border=1 class="simple"
-!= Semantic Index =
-!= DNF =
-!= CNF =
-|}
-
-<pre>#td 
 *Ranges involved: 5 + 1
 *Execution time (cold): 7.172s (STD: 0.189s)
 *Execution time (warm): 3.544s (STD: 0.242s)
-*[attachment:query2-si.sql SQL file]
-</pre>
-<pre>#td 
+
 *Disjunctions involved: 150 
 *Execution time (cold): 4.039s (STD: 0.183s)
 *Execution time (warm):  0.369s (STD: 0.013s)
-*[attachment:query2-ref.sql SQL file]
-</pre>
-<pre>#td 
+
+
 *Disjunctions involved: 75 + 2
 *Execution time (cold): 3.601s (STD: 0.438s)
 *Execution time (warm):  0.202 (STD: 0.022s)
-*[attachment:query2-ref-2.sql SQL file]
-</pre>
+
 
 *DAGMan call: <tt>GET RAND SQL CT_ANN http://purl.org/obo/owl/DOID#DOID_1909 http://purl.org/obo/owl/HP#HP_0003002</tt>
 
@@ -114,30 +92,17 @@ Concepts involved:
 *'''Antigen_Gene''' from ''NCI Thesaurus'' [http://bioportal.bioontology.org/visualize/45400/?conceptid=Antigen_Gene info]
 *'''Cancer_Gene''' from ''NCI Thesaurus'' [http://bioportal.bioontology.org/visualize/45400/?conceptid=Cancer_Gene info]
 
-{| border=1 class="simple"
-!= Semantic Index =
-!= DNF =
-!= CNF =
-|}
-
-<pre>#td 
 *Ranges involved: 1 + 1 + 1
 *Execution time (cold):  3.582s (STD: 0.166s)
 *Execution time (warm): 0.082s (STD: 0.010s)
-*[attachment:query3-si.sql SQL file]
-</pre>
-<pre>#td 
+
 *Disjunctions involved: 467874
 *Execution time (cold): '''couldn't execute'''
 *Execution time (warm): '''couldn't execute'''
-*No SQL file
-</pre>
-<pre>#td 
+
 *Disjunctions involved: 99 +34 + 139
 *Execution time (cold): 4.267s (STD: 0.436s)
 *Execution time (warm):  0.711s (STD: 0.057s)
-*[attachment:query3-ref-2.sql SQL file]
-</pre>
 
 *DAGMan call: <tt>GET RAND SQL CT_ANN http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#DNA_Repair_Gene http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#Antigen_Gene http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#Cancer_Gene</tt>
 
@@ -169,7 +134,6 @@ The following steps are required to configure DB2, to move the data from MySQL t
 *Go to the script's folder (.../migr/), modify the file db2tables.sql changing the OBS_CONCEPT.FULL_ID from LONG VARCHAR to VARCHAR(246) .
 *Use 'nohup ./unload &' to get the data (approx. 2 hrs).
 *Use 'nohup ./db2gen.sh &' to create the DB2 DB and load the data.
-*We do database configuration using [attachment:db2-config-script.sql this script]
 *Increase the size of each logfile to 1GB (using a 4k page) and a total of  size with the following commands (restart the database with db2stop db2start):
 <pre>
 UPDATE DATABASE CONFIGURATION USING LOGPRIMARY 80 IMMEDIATE ;
@@ -186,7 +150,7 @@ CREATE TABLE SEM_SKELETON (CONCEPT_ID INTEGER, PARENT_ID INTEGER);
 INSERT INTO SEM_SKELETON SELECT DISTINCT CONCEPT_ID, PARENT_CONCEPT_ID FROM OBS_RELATION WHERE level = 1; 
 </pre>
 and execute DAGMAN with the <br>c command to obtain the CSV files with the index data.
-*We load the semantic index data using [attachment:load-semantic-index-data.sql this script]
+
 *Create the CT_ANN table using the commands 
 <pre>
 DROP TABLE "RESOURCE_INDEX"."CT_ANN";
@@ -195,7 +159,6 @@ ALTER TABLE "RESOURCE_INDEX"."CT_ANN" ACTIVATE NOT LOGGED INITIALLY;
 INSERT INTO "RESOURCE_INDEX"."CT_ANN" (element_id, idx) SELECT ct.element_id, sem.idx FROM OBR_CT_ANNOTATION ct JOIN SEM_INDEXES sem ON ct.concept_id = sem.concept_id;
 
 </pre>
-*We create database indexes using [attachment:index-creation-script-1.sql] and [attachment:index-creation-script-2.sql]
 
 
 
