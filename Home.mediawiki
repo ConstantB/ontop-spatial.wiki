@@ -45,6 +45,8 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.9] and [[ObdalibPlugin
 
 = For Developers =
 
+* [[ JavaConvention | Java coding conventions in Ontop Project ]]
+
 * [[ HowToEclipse | How to use Eclipse to develop Ontop ]]
 
 * [[ HowToGit | Git workflow ]]
