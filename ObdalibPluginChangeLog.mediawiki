@@ -1,7 +1,29 @@
-
 == Change Log ==
 
 __TOC__
+
+=== September 18, 2013 :: Version 1.9.0 ===
+
+* Update to Sesame 2.7.6 (latest)
+* Validation of datatypes w.r.t. XMLSchema specification
+* New hybrid Abox functionality support
+* Removed all dependencies to Jena
+* Removed wrong/unnecessary dependencies
+* Turtle parser can handle variables in the predicate
+* Mappings with URI templates in class or properties suppot
+* First version of mapping splitter
+* Bug fix: Null pointer exception when the URI in Protege plugin was empty
+* Bug fix: Literal and literal with language tag handling
+* Bug fix: Shutdown of Sesame repoConnection
+* Bug fix: Object column literal gerenation in R2RML
+* Bug fix: Queries that would not finish execution
+* Bug fix: Unexpected bindings in unfolder
+* Bug fix: Null pointer exception in ontology translation in the case of unsupported axiom
+* Bug fix: OWL class assertion generation, inverted arguments
+* Bug fix: SameTerm in sparql algebra to datalog translation
+* Bug fix: URI template matcher to find most specific matches first
+* Bug fix: Construct queries
+* Bug fix: Describe queries
 
 === July 29, 2013 :: Version 1.8.0 ===
 
