@@ -34,18 +34,19 @@ __TOC__
 *Set index creation during Quest startup
 *Implement new feature for bootstrapping, command line scripts, integration in ontoPro plugin
 *Updated the URI templates in Turtle mapping syntax to make it simpler and closer to Turtle. Now quotes, question marks and class/property declarations are no longer required
-  For example, in the previous syntax:
-  <pre>
+
+For example, in the previous syntax:
+<pre>
   <"test;person/{?id}"> a :MyClass; :hasName {?name}.
-  </pre>
+</pre>
 becomes simply
-  <pre>
+<pre>
  test:person/{id} a :MyClass ; :hasName {name} .
-  </pre>
+</pre>
 *Support "%", "=", ";" characters in the URI template.
-  <pre>
+<pre>
   :class/{id};{name}%{class type}
-  </pre>
+</pre>
 
 *Bug fix: Major bugs in execution handling SPARQL Construct and SPARQL Describe queries.
 *Bug fix: Issues related to commits and batch sizes in QuestOWLStatement
