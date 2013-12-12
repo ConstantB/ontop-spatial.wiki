@@ -4,7 +4,7 @@ In order to install Quest in your project you only have to add some dependencies
 *Download the libraries package from [http://ontop.inf.unibz.it/?page_id=11 here].
 *Extract it into a new folder. You should see some jar files.
 *Add the JAR-s to your build path in your project. If you are using Eclipse, right click on your project, click Build Path -> Configure Build Path..., go to Libraries tab, and Add External JARs 
-*Start testing: creating [attachment:SesameVirtualTest.java SesameVirtualRepo] or [attachment:SesameInMemoryTest.java SesameInMemoryRepo]
+*Start testing: creating [/ontop/ontop/wiki/ObdalibQuestSesameInstallLibraries/attachments/SesameVirtualTest.java SesameVirtualRepo] or [attachment:SesameInMemoryTest.java SesameInMemoryRepo]
 
 
 
