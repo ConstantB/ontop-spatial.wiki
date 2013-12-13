@@ -7,7 +7,7 @@ A few points:
 * Names of the branches:
   * feature branches: `feature/featurename`
   * bug fix branches: `bugfix/bugname`. 
-    * If there a corresponding GitHub page, use name `bugfix/bugname-issue-number` or `bugfix/issue-name`
+    * If there a corresponding GitHub page, use name `bugfix/bugname-issue-number` or `bugfix/issue-number`
 
 * Use `--no-ff` option for merging, especially for merging the the feature or bugfix branches to develop
 
