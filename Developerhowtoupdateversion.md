@@ -7,10 +7,12 @@ $ mvn versions:set -DnewVersion=2.0.0-SNAPSHOT
 ```
 
 * Update `/ontop/obdalib-core/bin/src/main/resources/it/unibz/krdb/obda/utils/version.properties`
+
 ```
 pluginVersion=1.10.0.SNAPSHOT
 ```
 * Update `/ontop/ontop-protege4/src/main/resources/plugin.xml`
+
 ```xml
 <extension id="quest.reasoner.factory"
              point="org.protege.editor.owl.inference_reasonerfactory">
@@ -19,4 +21,8 @@ pluginVersion=1.10.0.SNAPSHOT
 </extension>
 ```
 
-* Update the build script
+* Update the build script  `/ontop/build-release.sh`
+```
+export VERSION=2.0.0-SNAPSHOT
+export REVISION=0
+```
