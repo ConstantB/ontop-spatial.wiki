@@ -22,6 +22,7 @@ pluginVersion=1.10.0.SNAPSHOT
 ```
 
 * Update the build script  `/ontop/build-release.sh`
+
 ```
 export VERSION=2.0.0-SNAPSHOT
 export REVISION=0
