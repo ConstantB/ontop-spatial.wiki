@@ -51,6 +51,8 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.9] and [[ObdalibPlugin
 
 * [[ DeveloperHowToGit | Git workflow ]]
 
+* [[ DeveloperHowToVersion | How to update the version number ]]
+
 * [[ DeveloperHowToRelease | How to Make a new release ]]
 
 
