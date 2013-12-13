@@ -6,7 +6,7 @@
 $ mvn versions:set -DnewVersion=2.0.0-SNAPSHOT 
 ```
 
-* Update `/ontop/obdalib-core/bin/src/main/resources/it/unibz/krdb/obda/utils/version.properties`
+* Update `/ontop/obdalib-core/src/main/resources/it/unibz/krdb/obda/utils/version.properties`
 
 ```
 pluginVersion=2.0.0-SNAPSHOT
