@@ -1,4 +1,3 @@
-
 == Quest Mapping syntax ==
 __TOC__
 
