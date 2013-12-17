@@ -18,7 +18,7 @@ These parameters have the usual JDBC meaning and properties. To know more about 
 
 === Mapping axiom ===
 
-Each mapping must also contain one ore more '''mapping axioms'''. A '''mapping axiom''' is defined as a pair of ''source'' and ''target''. The source is an arbitraty SQL query over the database and the target is a //triple template// that contains //placeholders// that reference column names mentioned in the source query. 
+Each mapping must also contain one ore more '''mapping axioms'''. A '''mapping axiom''' is defined as a pair of ''source'' and ''target''. The source is an arbitraty SQL query over the database and the target is a //triple template// that contains ''placeholders'' that reference column names mentioned in the source query. 
 
 For example, the following is a valid Quest mapping:
 <pre>
@@ -27,7 +27,7 @@ source        SELECT id, title FROM books
 target        <http://www.example.org/library#BID_{id}> rdf:type :Book; :title {title} .
 </pre>
 
-Note that the target of a mapping looks like RDF triples in turtle syntax, except that the triple's subject or object may contain place holders. In the previous example we have two types of place holders, one is a variable, i.e., $title, and another is a '''URI Template''', <code><http://www.example.org/library#BID_{id}></code>.
+Note that the target of a mapping looks like RDF triples in turtle syntax, except that the triple's subject or object may contain place holders. In the previous example we have two types of place holders, one is a variable, i.e., <code>{title}</code>, and another is a '''URI Template''', <code><http://www.example.org/library#BID_{id}></code>.
 
 === Meaning of a mapping ===
 
@@ -192,7 +192,7 @@ Turtle syntax allows writing down an RDF graph in a compact textual form.
 
 ==== Predicate list ====
 
-These two examples are equivalent ways of writing the //triple template// about Author. Notice that the predicate <tt>rdf:type</tt> can be written shortly as predicate <tt>a</tt>.
+These two examples are equivalent ways of writing the ''triple template'' about Author. Notice that the predicate <tt>rdf:type</tt> can be written shortly as predicate <tt>a</tt>.
 <pre>
 :Author-{ID} a :Author .
 :Author-{ID} :firstName {FNAME} .
