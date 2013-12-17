@@ -1,4 +1,5 @@
 == Quest Mapping syntax ==
+
 __TOC__
 
 === Data source ===
@@ -26,15 +27,15 @@ source        SELECT id, title FROM books
 target        <http://www.example.org/library#BID_{id}> rdf:type :Book; :title {title} .
 </pre>
 
-Note that the target of a mapping looks like RDF triples in turtle syntax, except that the triple's subject or object may contain place holders. In the previous example we have two types of place holders, one is a variable, i.e., $title, and another is a '''URI Template''', <tt><http://www.example.org/library#BID_{id}></tt>.
+Note that the target of a mapping looks like RDF triples in turtle syntax, except that the triple's subject or object may contain place holders. In the previous example we have two types of place holders, one is a variable, i.e., $title, and another is a '''URI Template''', <code><http://www.example.org/library#BID_{id}></code>.
 
 === Meaning of a mapping ===
 
 A mapping axiom generates RDF triples, one set of RDF triples for each result row returned by the source query. The triples are created by replacing the place holders in the target with the values from the row. For example, if the previous SQL query returned the following rows:
 
 {| border=1 class="simple"
-!= id =
-!= title 
+! id 
+! title 
 |- 
 |  'FF123' 
 |  'A Game of Thrones' 
@@ -48,7 +49,8 @@ A mapping axiom generates RDF triples, one set of RDF triples for each result ro
 
 
 Then then the previous mapping axiom generates the following triples:
-<pre>
+
+```text
 <http://www.example.org/library#BID_FF123> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/library#Book> .
 <http://www.example.org/library#BID_FF123> <http://www.example.org/library#title> "A Game of Thrones" .
 
@@ -57,17 +59,18 @@ Then then the previous mapping axiom generates the following triples:
 
 <http://www.example.org/library#BID_FF125> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/library#Book> .
 <http://www.example.org/library#BID_FF125> <http://www.example.org/library#title> "A Storm of Swords" .
-</pre>
+```
 
-Note that each row generates two triples, since the target in the mapping had 2 triple templates. Also that the URI template <tt>:BID_{id</tt>} and the variable <tt>{title</tt>} get placed by actual URI's or literals. 
+Note that each row generates two triples, since the target in the mapping had 2 triple templates. Also that the URI template <tt>:BID_{id}</tt> and the variable <tt>{title}</tt> get placed by actual URI's or literals. 
 
 === Turtle syntax for target in mappings ===
 
-The target //triple template// is written like an RDF //subject-predicate-object// (SPO) graph. We adapt the [http://www.w3.org/TR/turtle/ Turtle] syntax to represent the target in mapping assertions.
-<pre>
+The ''target triple template'' is written like an RDF ''subject-predicate-object (SPO)'' graph. We adapt the [http://www.w3.org/TR/turtle/ Turtle] syntax to represent the target in mapping assertions.
+
+```text
 target        <http://www.example.org/library#BID_{id}> rdf:type :Book .
                                   [S]                     [P]     [O] 
-</pre>
+```
 
 <pre>
 target        <http://www.example.org/library#BID_{id}> :title {title} .
@@ -77,37 +80,43 @@ target        <http://www.example.org/library#BID_{id}> :title {title} .
 
 The specification is as follows:
 
-'''//Subject node//'''. The subject node can be one of the following terms:
-#URI reference* (e.g., <tt><http://www.example.org/library#BID_FF125></tt>) or
-2. URI template  (e.g., <tt><http://www.example.org/library#BID_{id}></tt>)
+'''Subject node'''. The subject node can be one of the following terms:
 
-'''//Predicate node//'''. The predicate node only accept URI reference* (e.g., <tt><http://www.example.org/library#title></tt>)
+1. URI reference* (e.g., <code><http://www.example.org/library#BID_FF125></code>) or
 
-'''//Object node//'''. The object node can be one of the following terms:
-#URI reference* (e.g., <tt><http://www.example.org/library#Book></tt>),
-2. Column variable: typed or untyped (e.g., <tt>{id}^^xsd:integer</tt>, <tt>{id}</tt>)
-3. Literal: typed literal or plain literal (e.g., <tt>"John"<sup><sup>xsd:string</tt>, <tt>123</sup></sup>xsd:int</tt>, <tt>"Il Trono di Spade"@it</tt> (literal with language), <tt>"John"</tt>, <tt>123</tt>)
-4. URI template (e.g., <tt><http://www.example.org/Author-{pid}></tt>)
+2. URI template  (e.g., <code><http://www.example.org/library#BID_{id}></code>)
 
-<pre>
-#div class="important"
-'''Vocabulary Restrictions and TBoxes through mappings'''. Note that currently '''-ontop-''' does not allow mappings that generate TBox axioms. For that reason, RDFS or OWL vocabulary is not allowed in mappings, with the exception of <tt>rdf:type</tt>. For example, the following mapping is invalid:
+'''Predicate node'''. The predicate node only accept URI reference* (e.g., <code><http://www.example.org/library#title></code>)
+
+'''Object node'''. The object node can be one of the following terms:
+
+1. URI reference* (e.g., <code><http://www.example.org/library#Book></code>),
+
+2. Column variable: typed or untyped (e.g., <code>{id}^^xsd:integer</code>, <code>{id}</code>)
+
+3. Literal: typed literal or plain literal (e.g., <code>"John"^^xsd:string</code>, <code>"123"^^xsd:int</code>, <code>"Il Trono di Spade"@it</code> (literal with language), <code>"John"</code>, <code>123</code>)
+
+4. URI template (e.g., <code><http://www.example.org/Author-{pid}></code>)
+
+<blockquote>
+'''Vocabulary Restrictions and TBoxes through mappings'''. Note that currently '''-ontop-''' does not allow mappings that generate TBox axioms. For that reason, RDFS or OWL vocabulary is not allowed in mappings, with the exception of <pre>rdf:type</pre>. For example, the following mapping is invalid:
 
 <pre>
 ?x rdfs:subClassOf ?y
 SELECT x, y FROM subclass 
 </pre>
-</pre>
+</blockquote>
 
-<pre>
-#div class="important"
-'''Type from the database'''. Also, it is not allowed to obtain the class name from the database. For example, the following is invalid:
+
+
+<blockquote>
+'''Type from the database'''. Since v1.8, Ontop  allows to obtain the class name from the database. For example, the following is invalid. See [[MetaMapping]] for more details
 
 <pre>
 ?x rdf:type ?y
 SELECT x, y FROM table
 </pre>
-</pre>
+</blockquote>
 
 === URI Templates ===
 
@@ -144,69 +153,3 @@ source        SELECT col1, col2 FROM table
 target        :{col1} :title p:{col2}
 </pre>
 
-=== Types ===
-
-It is possible to create typed literals by specifying the type in the mapping. For example:
-
-<pre>
-mappingId     Book titles
-source        SELECT id, title, edition, comment FROM books
-target        :BID_{id} :title {title}<sup><sup>xsd:string; :edition {edition}</sup></sup>xsd:int; :description {comment} .
-</pre>
-
-If the type is not specified (for example, for the :description property in the previous mapping), the system will look at the SQL type of the SQL column used in the mapping and will use the [http://www.w3.org/TR/r2rml/#natural-mapping '''Natural Mapping of SQL values'''] as defined by [http://www.w3.org/TR/r2rml/ R2RML standard].
-
-=== Language tags ===
-
-Language for a literal can be specified directly using symbol '@', for example:
-
-
-<pre>
-mappingId     Book titles in Italian
-source        SELECT id, title FROM books where lang='ITALIAN'
-target        :BID_{id} :title {title}@it .
-</pre>
-
-Or it can be obtained from the database through a column reference. For example:
-
-<pre>
-mappingId     Book titles in Italian
-source        SELECT id, title, lang FROM books
-target        :BID_{id} :title {title}@{lang} .
-</pre>
-
-Note that in the second case, the value of the column containing the language tag must be a valid RDF language tag normalized to lower-case.
-
-=== Compact form ===
-
-Turtle syntax allows writing down an RDF graph in a compact textual form.
-
-==== //Predicate list// ====
-
-These two examples are equivalent ways of writing the //triple template// about Author. Notice that the predicate <tt>rdf:type</tt> can be written shortly as predicate <tt>a</tt>.
-<pre>
-:Author-{ID} a :Author .
-:Author-{ID} :firstName {FNAME} .
-:Author-{ID} :lastName {LNAME} .
-:Author-{ID} :writes :Book-{ID} .
-</pre>
-
-<pre>
-:Author-{ID} a :Author; :firstName {FNAME}; :lastName {LNAME}; :writes :Book-{ID} .
-</pre>
-
-==== //Object list// ====
-These two examples are equivalent ways of writing the //triple template// about 'A Game of Thrones' book.
-<pre>
-:A_Game_of_Thrones :title "A Game of Thrones"@en-US .
-:A_Game_of_Thrones :title "Il Trono di Spade"@it .
-</pre>
-
-<pre>
-:A_Game_of_Thrones :title "A Game of Thrones"@en-US, "Il Trono di Spade"@it .
-</pre>
-
-
-
-
-{{TracNotice|{{PAGENAME}}}}
