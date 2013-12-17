@@ -153,3 +153,68 @@ source        SELECT col1, col2 FROM table
 target        :{col1} :title p:{col2}
 </pre>
 
+=== Types ===
+
+It is possible to create typed literals by specifying the type in the mapping. For example:
+
+<pre>
+mappingId     Book titles
+source        SELECT id, title, edition, comment FROM books
+target        :BID_{id} :title {title}^^xsd:string; :edition {edition}^^xsd:int; :description {comment} .
+</pre>
+
+If the type is not specified (for example, for the :description property in the previous mapping), the system will look at the SQL type of the SQL column used in the mapping and will use the [http://www.w3.org/TR/r2rml/#natural-mapping '''Natural Mapping of SQL values'''] as defined by [http://www.w3.org/TR/r2rml/ R2RML standard].
+
+=== Language tags ===
+
+Language for a literal can be specified directly using symbol '@', for example:
+
+
+<pre>
+mappingId     Book titles in Italian
+source        SELECT id, title FROM books where lang='ITALIAN'
+target        :BID_{id} :title {title}@it .
+</pre>
+
+Or it can be obtained from the database through a column reference. For example:
+
+<pre>
+mappingId     Book titles in Italian
+source        SELECT id, title, lang FROM books
+target        :BID_{id} :title {title}@{lang} .
+</pre>
+
+Note that in the second case, the value of the column containing the language tag must be a valid RDF language tag normalized to lower-case.
+
+=== Compact form ===
+
+Turtle syntax allows writing down an RDF graph in a compact textual form.
+
+==== Predicate list ====
+
+These two examples are equivalent ways of writing the //triple template// about Author. Notice that the predicate <tt>rdf:type</tt> can be written shortly as predicate <tt>a</tt>.
+<pre>
+:Author-{ID} a :Author .
+:Author-{ID} :firstName {FNAME} .
+:Author-{ID} :lastName {LNAME} .
+:Author-{ID} :writes :Book-{ID} .
+</pre>
+
+<pre>
+:Author-{ID} a :Author; :firstName {FNAME}; :lastName {LNAME}; :writes :Book-{ID} .
+</pre>
+
+==== Object list ====
+These two examples are equivalent ways of writing the triple template about 'A Game of Thrones' book.
+<pre>
+:A_Game_of_Thrones :title "A Game of Thrones"@en-US .
+:A_Game_of_Thrones :title "Il Trono di Spade"@it .
+</pre>
+
+<pre>
+:A_Game_of_Thrones :title "A Game of Thrones"@en-US, "Il Trono di Spade"@it .
+</pre>
+
+
+
+
