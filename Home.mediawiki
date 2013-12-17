@@ -23,6 +23,8 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.9] and [[ObdalibPlugin
 
 * [[RunningFromCommandLine| Quest from command line]] 
 
+* [[OntopMaven | Using Ontop as Maven Dependencies ]]
+
 = Learning more =
 
 * [[ObdalibQuest| Quest]] 
