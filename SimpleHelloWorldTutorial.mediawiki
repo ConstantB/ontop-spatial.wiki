@@ -15,7 +15,7 @@ The HelloWorld database has a very simple structure where it consists of two tab
 The dummy data:
 
 '''Table: person'''
-{| border=1 class="simple"
+{|
 ! ''pid'' 
 ! ''full_name'' 
 |- 
@@ -31,7 +31,7 @@ The dummy data:
 
 
 '''Table: says_hello'''
-{| border=1 class="simple"
+{| 
 ! ''pid_1'' 
 ! ''pid_2'' 
 |- 
