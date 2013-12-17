@@ -33,7 +33,7 @@ Note that the target of a mapping looks like RDF triples in turtle syntax, excep
 
 A mapping axiom generates RDF triples, one set of RDF triples for each result row returned by the source query. The triples are created by replacing the place holders in the target with the values from the row. For example, if the previous SQL query returned the following rows:
 
-{| border=1 class="simple"
+{| 
 ! id 
 ! title 
 |- 
@@ -107,10 +107,8 @@ SELECT x, y FROM subclass
 </pre>
 </blockquote>
 
-
-
 <blockquote>
-'''Type from the database'''. Since v1.8, Ontop  allows to obtain the class name from the database. For example, the following is invalid. See [[MetaMapping]] for more details
+'''Type from the database'''. Since v1.9, Ontop  allows to obtain the class names from the database. For example, the following is invalid. See [[MetaMapping]] for more details
 
 <pre>
 ?x rdf:type ?y
