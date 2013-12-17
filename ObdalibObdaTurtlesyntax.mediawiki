@@ -18,7 +18,7 @@ These parameters have the usual JDBC meaning and properties. To know more about 
 
 === Mapping axiom ===
 
-Each mapping must also contain one ore more '''mapping axioms'''. A '''mapping axiom''' is defined as a pair of ''source'' and ''target''. The source is an arbitraty SQL query over the database and the target is a //triple template// that contains ''placeholders'' that reference column names mentioned in the source query. 
+Each mapping must also contain one ore more '''mapping axioms'''. A '''mapping axiom''' is defined as a pair of ''source'' and ''target''. The source is an arbitraty SQL query over the database and the target is a ''triple template'' that contains ''placeholders'' that reference column names mentioned in the source query. 
 
 For example, the following is a valid Quest mapping:
 <pre>
@@ -152,6 +152,15 @@ mappingId     Example
 source        SELECT col1, col2 FROM table
 target        :{col1} :title p:{col2}
 </pre>
+
+<blockquote>
+'''Stick to One Notation.''' Please, do not mix the notation. That is, do not write statements such as:
+<pre>
+mappingId     Example
+source        SELECT col1, col2 FROM table
+target        <:{col1}> :title <p:{col2}>
+</pre>
+</blockquote>
 
 === Types ===
 
