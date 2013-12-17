@@ -108,7 +108,7 @@ SELECT x, y FROM subclass
 </blockquote>
 
 <blockquote>
-'''Type from the database'''. Since v1.9, Ontop  allows to obtain the class names from the database. For example, the following is invalid. See [[MetaMapping]] for more details
+'''<font color="blue">Type from the database.</font>. Since v1.9, Ontop  allows to obtain the class names from the database. For example, the following is invalid. See [[MetaMapping]] for more details'''
 
 <pre>
 ?x rdf:type ?y
@@ -152,7 +152,7 @@ target        :{col1} :title p:{col2}
 </pre>
 
 <blockquote>
-'''Stick to One Notation.''' Please, do not mix the notation. That is, do not write statements such as:
+'''<font color="blue">Stick to One Notation.</font> Please, do not mix the notation. That is, do not write statements such as:'''
 <pre>
 mappingId     Example
 source        SELECT col1, col2 FROM table
