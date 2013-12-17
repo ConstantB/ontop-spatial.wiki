@@ -99,7 +99,7 @@ The specification is as follows:
 4. URI template (e.g., <code><http://www.example.org/Author-{pid}></code>)
 
 <blockquote>
-'''Vocabulary Restrictions and TBoxes through mappings'''. Note that currently '''-ontop-''' does not allow mappings that generate TBox axioms. For that reason, RDFS or OWL vocabulary is not allowed in mappings, with the exception of <pre>rdf:type</pre>. For example, the following mapping is invalid:
+'''Vocabulary Restrictions and TBoxes through mappings'''. Note that currently '''-ontop-''' does not allow mappings that generate TBox axioms. For that reason, RDFS or OWL vocabulary is not allowed in mappings, with the exception of <code>rdf:type</code>. For example, the following mapping is invalid:
 
 <pre>
 ?x rdfs:subClassOf ?y
