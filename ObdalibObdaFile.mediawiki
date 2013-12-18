@@ -118,11 +118,11 @@ For example:
 ```text
 [MappingDeclaration] @collection [[
 mappingId     Book collection
-target        <"&:;BID_{$id}"> a :Book .
+target        :BID_{id} a :Book .
 source        SELECT id FROM books
 
 mappingId     Student list
-target        <"&:;{$fname}_{$lname}"> a :Student .
+target        :{fname}_{lname} a :Student .
 source        SELECT 
                  fname, lname 
               FROM 
@@ -135,11 +135,11 @@ source        SELECT
 |Notice that the separator between parameter names and values is TAB instead of SPACE. For example (with whitespace characters visible, i.e., TAB symbol (») and SPACE symbol (•)):
 <pre>
 mappingId»  collection
-target»  »  <"&:;BID_{$id}"> a :Book .
+target»  »  :BID_{id} a :Book .
 source»  »  SELECT id FROM books
 
 mappingId»  Student list
-target»  »  <"&:;{$fname}_{$lname}"> a :Student .
+target»  »  :{fname}_{lname} a :Student .
 source»  »  SELECT 
 »  »  »  »  •••fname, lname 
 »  »  »  »  FROM 
