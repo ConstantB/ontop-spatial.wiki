@@ -13,4 +13,6 @@ Mysql does not change the case of tables and schemas. It changes in lowercase th
 We do not handle with tables and columns with the same name and only different cases. 
 Example if we cannot process a query of the form:
 
+<pre>
 SELECT "testColumn", TESTCOLUMN FROM TABLE 
+</pre>
