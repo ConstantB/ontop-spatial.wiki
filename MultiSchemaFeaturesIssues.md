@@ -11,6 +11,7 @@ Postgres changes unquoted identifiers to lowercase.
 Mysql does not change the case of tables and schemas. It changes in lowercase the columns.
 
 We do not handle with tables and columns with the same name and only different cases. 
+
 **Example** we cannot process a query of the form:
 
 <pre>
