@@ -1,3 +1,5 @@
+### Identifiers
+
 Oracle, DB2 and H2 changes unquoted identifiers to uppercase.
 
 Postgres changes unquoted identifiers to lowercase.
