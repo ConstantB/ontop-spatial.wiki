@@ -1,5 +1,5 @@
 ### SQLParser efficiency.
-Columns and tables should not be nominated with SQL keywords. Here [a list of keywords](https://drupal.org/node/141051)
+Columns and tables should not be nominated with SQL keywords. Here [a list of keywords].(https://drupal.org/node/141051)
 
 
 ### Identifiers
