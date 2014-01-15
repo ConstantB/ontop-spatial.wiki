@@ -78,6 +78,8 @@ This will sometimes not work, when SomeClass will have multiple mappings to reas
 *'''Double/real''' and other precision datatypes behave differently in each database.
 *'''ORDER BY''' in SQL Server: It is not possible to use LIMIT or OFFSET without an ORDER BY clause. Exceptions: OBDAException: Error executing SQL query: Incorrect syntax near 'OFFSET'. OBDAException: Error executing SQL query: Invalid usage of the option FIRST in the FETCH statement.
 *'''JDBCUtility''' and '''SQLAdapter''' are redundant, the former needs to be removed from the API used by SQLGenerator
+*'''UNSUPPORTED SQL OPERATORS/FUNCTIONS''': MIN/MAX, NUMERIC FUNCTIONS, STRING FUNCTIONS, DATE FUNCTIONS, NESTED SELECTS, INNER/RIGHT/FULL/SELF/CARTESIAN JOIN, IS (NOT) NULL, ALL, ANY, EXISTS, UNIQUE
+*'''UNSUPPORTED SQL CLAUSES''': IN (interval), BETWEEN val1 AND val2, LIKE 'pattern', HAVING (condition), TOP nr|percent col 
 
 === R2RML mappings ===
 *no support for '''inverseExpression'''
