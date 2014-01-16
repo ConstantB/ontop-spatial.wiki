@@ -2,7 +2,7 @@ __TOC__
 
 == Book Publication ==
 
-In this tutorial we are going to explore a more applicable exercise. We recommend to take a look at the [https://babbage.inf.unibz.it/trac/obdapublic/wiki/SimpleHelloWorldTutorial HelloWorld tutorial] before going into this tutorial. It focuses on Quest in Virtual RDF Graph mode (or previously known as '''Virtual ABox''' mode) which means doing queries over the database through the ontology on-the-fly (without requiring any data import action).
+In this tutorial we are going to explore a more applicable exercise. We recommend to take a look at the [[SimpleHelloWorldTutorial | HelloWorld tutorial]] before going into this tutorial. It focuses on Quest in Virtual RDF Graph mode (or previously known as '''Virtual ABox''' mode) which means doing queries over the database through the ontology on-the-fly (without requiring any data import action).
 
 The tutorial is organized by use-cases that have a specific objective in each scenario. Try to follow each of the steps and the instructions in your local machine.
 
@@ -333,6 +333,5 @@ Both queries are equivalent. However, we trimmed the latter query.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.obda exampleBooks.obda]. The OBDA file.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.q exampleBooks.q]. The Q file.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/books.sql books.sql]. The data source.
-
 
 
