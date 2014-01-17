@@ -12,8 +12,7 @@ When a view is created the case of unquoted identifiers is changed based on the 
 
 * DB2 Names are not case sensitive. For example, the table names CUSTOMER and Customer are the same, but object names are converted to uppercase when they are entered. If a name is enclosed in quotation marks, the name is case sensitive.
 
-* Postgres changes unquoted identifiers to lowercase.
-
+* Postgres changes unquoted identifiers (both columns and alias names) to lowercase.
 * Mysql does not change the case of tables and schemas. It changes in lowercase the unquoted columns.
 
 * Mssqlserver 
