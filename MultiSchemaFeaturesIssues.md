@@ -1,6 +1,7 @@
 ### SQLParser efficiency
-Columns and tables should not be nominated with SQL keywords. Here [a list of keywords](https://drupal.org/node/141051).
-Function and constant are currently not supported by the parser, a view will be created.
+1. Columns and tables should not be nominated with SQL keywords. Here [a list of keywords](https://drupal.org/node/141051).
+1. Function and constant are currently not supported by the parser.
+When a query is not supported a view is created.
 
 When a view is created the case of unquoted identifiers is changed based on the database used.
 
