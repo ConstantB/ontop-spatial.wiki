@@ -1,24 +1,28 @@
 ### SQLParser efficiency
 Columns and tables should not be nominated with SQL keywords. Here [a list of keywords](https://drupal.org/node/141051).
+Function and constant are currently not supported by the parser, a view will be created.
+
+When a view is created the case of unquoted identifiers is changed based on the database used.
 
 
-### Identifiers and JDBC Connection
+### Identifiers for Metadata
 
-* Oracle, DB2 and H2 changes unquoted identifiers to uppercase.
+* Oracle and H2 changes unquoted identifiers to uppercase.
+
+* DB2 Names are not case sensitive. For example, the table names CUSTOMER and Customer are the same, but object names are converted to uppercase when they are entered. If a name is enclosed in quotation marks, the name is case sensitive.
 
 * Postgres changes unquoted identifiers to lowercase.
 
-* Mysql does not change the case of tables and schemas. It changes in lowercase the columns.
+* Mysql does not change the case of tables and schemas. It changes in lowercase the unquoted columns.
 
 * Mssqlserver 
 All connection string property names are case-insensitive. For example, Password is the same as password.
-
+Identifiers of objects in a database, such as tables, views, and column names, are assigned the default collation of the database. For example, two tables with names that differ only in case can be created in a database that has case-sensitive collation, but cannot be created in a database that has case-insensitive collation.
 **Delimited identifiers** Are enclosed in double quotation marks (") or brackets ([ ]). Identifiers that comply with the rules for the format of identifiers may or may not be delimited.
 
 
 Not supported:
-We do not handle the case in which tables and columns have the same name and only different cases.
-Since this is also not supported by different databases (see Microsoft SQL). 
+We do not handle the case in which tables and columns have the same name and only different cases. 
 
 **Example** we cannot process a query of the form:
 
