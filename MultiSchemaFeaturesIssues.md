@@ -15,7 +15,8 @@ When a view is created the case of unquoted identifiers is changed based on the 
 * Postgres changes unquoted identifiers (both columns and alias names) to lowercase.
 * Mysql does not change the case of tables and schemas. It changes in lowercase the unquoted columns.
 Database and table names are not case sensitive in Windows, and case sensitive in most varieties of Unix or Linux.
-the backtick ` is used for enclosing identifiers such as table and column names.
+
+The backtick ` is used for enclosing identifiers such as table and column names.
 
 * Mssqlserver 
 All connection string property names are case-insensitive. For example, Password is the same as password.
