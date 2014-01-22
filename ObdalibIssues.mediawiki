@@ -18,14 +18,14 @@ In the following we present in a cathegorized manner the remaining open issues t
    FILTER (?telp = "123-456-789"^^ex:telephonNumber)
 </pre>
 </ol>
-*'''Equality''' in the FILTER statement. Datatype mismatch error is generated because Quest recognizes VARCHAR column as a literal and the target constant as a string. Example:
+*'''Equality''' in the FILTER statement. Datatype mismatch error is generated because Quest recognises database column of type VARCHAR as a literal, and the target constant as a string. Example:
 <ol>
 <pre>
    SELECT ...
    FILTER (?name = "John")
 </pre> 
 </ol>
-The datatype for variable ?name is rdfs:Literal and the value constant "John" is xsd:string. Both are treated as different datatypes.
+The datatype for variable ?name is rdfs:Literal and the value constant "John" is xsd:string. Both are treated as different datatypes. Instead, you can use REGEX.
 *'''ORDER BY''' doesn't support functions as parameters, accepts variables only. Example:
 <ol>
 <pre>
