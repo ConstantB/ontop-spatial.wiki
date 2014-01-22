@@ -52,9 +52,6 @@ This will sometimes not work, when SomeClass will have multiple mappings to reas
 *'''DISTINCT''': presents issues when selecting multiple datatypes (integer, double, decimal) into the same result. 
 *'''Expressions''' inside BOUND, isIRI, isURI, isBLANK, isLITERAL, STR are not supported.
 
-=== Protege plugin ===
-*'''Protege GUI''' is sometimes blocking in SPARQL queries. For some reason the plugin stops responding after executing some queries.
-
 === Mapping ===
 *'''BNODES''' are not supported in the mapping language.
 *'''Date, time and hexBinary''' are missing from our default mappings from SQL to RDF values.
