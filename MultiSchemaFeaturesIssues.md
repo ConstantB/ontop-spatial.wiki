@@ -8,7 +8,7 @@ When a view is created the case of unquoted identifiers is changed based on the 
 
 ### Identifiers for Metadata
 
-* Oracle and H2 changes unquoted identifiers to uppercase.
+* Oracle and H2 changes unquoted identifiers to uppercase. We do not support H2 with the setting uppercase=false
 
 * DB2 Names are not case sensitive. For example, the table names CUSTOMER and Customer are the same, but object names are converted to uppercase when they are entered. If a name is enclosed in quotation marks, the name is case sensitive.
 
