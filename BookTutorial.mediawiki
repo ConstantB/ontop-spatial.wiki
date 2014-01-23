@@ -282,11 +282,11 @@ Mapping a relation requires that we create two URI's, one for each individual. T
 {|-
 | select ed_code,bk_id from <font color="#7E2217">tb_edition</font>
 | -->
-|:book/{bk_id}/ <font color="#1569C7">:hasEdition</font> :edition/{ed_code}/ .
+|<tt>:book/{bk_id}/ <font color="#1569C7">:hasEdition</font> :edition/{ed_code}/ .</tt>
 |-
 | select id_bk,gen_name from  <font color="#7E2217">tb_bk_gen</font>
 | -->
-| :book/{id_bk}/ <font color="#4AA02C">:genre</font> {gen_name} .
+|<tt>:book/{id_bk}/ <font color="#4AA02C">:genre</font> {gen_name} .</tt>
 |}
 
 *'''Note''' :
