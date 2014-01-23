@@ -302,8 +302,8 @@ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 select distinct ?title where {?x rdf:type :Book. ?x :title ?title. ?x :writtenBy ?y. ?y rdf:type :Author. ?y :name "L.C. Higgs"^^xsd:string}
 </pre>
-*'''Note''' :
-We put "L.C. Higgs" as the author.
+*'''Notes''' :
+1) We put "L.C. Higgs" as the author. 2) You might have to take ^^xsd:string out of the query to get some result.
 <br>
 
 * '''RE-008''': Present the complete information about a book, including its author, genre, publication date and edition number (31 tuples).
