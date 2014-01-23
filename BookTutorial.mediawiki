@@ -185,7 +185,7 @@ Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then
 {|-
 | <tt>select wr_code,wr_name from <font color="#7E2217">tb_on_prob_wr</font></tt>
 |<tt>--></tt>
-|:author/{wr_code}/ a <font color="#E9AB17">:EmergingWriter</font> ; <font color="#4AA02C">:name</font> {wr_name} .
+|<tt>:author/{wr_code}/ a <font color="#E9AB17">:EmergingWriter</font> ; <font color="#4AA02C">:name</font> {wr_name} .</tt>
 |}
 
 
