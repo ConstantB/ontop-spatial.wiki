@@ -10,7 +10,7 @@ When a view is created the case of unquoted identifiers is changed based on the 
 
 * Oracle and H2 changes unquoted identifiers to uppercase. We do not support H2 with the setting uppercase=false
 
-* DB2 Names are not case sensitive. For example, the table names CUSTOMER and Customer are the same, but object names are converted to uppercase when they are entered. If a name is enclosed in quotation marks, the name is case sensitive.
+* DB2 Names are not case sensitive. For example, the table names CUSTOMER and Customer are the same, but object names are converted to uppercase when they are entered. If a name is enclosed in quotation marks, the name becomes case sensitive. The schema name is case-sensitive, and must be specified in uppercase characters.
 
 * Postgres changes unquoted identifiers (both columns and alias names) to lowercase.
 * Mysql does not change the case of tables and schemas. It changes in lowercase the unquoted columns.
@@ -34,4 +34,3 @@ SELECT "testColumn", TESTCOLUMN FROM TABLE
 
 SELECT "id", "val" as id FROM "table1"
 </pre>
-
