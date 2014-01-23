@@ -27,8 +27,11 @@ Identifiers of objects in a database, such as tables, views, and column names, a
 Not supported:
 We do not handle the case in which tables and columns have the same name and only different cases. 
 
-**Example** we cannot process a query of the form:
+**Example** we cannot process queries of the form:
 
 <pre>
 SELECT "testColumn", TESTCOLUMN FROM TABLE 
+
+SELECT "id", "val" as id FROM "table1"
 </pre>
+
