@@ -19,13 +19,10 @@ The backtick ` is used for enclosing identifiers such as table and column names.
 
 * Mssqlserver 
 All connection string property names are case-insensitive. For example, Password is the same as password.
-Identifiers of objects in a database, such as tables, views, and column names, are assigned the default collation of the database. For example, two tables with names that differ only in case can be created in a database that has case-sensitive collation, but cannot be created in a database that has case-insensitive collation. Default SQL Server is not case sensitive. SELECT * FROM SomeTable is the same as SeLeCT * frOM soMetaBLe.
-
-**Delimited identifiers** Are enclosed in double quotation marks (") or brackets ([ ]). Identifiers that comply with the rules for the format of identifiers may or may not be delimited.
-
+Identifiers of objects in a database, such as tables, views, and column names, are assigned the default collation of the database. For example, two tables with names that differ only in case can be created in a database that has case-sensitive collation, but cannot be created in a database that has case-insensitive collation. Default SQL Server is not case sensitive. SELECT * FROM SomeTable is the same as SeLeCT * frOM soMetaBLe. Delimited identifiers are enclosed in double quotation marks (") or brackets ([ ]). Identifiers that comply with the rules for the format of identifiers may or may not be delimited.
 
 Not supported:
-We do not handle the case in which tables and columns have the same name and only different cases. 
+We do not handle the case in which tables and columns have the same name or alias and only different cases. 
 
 **Example** we cannot process queries of the form:
 
@@ -34,3 +31,7 @@ SELECT "testColumn", TESTCOLUMN FROM TABLE
 
 SELECT "id", "val" as id FROM "table1"
 </pre>
+
+We do not handle the case in the lookuptable where we map the same name for two different columns.
+The execution is slow down by parsing the string to recognise quoted and unquoted columns.
+Quoted columns are transformed in unquoted columns so that they will correspond with the values present in the lookuptable (where values are retrieved with JDBC connection).
