@@ -35,3 +35,4 @@ SELECT "id", "val" as id FROM "table1"
 We do not handle the case in the lookuptable where we map the same name for two different columns.
 The execution is slowed down by parsing the string to recognise quoted and unquoted columns.
 Quoted columns are transformed in unquoted columns so that they will correspond with the values present in the lookuptable (where values are retrieved with JDBC connection).
+
