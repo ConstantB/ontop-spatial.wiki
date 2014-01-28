@@ -5,8 +5,9 @@
 <pre>
 select * from (select * from tb_books) as CHILD, (select * from tb_authors) as PARENT WHERE CHILD.bk_code = PARENT.bk_code  
 <pre>
-These subselects are necessary to support R2RML mappings. These subqueries are simple because do not have joins or where conditions.
-When a query is not supported a view is created.
+These subselects are necessary to support R2RML mappings.
+These subqueries are simple because do not have joins or where conditions.
+1. When a query is not supported a view is created.
 
 When a view is created the case of unquoted identifiers is changed based on the database used.
 
