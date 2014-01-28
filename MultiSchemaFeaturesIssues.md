@@ -1,7 +1,13 @@
 ### SQLParser efficiency
 1. Columns and tables should not be nominated with SQL keywords. Here [a list of keywords](https://drupal.org/node/141051).
-1. Function and constant are currently not supported by the parser.
+1. Function and constants are currently not supported by the parser.
+1. We do not support subqueries. Except for simple subselect as 
+<pre>
+select * from (select * from tb_books) as CHILD, (select * from tb_authors) as PARENT WHERE CHILD.bk_code = PARENT.bk_code  
+<pre>
+to support R2MRL mappings. These subqueries are simple because do not have joins or where conditions.
 When a query is not supported a view is created.
+
 
 When a view is created the case of unquoted identifiers is changed based on the database used.
 
@@ -35,4 +41,3 @@ SELECT "id", "val" as id FROM "table1"
 We do not handle the case in the lookuptable where we map the same name for two different columns.
 The execution is slowed down by parsing the string to recognise quoted and unquoted columns.
 Quoted columns are transformed in unquoted columns so that they will correspond with the values present in the lookuptable (where values are retrieved with JDBC connection).
-
