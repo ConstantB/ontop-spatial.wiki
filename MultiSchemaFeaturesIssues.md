@@ -14,7 +14,7 @@ When a view is created the case of unquoted identifiers is changed based on the 
 
 ### Identifiers for Metadata
 
-* Oracle and H2 changes unquoted identifiers to uppercase. We do not support H2 with the setting uppercase=false
+* Oracle and H2 changes unquoted identifiers to uppercase. We do not support H2 with the setting DATABASE_TO_UPPER=FALSE, if this setting is enabled all queries with names and tables in lowercase must be quoted.
 
 * DB2 Names are not case sensitive. For example, the table names CUSTOMER and Customer are the same, but object names are converted to uppercase when they are entered. If a name is enclosed in quotation marks, the name becomes case sensitive. The schema name is case-sensitive, and must be specified in uppercase characters.
 
@@ -38,6 +38,6 @@ SELECT "testColumn", TESTCOLUMN FROM TABLE
 SELECT "id", "val" as id FROM "table1"
 </pre>
 
-We do not handle the case in the lookuptable where we map the same name for two different columns.
+We do not handle the case in the Lookuptable where we map the same name for two different columns.
 The execution is slowed down by parsing the string to recognise quoted and unquoted columns.
 Quoted columns are transformed in unquoted columns so that they will correspond with the values present in the lookuptable (where values are retrieved with JDBC connection).
