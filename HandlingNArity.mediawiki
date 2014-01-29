@@ -39,10 +39,10 @@ The mapping that will generate the Enrollment instances is as follows:
 <!--#td width=30px align=center -->
 |&rarr;
 |<!--#td style="font-family:monospace;font-size:13px;" width=750px
-:enrollment/{sm_code}/{co_code}/{st_code}/ a [[span(:Enrollment, style=color:#E9AB17)]] ;  
-[[span(, style=color:#4AA02C)]] 
+<tt>:enrollment/{sm_code}/{co_code}/{st_code}/ a [[span(:Enrollment, style=color:#E9AB17)]] ;  
+[[span(, style=color:#4AA02C)]] </tt>
  -->
-:enrollment/{sm_code}/{co_code}/{st_code}/ a <font color="#ff0000">:Enrollment</font> ;  <font color="#4AA02C">:score</font> <font color="#E9AB17">{gr_score} </font>.
+<tt>:enrollment/{sm_code}/{co_code}/{st_code}/ a <font color="#ff0000">:Enrollment</font> ;  <font color="#4AA02C">:score</font> <font color="#E9AB17">{gr_score} </font>.</tt>
 |-
 |}
 
@@ -52,15 +52,15 @@ Notice that we use all the components of the compound key to create the URI for 
 {|
 |select co_code, st_code, sm_code from <font color="#7E2217">grade</font>
 |&rarr;
-|:student-{st_code}  <font color="#1569C7">:applies </font> :enrollment/{sm_code}/{co_code}/{st_code}/ .
+|<tt>:student-{st_code}  <font color="#1569C7">:applies </font> :enrollment/{sm_code}/{co_code}/{st_code}/ .</tt>
 |-
 |select co_code, st_code, sm_code from <font color="#7E2217">grade </font>
 |&rarr;
-|:enrollment/{sm_code}/{co_code}/{st_code}/ <font color="#1569C7">:hasCourse  </font>:course-{co_code} .
+|<tt>:enrollment/{sm_code}/{co_code}/{st_code}/ <font color="#1569C7">:hasCourse  </font>:course-{co_code} .</tt>
 |-
 |select co_code, st_code, sm_code from  <font color="#7E2217">grade  </font>
 |&rarr;
-|:enrollment/{sm_code}/{co_code}/{st_code}/<font color="#1569C7">:hasSemester  </font> :semester-{sm_code} .
+|<tt>:enrollment/{sm_code}/{co_code}/{st_code}/<font color="#1569C7">:hasSemester  </font> :semester-{sm_code} .</tt>
 |}
 
 The mappings for the Student, Course and Semester class, as well as the studentName, studentID, courseName, etc., are defined as in the previous tutorials.

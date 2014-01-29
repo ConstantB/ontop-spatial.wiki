@@ -2,7 +2,7 @@ __TOC__
 
 == Book Publication ==
 
-In this tutorial we are going to explore a more applicable exercise. We recommend to take a look at the [https://babbage.inf.unibz.it/trac/obdapublic/wiki/SimpleHelloWorldTutorial HelloWorld tutorial] before going into this tutorial. It focuses on Quest in Virtual RDF Graph mode (or previously known as '''Virtual ABox''' mode) which means doing queries over the database through the ontology on-the-fly (without requiring any data import action).
+In this tutorial we are going to explore a more applicable exercise. We recommend to take a look at the [[SimpleHelloWorldTutorial | HelloWorld tutorial]] before going into this tutorial. It focuses on Quest in Virtual RDF Graph mode (or previously known as '''Virtual ABox''' mode) which means doing queries over the database through the ontology on-the-fly (without requiring any data import action).
 
 The tutorial is organized by use-cases that have a specific objective in each scenario. Try to follow each of the steps and the instructions in your local machine.
 
@@ -185,7 +185,7 @@ Go to the "Mapping Manager" tab, select '''Books'''  as the data source and then
 {|-
 | <tt>select wr_code,wr_name from <font color="#7E2217">tb_on_prob_wr</font></tt>
 |<tt>--></tt>
-|:author/{wr_code}/ a <font color="#E9AB17">:EmergingWriter</font> ; <font color="#4AA02C">:name</font> {wr_name} .
+|<tt>:author/{wr_code}/ a <font color="#E9AB17">:EmergingWriter</font> ; <font color="#4AA02C">:name</font> {wr_name} .</tt>
 |}
 
 
@@ -282,11 +282,11 @@ Mapping a relation requires that we create two URI's, one for each individual. T
 {|-
 | select ed_code,bk_id from <font color="#7E2217">tb_edition</font>
 | -->
-|:book/{bk_id}/ <font color="#1569C7">:hasEdition</font> :edition/{ed_code}/ .
+|<tt>:book/{bk_id}/ <font color="#1569C7">:hasEdition</font> :edition/{ed_code}/ .</tt>
 |-
 | select id_bk,gen_name from  <font color="#7E2217">tb_bk_gen</font>
 | -->
-| :book/{id_bk}/ <font color="#4AA02C">:genre</font> {gen_name} .
+|<tt>:book/{id_bk}/ <font color="#4AA02C">:genre</font> {gen_name} .</tt>
 |}
 
 *'''Note''' :
@@ -302,8 +302,8 @@ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 select distinct ?title where {?x rdf:type :Book. ?x :title ?title. ?x :writtenBy ?y. ?y rdf:type :Author. ?y :name "L.C. Higgs"^^xsd:string}
 </pre>
-*'''Note''' :
-We put "L.C. Higgs" as the author.
+*'''Notes''' :
+1) We put "L.C. Higgs" as the author. 2) You might have to take ^^xsd:string out of the query to get some result.
 <br>
 
 * '''RE-008''': Present the complete information about a book, including its author, genre, publication date and edition number (31 tuples).
@@ -333,6 +333,5 @@ Both queries are equivalent. However, we trimmed the latter query.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.obda exampleBooks.obda]. The OBDA file.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/exampleBooks.q exampleBooks.q]. The Q file.
 # [https://github.com/ontop/ontop/wiki/attachments/BookTutorial/books.sql books.sql]. The data source.
-
 
 

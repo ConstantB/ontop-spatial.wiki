@@ -9,8 +9,7 @@ In the following we present in a cathegorized manner the remaining open issues t
 
 === SPARQL ===
 *Quest can only process SPARQL queries that are well-designed graph patterns (Perez, Arenas & Gutierrez 2006).
-*'''OPTIONAL''' queries can give wrong answers when there are no mappings for a given class/property or when there are inferences (the ontology has axioms) and these participate in the OPTIONAL.
-*'''STR''' and '''LANG''' differ from the standard in that they type the returned constant as xsd:string instead of simple literal. This is to compensate for the fact that Jena returns <code>"xxx"^^xsd:string</code> when it parses the constants <code>"xxx"</code> or <code>'xxx'</code>, and that our equality evaluation doesn't allow for hierarchy of types.
+*'''STR''' and '''LANG''' differ from the standard in that they type the returned constant as xsd:string instead of simple literal. This is to compensate for the fact that our equality evaluation doesn't allow for hierarchy of types.
 *'''Equality''' has a mislead comparison since it doesn't compare value space. Example:  <code>"1"xsd:double</code> and <code>"1.0e0"xsd:double </code> should be the same using equality, but Quest treats them as two different values.
 *'''Custom datatypes''' in Quest are not supported.  Example:
 <ol>
@@ -19,14 +18,14 @@ In the following we present in a cathegorized manner the remaining open issues t
    FILTER (?telp = "123-456-789"^^ex:telephonNumber)
 </pre>
 </ol>
-*'''Equality''' in the FILTER statement. Datatype mismatch error is generated because Quest recognizes VARCHAR column as a literal and the target constant as a string. Example:
+*'''Equality''' in the FILTER statement. Datatype mismatch error is generated because Quest recognises database column of type VARCHAR as a literal, and the target constant as a string. Example:
 <ol>
 <pre>
    SELECT ...
    FILTER (?name = "John")
 </pre> 
 </ol>
-The datatype for variable ?name is rdfs:Literal and the value constant "John" is xsd:string. Both are treated as different datatypes.
+The datatype for variable ?name is rdfs:Literal and the value constant "John" is xsd:string. Both are treated as different datatypes. Instead, you can use REGEX.
 *'''ORDER BY''' doesn't support functions as parameters, accepts variables only. Example:
 <ol>
 <pre>
@@ -53,9 +52,6 @@ This will sometimes not work, when SomeClass will have multiple mappings to reas
 *'''DISTINCT''': presents issues when selecting multiple datatypes (integer, double, decimal) into the same result. 
 *'''Expressions''' inside BOUND, isIRI, isURI, isBLANK, isLITERAL, STR are not supported.
 
-=== Protege plugin ===
-*'''Protege GUI''' is sometimes blocking in SPARQL queries. For some reason the plugin stops responding after executing some queries.
-
 === Mapping ===
 *'''BNODES''' are not supported in the mapping language.
 *'''Date, time and hexBinary''' are missing from our default mappings from SQL to RDF values.
@@ -70,14 +66,23 @@ This will sometimes not work, when SomeClass will have multiple mappings to reas
 *'''Implementation''' of most OWLReasoner methods is missing.
 
 === Quest ===
-*'''The SQL parser''' cannot parse queries with paranthesis in the WHERE clause. This will give bad performance. Also, the parser at the moment cannot handle the keywords: COUNT, BETWEEN, string concat, and SQL built-in functions. (This will be included in the next release.)
 *'''Case sensitivity:''' correct SQL queries in mappings may fail because Quest registers the name with a different case.
+*'''Mixed template construction:''' mapping a concept or related concepts that will be joined should have the same template pattern. Either the full URI is contained in a database column or it is constructed with the help of templates in the mappings. Mixing the two methods is not supported because upon equality, comparison or join, our unfolder recognizes the template (<http://example.org/id>), but not the value of columns (<base_uri/id>). 
+<ol>
+<pre>
+db_value1_uri = db_value2_uri -> SUPPORTED
+http://example.org/id1 = http://example.org/id2 -> SUPPORTED
+db_value1 = http://example.org/id -> NOT SUPPORTED
+</pre>
+</ol>
 
 === Databases and SQL===
 *'''CASTING''' is an issue in DB2 and MySQL. Apply normalization when matching column names and table names against JDBC metadata.
-*'''Double/real''' and other precision datatypes behave differently in each database.
+*'''Double/Real''' and other precision datatypes behave differently in each database.
 *'''ORDER BY''' in SQL Server: It is not possible to use LIMIT or OFFSET without an ORDER BY clause. Exceptions: OBDAException: Error executing SQL query: Incorrect syntax near 'OFFSET'. OBDAException: Error executing SQL query: Invalid usage of the option FIRST in the FETCH statement.
 *'''JDBCUtility''' and '''SQLAdapter''' are redundant, the former needs to be removed from the API used by SQLGenerator
+*'''UNSUPPORTED SQL OPERATORS/FUNCTIONS''': MIN/MAX, NUMERIC FUNCTIONS, STRING FUNCTIONS, DATE FUNCTIONS, NESTED SELECTS, INNER/RIGHT/FULL/SELF/CARTESIAN JOIN, IS (NOT) NULL, ALL, ANY, EXISTS, UNIQUE
+*'''UNSUPPORTED SQL CLAUSES''': IN (interval), BETWEEN val1 AND val2, LIKE 'pattern', TOP nr|percent col 
 
 === R2RML mappings ===
 *no support for '''inverseExpression'''
