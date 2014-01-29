@@ -152,7 +152,7 @@ select distinct ?x where {?x rdf:type :Person}
 </pre>
 #Click "Execute" to retrieve the result.
 
-[[attachments/SimpleHelloWorldTutorial/simple-query.png| 700px| margin-left=20)]]
+[[attachments/SimpleHelloWorldTutorial/simple-query.png]]
 *Click "Save Changes" to remember the query.
 
 <blockquote>'''
