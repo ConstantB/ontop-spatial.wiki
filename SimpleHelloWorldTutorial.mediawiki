@@ -154,6 +154,7 @@ select distinct ?x where {?x rdf:type :Person}
 *Click "Execute" to retrieve the result.
 
 [[attachments/SimpleHelloWorldTutorial/simple-query.png]]
+
 *Click "Save Changes" to remember the query.
 
 <blockquote>'''
