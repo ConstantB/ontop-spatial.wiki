@@ -1,5 +1,7 @@
 # Multischema
 
+Some databases have "Schemas" which can be used to separate the database into different namespaces. The schema is used as a prefix to the object name. For example, in postgres, the table "animals" in schema "zoo" can be accessed by the identifier "animals.zoo". The prefix is unnecessary when accessing the current / default schema. For postgres, the default schema is "public", but this can be changed by the SQL command "set search_path to <list of schemas>". In Oracle, the default schema has the same name as the logged in user. 
+
 ### Identifiers for Metadata
 
 * Oracle and H2 changes unquoted identifiers to uppercase. We do not support H2 with the setting DATABASE_TO_UPPER=FALSE, if this setting is enabled all queries with names and tables in lowercase must be quoted.
