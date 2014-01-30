@@ -3,14 +3,15 @@
 Some databases have "Schemas" which can be used to separate the database into different namespaces. The schema is used as a prefix to the object name. For example, in postgres, the table "animals" in schema "zoo" can be accessed by the identifier "animals.zoo". The prefix is unnecessary when accessing the current / default schema. For postgres, the default schema is "public", but this can be changed by the SQL command "set search_path to <list of schemas>". In Oracle, the default schema has the same name as the logged in user. 
 
 ### Identifiers for Metadata
+* The treatment of the casing of identifiers differs between database engines. As a general rule, if quotes are consistently not used, neither in creating nor accessing tables, views, and columns, ontop will always support the identifiers. (The exception is when the database is setup with a non-normal default case, see for H2 below.) Unquoted table and view names are translated internally to a default case of the database engine. Quoted identifiers are mostly supported, but ontop does not support accessing objects which have identifiers only differing in the case, e.g. "Table" and "table". This is quite unusual, probably even bad database design, but technically possible in most databases.
 
-* Oracle and H2 changes unquoted identifiers to uppercase. We do not support H2 with the setting DATABASE_TO_UPPER=FALSE, if this setting is enabled all queries with names and tables in lowercase must be quoted.
+* Oracle and H2 changes unquoted identifiers to uppercase. Although technically possible, Oracle explicitly recommends to not use lowercase identifers. We do not support H2 with the setting DATABASE_TO_UPPER=FALSE, if this setting is enabled all queries with names and tables in lowercase must be quoted.
 
 * DB2 Names are not case sensitive. For example, the table names CUSTOMER and Customer are the same, but object names are converted to uppercase when they are entered. If a name is enclosed in quotation marks, the name becomes case sensitive. The schema name is case-sensitive, and must be specified in uppercase characters.
 
 * Postgres changes unquoted identifiers (both columns and alias names) to lowercase.
-* Mysql does not change the case of tables and schemas. It changes in lowercase the unquoted columns.
-Database and table names are not case sensitive in Windows, and case sensitive in most varieties of Unix or Linux.
+* Mysql does not change the case of unquoted tables and schemas. It changes in lowercase the unquoted columns.
+Mysql tables are stored as files in the operating system the server runs on. This means that database and table names are not case sensitive in Windows, and case sensitive in most varieties of Unix or Linux.
 The backtick ` is used for enclosing identifiers such as table and column names.
 
 * Mssqlserver 
