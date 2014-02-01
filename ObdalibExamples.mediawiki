@@ -1,10 +1,10 @@
-
 == Examples == 
-  * [[Example_BSBM| BSBM scenario]]
-  * [[Example_Fish| FishMark scenario]]
-  * [[Example_MovieOntology| IMDB-MovieOntology scenario]]
-  * [[Example_iLog| iLog scenario]]
-  * LUBM-OBDA scenario
+
+* [[Example_BSBM| BSBM scenario]]
+* [[Example_Fish| FishMark scenario]]
+* [[Example_MovieOntology| IMDB-MovieOntology scenario]]
+* [[Example_iLog| iLog scenario]]
+* LUBM-OBDA scenario
 
 
 
