@@ -21,13 +21,9 @@ We do not handle the case in the Lookuptable where we map the same name for two 
 
 '''Example''' we cannot process queries of the form:
 
-<pre>
-SELECT <span style="color: red;">"testColumn"</span>, <span style="color: red;">TESTCOLUMN</span> FROM TABLE 
-
-SELECT <span style="color: red;">"id"</span>, "val" as <span style="color: red;">id</span> FROM "table1"
-
-SELECT "table1"."id" as <span style="color: red;">id</span>, "table2"."sid" as <span style="color: red;">id </span> FROM "table1", "table2"
-</pre>
-
-
+```sql
+ SELECT "testColumn", TESTCOLUMN FROM "table1" 
+ SELECT "id", "val" as id FROM "table1"
+ SELECT "table1"."id" as id, "table2"."sid" as id FROM "table1", "table2"
+```
 Quoted columns in the query are transformed in unquoted columns so that they will correspond with the values present in the lookuptable (where values are retrieved by the metadata).
