@@ -4,11 +4,11 @@ __TOC__
 
 '''-ontopPro-''' offers two additional features that come handy in different situations. 
 
-== Materializing mappings ==
+== Import data from mappings (Materializing mappings) ==
 
 In some situations, it is desirable to actually create OWL individuals, OWL ABox assertions or RDF triples out of the mappings and data in the database. For example, when you want to share your data in the form of an .owl or .rdf file, when the access to the data source is not guaranteed and it's better to include all data in the ontology itself, etc.
 
-To cope with this issue, -ontopPro- offer '''mapping materialization''' from its '''OBDA menu'''. Clicking on this item will take each mapping of your OBDA model and start generating ABox assertions and individuals by actually executing the SQL queries in your mappings. The result is that all the data will remain in your ontology. This is done for each mapping and each data source in your OBDA model.
+To cope with this issue, -ontopPro- offer '''Import data from mappings''' from its '''Ontop menu'''. Clicking on this item will take each mapping of your OBDA model and start generating ABox assertions and individuals by actually executing the SQL queries in your mappings. The result is that all the data will remain in your ontology. This is done for each mapping and each data source in your OBDA model.
 
 This functionality is similar to the import functionality offered by plugins like '''[http://protegewiki.stanford.edu/wiki/DataMaster DataMaster]''' or '''[http://protege.cim3.net/cgi-bin/wiki.pl?DataGenie DataGenie]'''.
 
