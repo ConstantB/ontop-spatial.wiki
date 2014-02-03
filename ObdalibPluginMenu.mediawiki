@@ -50,6 +50,16 @@ Using the '''model statistics''' feature you will be able to know how many tripl
 
 [[attachments/ObdalibPluginMenu/obda-statistics.png| margin-left=20)]]
 
+== Check for Inconsistencies ==
 
+TODO
+
+== Import/Export R2RML mappings ==
+
+TODO
+
+== Generate ontology and mappings ==
+
+TODO
 
 {{TracNotice|{{PAGENAME}}}}
