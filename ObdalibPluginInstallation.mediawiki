@@ -42,8 +42,13 @@ Adding a new JDBC Driver
 
 If everything went fine you should see a dialog like the one in the screenshot.
 
-[[attachments/ObdalibPluginInstallation/ontoppro-jdbc-ok.png|450)]]
+[[attachments/ObdalibPluginInstallation/ontoppro-jdbc-ok.png]]
 
+== Open Ontop Tabs ==
+
+Open Protege's Window Menu, and activate the ontop tabs
+
+[[attachments/ObdalibPluginInstallation/ontopPro-tabs.png]]
 
 
 {{TracNotice|{{PAGENAME}}}}
