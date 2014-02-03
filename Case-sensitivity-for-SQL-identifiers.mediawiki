@@ -15,16 +15,18 @@ All connection string property names are case-insensitive. For example, Password
 Identifiers of objects in a database, such as tables, views, and column names, are assigned the default collation of the database. For example, two tables with names that differ only in case can be created in a database that has case-sensitive collation, but cannot be created in a database that has case-insensitive collation. Default SQL Server is not case sensitive. SELECT * FROM SomeTable is the same as SeLeCT * frOM soMetaBLe. Delimited identifiers are enclosed in double quotation marks (") or brackets ([ ]). Identifiers that comply with the rules for the format of identifiers may or may not be delimited.
 
 Not supported:
-We do not handle the case in which tables and columns have the same name or alias and only different cases. 
+We do not handle the case in which tables and columns have the same name or alias and only different cases.
+We do not handle the case in the Lookuptable where we map the same name for two different columns.
 
 **Example** we cannot process queries of the form:
 
 <pre>
-SELECT "testColumn", TESTCOLUMN FROM TABLE 
+SELECT <span style="color: red;">"testColumn"</span>, <span style="color: red;">TESTCOLUMN</span> FROM TABLE 
 
-SELECT "id", "val" as id FROM "table1"
+SELECT <span style="color: red;">"id"</span>, "val" as <span style="color: red;">id</span> FROM "table1"
+
+SELECT "table1"."id" as <span style="color: red;">id</span>, "table2"."sid" as <span style="color: red;">id </span> FROM "table1", "table2"
 </pre>
 
-We do not handle the case in the Lookuptable where we map the same name for two different columns.
-The execution is slowed down by parsing the string to recognise quoted and unquoted columns.
-Quoted columns are transformed in unquoted columns so that they will correspond with the values present in the lookuptable (where values are retrieved with JDBC connection).
+
+Quoted columns in the query are transformed in unquoted columns so that they will correspond with the values present in the lookuptable (where values are retrieved by the metadata).
