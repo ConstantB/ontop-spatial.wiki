@@ -17,7 +17,10 @@ On the next page:
 *Type in the path of your OWL file using ''''/' '''-es (ex: C:/Users/Me/Repo/MyOwl.owl)
 *Check if you want existentional reasoning (default: No)
 *Select the rewriting technique you wish to be used (default: TreeWitness)
+
 [[attachments/ObdalibQuestSesameClassicWB/create-classic3.png]]
+[[attachments/ObdalibQuestSesameClassicWB/create-classic4.png]]
+
 *Click '''Create'''
 
 The Summary page contains your newly created repository's SPARQL endpoint URL (as Location): 
