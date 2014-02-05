@@ -39,7 +39,7 @@ The baseURI and the Context is automatically detected.
 == Querying ==
 *The user can query the newly created repository by clicking on the '''Query''' submenu on the left-hand side:
 
-[[attachments/ObdalibQuestSesameClassicWB/query2-virtual.png| 1000px)]]
+[[attachments/ObdalibQuestSesameClassicWB/query2-virtual.png]]
 
 *Or view the entire set of triples by clicking on '''Export'''.
 
