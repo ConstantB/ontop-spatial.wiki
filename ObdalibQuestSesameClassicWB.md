@@ -1,5 +1,4 @@
 
-
 # Setting up a Quest Classic In-memory RDF Repository using Sesame Workbench 
 
 
@@ -44,7 +43,7 @@ The baseURI and the Context is automatically detected.
 
 [[attachments/ObdalibQuestSesameClassicWB/add-triple.png]]
 
-== Querying ==
+## Querying 
 - The user can query the newly created repository by clicking on the '''Query''' submenu on the left-hand side:
 
 [[attachments/ObdalibQuestSesameClassicWB/query2-virtual.png]]
