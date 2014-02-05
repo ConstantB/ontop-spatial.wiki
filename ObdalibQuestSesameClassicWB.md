@@ -12,22 +12,23 @@
 
 [[attachments/ObdalibQuestSesameClassicWB/create-classic2.png]]
 
-- Click '''Next'''
+- Click **Next**
 
 On the next page:
-- Type in the path of your OWL file using ''''/' '''-es (ex: `C:/Users/Me/Repo/MyOwl.owl`)
+- Type in the path of your OWL file using **'/'**-es (ex: `C:/Users/Me/Repo/MyOwl.owl`)
 - Check if you want existentional reasoning (default: No)
 - Select the rewriting technique you wish to be used (default: TreeWitness)
 
 [[attachments/ObdalibQuestSesameClassicWB/create-classic3.png]]
 
-- Click '''Create'''
+- Click **Create**
 
 The Summary page contains your newly created repository's SPARQL endpoint URL (as Location): 
 
 [[attachments/ObdalibQuestSesameClassicWB/create-classic4.png]]
 
-== Adding data triples ==
+## Adding data triples 
+
 The user has several possibilities to add RDF data to the repository by clicking on '''Add''' in the left-hand side menu.
 The data format is automatically detected and can be any of the following: RDF/XML, Turtle, N3, N-Triples, BinaryRDF, TriG, TriX.
 - From a data URL
@@ -48,7 +49,8 @@ The baseURI and the Context is automatically detected.
 
 - Or view the entire set of triples by clicking on '''Export'''.
 
-=== Troubleshooting ===
+### Troubleshooting 
+
 If you recieve an error message "Could not create Sesame Repo!", the system encountered an error upon creating your repository. In order to see the cause of the problem, one has to check the log of the Tomcat or Jetty server. For more information visit our [/ontop/ontop/wiki/ObdalibQuestSesameFAQ FAQ-s and Troubleshooting] page.
 
 
