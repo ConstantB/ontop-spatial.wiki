@@ -1,5 +1,4 @@
-
-# Setting up a Quest Virtual RDF Repository using the Sesame Workbench ==
+# Setting up a Quest Virtual RDF Repository using the Sesame Workbench
 
 - Make sure your server is running (Apache Tomcat, Jetty or other)
 - Go to [http://localhost:8080/openrdf-workbench Sesame Workbench]
