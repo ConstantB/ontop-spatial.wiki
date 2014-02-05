@@ -1,9 +1,0 @@
-# Setting up a Quest Classic In-memory RDF Repository using Sesame Workbench 
-
-
-* Make sure your server is running (Apache Tomcat, Jetty or other)
-* Go to [http://localhost:8080/openrdf-workbench Sesame Workbench]
-* Click '''New repository'''
-* Select '''Quest In-memory RDF Store''' from the list.
-
-[[attachments/ObdalibQuestSesameClassicWB/create-classic.png]]
