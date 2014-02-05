@@ -15,7 +15,7 @@
 *Click '''Next'''
 
 On the next page:
-*Type in the path of your OWL file using ''''/' '''-es (ex: C:/Users/Me/Repo/MyOwl.owl)
+*Type in the path of your OWL file using ''''/' '''-es (ex: `C:/Users/Me/Repo/MyOwl.owl`)
 *Check if you want existentional reasoning (default: No)
 *Select the rewriting technique you wish to be used (default: TreeWitness)
 
