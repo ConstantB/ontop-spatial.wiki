@@ -6,7 +6,7 @@
 *Go to [http://localhost:8080/openrdf-workbench Sesame Workbench]
 *Click '''New repository'''
 *Select '''Quest In-memory RDF Store''' from the list.
-[[attachments/ObdalibQuestSesameClassicWB/create-classic.png]]
+[[https://raw.github.com/wiki/ontop/ontop/attachments/ObdalibQuestSesameClassicWB/create-classic.png]]
 *Give an ID to your new repository, optionally also a descriptive title
 [[attachments/ObdalibQuestSesameClassicWB/create-classic2.png]]
 *Click '''Next'''
