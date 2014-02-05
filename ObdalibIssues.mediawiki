@@ -1,6 +1,6 @@
-=== Known Issues ===
+= Known Issues =
 
-In the following we present in a cathegorized manner the remaining open issues the user has to be aware of:
+In the following we present in a categorized manner the remaining open issues the user has to be aware of:
 
 === RDF ===
 *'''Data types:''' at the moment we support only the following data types: integer, decimal, double, boolean, string, literal, dateTime.
@@ -57,7 +57,7 @@ This will sometimes not work, when SomeClass will have multiple mappings to reas
 === Mapping ===
 *'''BNODES''' are not supported in the mapping language.
 *'''Date, time and hexBinary''' are missing from our default mappings from SQL to RDF values.
-*Mappings cannot involve '''subClassOf''' (BSBM uses them), that is the database cannot contain the ontology. If it does, rdf:type doesn't work appropriately. 
+*Mappings cannot involve '''subClassOf''' (BSBM uses them), that is the database cannot contain the ontology. If it does, `rdf:type` doesn't work appropriately. 
 
 
 === Sesame API and Workbench ===
@@ -69,7 +69,7 @@ This will sometimes not work, when SomeClass will have multiple mappings to reas
 
 === Quest ===
 *'''Case sensitivity:''' correct SQL queries in mappings may fail because Quest registers the name with a different case.
-*'''Mixed template construction:''' mapping a concept or related concepts that will be joined should have the same template pattern. Either the full URI is contained in a database column or it is constructed with the help of templates in the mappings. Mixing the two methods is not supported because upon equality, comparison or join, our unfolder recognizes the template (<http://example.org/id>), but not the value of columns (<base_uri/id>). 
+*'''Mixed template construction:''' mapping a concept or related concepts that will be joined should have the same template pattern. Either the full URI is contained in a database column or it is constructed with the help of templates in the mappings. Mixing the two methods is not supported because upon equality, comparison or join, our unfolder recognizes the template (`<http://example.org/id>`), but not the value of columns (`<base_uri/id>`). 
 
 ```
 {db_value1_uri} = {db_value2_uri} -> SUPPORTED
