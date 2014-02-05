@@ -1,4 +1,4 @@
-= Setting up a Quest Classic In-memory RDF Repository using Sesame Workbench 
+# Setting up a Quest Classic In-memory RDF Repository using Sesame Workbench 
 
 
 * Make sure your server is running (Apache Tomcat, Jetty or other)
