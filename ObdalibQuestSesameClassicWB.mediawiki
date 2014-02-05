@@ -26,7 +26,7 @@ On the next page:
 The Summary page contains your newly created repository's SPARQL endpoint URL (as Location): 
 
 [[attachments/ObdalibQuestSesameClassicWB/create-classic4.png]]
-
+[[attachments/ObdalibQuestSesameClassicWB/create-classic3.png]]
 
 == Adding data triples ==
 The user has several possibilities to add RDF data to the repository by clicking on '''Add''' in the left-hand side menu.
