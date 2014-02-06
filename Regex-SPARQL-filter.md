@@ -7,3 +7,4 @@ Ontop supports the `regex` SPARQL filter (SPARQL follows the XPath, XQuery [Rege
 * Oracle: Multiline (flag m), dotall (flag n), and case-insensitive (flag c/i) search supported thorugh the REGEX_LIKE operator.
 
 * DB2 and SqlServer: No built-in support for regular expression filtering in the database engine. The `regex` SPARQL filter is translated to `LIKE`, which means the filter only works properly for single words.
+We use the wildcard % at the beginning and at the end of the pattern to search for a string that contains and not only match the pattern.
