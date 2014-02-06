@@ -4,7 +4,7 @@ Ontop supports the `regex` SPARQL filter (SPARQL follows the XPath, XQuery [Rege
 
 * Mysql: Case-insensitive matching is probably more efficient than the SPARQL default case-sensitive search. Multiline mode is not supported.
 
-* Postgres: Use POSIX regular expressions operators and Multiline mode is supported using ARE Embedded-Option Letters (w for multiline, p for dotall), see [Postgres manual](http://www.postgresql.org/docs/9.3/static/functions-matching.html) for more references . 
+* Postgres: Use POSIX regular expressions operators and Multiline mode is supported using ARE Embedded-Option Letters as in Tlc (w for multiline, p for dotall), see [Postgres manual](http://www.postgresql.org/docs/9.3/static/functions-matching.html) for more references . 
 
 * Oracle: Multiline (flag m), dotall (flag n), and case-insensitive (flag c/i) search supported thorugh the REGEX_LIKE operator.
 
