@@ -25,7 +25,14 @@ In the following we present in a categorized manner the remaining open issues th
    FILTER (?name = "John")
 </pre> 
 </ol>
-The datatype for variable ?name is rdfs:Literal and the value constant "John" is xsd:string. Both are treated as different datatypes. Instead, you can use REGEX.
+The datatype for variable ?name is rdfs:Literal and the value constant "John" is xsd:string. Both are treated as different datatypes. 
+Instead, you can use REGEX or the function STR:
+<ol>
+<pre>
+   SELECT ...
+   FILTER (str(?name) = "John")
+</pre> 
+</ol>
 *'''ORDER BY''' doesn't support functions as parameters, accepts variables only. Example:
 <ol>
 <pre>
