@@ -1,6 +1,6 @@
 ==SQLParser==
 The parser used is [https://github.com/JSQLParser/JSqlParser JSQLParser]. 
- 
+
 ===SQLParser efficiency===
 # Columns and tables should not be nominated with SQL keywords. Here [https://drupal.org/node/141051 a list of keywords].
 # Functions and constants are currently not supported by the parser.
