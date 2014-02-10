@@ -13,5 +13,4 @@ In virtual mode we can fetch metadata in 3 ways:
 #:Connecting to the database, it gets columns information from the retrieved tables.
 
 Multi-schema is supported when the ''constructor'' mode or the ''parsed mapping'' mode is used see 
-
 [[MultiSchemaFeaturesIssues|multi-schema]].
