@@ -1,10 +1,13 @@
 # How to release to a new version
 
-## Git branch `release/v-number`
+## Git branch `release/v-number` from `develop`
 
-## Package
+## Run Build script from server
 
 ## Test
+
+## Git Tag 
+Git Tag from `release/v-number`, and merge the tag `release/v-number` to the `develop` and `master`
 
 ## Upload the files to the webDAV
 
