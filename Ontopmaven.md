@@ -30,4 +30,8 @@ If you want to use the sesame API interface of Ontop, use the following:
 </dependency>
 ```
 
+## Complete example
+
+For a complete example, please visit https://github.com/ontop/ontop-examples
+
 
