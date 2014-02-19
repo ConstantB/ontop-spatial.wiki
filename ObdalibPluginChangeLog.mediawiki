@@ -2,6 +2,27 @@
 
 __TOC__
 
+=== September 18, 2013 :: Version 1.11.0 ===
+*  Support for Consistency Checking
+*  Improved Performance
+*  Support for Multi-schema queries
+*  New SQL parser.
+*  Extended  the supported SQL language: IN, BETWEEN, LIKE, etc.
+*  Extended the supported SPARQL: BIND 
+*  Improved the Treewitness rewriting algorithm.
+*  Upgraded to Sesame 2.7.10 
+*  General clean-up  
+*  Fixed a number of bugs:
+**  Translation of SAPRQL REGEX into SQL
+** Infinite loop  triggered by some nested Optionals  
+** Several issues with Construct
+** Several issues with R2RML
+
+=== December 16, 2013 :: Version 1.10.0 ===
+
+*  Ontop under Apache license
+*  Ontop packages in central maven repository
+
 === September 18, 2013 :: Version 1.9.0 ===
 
 * Update to Sesame 2.7.6 (latest)
