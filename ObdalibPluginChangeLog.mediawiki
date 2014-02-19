@@ -2,7 +2,7 @@
 
 __TOC__
 
-=== September 18, 2013 :: Version 1.11.0 ===
+=== February 19, 2014 :: Version 1.11.0 ===
 *  Support for Consistency Checking
 *  Improved Performance
 *  Support for Multi-schema queries
