@@ -25,7 +25,14 @@ In the following we present in a categorized manner the remaining open issues th
    FILTER (?name = "John")
 </pre> 
 </ol>
-The datatype for variable ?name is rdfs:Literal and the value constant "John" is xsd:string. Both are treated as different datatypes. Instead, you can use REGEX.
+The datatype for variable ?name is rdfs:Literal and the value constant "John" is xsd:string. Both are treated as different datatypes. 
+Instead, you can use REGEX or the function STR:
+<ol>
+<pre>
+   SELECT ...
+   FILTER (str(?name) = "John")
+</pre> 
+</ol>
 *'''ORDER BY''' doesn't support functions as parameters, accepts variables only. Example:
 <ol>
 <pre>
@@ -83,7 +90,8 @@ http://example.org/{id1} = http://example.org/{id2} -> SUPPORTED
 *'''ORDER BY''' in SQL Server: It is not possible to use LIMIT or OFFSET without an ORDER BY clause. Exceptions: OBDAException: Error executing SQL query: Incorrect syntax near 'OFFSET'. OBDAException: Error executing SQL query: Invalid usage of the option FIRST in the FETCH statement.
 *'''JDBCUtility''' and '''SQLAdapter''' are redundant, the former needs to be removed from the API used by SQLGenerator
 *'''UNSUPPORTED SQL OPERATORS/FUNCTIONS''': MIN/MAX, NUMERIC FUNCTIONS, STRING FUNCTIONS, DATE FUNCTIONS, NESTED SELECTS, INNER/RIGHT/FULL/SELF/CARTESIAN JOIN, IS (NOT) NULL, ALL, ANY, EXISTS, UNIQUE
-*'''UNSUPPORTED SQL CLAUSES''': IN (interval), BETWEEN val1 AND val2, LIKE 'pattern', TOP nr|percent col 
+*'''UNSUPPORTED SQL CLAUSES''': IN (interval), BETWEEN val1 AND val2, LIKE 'pattern', TOP nr|percent col
+*'''REGEX OPERATOR''' is not supported by MsSQL and DB2, while the other databases handle it differently: see [[Regex SPARQL filter]] 
 
 === R2RML mappings ===
 *no support for '''inverseExpression'''

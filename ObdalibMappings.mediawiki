@@ -3,6 +3,7 @@
 * [[MetaMapping| Meta Mapping]]
 * [[ObdalibObdaFile| OBDA file format]]
 * [[ObdalibPluginJDBC| About JDBC Drivers and JDBC connectivity]]
+* [[MultiSchemaFeaturesIssues| Multi-schema]]
 
 
 

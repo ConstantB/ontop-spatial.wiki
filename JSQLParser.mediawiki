@@ -1,7 +1,9 @@
 ==SQLParser==
+The parser used is [https://github.com/JSQLParser/JSqlParser JSQLParser] Version 0.8.8. 
+
 ===SQLParser efficiency===
 # Columns and tables should not be nominated with SQL keywords. Here [https://drupal.org/node/141051 a list of keywords].
-# Function and constants are currently not supported by the parser.
+# Functions and constants are currently not supported by the parser.
 # We do not support subqueries. Except for simple subselect as 
 
 <pre>
@@ -13,3 +15,9 @@ They are simple because do not have joins or where conditions.
 * When a query is not supported a view is created.
 
 When a view is created the case of unquoted identifiers is changed based on the database used.
+
+We remove quotes present in the query, so it is not possible to distinguish between queries of the form 
+<pre>
+SELECT "column", COLUMN FROM table
+</pre>
+if two columns have the same name at least one of them should use a different alias.

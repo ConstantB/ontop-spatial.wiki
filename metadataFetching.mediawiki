@@ -1,0 +1,17 @@
+==Metadata Fetching==
+In virtual mode we can fetch metadata in 3 ways:
+
+# Constructor
+#:The metadata is provided by the user.
+#:
+# Full metadata
+#:It adds data definition to the metadata and gets tables directly from the connection to the database.
+#:For each table it gets  columns information. 
+#:
+# Parsed mappings 
+#:It gets part of the metadata parsing the mappings to obtain tables. 
+#:Connecting to the database, it gets columns information from the retrieved tables.
+
+Multi-schema is supported when the ''constructor'' mode or the ''parsed mapping'' mode is used.
+
+See more information in [[MultiSchemaFeaturesIssues|multi-schema]].
