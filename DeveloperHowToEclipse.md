@@ -4,8 +4,8 @@
 
 * Git
 * Eclipse
-** Maven plugin: m2e plugin
-** Git plugin: egit (optional)  
+ * Maven plugin: m2e plugin
+ * Git plugin: egit (optional)  
 
 ## Steps
 
