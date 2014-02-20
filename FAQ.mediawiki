@@ -2,7 +2,7 @@ __TOC__
 
 ====The Protege Plugins complains: No suitable driver found for .. (driver)====
 You need to download and install the right driver in Protege. See
-[[wiki-Setting_up_the_JDBC_Drivers_in_Protege| Setting up JDBC Drivers]]
+[[ObdalibPluginInstallation#wiki-Setting_up_the_JDBC_Drivers_in_Protege| Setting up JDBC Drivers]]
 and
 [[ObdalibPluginJDBC|JDBC Information]]
 
@@ -12,7 +12,7 @@ To see how to produce [[https://github.com/ontop/ontop/wiki/MappingDesignTips| e
 
 ====How can I start using -ontop-?====
 We recommend to Start following an easy example: 
-[[https://github.com/ontop/ontop/wiki/SimpleHelloWorldTutorial|this example]] 
+[[SimpleHelloWorldTutorial|this example]] 
 
 ==== How Do I use ontop together with Protege?====
 See this [ObdalibOntoproPlugin| page]].
