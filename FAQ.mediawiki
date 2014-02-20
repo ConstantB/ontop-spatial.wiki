@@ -2,29 +2,29 @@ __TOC__
 
 ====The Protege Plugins complains: No suitable driver found for .. (driver)====
 You need to download and install the right driver in Protege. See
-[Setting up JDBC Drivers](https://github.com/ontop/ontop/wiki/ObdalibPluginInstallation#wiki-Setting_up_the_JDBC_Drivers_in_Protege)
+[[wiki-Setting_up_the_JDBC_Drivers_in_Protege| Setting up JDBC Drivers]]
 and
-[JDBC Information](https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC)
+[[ObdalibPluginJDBC|JDBC Information]]
 
 ==== What is the mapping syntax?====
 To learn the mapping language [page](https://github.com/ontop/ontop/wiki/ObdalibQuestMappinglanguage).
-To see how to produce [efficient mappings](https://github.com/ontop/ontop/wiki/MappingDesignTips) (under construction.)
+To see how to produce [[https://github.com/ontop/ontop/wiki/MappingDesignTips| efficient mappings]] (under construction.)
 
 ====How can I start using -ontop-?====
 We recommend to Start following an easy example: 
-[this example](https://github.com/ontop/ontop/wiki/SimpleHelloWorldTutorial) 
+[[https://github.com/ontop/ontop/wiki/SimpleHelloWorldTutorial|this example]] 
 
 ==== How Do I use ontop together with Protege?====
-See this [page](https://github.com/ontop/ontop/wiki/ObdalibOntoproPlugin).
+See this [ObdalibOntoproPlugin| page]].
 
 ====What does -ontop- support regarding SQL and SPARQL?====
-See the known issues and limitations [here](https://github.com/ontop/ontop/wiki/ObdalibIssues) 
+See the known issues and limitations [[ObdalibIssues|here]] 
 
 ==== What is the difference between Quest and -ontop-?====
-Quest is the reasoner behind -ontop-. -ontop- is the whole framework. For more information check [more info about Quest](https://github.com/ontop/ontop/wiki/ObdalibQuest) 
+Quest is the reasoner behind -ontop-. -ontop- is the whole framework. For more information check [[ObdalibQuest|more info about Quest]] 
 
 ==== How fast is -ontop- compared to the rest?====
-Very fast! See our [Benchmarks](https://github.com/ontop/ontop/wiki/ObdalibQuestBenchmarks).
+Very fast! See our [[ObdalibQuestBenchmarks|Benchmarks]].
 
 ==== How can I report a bug ?====
-Send us an email to our mailing [list](https://groups.google.com/d/forum/ontop4obda)
+Send us an email to our mailing list: https://groups.google.com/d/forum/ontop4obda .
