@@ -1,0 +1,138 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  
+  
+
+  
+
+
+  <head>
+    <title>
+      screen2.png on ObdalibPluginDebug – Attachment
+     – -ontop- wiki
+    </title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <link rel="search" href="/trac/obdapublic/search" />
+        <link rel="help" href="/trac/obdapublic/wiki/TracGuide" />
+        <link rel="alternate" href="/trac/obdapublic/raw-attachment/wiki/ObdalibPluginDebug/screen2.png" type="image/png; charset=iso-8859-15" title="Original Format" />
+        <link rel="up" href="/trac/obdapublic/wiki/ObdalibPluginDebug" title="ObdalibPluginDebug" />
+        <link rel="start" href="/trac/obdapublic/wiki" />
+        <link rel="stylesheet" href="/trac/obdapublic/chrome/common/css/trac.css" type="text/css" /><link rel="stylesheet" href="/trac/obdapublic/chrome/common/css/code.css" type="text/css" />
+        <link rel="shortcut icon" href="/trac/obdapublic/chrome/common/trac.ico" type="image/x-icon" />
+        <link rel="icon" href="/trac/obdapublic/chrome/common/trac.ico" type="image/x-icon" />
+      <link type="application/opensearchdescription+xml" rel="search" href="/trac/obdapublic/search/opensearch" title="Search -ontop- wiki" />
+    <script type="text/javascript" src="/trac/obdapublic/chrome/common/js/jquery.js"></script><script type="text/javascript" src="/trac/obdapublic/chrome/common/js/babel.js"></script><script type="text/javascript" src="/trac/obdapublic/chrome/common/js/trac.js"></script><script type="text/javascript" src="/trac/obdapublic/chrome/common/js/search.js"></script>
+    <!--[if lt IE 7]>
+    <script type="text/javascript" src="/trac/obdapublic/chrome/common/js/ie_pre7_hacks.js"></script>
+    <![endif]-->
+      <script type="text/javascript" src="/trac/obdapublic/chrome/common/js/folding.js"></script>
+      <script type="text/javascript">
+        jQuery(document).ready(function($) {
+          $('#preview table.code').enableCollapsibleColumns($('#preview table.code thead th.content'));
+        });
+      </script>
+  </head>
+  <body>
+    <div id="banner">
+      <div id="header">
+        <a id="logo" href="http://obda.inf.unibz.it/protege-plugin/"><img src="http://obda.inf.unibz.it/ontop-logo-small.png" alt="(please configure the [header_logo] section in trac.ini)" height="75" /></a>
+      </div>
+      <form id="search" action="/trac/obdapublic/search" method="get">
+        <div>
+          <label for="proj-search">Search:</label>
+          <input type="text" id="proj-search" name="q" size="18" value="" />
+          <input type="submit" value="Search" />
+        </div>
+      </form>
+      <div id="metanav" class="nav">
+    <ul>
+      <li class="first"><a href="/trac/obdapublic/login">Login</a></li><li><a href="/trac/obdapublic/prefs">Preferences</a></li><li><a href="/trac/obdapublic/wiki/TracGuide">Help/Guide</a></li><li class="last"><a href="/trac/obdapublic/about">About Trac</a></li>
+    </ul>
+  </div>
+    </div>
+    <div id="mainnav" class="nav">
+    <ul>
+      <li class="first active"><a href="/trac/obdapublic/wiki">Wiki</a></li><li><a href="/trac/obdapublic/browser">Browse Source</a></li><li><a href="/trac/obdapublic/report">View Tickets</a></li><li class="last"><a href="/trac/obdapublic/search">Search</a></li>
+    </ul>
+  </div>
+    <div id="main">
+      <div id="ctxtnav" class="nav">
+        <h2>Context Navigation</h2>
+          <ul>
+              <li class="last first"><a href="/trac/obdapublic/wiki/ObdalibPluginDebug">Back to ObdalibPluginDebug</a></li>
+          </ul>
+        <hr />
+      </div>
+    <div id="content" class="attachment">
+        <h1><a href="/trac/obdapublic/wiki/ObdalibPluginDebug">ObdalibPluginDebug</a>: screen2.png</h1>
+        <table id="info" summary="Description">
+          <tbody>
+            <tr>
+              <th scope="col">File screen2.png,
+                <span title="130838 bytes">127.8 KB</span>
+                (added by gxiao, <a class="timeline" href="/trac/obdapublic/timeline?from=2013-10-08T13%3A00%3A51%2B02%3A00&amp;precision=second" title="2013-10-08T13:00:51+02:00 in Timeline">4 months</a> ago)</th>
+            </tr>
+            <tr>
+              <td class="message searchable">
+                
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div id="preview" class="searchable">
+          
+  <div class="image-file"><img src="/trac/obdapublic/raw-attachment/wiki/ObdalibPluginDebug/screen2.png" alt="screen2.png" /></div>
+
+        </div>
+    </div>
+    <div id="altlinks">
+      <h3>Download in other formats:</h3>
+      <ul>
+        <li class="last first">
+          <a rel="nofollow" href="/trac/obdapublic/raw-attachment/wiki/ObdalibPluginDebug/screen2.png">Original Format</a>
+        </li>
+      </ul>
+    </div>
+    </div>
+    <div id="footer" lang="en" xml:lang="en"><hr />
+      <a id="tracpowered" href="http://trac.edgewall.org/"><img src="/trac/obdapublic/chrome/common/trac_logo_mini.png" height="30" width="107" alt="Trac Powered" /></a>
+      <p class="left">Powered by <a href="/trac/obdapublic/about"><strong>Trac 0.12.2</strong></a><br />
+        By <a href="http://www.edgewall.org/">Edgewall Software</a>.</p>
+      <p class="right">Visit the Trac open source project at<br /><a href="http://trac.edgewall.org/">http://trac.edgewall.org/</a></p>
+    </div>
+  
+<!-- Google Analytics Widget Code -->
+<script type="text/javascript">
+  var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+  document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+  try {
+    jQuery(document).ready( function() {
+      var pageTracker = _gat._getTracker("UA-1094201-4");
+      jQuery('a').each( function() {
+        var url;
+        if ( this.href.match("http:\/\/babbage.inf.unibz.it") ) {
+          if ( this.href.match(/\.(zip|tar|tar.gz|tar.bzip|egg)$/) ) {
+            url = this.pathname + this.search;
+          };
+        } else {
+          var port = '';
+          if ( this.port != '') port = ':'+this.port;
+          url = '/external/' + this.hostname + port + this.pathname + this.search;
+        };
+        if ( url ) {
+          if ( ! url.match('^\/attachment\/') ) {
+            jQuery(this).click( function() {
+              pageTracker._trackPageview(url);
+            });
+          };
+        };
+      });
+    pageTracker._trackPageview();
+    });
+  } catch(err) {}
+</script>
+<!-- Google Analytics Widget Code Ended -->
+</body>
+</html>
