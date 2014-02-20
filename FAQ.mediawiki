@@ -26,7 +26,7 @@ Quest is the reasoner behind -ontop-. -ontop- is the whole framework. For more i
 ==== How fast is -ontop- compared to the rest?====
 Very fast! See our [[ObdalibQuestBenchmarks|Benchmarks]].
 
-===Is it also open source?===
+==== Is it also open source? ====
 Yes! The -ontop- framework is available under the Apache License, Version 2.0
 
 ==== How can I report a bug or ask other questions?====
