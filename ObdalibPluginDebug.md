@@ -11,13 +11,13 @@ Main Class: ```org.protege.osgi.framework.Launcher```
 
 Set the VM args to 
 
-````
+```
 -Dosgi.clean=true
 -Dlog4j.configuration=file:log4j.xml
 -Dorg.protege.allow.directory.bundles=true
 -Dorg.protege.plugin.extra="${workspace_loc:obdalib-protege41}\target\classes"
 -Xmx3072m
-````
+```
 
 [[attachments/ObdalibPluginDebug/screen2.png]]
 
