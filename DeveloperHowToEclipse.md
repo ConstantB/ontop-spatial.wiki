@@ -11,7 +11,7 @@
 
 * Clone ontop repo to your local disk
 ```console
-$ git clone github.com/ontop/ontop
+$ git clone https://github.com/ontop/ontop.git
 ```
 *  In eclipse, use Menu `File` -> `Import` -> `Existing Maven Projects` to import the project
 
