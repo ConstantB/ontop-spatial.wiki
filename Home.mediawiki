@@ -57,7 +57,9 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.11] and [[ObdalibPlugi
 
 * [[ DeveloperHowToUpdateVersion | How to update the version number ]]
 
-* [[ DeveloperHowToRelease | How to Make a new release ]]
+* [[ DeveloperHowToRelease | How to make a new release ]]
+
+* [[ ObdalibPluginDebug | How to debug Protege plugin in Eclipse]]
 
 
 {{TracNotice|{{PAGENAME}}}}
