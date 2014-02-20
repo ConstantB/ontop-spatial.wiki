@@ -3,7 +3,7 @@ __TOC__
 Current version [http://ontop.inf.unibz.it/?page_id=11 v1.11] and [[ObdalibPluginChangeLog| change log]]. 
 
 = Start here =
-* [[FAQ | Frequently Asked Questions]]
+* [[FAQ | Frequently Asked Questions (FAQ)]]
 
 * [[Searching-in-this-Wiki | How to Search in This Documentation]]
 
