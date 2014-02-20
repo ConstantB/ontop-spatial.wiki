@@ -8,7 +8,7 @@ and
 
 ==== What is the mapping syntax?====
 To learn the mapping language [page](https://github.com/ontop/ontop/wiki/ObdalibQuestMappinglanguage).
-To see how to produce [[https://github.com/ontop/ontop/wiki/MappingDesignTips| efficient mappings]] (under construction.)
+To see how to produce [[MappingDesignTips| efficient mappings]] (under construction.)
 
 ====How can I start using -ontop-?====
 We recommend to Start following an easy example: 
