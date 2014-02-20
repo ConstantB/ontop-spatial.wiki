@@ -20,3 +20,6 @@ See the known issues and limitations [here](https://github.com/ontop/ontop/wiki/
 
 * ### What is the difference between Quest and -ontop-?
 Quest is the reasoner behind -ontop-. -ontop- is the whole framework. For more information check [more info about Quest](https://github.com/ontop/ontop/wiki/ObdalibQuest) 
+
+* ### How fast is -ontop- compared to the rest?
+Very fast! See our [Benchmarks](https://github.com/ontop/ontop/wiki/ObdalibQuestBenchmarks).
