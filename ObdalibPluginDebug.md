@@ -7,7 +7,7 @@ Project: ```obdalib-protege41```
 
 Main Class: ```org.protege.osgi.framework.Launcher```
 
-[[Image(screen1.png)]]
+[[attachments/ObdalibPluginDebug/screen1.png]]
 
 Set the VM args to 
 
@@ -19,12 +19,11 @@ Set the VM args to
 -Xmx3072m
 ````
 
-[[Image(screen2.png)]]
+[[attachments/ObdalibPluginDebug/screen2.png]]
 
 Attach two jars from Protege
 
-[[Image(screen3.png)]]
-
+[[attachments/ObdalibPluginDebug/screen3.png]]
 
 From command line do the following:
 
