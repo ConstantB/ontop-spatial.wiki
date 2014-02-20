@@ -36,7 +36,7 @@ cd obdalib-protege41
 mvn bundle:bundle -DskipTests
 ```
 
-Unzip it.unibz.inf.obda.p4plugin-1.9.jar in a temporary folder.
+Unzip `it.unibz.inf.obda.p4plugin-1.9.jar` in a temporary folder.
 
 Copy all jars and the META-INF folder into plugin-runtime.
 
@@ -44,4 +44,4 @@ From Eclipse, right click on the protege package module, build path -> link sour
 
 Create new link source folder for each project module that is needed as a dependency for the Protege plugin: 
 
-one for src/main/java -> call it <module>-java, and one for src/main/resources -> call it <module>-resources.
+one for `src/main/java` -> call it `<module>-java`, and one for src/main/resources -> call it `<module>-resources`.
