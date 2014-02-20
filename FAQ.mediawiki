@@ -15,7 +15,7 @@ We recommend to Start following an easy example:
 [[SimpleHelloWorldTutorial|this example]] 
 
 ==== How Do I use ontop together with Protege?====
-See this [ObdalibOntoproPlugin| page]].
+See this [[ObdalibOntoproPlugin| page]].
 
 ====What does -ontop- support regarding SQL and SPARQL?====
 See the known issues and limitations [[ObdalibIssues|here]] 
