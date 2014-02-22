@@ -1,11 +1,10 @@
 # How to update Version number 
 
-* Update pom.xml files by Maven plugin:
+* Update `pom.xml` files by Maven plugin:
 
 ```console
 $ mvn versions:set -DnewVersion=2.0.0-SNAPSHOT 
 ```
-
 * Update `/ontop/obdalib-core/src/main/resources/it/unibz/krdb/obda/utils/version.properties`
 
 ```
