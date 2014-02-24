@@ -15,3 +15,8 @@ In virtual mode we can fetch metadata in 3 ways:
 Multi-schema is supported when the ''constructor'' mode or the ''parsed mapping'' mode is used.
 
 See more information in [[MultiSchemaFeaturesIssues|multi-schema]].
+
+In DBMetadata we are able to insert a list of data definitions. 
+The table definitions should be inserted with the structure schema.table to allow multi-schema.
+If the table has quotes this will be maintained also in the data definition, but to retrieve the information is important to provide the full name without quotes. These allows to retrieve the information through the mappings.
+
