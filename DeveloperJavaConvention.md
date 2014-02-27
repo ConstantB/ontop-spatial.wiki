@@ -1,0 +1,1 @@
+Download [Eclipse Configuration](attachments/DeveloperJavaConvention/Ontop.xml), and import it into Eclipse
