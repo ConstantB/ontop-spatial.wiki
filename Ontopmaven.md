@@ -16,7 +16,7 @@ For instance, if you want to use the owlapi interface of Ontop, put the followin
 <dependency>
 	<groupId>it.unibz.inf.ontop</groupId>
 	<artifactId>ontop-quest-owlapi3</artifactId>
-	<version>1.11</version>
+	<version>1.11.0</version>
 </dependency>
 ```
 
@@ -26,7 +26,7 @@ If you want to use the sesame API interface of Ontop, use the following:
 <dependency>
 	<groupId>it.unibz.inf.ontop</groupId>
 	<artifactId>ontop-quest-sesame</artifactId>
-	<version>1.11</version>
+	<version>1.11.0</version>
 </dependency>
 ```
 
