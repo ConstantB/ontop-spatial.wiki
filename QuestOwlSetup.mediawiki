@@ -1,3 +1,7 @@
+We recommend the user [[Ontopmaven| use ontop dependencies as maven libraries]]. The following of this page is the old approach for historical reference.
+
+
+
 This page shows how to setup Eclipse in order to program using '''Quest''' and '''-ontop-''' directly from Java. You will need to follow this instructions to execute the Java examples we have in the main documentation.
 
 To setup your environment do as follows:
