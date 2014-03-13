@@ -101,7 +101,7 @@ http://example.org/{id1} = http://example.org/{id2} -> SUPPORTED
 *'''JDBCUtility''' and '''SQLAdapter''' are redundant, the former needs to be removed from the API used by SQLGenerator
 *'''UNOPTIMIZED SQL OPERATORS/FUNCTIONS''': MIN/MAX, CASE, WHEN clause, NUMERIC FUNCTIONS, STRING FUNCTIONS, DATE FUNCTIONS, NESTED SELECTS, MATCHES, RIGHT/FULL/SELF/CARTESIAN JOIN, SUBJOIN, ALL, ANY, UNION, INTERSECT, MINUM and EXCEPT 
 *:Unoptimized sql operators will be transformed in view and generate a result.
-*'''UNSUPPORTED SQL OPERATORS''':  EXISTS, UNIQUE, TOP nr|percent col 
+*'''UNSUPPORTED SQL OPERATORS''':  EXISTS, UNIQUE, TOP 
 *'''REGEX OPERATOR''' is not supported by MsSQL and DB2, while the other databases handle it differently: see [[Regex SPARQL filter]] 
 
 === R2RML mappings ===
