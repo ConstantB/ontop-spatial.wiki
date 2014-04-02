@@ -27,6 +27,8 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.11] and [[ObdalibPlugi
 
 * [[OntopMaven | Using Ontop as Maven Dependencies ]]
 
+* [[UseCases | How people use -ontop-... ]]
+
 = Learning more =
 
 * [[ObdalibQuest| Quest]] 
