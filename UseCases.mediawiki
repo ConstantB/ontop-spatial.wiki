@@ -2,3 +2,5 @@ __TOC__
 
 = Academia =
 * [[ University | Developing x and y ]]
+
+= Industry =
