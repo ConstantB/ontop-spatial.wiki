@@ -2,5 +2,6 @@ __TOC__
 
 = Academia =
 * [[ University | Developing x and y ]]
+* [[ TU Dresden |  Situation Recognition for Service Management Systems Using OWL 2 Reasoners ]]
 
 = Industry =
