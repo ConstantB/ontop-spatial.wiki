@@ -2,6 +2,6 @@ __TOC__
 
 = Academia =
 * [[ University | Developing x and y ]]
-* [[ TU Dresden |  Situation Recognition for Service Management Systems Using OWL 2 Reasoners ]]
+* [[ http://lat.inf.tu-dresden.de/index-en.html |  TU Dresden - Chair of Automata Theory]] Situation Recognition for Service Management Systems Using OWL 2 Reasoners ]]
 
 = Industry =
