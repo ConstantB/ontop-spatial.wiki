@@ -3,6 +3,7 @@
 *  Git branch `release/v-number` from `develop`
 
 * Run Build script from server
+> $ ./build-release.sh 
 
 * Test
 
