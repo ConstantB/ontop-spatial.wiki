@@ -89,11 +89,6 @@ As an exercise, try to create a query that retrieves a student report showing co
 #[/ontop/ontop/wiki/attachments/HandlingNArity/StudentEnrollment.q StudentEnrollment.q]. The sample queries file.
 #[/ontop/ontop/wiki/attachments/HandlingNArity/enrollment.sql enrollment.sql]. The data source
 
-<blockquote>'''
-'''TIP:''' To immediately download the file click on the small "download-arrow" icon instead of clicking the file name.
-'''
-</blockquote>
-
 
 
 {{TracNotice|{{PAGENAME}}}}
