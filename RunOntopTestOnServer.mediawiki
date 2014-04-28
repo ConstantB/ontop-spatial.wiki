@@ -10,31 +10,27 @@ Run the test-ALL script in <tt>/build</tt> directory. However, before you run th
 #Log in as <tt>root</tt> user.
 2. Set the environment variables for testing.
 
- * Set <tt>ONTOP_BUILD_PATH</tt> that points the location of the check-out folder.  
-   <pre>
+* Set <tt>ONTOP_BUILD_PATH</tt> that points the location of the check-out folder.  
+<pre>
    root#: export ONTOP_BUILD_PATH=/build/ontop-build-2472
-   </pre>
+</pre>
  
- * Set `ONTOP_REPORT_PATH that points the location for publishing the report files for public viewing.
-   <pre>
+* Set `ONTOP_REPORT_PATH that points the location for publishing the report files for public viewing.
+<pre>
    root#: export ONTOP_REPORT_PATH=/var/lib/tomcat7/webapps/ontop-test-result
-   </pre>
+</pre>
 
 3. All the database servers are running
 
- * The location for MySQL, PostgreSQL and DB2 is in obdalin3 server (IP: 10.7.20.39)
-   <pre>
+* The location for MySQL, PostgreSQL and DB2 is in obdalin3 server (IP: 10.7.20.39)
+```
    root#: service mysql.server start
-   </pre>
-   <pre>
    root#: service postgresql start
-   </pre>
-   <pre>
    root#: su - db2inst1
    #: db2start
-   </pre>
+```
 
- * The location for SQL Server and Oracle is in obdawin server (IP: 10.7.20.91). Use the GUI interface to start/stop the database services. (Note: the SQLServer test cases use the server instance named "MSSQLSERVER" (SQL Server 2012) instead of "KASIMIR" (SQL Server 2008)).
+* The location for SQL Server and Oracle is in obdawin server (IP: 10.7.20.91). Use the GUI interface to start/stop the database services. (Note: the SQLServer test cases use the server instance named "MSSQLSERVER" (SQL Server 2012) instead of "KASIMIR" (SQL Server 2008)).
 
 Run this command to create the reports. This call will run all the tests, create the reports and upload the report files to the server. 
 
