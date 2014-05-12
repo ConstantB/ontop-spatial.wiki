@@ -87,7 +87,6 @@ source        SELECT
 {|style="border-style: solid;"
 |Notice that the separator between parameter names and values is TAB instead of SPACE. For example (with whitespace characters visible, i.e., TAB symbol (») and SPACE symbol (•)):
 
-Add a space before and after semicolumn in the target
 <pre>
 mappingId»  collection
 target»  »  :BID_{id} a :Book .
@@ -105,5 +104,26 @@ There should not be any extra lines at the end of the document before ]].
 Otherwise it cause an exception.
 |}
 
+It is possible to compact more mapping:
+<pre>
+mappingId     Student list
+target        :{fname}_{lname} a :Student .
+source        SELECT fname, lname FROM students
+
+mappingId  Student id
+target      :{fname}_{lname} :hasId {id} .
+source     SELECT fname, lname, id FROM students
+<pre>
+
+Can be written as 
+<pre>
+mappingId     Student information
+target        :{fname}_{lname} a :Student ; :hasId {id} .
+source        SELECT fname, lname, id FROM students
+
+<pre>
+Remember to add a space before and after semicolumn in the target.
+
+For more information see [[ObdalibObdaTurtlesyntax | here]]
 
 {{TracNotice|{{PAGENAME}}}}
