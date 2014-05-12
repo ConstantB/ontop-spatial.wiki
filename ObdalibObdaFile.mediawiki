@@ -9,18 +9,6 @@ An OBDA file in full skeleton:
 [PrefixDeclaration]
 ...
 
-[ClassDeclaration] @collection [[
-...
-]]
-
-[ObjectPropertyDeclaration] @collection [[
-...
-]]
-
-[DataPropertyDeclaration] @collection [[
-...
-]]
-
 [SourceDeclaration]
 ...
 
@@ -56,41 +44,6 @@ rdf:		http://www.w3.org/1999/02/22-rdf-syntax-ns#
 </pre>
 
 '''*Note''': there should be no newlines between each entry or the system will fail to read the declarations.
-
-=== Class, Data Property and Object Property Declaration ===
-
--ontop- requires all the classes, data properties and object properties that are used in the mapping assertions to be declared in this section.
-
-'''2.1.''' For the class (concept) assertions, the keyword header is <tt>[ClassDeclaration]</tt>
-
-For example:
-
-```text
-[ClassDeclaration] @collection [[
-:Author, :EmergingWriter, :Book, :AudioBook, :E-Book, :IneditedBook,
-:PrintedBook, :Edition, :EconomicEdision, :SpecialEdition, :Editor
-]] 
-```
-
-'''2.2.''' For object property (role) assertions, the keyword header is <tt>[ObjectPropertyDeclaration]</tt>
-
-For example:
-```text
-[ObjectPropertyDeclaration] @collection [[
-:editedBy, :hasEdition, :writtenBy
-]]
-```
-
-'''2.3.''' For data property (attribute) assertions, the keyword header is <tt>[DataPropertyDeclaration]</tt>
-
-For example:
-```text
-[DataPropertyDeclaration] @collection [[
-:dateOfFirstPublication, :dateOfPublication, :editionNumber, :genre, :name, :title
-]]
-```
-
-'''*Notice''' the <code>@collection [[ ... ]]</code> flag to indicate the list of entity assertions.
 
 === Source and Mapping Declaration ===
 
@@ -133,6 +86,8 @@ source        SELECT
 
 {|style="border-style: solid;"
 |Notice that the separator between parameter names and values is TAB instead of SPACE. For example (with whitespace characters visible, i.e., TAB symbol (») and SPACE symbol (•)):
+
+Add a space before and after semicolumn in the target
 <pre>
 mappingId»  collection
 target»  »  :BID_{id} a :Book .
@@ -145,9 +100,10 @@ source»  »  SELECT
 »  »  »  »  FROM 
 »  »  »  »  •••students
 </pre>
+
+There should not be any extra lines at the end of the document before ]].
+Otherwise it cause an exception.
 |}
-
-
 
 
 {{TracNotice|{{PAGENAME}}}}
