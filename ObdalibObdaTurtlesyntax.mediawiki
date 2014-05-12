@@ -8,7 +8,7 @@ A mapping must include one and only one data source. The data source is the data
 
 <pre>
 sourceUri=http://example.org/database/fub/Books
-connectionUrl=jdbc:h2:tcp://localhost/books;DATABASE_TO_UPPER=FALSE
+connectionUrl=jdbc:h2:tcp://localhost/books
 username=myuser
 password=mypassword
 driverClass=org.h2.Driver
@@ -18,7 +18,7 @@ These parameters have the usual JDBC meaning and properties. To know more about 
 
 === Mapping axiom ===
 
-Each mapping must also contain one ore more '''mapping axioms'''. A '''mapping axiom''' is defined as a pair of ''source'' and ''target''. The source is an arbitraty SQL query over the database and the target is a ''triple template'' that contains ''placeholders'' that reference column names mentioned in the source query. 
+Each mapping must also contain one or more '''mapping axioms'''. A '''mapping axiom''' is defined as a pair of ''source'' and ''target''. The source is an arbitraty SQL query over the database and the target is a ''triple template'' that contains ''placeholders'' that reference column names mentioned in the source query. 
 
 For example, the following is a valid Quest mapping:
 <pre>
