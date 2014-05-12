@@ -104,7 +104,7 @@ source»  »  SELECT
 Otherwise it cause an exception.
 |}
 
-It is possible to compact more mapping:
+It is possible to compact more mappings:
 <pre>
 mappingId     Student list
 target        :{fname}_{lname} a :Student .
@@ -115,7 +115,7 @@ target      :{fname}_{lname} :hasId {id} .
 source     SELECT fname, lname, id FROM students
 </pre>
 
-Can be written as 
+Writing them as: 
 <pre>
 mappingId     Student information
 target        :{fname}_{lname} a :Student ; :hasId {id} .
@@ -124,6 +124,6 @@ source        SELECT fname, lname, id FROM students
 </pre>
 '''*Note''': Remember to add a space before and after semicolumn in the target.
 
-For more information see [[ObdalibObdaTurtlesyntax | here]]
+For more information see [[ObdalibObdaTurtlesyntax | here]].
 
 {{TracNotice|{{PAGENAME}}}}
