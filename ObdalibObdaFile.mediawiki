@@ -100,7 +100,7 @@ source»  »  SELECT
 »  »  »  »  •••students
 </pre>
 
-There should not be any extra lines at the end of the document before ]].
+'''*Note''': There should not be any extra lines at the end of the document before ]].
 Otherwise it cause an exception.
 |}
 
@@ -113,7 +113,7 @@ source        SELECT fname, lname FROM students
 mappingId  Student id
 target      :{fname}_{lname} :hasId {id} .
 source     SELECT fname, lname, id FROM students
-<pre>
+</pre>
 
 Can be written as 
 <pre>
@@ -121,8 +121,8 @@ mappingId     Student information
 target        :{fname}_{lname} a :Student ; :hasId {id} .
 source        SELECT fname, lname, id FROM students
 
-<pre>
-Remember to add a space before and after semicolumn in the target.
+</pre>
+'''*Note''': Remember to add a space before and after semicolumn in the target.
 
 For more information see [[ObdalibObdaTurtlesyntax | here]]
 
