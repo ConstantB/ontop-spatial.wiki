@@ -3,5 +3,5 @@ __TOC__
 = Academia =
 * [[ University | Developing x and y ]]
 * [http://lat.inf.tu-dresden.de/index-en.html TU Dresden - Chair of Automata Theory]: situation recognition for service management systems using OWL 2 reasoners
-
+* [http://modul.ac.at/departments/new-media-technology/ Modul University - New Media Technology]: RDB2RDF conversion of statistical tourism data from a SQL Server database, using RDF Data Cube Vocabulary
 = Industry =
