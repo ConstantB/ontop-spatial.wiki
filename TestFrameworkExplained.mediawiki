@@ -4,10 +4,13 @@ The test framework is used by quest-sesame and quest-sparql-compliance modules t
 
 We implemented this test framework in Ontop for the following test suites:
 
-1. '''Quest Completeness Test''', located in package `it.unibz.ontop.sesame.completeness.test` in `quest-sesame` module.
-2. '''Quest Datatype Support Test''', located in package `it.unibz.krdb.obda.quest.datatypes` in `quest-sparql-compliance` module.
-3. '''Quest Virtual Scenario Test''', located in package `it.unibz.krdb.obda.quest.scenarios` in `quest-sparql-compliance` module.
-4. '''Quest SPARQL Compliance Test''', located in package `it.unibz.krdb.obda.quest.sparql` in `quest-sparql-compliance` module.
+* '''Quest Completeness Test''', located in package `it.unibz.ontop.sesame.completeness.test` in `quest-sesame` module.
+
+* '''Quest Datatype Support Test''', located in package `it.unibz.krdb.obda.quest.datatypes` in `quest-sparql-compliance` module.
+
+* '''Quest Virtual Scenario Test''', located in package `it.unibz.krdb.obda.quest.scenarios` in `quest-sparql-compliance` module.
+
+* '''Quest SPARQL Compliance Test''', located in package `it.unibz.krdb.obda.quest.sparql` in `quest-sparql-compliance` module.
 
 A test suite consists of (1) Java code classes, (2) manifest files and (3) required input files.
 
@@ -15,10 +18,10 @@ A test suite consists of (1) Java code classes, (2) manifest files and (3) requi
 
 In general, the Java code classes are arranged into 3 parts:
 
-- The `utility` class. The class has a static method to aggregate the test suites coming from each test group and create a new complete test suite. It has also a static method to read the manifest file, parse the content as RDF
+* The `utility` class. The class has a static method to aggregate the test suites coming from each test group and create a new complete test suite. It has also a static method to read the manifest file, parse the content as RDF
   triples and store them in a temporary triple storage. 
-- The `parent` class. It specifies the test unit: what is the test unit is about, how it is run, how the result is compared to the expected value and how the final results are displayed to users. The class is also responsible for collecting the test units and group them.
-- The `*-test` class. It extends the parent class and it is the main entry class for executing the test cases. The JUnit `TestRunner` uses the static method `suite()` to run all known tests, i.e., all tests collected by the utility class.
+* The `parent` class. It specifies the test unit: what is the test unit is about, how it is run, how the result is compared to the expected value and how the final results are displayed to users. The class is also responsible for collecting the test units and group them.
+* The `*-test` class. It extends the parent class and it is the main entry class for executing the test cases. The JUnit `TestRunner` uses the static method `suite()` to run all known tests, i.e., all tests collected by the utility class.
 
 == Manifest files ==
 
