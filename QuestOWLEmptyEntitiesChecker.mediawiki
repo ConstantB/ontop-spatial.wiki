@@ -19,6 +19,24 @@ It generates a set of SPARQL queries that tests:
 
 The results can be obtained from the methods ''getEmptyConcepts'' and ''getEmptyRoles'' returning list of predicates.
 
-Example 
+'''Example'''
 
-An example of the use of the class can be seen here [[quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/QuestOWLEmptyEntitiesCheckerTest.java| QuestOWLEmptyEntitiesCheckerTest.java]]
+<pre>
+// Creating a new instance of the reasoner
+QuestOWLFactory factory = new QuestOWLFactory();
+factory.setOBDAController(obdaModel);
+
+factory.setPreferenceHolder(p);
+
+QuestOWL reasoner = (QuestOWL) factory.createReasoner(ontology, new SimpleConfiguration());
+
+QuestOWLEmptyEntitiesChecker check = ((QuestOWL) reasoner).getEmptyEntitiesChecker();
+
+//Return list for empty concepts 
+List<Predicate> emptyC = check.getEmptyConcepts();
+
+//Return list for empty roles 
+List<Predicate> emptyR = check.getEmptyRoles();
+</pre>
+
+An example of the use directly the class can be seen here in [https://github.com/ontop/ontop/blob/feature/generatedQueries/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/QuestOWLEmptyEntitiesCheckerTest.java QuestOWLEmptyEntitiesCheckerTest.java]
