@@ -2,7 +2,7 @@ __TOC__
 
 [[attachments/ObdalibPluginMenu/ontop-menu.png| margin-left=20)]]
 
-'''-ontopPro-''' offers two additional features that come handy in different situations. 
+'''-ontopPro-''' offers additional features that come handy in different situations. 
 
 == Import data from mappings (Materializing mappings) ==
 
@@ -57,12 +57,14 @@ TODO
 == Check for Empties ==
 
 This function allows to check for empties in concepts and roles of the ontology.
+Quest reasoner connects to the database and using the mappings for each entities in the ontology verify  the presence of individuals.
+
 Using the '''check for empties''' feature you will be able to know which are the empty concepts and roles without checking the database. It helps to verify the quality of the ontology and mappings.
 
 [[attachments/ObdalibPluginMenu/ontop-empties.png| margin-left=20)]]
 
 If the mappings are modified, it is necessary to stop and start the reasoner again to see the changes.
-For more information over this feature see [[QuestOWLEmptyEntitiesChecker]].
+For more information on the implementation see [[QuestOWLEmptyEntitiesChecker]].
 
 == Import/Export R2RML mappings ==
 
