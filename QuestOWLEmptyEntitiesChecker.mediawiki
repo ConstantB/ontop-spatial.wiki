@@ -1,0 +1,24 @@
+==Empty Entities Checker ==
+
+Using Quest, given an ontology which is connected to a database via mappings, we can know which are its empty concepts and roles, empty entities that are no populated to anything.
+
+The method can be called from '''QuestOWL''' asking the reasoner to ''getEmptyEntitiesChecker()''.
+
+This method returns an instance of the class '''QuestOWLEmptyEntitiesChecker''' containing the empty concepts and empty roles.
+
+====QuestOWLEmptyEntitiesChecker====
+The class '''QuestOWLEmptyEntitiesChecker''' can also be used directly providing the ontology and the QuestOWL connection.
+
+It returns empty concepts and roles based on the mappings.
+It generates a set of SPARQL queries that tests:
+* if there are empty concepts:
+*: <code>SELECT ?x WHERE {?x a concept .}</code>
+*:
+* if there are empty roles:
+*: <code>SELECT * WHERE {?x role ?y.}</code>
+
+The results can be obtained from the methods ''getEmptyConcepts'' and ''getEmptyRoles'' returning list of predicates.
+
+Example 
+
+An example of the use of the class can be seen here [[quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/QuestOWLEmptyEntitiesCheckerTest.java| QuestOWLEmptyEntitiesCheckerTest.java]]
