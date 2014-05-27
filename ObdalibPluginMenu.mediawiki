@@ -1,6 +1,6 @@
 __TOC__
 
-[[attachments/ObdalibPluginMenu/obda-import-owl.png| margin-left=20)]]
+[[attachments/ObdalibPluginMenu/ontop-menu.png| margin-left=20)]]
 
 '''-ontopPro-''' offers two additional features that come handy in different situations. 
 
@@ -59,6 +59,7 @@ TODO
 This function allows to check for empties in concepts and roles of the ontology.
 Using the '''check for empties''' feature you will be able to know which are the empty concepts and roles without checking the database. It helps to verify the quality of the ontology and mappings.
 
+[[attachments/ObdalibPluginMenu/ontop-empties.png| margin-left=20)]]
 If changes in the mappings are done, it is necessary to stop and restart the reasoner again to see the changes.
 For more information over this feature see [[QuestOWLEmptyEntitiesChecker]].
 
