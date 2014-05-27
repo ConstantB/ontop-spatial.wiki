@@ -54,6 +54,14 @@ Using the '''model statistics''' feature you will be able to know how many tripl
 
 TODO
 
+== Check for Empties ==
+
+This function allows to check for empties in concepts and roles of the ontology.
+Using the '''check for empties''' feature you will be able to know which are the empty concepts and roles without checking the database. It helps to verify the quality of the ontology and mappings.
+
+If changes in the mappings are done, it is necessary to stop and restart the reasoner again to see the changes.
+For more information over this feature see [[QuestOWLEmptyEntitiesChecker]].
+
 == Import/Export R2RML mappings ==
 
 TODO
