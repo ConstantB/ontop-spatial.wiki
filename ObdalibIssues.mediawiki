@@ -95,7 +95,7 @@ http://example.org/{id1} = http://example.org/{id2} -> SUPPORTED
 
 === Databases and SQL===
 
-*'''Registered Keywords''' - when you have a column name that is also a registered DBMS keyword, you should ALWAYS enclose that column name in quotes. Most common keyword - VALUE. 
+*'''Registered Keywords''' - when you have a column name that is also a registered DBMS keyword, you should enclose that column name in quotes. Supported common keywords are: cast, do, extract, first, following, last, materialized, nulls, partition, range, row, rows, siblings, value, xml. 
 *'''CASTING''' is an issue in DB2 and MySQL. Apply normalization when matching column names and table names against JDBC metadata.
 *'''Double/Real''' and other precision datatypes behave differently in each database.
 *'''ORDER BY''' in SQL Server: It is not possible to use LIMIT or OFFSET without an ORDER BY clause. Exceptions: OBDAException: Error executing SQL query: Incorrect syntax near 'OFFSET'. OBDAException: Error executing SQL query: Invalid usage of the option FIRST in the FETCH statement.
