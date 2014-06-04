@@ -4,4 +4,8 @@ Currently we are able to execute all the tests, except the ones presented below.
 
 * **D009**
 [Generation of triples from foreign key relations](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0009a)
+
 _Reason._ This test produces joint mapping SQL query and the variables in the ontop mapping axiom need to be renamed. 
+
+[Generation of triples to multiple graphs](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0009b)
+_Reason._ Multiple graphs are not supported.
