@@ -4,19 +4,25 @@
 
 ```console
 $ git checkout develop
-$ git branch release/v-number
-$ git checkout release/v-number
+$ git checkout -b release/v-number
 ```
 ### Update the version numbers
 
 Update `version.properties`, `plugin.xml` and `build-release.sh` as in [How to update Version number](/ontop/ontop/wiki/Developerhowtoupdateversion)
 
+```console
+$ emacs ./build-release.sh
+$ emacs ./obdalib-core/src/main/resources/it/unibz/krdb/obda/utils/version.properties
+$ emacs ./obdalib-protege41/src/main/resources/plugin.xml
+```
+
+
 ### Build maven packages
 
 ```
-$ mvn -DperformRelease=true release:clean
+$ mvn release:clean
 
-# Preparing the release will create the new tag in git, automatically checking in on your behalf. 
+# Preparing the release will create the new tag in git and automatically push to github 
 $ mvn -DperformRelease=true release:prepare
 
 # stage the release
