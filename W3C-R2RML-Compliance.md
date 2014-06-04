@@ -25,5 +25,9 @@ _Reason._ The alias used in the SQL query is the same as the column names in oth
 * **D014**
 [Triplesmaps with rr:inverseExpression, rr:joinCondition, and referencing object maps](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0014c)
 
-_Reason._ _rr:inverseExpression_ and _BNode_ in ontop mapping are not currently supported.
+_Reason._ _rr:inverseExpression_ and _BNode_ in ontop mapping are currently not supported.
 
+* **D014**
+[Three tables, one primary key, one foreign key](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0014c)
+
+_Reason._ The SQL query contains unparsable (at the moment) elements, therefore, ontop cannot extract variable names needed for the mapping construction. 
