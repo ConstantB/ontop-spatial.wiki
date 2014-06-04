@@ -1,1 +1,1 @@
-Start
+This page describes the state of the [W3c R2RML Compliance tests](http://www.w3.org/2001/sw/rdb2rdf/test-cases/) executed with ontop system. 
