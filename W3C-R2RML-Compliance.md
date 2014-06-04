@@ -9,4 +9,10 @@ _Reason._ This test produces joint mapping SQL query and the variables in the on
 
 * **D009** 
 [Generation of triples to multiple graphs](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0009b)
+
 _Reason._ Multiple graphs are not supported.
+
+* **D010** 
+[Template with table columns with special chars and backslashes](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0010c)
+
+_Reason._ Template uses special characters, which are reserved in ontop for placeholders (such as {} ).
