@@ -7,5 +7,6 @@ Currently we are able to execute all the tests, except the ones presented below.
 
 _Reason._ This test produces joint mapping SQL query and the variables in the ontop mapping axiom need to be renamed. 
 
+* **D009** 
 [Generation of triples to multiple graphs](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0009b)
 _Reason._ Multiple graphs are not supported.
