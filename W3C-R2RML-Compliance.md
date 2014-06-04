@@ -16,3 +16,14 @@ _Reason._ Multiple graphs are not supported.
 [Template with table columns with special chars and backslashes](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0010c)
 
 _Reason._ Template uses special characters, which are reserved in ontop for placeholders (such as {} ).
+
+* **D011**
+[M to M relation, by using a SQL query](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0011a)
+
+_Reason._ The alias used in the SQL query is the same as the column names in other two tables. Therefore some entries in the lookup table get overwritten. 
+
+* **D014**
+[Triplesmaps with rr:inverseExpression, rr:joinCondition, and referencing object maps](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0014c)
+
+_Reason._ _rr:inverseExpression_ and _BNode_ in ontop mapping are not currently supported.
+
