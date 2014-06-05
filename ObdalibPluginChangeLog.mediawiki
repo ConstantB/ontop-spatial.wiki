@@ -2,7 +2,7 @@
 
 __TOC__
 
-=== June 5, 2014 :: Version 1.12.0 ===
+=== ??? :: Version 1.12.0 ===
 * Integration of new Optique R2RML API
 * Less restrict mode of JDBC driver validation
 * Support for empty entities checking
