@@ -31,3 +31,8 @@ _Reason._ _rr:inverseExpression_ and _BNode_ in ontop mapping are currently not 
 [Three tables, one primary key, one foreign key](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0014c)
 
 _Reason._ The SQL query contains unparsable (at the moment) elements, therefore, ontop cannot extract variable names needed for the mapping construction. 
+
+* **D014**
+[Triplesmaps with rr:inverseExpression and rr:joinCondition](http://www.w3.org/2001/sw/rdb2rdf/test-cases/#R2RMLTC0014b)
+
+_Reason._ rr:inverseExpression not supported. Duplicate column names in the produced SQL query.
