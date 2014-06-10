@@ -1,4 +1,4 @@
-#### This page describes the state of the [W3c R2RML Compliance tests](http://www.w3.org/2001/sw/rdb2rdf/test-cases/) executed with ontop system.
+#### This page describes the state of the [W3C R2RML Compliance tests](http://www.w3.org/2001/sw/rdb2rdf/test-cases/) executed with ontop system.
 
 Currently we are able to execute all the tests, _except_ the ones presented below.
 
