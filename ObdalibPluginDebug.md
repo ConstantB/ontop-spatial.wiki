@@ -1,9 +1,38 @@
 # Run/Debug Protege Plugin from Eclipse
 
-Create new run configuration in Eclipse, call it "run ontoPro" or similar.
+This page describe how to debug Protege Plugin of Ontop from Eclipse.
+
+## Download the protege bundle 
+
+Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_id=11) and unzip it to the disk (e.g. to `~/Downloads/Protege_4.3`)
+
+## Build the protege plugin
+
+* cd to the directory of ontop and compile the ontop project
+```console
+$ cd ontop
+$ mvn install -DskipTests
+```
+* create the protege plugin
+```console
+$ cd obdalib-protege41
+$ mvn bundle:bundle -DskipTests
+```
+
+* copy the generate plugin into the Protege 
+```console
+$ cp target/it.unibz.inf.obda.p4plugin-1.11.0.jar ~/Downloads/Protege_4.3/plugins/
+```
+
+**Note that everytime you modify the code, you need to recompile the ontop project and re-generate the plugin**
+
+## Config Eclipse 
+
+Create new run configuration in Eclipse, call it "run protege" or similar.
+
 Set the following arguments:
 
-Project: ```obdalib-protege41```
+Project: ```ontop-protege4```
 
 Main Class: ```org.protege.osgi.framework.Launcher```
 
@@ -21,27 +50,18 @@ Set the VM args to
 
 [[attachments/ObdalibPluginDebug/screen2.png]]
 
-Attach two jars from Protege
+Add two jars from Protege to the classpath
 
 [[attachments/ObdalibPluginDebug/screen3.png]]
 
-From command line do the following:
+## Debug / Run
 
-```
-cd /ontop/obdalib-protege41
-mkdir plugin-runtime
-cd ..
-mvn install -DskipTests
-cd obdalib-protege41
-mvn bundle:bundle -DskipTests
-```
+Now you can debug/run the protege plugin. If you see the following warning, simply ignore it.
 
-Unzip `it.unibz.inf.obda.p4plugin-1.9.jar` in a temporary folder.
+[[attachments/ObdalibPluginDebug/screen4.png]]
 
-Copy all jars and the META-INF folder into plugin-runtime.
+You can put the breakpoint in the Eclipse like in the following screen shot.
 
-From Eclipse, right click on the protege package module, build path -> link source folder plugin-runtime.
+[[attachments/ObdalibPluginDebug/screen5.png]]
 
-Create new link source folder for each project module that is needed as a dependency for the Protege plugin: 
 
-one for `src/main/java` -> call it `<module>-java`, and one for src/main/resources -> call it `<module>-resources`.
