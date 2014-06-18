@@ -66,7 +66,7 @@ Now you can debug/run the protege plugin. If you see the following warning, simp
 
 [[attachments/ObdalibPluginDebug/screen4.png]]
 
-You can put the breakpoint in the Eclipse like in the following screen shot.
+You can set the breakpoint in Eclipse like in the following screen shot.
 
 [[attachments/ObdalibPluginDebug/screen5.png]]
 
