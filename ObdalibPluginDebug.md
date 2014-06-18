@@ -8,7 +8,7 @@ The version of Eclipse used in this document is Kepler.
 
 ## Download the protege bundle 
 
-Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_id=11) and unzip it to the disk (e.g. to `~/Downloads/Protege_4.3`)
+Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_id=11) and unzip it to e.g. `~/Downloads/Protege_4.3`
 
 ## Build the protege plugin
 
@@ -28,9 +28,9 @@ $ mvn bundle:bundle -DskipTests
 $ cp target/it.unibz.inf.obda.p4plugin-1.11.0.jar ~/Downloads/Protege_4.3/plugins/
 ```
 
-**Be sure that there is only one protege plugin in the `plugins` directory**
+**Be sure that there is only one Protege plugin in the `plugins` directory of Protege**
 
-**Note that everytime you modify the code, you need to recompile the ontop project and re-generate the plugin**
+**Note that every time you modify the code, you need to recompile the ontop project and re-generate the plugin**
 
 ## Config Eclipse 
 
