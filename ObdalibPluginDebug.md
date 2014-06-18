@@ -4,7 +4,7 @@ This page describe how to debug Protege Plugin of Ontop from Eclipse.
 
 The version of Eclipse used in this document is Kepler.
 
-** If you only need to test the plugin without debugging, you only need the first two steps and run protege as usual.**
+**If you only want to test the plugin (without debugging), you only need to follow the first two steps and run protege as usual.**
 
 ## Download the protege bundle 
 
@@ -27,6 +27,8 @@ $ mvn bundle:bundle -DskipTests
 ```console
 $ cp target/it.unibz.inf.obda.p4plugin-1.11.0.jar ~/Downloads/Protege_4.3/plugins/
 ```
+
+**Be sure that there is only one protege plugin in the `plugins` directory**
 
 **Note that everytime you modify the code, you need to recompile the ontop project and re-generate the plugin**
 
