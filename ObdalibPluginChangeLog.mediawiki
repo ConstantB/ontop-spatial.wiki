@@ -4,6 +4,7 @@ __TOC__
 
 === ??? :: Version 1.12.0 ===
 * Integration of new Optique R2RML API
+* Improved TBox reasoner implemenation
 * Less restrict mode of JDBC driver validation
 * Support for empty entities checking
 * Bug Fixes:
