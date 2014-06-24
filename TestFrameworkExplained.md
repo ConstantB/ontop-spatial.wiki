@@ -4,13 +4,13 @@ The test framework is used by quest-sesame and '''ontop-sparql-compliance''' mod
 
 We implemented this test framework in Ontop for the following test suites:
 
-* '''Quest Completeness Test''', located in package `it.unibz.ontop.sesame.completeness.test` in `quest-sesame` module.
+* **Quest Completeness Test**, located in package `it.unibz.ontop.sesame.completeness.test` in `quest-sesame` module.
 
-* '''Quest Datatype Support Test''', located in package `it.unibz.krdb.obda.quest.datatypes` in `quest-sparql-compliance` module.
+* **Quest Datatype Support Test**, located in package `it.unibz.krdb.obda.quest.datatypes` in `quest-sparql-compliance` module.
 
-* '''Quest Virtual Scenario Test''', located in package `it.unibz.krdb.obda.quest.scenarios` in `quest-sparql-compliance` module.
+* **Quest Virtual Scenario Test**, located in package `it.unibz.krdb.obda.quest.scenarios` in `quest-sparql-compliance` module.
 
-* '''Quest SPARQL Compliance Test''', located in package `it.unibz.krdb.obda.quest.sparql` in `quest-sparql-compliance` module.
+* **Quest SPARQL Compliance Test**, located in package `it.unibz.krdb.obda.quest.sparql` in `quest-sparql-compliance` module.
 
 A test suite consists of (1) Java code classes, (2) manifest files and (3) required input files.
 
