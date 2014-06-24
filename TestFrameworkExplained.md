@@ -1,6 +1,6 @@
-= Test Framework Explained =
+# Test Framework Explained #
 
-The test framework is used by `quest-sesame` and `ontop-sparql-compliance` modules to handle multi-variance cases that Quest must be able to handle. The framework is based on the source code in OpenRDF Data Access Working Group (DAWG) test cases. The framework offers a benefit in which developers can organize the test units in hierarchy thus allowing to group similar test cases.
+The test framework is used by quest-sesame and '''ontop-sparql-compliance''' modules to handle multi-variance cases that Quest must be able to handle. The framework is based on the source code in OpenRDF Data Access Working Group (DAWG) test cases. The framework offers a benefit in which developers can organize the test units in hierarchy thus allowing to group similar test cases.
 
 We implemented this test framework in Ontop for the following test suites:
 
@@ -14,16 +14,15 @@ We implemented this test framework in Ontop for the following test suites:
 
 A test suite consists of (1) Java code classes, (2) manifest files and (3) required input files.
 
-== Java code classes ==
+## Java code classes ##
 
 In general, the Java code classes are arranged into 3 parts:
 
-* The `utility` class. The class has a static method to aggregate the test suites coming from each test group and create a new complete test suite. It has also a static method to read the manifest file, parse the content as RDF
-  triples and store them in a temporary triple storage. 
+* The `utility` class. The class has a static method to aggregate the test suites coming from each test group and create a new complete test suite. It has also a static method to read the manifest file, parse the content as RDF  triples and store them in a temporary triple storage. 
 * The `parent` class. It specifies the test unit: what is the test unit is about, how it is run, how the result is compared to the expected value and how the final results are displayed to users. The class is also responsible for collecting the test units and group them.
 * The `*-test` class. It extends the parent class and it is the main entry class for executing the test cases. The JUnit `TestRunner` uses the static method `suite()` to run all known tests, i.e., all tests collected by the utility class.
 
-== Manifest files ==
+## Manifest files ##
 
 There are two types of manifest file:
 
@@ -41,7 +40,6 @@ There are two types of manifest file:
         <stockexchange/modifiers/manifest-mysql.ttl>
         <stockexchange/simplecq/manifest-mysql.ttl>
     ).
- }}}
 ```
 
 2. '''Test group manifest file'''. This manifest file is used to register and specify a test unit and located in the testing group folder. The snippet below shows an example taken from `manifest-mysql.ttl` file used by Quest Virtual Scenario Test. Notice the registration part `mf:entries` followed by the test unit specification.
@@ -94,9 +92,10 @@ Other optional parameters are:
   - `obdat:approvedBy` : specifies the person or organization who approves it
   - `mf:parameters` : specifies extra parameters to setup Quest
 
-== Required input files ==
+## Required input files ##
 
 Below is a list of input files that the test suite is using:
+
 1. OWL ontology file
 2. OBDA mapping model file.
 3. SPARQL query file.
@@ -104,6 +103,6 @@ Below is a list of input files that the test suite is using:
  - `rsi:size` : specifies the number of expected tuples returned from the query. 
  - `rsi:thrownException` : specifies the expected exception thrown by Quest. Note that if this parameter is used, set the `rsi:size` parameter as -1.
 
-== Logging in Junit tests ==
+## Logging in Junit tests ##
 
 By default the logging level in Junit tests is set to "ERROR". This is done to minimize log file size, which is required for successful travis builds in Github commits. If one wishes, he could enable logging by setting logging level to "info" or "debug" locally. The properties file is located in src/test/resources/logback-test.xml in every project that has Junit tests. 
