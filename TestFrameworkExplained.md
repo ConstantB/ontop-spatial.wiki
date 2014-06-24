@@ -28,7 +28,7 @@ There are two types of manifest file:
 
 1. '''Main manifest file'''. This manifest file is used to link the location of the group tests and located in the testing root folder in `src/test/resources` folder. Below is a snippet from `manifest-scenario-mysql.ttl` file used by Quest Virtual Scenario Test. Notice that it lists the location of test groups and their corresponding manifest file.
 
-```
+ ```
  <>  rdf:type mf:Manifest ;
     rdfs:label "Quest query evaluation scenario tests" ;
     mf:include (
@@ -40,11 +40,11 @@ There are two types of manifest file:
         <stockexchange/modifiers/manifest-mysql.ttl>
         <stockexchange/simplecq/manifest-mysql.ttl>
     ).
-```
+ ```
 
 2. '''Test group manifest file'''. This manifest file is used to register and specify a test unit and located in the testing group folder. The snippet below shows an example taken from `manifest-mysql.ttl` file used by Quest Virtual Scenario Test. Notice the registration part `mf:entries` followed by the test unit specification.
 
-```
+ ```
 <>  rdf:type mf:Manifest ;
     rdfs:label "BSBM Queries" ;
     mf:entries
@@ -56,7 +56,7 @@ There are two types of manifest file:
       ...
     ) .
 
-:query-1 rdf:type mf:QueryEvaluationTest ;
+ :query-1 rdf:type mf:QueryEvaluationTest ;
     mf:name    "Q1: Find products for a given set of generic features" ;
     obdat:approval obdat:Approved ;
     obdat:approvedBy <http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/spec/20080912/index.html#queryTripleQ1> ;
@@ -66,7 +66,7 @@ There are two types of manifest file:
     mf:knowledgebase <bsbm.owl> ;
     mf:mappings <bsbm-mysql.obda> .
 
-:query-2 rdf:type mf:QueryEvaluationTest ;
+ :query-2 rdf:type mf:QueryEvaluationTest ;
     mf:name    "Q2: Retrieve basic information about a specific product for display purposes" ;
     obdat:approval obdat:Approved ;
     obdat:approvedBy <http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/spec/20080912/index.html#queryTripleQ2> ;
@@ -77,7 +77,7 @@ There are two types of manifest file:
     mf:mappings <bsbm-mysql.obda> .
   
    ...
-```
+ ```
 
 The test unit specification has several parameters that are mandatory, namely:
   - `mf:name` : specifies the test name.
