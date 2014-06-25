@@ -6,6 +6,10 @@ You need to download and install the right driver in Protege. See
 and
 [[ObdalibPluginJDBC|JDBC Information]]
 
+====Protege does not show the Ontop tabs!====
+To see the tabs go to Windows-> tabs-> Ontop Mappings  and Ontop SPARQL.
+
+
 ==== What is the mapping syntax?====
 To learn the mapping language [page](https://github.com/ontop/ontop/wiki/ObdalibQuestMappinglanguage).
 To see how to produce [[MappingDesignTips| efficient mappings]] (under construction.)
