@@ -23,7 +23,7 @@ $ emacs ./obdalib-protege41/src/main/resources/plugin.xml
 $ mvn release:clean
 
 # Preparing the release will create the new tag in git and automatically push to github
-# When 100% sure, you can skip the test by "-Darguments="-DskipTests"
+# When 100% sure, you can skip the test by `-Darguments="-DskipTests"`
 $ mvn -DperformRelease=true release:prepare
 
 # stage the release
