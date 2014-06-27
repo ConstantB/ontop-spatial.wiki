@@ -83,6 +83,18 @@ You have to split it into two mappings, e.g.
 === OWL API ===
 *'''Implementation''' of most OWLReasoner methods is missing.
 
+*'''Symbol @''' When we pass a literal to the OWL API, if it finds an "\@" it will interpret it as a language tag. The OWL API says: 
+
+```
+"If the datatype is  rdf:PlainLiteral, and the lexical value contains
+a language tag then the language tag will   be parsed out of the lexical value. For example, "abc@en"^^rdf:PlainLiteral would be parsed into a lexical value  of 'abc' and a language tag of 'en'. "
+```
+
+Thus, if one expects such symbols in an object property the best solutions are:
+1) cast the object to string in the mapping
+2) replace the @ in the query with \u0040.
+
+
 === Quest ===
 *'''Case sensitivity:''' correct SQL queries in mappings may fail because Quest registers the name with a different case.
 *'''Mixed template construction:''' mapping a concept or related concepts that will be joined should have the same template pattern. Either the full URI is contained in a database column or it is constructed with the help of templates in the mappings. Mixing the two methods is not supported because upon equality, comparison or join, our unfolder recognizes the template (`<http://example.org/id>`), but not the value of columns (`<base_uri/id>`). 
