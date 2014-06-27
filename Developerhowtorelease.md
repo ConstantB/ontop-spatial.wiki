@@ -36,9 +36,13 @@ $ mvn release:perform
 $ ./build-release.sh 
 ```
 ### Test
+* Travis-CI
+* run ontop-test manually
+* run the protege plugin test
 
+### Update branches in Github
 
-### Merge the tag for the release to master and the release branch to develop
+Merge the tag for the release to master and the release branch to develop
 
 ```console
 $ git checkout master
