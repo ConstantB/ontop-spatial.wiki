@@ -63,5 +63,6 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.12] and [[ObdalibPlugi
 
 * [[ ObdalibPluginDebug | How to debug Protege plugin in Eclipse]]
 
+* [ https://github.com/ontop/ontop/releases  Previous Releases]
 
 {{TracNotice|{{PAGENAME}}}}
