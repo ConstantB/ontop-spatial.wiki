@@ -7,8 +7,7 @@ __TOC__
 *  Integration with a new R2RML API
 *  Less restrictive mode for JDBC driver validation
 *  Faster TBox reasoner implementation
-*  Optional "Replace" Statement in the SQL translation. When "Replace"
-is off the SQL performs much better.
+*  Optional "Replace" Statement in the SQL translation. When "Replace" is off the SQL performs much better.
 *  Several Bug Fixes:
 ** Issue with 'true' in Oracle
 ** Meta-mapping editing in Protege
