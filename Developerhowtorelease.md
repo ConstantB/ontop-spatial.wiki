@@ -47,7 +47,7 @@ $ ./build-release.sh
 * Stage the artifacts in sonatype
 https://oss.sonatype.org 
 
-### prepare for next development iteration
+### Prepare for next development iteration
 
 Update branches in Github:
 Merge the tag for the release to master and the release branch to develop
