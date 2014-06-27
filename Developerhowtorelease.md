@@ -8,7 +8,7 @@ $ git checkout -b release/v-number
 ```
 ### Update the version numbers
 
-Update `version.properties`, `plugin.xml` and `build-release.sh` as in [How to update Version number](/ontop/ontop/wiki/Developerhowtoupdateversion)
+Update `version.properties`, `plugin.xml` and `build-release.sh` as in [How to update Version number](/ontop/ontop/wiki/Developerhowtoupdateversion) to a SNAPSHOT version (e.g. 1.12.0-SNAPSHOT)
 
 ```console
 $ emacs ./build-release.sh
@@ -40,17 +40,6 @@ $ ./build-release.sh
 * run ontop-test manually
 * run the protege plugin test
 
-### Update branches in Github
-
-Merge the tag for the release to master and the release branch to develop
-
-```console
-$ git checkout master
-$ git merge v-number # tag
-$ git checkout develop
-$ git merge release/v-number #branch 
-```
-
 ### Upload the files
 
 * Upload the files to the Bolzano webDAV server
@@ -58,4 +47,17 @@ $ git merge release/v-number #branch
 * Stage the artifacts in sonatype
 https://oss.sonatype.org 
 
- 
+### prepare for next development iteration
+
+Update branches in Github:
+Merge the tag for the release to master and the release branch to develop
+
+```console
+$ git checkout master
+$ git merge v-number # tag
+
+$ git checkout develop
+$ git merge release/v-number #branch 
+```
+
+### Time for celebration!
