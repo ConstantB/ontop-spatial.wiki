@@ -17,13 +17,21 @@ Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_
 $ cd ontop
 $ mvn install -DskipTests
 ```
+
+Be sure to set the JAVA_HOME environment variable. For Mac:
+```console
+$ vim .bash_profile 
+Add this line:  export JAVA_HOME=$(/usr/libexec/java_home)
+$ source .bash_profile
+```
+
 * create the protege plugin
 ```console
 $ cd obdalib-protege41
 $ mvn bundle:bundle -DskipTests
 ```
 
-* copy the generate plugin into the Protege 
+* copy the generated plugin into the Protege 
 ```console
 $ cp target/it.unibz.inf.obda.p4plugin-1.11.0.jar ~/Downloads/Protege_4.3/plugins/
 ```
@@ -69,5 +77,4 @@ Now you can debug/run the protege plugin. If you see the following warning, simp
 You can set the breakpoint in Eclipse like in the following screen shot.
 
 [[attachments/ObdalibPluginDebug/screen5.png]]
-
 
