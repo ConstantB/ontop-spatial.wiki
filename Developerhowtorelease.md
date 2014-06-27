@@ -38,16 +38,18 @@ $ ./build-release.sh
 ### Test
 
 
-### Merge the tag for the release to master
+### Merge the tag for the release to master and the release branch to develop
 
 ```console
-$ git co master
+$ git checkout master
 $ git merge v-number
+$ git checkout develop
+$ git merge release/v-number
 ```
 
 ### Upload the files
 
-* Upload the files to the webDAV
+* Upload the files to the Bolzano webDAV server
 
 * Stage the artifacts in sonatype
 https://oss.sonatype.org 
