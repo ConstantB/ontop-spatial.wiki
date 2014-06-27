@@ -46,9 +46,9 @@ Merge the tag for the release to master and the release branch to develop
 
 ```console
 $ git checkout master
-$ git merge v-number
+$ git merge v-number # tag
 $ git checkout develop
-$ git merge release/v-number
+$ git merge release/v-number #branch 
 ```
 
 ### Upload the files
