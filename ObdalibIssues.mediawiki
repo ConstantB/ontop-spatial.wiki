@@ -3,7 +3,7 @@
 In the following we present in a categorized manner the remaining open issues the user has to be aware of:
 
 === RDF ===
-*'''Data types:''' at the moment we support only the following data types: integer, decimal, double, boolean, string, literal, dateTime.
+*'''Data types:''' at the moment we support only the following data types: integer, decimal, double, boolean, string, literal, dateTime. We do not support types in data properties given by the ontology (rdfs:range).
 *'''GRAPH''' is not supported yet.
 *'''DateTime''' with timezone presents a problem.
 
