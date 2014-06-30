@@ -2,7 +2,7 @@ __TOC__
 
 == Requirements ==
 
-* Java Runtime Environment version 1.6.x ('''JRE 1.6'''). Follow [http://www.java.com/en/download/manual.jsp these intructions] if you haven't installed Java yet.
+* Java Runtime Environment version 1.7.x ('''JRE 1.7'''). Follow [http://www.java.com/en/download/manual.jsp these intructions] if you haven't installed Java yet.
 * '''Protégé version 4.1 or 4.2'''. Follow [http://protegewiki.stanford.edu/wiki/Protege-OWL_4_FAQ#How_do_I_install_Protege-OWL.3F these instructions] to install Protégé in your machine. If you are new in Protégé we recommend to follow [http://protegewiki.stanford.edu/wiki/Protege4UserDocs#Protege-OWL_Editor this tutorial].
 * '''The JDBC Plugins for Protege'''. See bellow.
 
