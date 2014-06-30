@@ -18,7 +18,7 @@ If you choose this option you can skip to the JDBC Driver setup.
 #Copy the three JAR files (ontopPro, and 2 JDBC jars) into the '''plugins''' folder of your Protege installation?
 #Re-start protege (always use the run.sh or run.bat scripts).
 
-If everything went fine you should see a new menu called "OBDA" in Protege, as in the picture.
+If everything went fine you should see a new menu called "ontop" in Protege, as in the picture.
 
 [[attachments/ObdalibPluginMenu/obda-import-owl.png]]
 
