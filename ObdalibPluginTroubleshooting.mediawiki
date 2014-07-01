@@ -55,5 +55,9 @@ More information about [http://dev.mysql.com/doc/refman/5.5/en/cursor-restrictio
 In Windows 7 and Windows Vista it is necessary to '''start protege in Administrator mode''' otherwise sometimes you won't be able to save OBDA files. To do this, right click on the start script and do ''start with administrator privileges'' 
 
 
+==== Casing problems with SQL identifiers ====
+If you experience the following error message: "Error in identifying column name",
+it may be due to casing problems with the SQL identifiers used in your mappings.
+See [[Case-sensitivity-for-SQL-identifiers|this dedicated page]].
 
 {{TracNotice|{{PAGENAME}}}}
