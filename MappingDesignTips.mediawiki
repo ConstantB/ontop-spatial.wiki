@@ -1,6 +1,41 @@
+= Mapping, Ontology, and Query Design Tips =
 
-== Mapping Design Tips ==
 
+== Mapping  Design Tips ==
+
+* Keep the SQL simple:
+
+** Use the supported SQL language to avoid sub-quries: See [[ObdalibIssues#Databases_and_SQL | SQL Issues]]
+** High selectivity:
+** Do join over key attributes. If your database don't have them, add them manually. See [[ ManualKeys | this]]
+** Use tables with Primary and Foreign Key: 
+** Avoid redundant mappings
+** Use consistent naming: either use always full table name (e.g. schema.table) or always use the shortcut (e.g. table). Do not mix both.
+
+* Avoid several mappings for the same concept/property. Try to use UNION queries in a single mapping.
+* Use the same template for the same concept/property: The following scenario is discouraged:
+```
+ :Well-1-{x} rdf:type :A;   <-  SELECT x FROM sometable
+ :Well-2-{x} rdf:type :A;   <-  SELECT x FROM sometable2
+```
+
+* If you need data types, add them in the mapping and not in the ontology.
+
+* Try to build URIs from attributes that do not contain spaces or special characters such as @. In addition, turn off the  SQL_GENERATE_REPLACE feature.
+
+ 
+== Ontology Design Tips ==
+
+* Avoid declaring properties  domain and  range  unless you have good foreign keys on your tables.
+* Try to avoid long concept/properties hierarchies.
+* Try to avoid imports.
+
+
+== Query Design Tips ==
+
+* Be specific when writing the query. The more specific concepts and properties you use, the faster we will perform. 
+* Try to avoid OPTIONALS.  In the SQL translation,  OPTIONALS are translated into LEFTJOIN.
+* Try not to use variables in the property/class position.
 
 
 {{TracNotice|{{PAGENAME}}}}
