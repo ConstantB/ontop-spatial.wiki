@@ -67,7 +67,7 @@ Lastly create a class attribute by going again to the next tab "Data properties"
 
 Defining a data source using '''-ontopPro-''' works as follows:
 
-*Select the "OBDA Model" tab. 
+*Select the "ontop Mappings" tab. 
 *Go to "Datasource Manager" sub-tab and click on the "Create New..." button.
 *Type "HelloWorld" as the ID for the data source (any name will do).
 *Fill in the JDBC connection parameters according to our tutorial database configuration:
@@ -86,7 +86,7 @@ Defining a data source using '''-ontopPro-''' works as follows:
 
 Now we will define the mapping assertions that will tell the reasoner how the data in the data source relates to the classes and properties in the ontology. Creating mappings  using '''-ontopPro-''' works as follows:
 
-*Still inside the "OBDA Model" tab, go to the "Mappings Manager" sub-tab and select the data source we just defined.
+*Still inside the "ontop Mappings" tab, go to the "Mappings Manager" sub-tab and select the data source we just defined.
 *Click the "Create" button. This action will launch a new dialog window.
 *Type the following SQL query in the '''Source (SQL Query)''' field that returns all PID entries from table Person. You can check the returned date by clicking the "Test SQL Query" button (shortcut CTRL+T).
 <pre>
@@ -143,8 +143,8 @@ Now we can start Quest reasoner as follows:
 
 ==== Execution ====
 
-Go to "OBDA Query" tab and create a new query as follows:
-*In the "OBDA query editor" panel, click the "Attach Prefixes" button. This action will bring out a dialog box to add any relevant prefix definitions in the query. 
+Go to "ontop SPARQL" tab and create a new query as follows:
+*In the "ontop query editor" panel, click the "Attach Prefixes" button. This action will bring out a dialog box to add any relevant prefix definitions in the query. 
 *Select the <tt>:</tt> and the <tt>rdf</tt> prefix and click "Accept".
 *Type the query string as shown below and put it after the prefix definitions.
 <pre>
