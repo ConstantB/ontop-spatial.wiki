@@ -8,7 +8,7 @@ and this [[ MappingDesignTips | ones ]] too.
 
 == Ontop Benchmark's ==
 
-Check our new [ https://github.com/ontop/npd-benchmark | NPD Benchmark]!
+Check our new [ https://github.com/ontop/npd-benchmark  NPD Benchmark]!
 
 * [[ObdalibQuestBenchmarksBsbm | Berlin SPARQL benchmark]]
 * [[ObdalibQuestBenchmarksFishmark | Fishmark benchmark]]
