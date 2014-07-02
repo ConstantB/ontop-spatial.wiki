@@ -1,7 +1,12 @@
-
 __TOC__
 
-== Quest Benchmark's ==
+== Performance ==
+
+Improve your OBDA scenario by following this [[ObdalibQuestPerformanceTuning | recommendations]]
+and this [[ MappingDesignTips | ones ]] too.
+
+
+== Ontop Benchmark's ==
 
 <blockquote>'''
 '''Benchmarking'''. If you plan on benchmarking Quest for publication purposes, please contact the authors to ensure the system is setup in the best possible way. 
