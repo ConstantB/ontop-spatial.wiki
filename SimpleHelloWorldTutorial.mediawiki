@@ -92,9 +92,9 @@ Now we will define the mapping assertions that will tell the reasoner how the da
 <pre>
  :Person-{pid} a :Person .
 </pre>
-*Next, type the following SQL query in the '''Source (SQL Query)''' field that returns all PID entries from table Person. You can check the returned date by clicking the "Test SQL Query" button (shortcut CTRL+T).
+*Next, type the following SQL query in the '''Source (SQL Query)''' field that returns all PID entries from table Person. You can check the returned date by clicking the "Test SQL Query" button (shortcut CTRL+T). Please note that the casing of the query may change from one database engine to another. With H2, the query looks as follows:
 <pre>
-SELECT pid FROM person
+SELECT "pid" FROM "person"
 </pre>
 
 [[attachments/SimpleHelloWorldTutorial/new-mapping-dialog.png| 380px| margin-left=20)]]
@@ -107,14 +107,14 @@ Repeat the above steps to create two additional mappings. '''Note''' : The table
 
 <pre>
 
-select pid_1, pid_2 from says_hello
+select "pid_1", "pid_2" from "says_hello"
 </pre>
 
 <pre>
 :Person-{pid} :fullName {full_name} .
 </pre>
 <pre>
-select pid, full_name from person
+select "pid", "full_name" from "person"
 </pre>
 
 
