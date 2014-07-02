@@ -13,10 +13,10 @@ Check our new [ https://github.com/ontop/npd-benchmark | NPD Benchmark]!
 Benchmarks related to the '''Semantic Index''' can be found [https://babbage.inf.unibz.it/trac/obdapublic/wiki/Semanticindex here]. The semantic index is one of the main optimizations implemented in Quest for classic mode.
 
 
- * [[ObdalibQuestBenchmarksBsbm| Berlin SPARQL benchmark]]
- * [[ObdalibQuestBenchmarksFishmark| Fishmark benchmark]]
- * [[ObdalibQuestBenchmarksIMDB| IMDB benchmark]]
- * [[ObdalibQuestBenchmarksiLog| ILog benchmark]]
+  [[ObdalibQuestBenchmarksBsbm | Berlin SPARQL benchmark]]
+  [[ObdalibQuestBenchmarksFishmark | Fishmark benchmark]]
+  [[ObdalibQuestBenchmarksIMDB | IMDB benchmark]]
+  [[ObdalibQuestBenchmarksiLog | ILog benchmark]]
 
 
 
