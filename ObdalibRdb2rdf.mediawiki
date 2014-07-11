@@ -1,4 +1,3 @@
-
 == R2RML - The RDB2RDF Mapping Language ==
 
 __TOC__ 
@@ -67,10 +66,7 @@ However these features are easily implementable by modifying the SQL query durin
 Consider the folling fragment of a R2RML mapping:
 <pre>
      rr:logicalTable [rr:sqlQuery """
-{| border=1 class="simple"
-! "deptno") AS "deptId"
-|}
-
+       Select ('Department' || "deptno") AS "deptId"
             , "deptno"
             , "dname"
             , "loc"
