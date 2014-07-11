@@ -4,5 +4,6 @@ __TOC__
 * [http://lat.inf.tu-dresden.de/index-en.html TU Dresden - Chair of Automata Theory]: situation recognition for service management systems using OWL 2 reasoners
 * [http://modul.ac.at/departments/new-media-technology/ Modul University - New Media Technology]: RDB2RDF conversion of statistical tourism data using RDF Data Cube Vocabulary
 * [http://med.unsw.edu.au/ The University of New South Wales, Australia]: OBDA is utilized on research for Primary Health Care Informatics at Faculty of Medicine. 
+* [http://www.sts.tu-harburg.de/ Hamburg University of Technology (TUHH), Germany]: OBDA is used for continous queries on data streams. 
 = Industry =
 * [http://www.nuance.com/index.htm Nuance]: Developing a semi-automatic matching approach which recommends new and modified data-integration rules to the user. 
