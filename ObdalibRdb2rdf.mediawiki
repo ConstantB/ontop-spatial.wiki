@@ -220,9 +220,9 @@ The major difficulty in this translation is to mantain the uri template specifie
 The resulting mapping is: 
 <pre>
 m1: SELECT team_id, name, city FROM team → 
-    q($team_id, $name, $city) :- ex:Team(uri("http://example.com/soccer/team/",$team_id)), 
-                                              ex:has-name(uri("http://example.com/soccer/team/", $team_id),$name), 
-                                              ex:locatedIn(uri("http://example.com/soccer/team/",$team_id),$city)
+    q(team_id, name, city) :- ex:Team(uri("http://example.com/soccer/team/",team_id)), 
+                                              ex:has-name(uri("http://example.com/soccer/team/", team_id),name), 
+                                              ex:locatedIn(uri("http://example.com/soccer/team/",team_id),city)
 </pre>
 
 Translating the R2RML mapping for the player table is a little more complicated due to the join condition. In this case we need to completely change the SQL query so that we can perform the join expressed in the join condition. Therefore might need to change completely the SQL such that it takes into account the join. Furthermore we need to introduce the template expressed in this mapping as well as the template used in the team mapping. The other components can be translated as in the previous case.
@@ -230,9 +230,9 @@ The resulting Quest Mapping is:
 <pre>
 m2: SELECT team_id, player_id, name FROM team, player 
     WHERE team.team_id = player.team_id → 
-    q($team_id, $player_id, $name) :- ex:Team( uri("http://example.com/soccer/team/", $team_id)), 
-                                                               ex:name( uri("http://example.com/soccer/player/",$team_id), $name), 
-                                                               ex:playsFor( uri("http://example.com/soccer/player/", $player_id), uri("http://example.com/soccer/team/", $team_id))
+    q(team_id, player_id, name) :- ex:Team( uri("http://example.com/soccer/team/", team_id)), 
+                                                               ex:name( uri("http://example.com/soccer/player/",team_id), name), 
+                                                               ex:playsFor( uri("http://example.com/soccer/player/", player_id), uri("http://example.com/soccer/team/", team_id))
 </pre>
 
 === R2RML tools in -ontop- ===
