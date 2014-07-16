@@ -14,4 +14,11 @@ The keys are listed in a plain-text file. Each line describes a primary or forei
 COL1 is a key of TABLE1, while COL2 and COL3 are a combined foreign key referring to COL1 and COL2 of TABLE 2.
 
 ## Usage in the api
-The name of such a text file is given as input to the constructor of `UserConstraints`. The resulting object is passed to the method `setUserConstraints` of the QuestOWLFactory. And thats all.
+The name of such a text file is given as input to the constructor of `UserConstraints`. The resulting object is passed to the method `setUserConstraints` of the QuestOWLFactory. And thats all. 
+
+For example, assuming `factory` is an initialized object of type `QuestOWLFactory`:
+
+`UserConstraints userConstraints = new UserConstraints(<name of file
+containing user-supplied constraints>);`
+
+`factory.setUserConstraints(userConstraints);`
