@@ -6,6 +6,7 @@ Although these keys are not in the metadata of the database, these must of cours
 The keys are listed in a plain-text file. Each line describes a primary or foreign key. Lines describing a primary key starts with the table name, a colon, and then a comma-separated list of the columns in the key. The lines describing foreign keys start the same way as primary keys, and then after a colon, the target of the constraint is described in the same colon- and comma-separated way. An example:
 
 `TABLE1:COL1`
+
 `TABLE1:COL2,COL3:TABLE2:COL1:COL2`
 
 COL1 is a key of TABLE1, while COL2 and COL3 are a combined foreign key referring to COL1 and COL2 of TABLE 2.
