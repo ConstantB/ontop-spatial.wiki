@@ -2,8 +2,6 @@
 The parser used is [https://github.com/JSQLParser/JSqlParser JSQLParser] Version 0.9
 
 ===SQLParser efficiency===
-# Columns and tables should not be nominated with SQL keywords. Here [https://drupal.org/node/141051 a list of keywords]. Supported common keywords are cast, do, extract, first, following, last, materialized, nulls, partition, range, row, rows, siblings, value, xml.
-
 # Functions and constants are currently not supported by the parser.
 # We do not support subqueries. Except for simple subselect as 
 
@@ -22,3 +20,5 @@ We remove quotes present in the query, so it is not possible to distinguish betw
 SELECT "column", COLUMN FROM table
 </pre>
 if two columns have the same name at least one of them should use a different alias.
+
+Note: In the next release we will support REGEX in Oracle, MySQL, Protege and H2 see [[REGEX in SQL]].
