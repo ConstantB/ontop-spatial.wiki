@@ -21,4 +21,15 @@ SELECT "column", COLUMN FROM table
 </pre>
 if two columns have the same name at least one of them should use a different alias.
 
-Note: In the next release we will support REGEX in Oracle, MySQL, Protege and H2 see [[REGEX in SQL]].
+===Regular expressions===
+Note: In the next release we will support REGEX in Oracle, MySQL, PostgresSQL and H2.
+Regex in SQL is not standard. DB2 and MsSQL do not provide an operator for regular expression, while the other databases handle it differently.
+
+Our SQL parser will create a view for each uncommon operator.
+
+The supported operators for regular expressions are:
+* in MySQL '''REGEXP [BINARY]'''
+* in H2 and Postgres  '''~''',  '''~*''', '''!~''', '''!~*'''
+* in Oracle ''' REGEXP_LIKE '''
+
+See [[Regex SPARQL filter]] for more information on the behaviour of regex in the different databases. 
