@@ -24,3 +24,10 @@ For example, assuming `factory` is an initialized object of type `QuestOWLFactor
 containing user-supplied constraints>);`
 
 `factory.setUserConstraints(userConstraints);`
+
+For use with SeseameVirtualRepo, just pass the `UserConstraints` object as the last argument to the constructor, for example:
+
+`UserConstraints userConstraints = new UserConstraints(<name of file
+containing user-supplied constraints>);`
+
+`SesameVirtualRepo repo = new SesameVirtualRepo(repoName, owlfile, r2rmlFile, configFile, userConstraints);`
