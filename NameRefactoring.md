@@ -1,0 +1,3 @@
+# Proposals
+
+CQIE -> (Datalog)Rule
