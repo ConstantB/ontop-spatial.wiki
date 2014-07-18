@@ -6,7 +6,7 @@ Here we are collecting ideas about new names for Ontop 2.0.
 
 - [ ]  QuestDB (module, package, class) -> QuestRepository
 
-- [ ] MappingAnalyser -> Mapping2DatalogConverter (may be improved)
+- [x] MappingAnalyser -> Mapping2DatalogConverter (may be improved)
 
 - [ ] Predicate -> FunctionSymbol
 
