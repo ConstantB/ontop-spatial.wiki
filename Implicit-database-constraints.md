@@ -15,6 +15,10 @@ The keys are listed in a plain-text file. Each line describes a primary or forei
 
 COL1 is a key of TABLE1, while COL2 and COL3 are a combined foreign key referring to COL1 and COL2 of TABLE 2.
 
+
+## Usage in Protege
+When using the protege plugin, just provide the file above with the same prefix as the ontology, and suffix `db_prefs`. For example, if your ontology file is `ontology.owl`, put the constraints in the file `ontology.db_prefs` in the same folder.
+
 ## Usage in the owl-api
 The name of such a text file is given as input to the constructor of `UserConstraints`. The resulting object is passed to the method `setUserConstraints` of the QuestOWLFactory. And thats all. 
 
