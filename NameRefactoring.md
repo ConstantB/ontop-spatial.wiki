@@ -24,6 +24,10 @@ Here we are collecting ideas about new names for Ontop 2.0.
 
   - [x] getSubSelectList -> getSubSelects
 
+  - [x] setSelection(SelectionJSQL selection) -> setWhereClause(SelectionJSQL whereClause)
+
+ - [x] getSelection(SelectionJSQL selection) -> getWhereClause(SelectionJSQL whereClause)
+
 - [x] SQLQueryTranslator -> SQLQueryParser
 
   - [x] constructParser(String query, boolean generateViews) -> parse(query, deeply)
@@ -34,6 +38,14 @@ Here we are collecting ideas about new names for Ontop 2.0.
 
 - [x] SubSelectVisitor (getSubSelectList) -> getSubSelects
 
+- [x] SelectionVisitor -> WhereClauseVisitor
+
+  - [x] getSelection -> getWhereClause(Select selectQuery, SelectionJSQL whereClause)
+
+  - [x] setSelection -> setWhereClause(Select selectQuery, SelectionJSQL whereClause)
+
+
+  
 
 
 
