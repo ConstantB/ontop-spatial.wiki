@@ -11,7 +11,7 @@ select * from (select * from tb_books) as CHILD, (select * from tb_authors) as P
 
 These subqueries are necessaries to support R2RML mappings.
 They are simple because do not have joins or where conditions.
-* When a query is not supported a view is created.
+* When a query is not supported a view is created. 
 
 When a view is created the case of unquoted identifiers is changed based on the database used.
 
@@ -23,9 +23,9 @@ if two columns have the same name at least one of them should use a different al
 
 ===Regular expressions===
 Note: In the next release we will support REGEX in Oracle, MySQL, PostgresSQL and H2.
-Regex in SQL is not standard. DB2 and MsSQL do not provide an operator for regular expression, while the other databases handle it differently.
+Regex in SQL is not standard. DB2 and MsSQL do not provide an operator for regular expressions, while the other databases handle it differently.
 
-Our SQL parser will create a view for each uncommon operator.
+If the query contains an unknown regex operator, our SQL parser will create a view of the query.
 
 The supported operators for regular expressions are:
 * in MySQL '''REGEXP [BINARY]'''
