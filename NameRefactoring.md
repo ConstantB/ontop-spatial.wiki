@@ -6,3 +6,4 @@ CQIE -> (Datalog)Rule
 
 QuestDB (module, package, class) -> QuestRepository
 
+MappingAnalyser -> Mapping2DatalogConverter (may be improved)
