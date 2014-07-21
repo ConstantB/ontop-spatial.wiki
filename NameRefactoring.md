@@ -8,6 +8,8 @@ Here we are collecting ideas about new names for Ontop 2.0.
 
 - [x] MappingAnalyser -> Mapping2DatalogConverter (may be improved)
 
+   - [x] updateTerm(Term term, LookupTable lookupTable) -> renameVariables(Term term, LookupTable lookupTable)
+
 - [ ] Predicate -> FunctionSymbol
 
 - [ ] Function -> CompositeTerm
@@ -44,9 +46,11 @@ Here we are collecting ideas about new names for Ontop 2.0.
 
   - [x] setSelection -> setWhereClause(Select selectQuery, SelectionJSQL whereClause)
 
+- [x] LookupTable 
+
+  - [x] private variables: log -> var2NumMap and master -> num2CanonicalVarMap
 
   
-
 
 
 
