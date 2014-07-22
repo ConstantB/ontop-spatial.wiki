@@ -50,6 +50,11 @@ Here we are collecting ideas about new names for Ontop 2.0.
 
   - [x] private variables: log -> var2NumMap and master -> num2CanonicalVarMap
 
+- [x] MappingAnalyzerTest in quest-owlapi3 -> OBDA2DatalogTest
+
+- [x] MappingAnalyzerTest in obdalib-core -> Mapping2DatalogConverterTest
+
+- [x] removed MappingAnalyzerTest (-> Mapping2DatalogConverterTest ) in quest-test
   
 
 
