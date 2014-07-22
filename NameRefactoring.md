@@ -56,7 +56,7 @@ Here we are collecting ideas about new names for Ontop 2.0.
 
 - [x] removed MappingAnalyzerTest (-> Mapping2DatalogConverterTest ) in quest-test
   
-
+- [ ] Attribute -> Column (or add comments to show that they are equivalent)
 
 
 
