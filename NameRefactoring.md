@@ -34,6 +34,10 @@ Here we are collecting ideas about new names for Ontop 2.0.
 
   - [x] constructParser(String query, boolean generateViews) -> parse(query, deeply)
 
+  - [x] constructParserNoView(String query) -> parseShallowly(String query)
+
+  - [x] constructParser(String query) -> parseDeeply(String query)
+
 - [x] TablesNameVisitor -> TableNameVisitor
  
   - [x] getTableList -> getTables
@@ -57,7 +61,6 @@ Here we are collecting ideas about new names for Ontop 2.0.
 - [x] removed MappingAnalyzerTest (-> Mapping2DatalogConverterTest ) in quest-test
   
 - [ ] Attribute -> Column (or add comments to show that they are equivalent)
-
 
 
 
