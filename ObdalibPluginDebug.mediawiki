@@ -90,3 +90,7 @@ You can set the breakpoint in Eclipse like in the following screen shot.
 ** Add this line:  export JAVA_HOME=$(/usr/libexec/java_home)
 ** $ source .bash_profile
 ** close the console and open it again
+
+
+* Problem: Protege doesn't load ontop
+* Possible solution: Check that you there are no other ontop packages in the target directory when you build the package
