@@ -1,4 +1,6 @@
-# Run/Debug Protege Plugin from Eclipse
+__TOC__
+
+== Run/Debug Protege Plugin from Eclipse ==
 
 This page describe how to debug Protege Plugin of Ontop from Eclipse.
 
@@ -6,11 +8,11 @@ The version of Eclipse used in this document is Kepler.
 
 **If you just want to test the plugin (without debugging), you only need to follow the first two steps and run protege as usual.**
 
-## Download the protege bundle 
+== Download the protege bundle ==
 
 Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_id=11) and unzip it to e.g. `~/Downloads/Protege_4.3`
 
-## Build the protege plugin
+== Build the protege plugin==
 
 * cd to the directory of ontop and compile the ontop project
 ```console
@@ -40,7 +42,7 @@ $ cp target/it.unibz.inf.obda.p4plugin-1.11.0.jar ~/Downloads/Protege_4.3/plugin
 
 **Note that every time you modify the code, you need to recompile the ontop project and re-generate the plugin**
 
-## Config Eclipse 
+== Config Eclipse ==
 
 Create new run configuration in Eclipse, call it "run protege" or similar.
 
@@ -78,3 +80,13 @@ You can set the breakpoint in Eclipse like in the following screen shot.
 
 [[attachments/ObdalibPluginDebug/screen5.png]]
 
+
+== Troubleshooting ==
+
+* Problem: [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.1:compile (default-compile) on project ontop-obdalib-core: Fatal error compiling: invalid target release: 1.7 -> [Help 1]
+
+* Solution:
+** $ vim .bash_profile 
+** Add this line:  export JAVA_HOME=$(/usr/libexec/java_home)
+** $ source .bash_profile
+** close the console and open it again
