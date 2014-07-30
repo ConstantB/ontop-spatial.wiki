@@ -8,7 +8,7 @@ $ git checkout -b release/v-number
 ```
 ### Update the version numbers
 
-Update `version.properties`, `plugin.xml` and `build-release.sh` as in [How to update Version number](/ontop/ontop/wiki/Developerhowtoupdateversion)
+Update `version.properties`, `plugin.xml` and `build-release.sh` as in [How to update Version number](/ontop/ontop/wiki/Developerhowtoupdateversion) to a SNAPSHOT version (e.g. 1.12.0-SNAPSHOT)
 
 ```console
 $ emacs ./build-release.sh
@@ -22,7 +22,8 @@ $ emacs ./obdalib-protege41/src/main/resources/plugin.xml
 ```
 $ mvn release:clean
 
-# Preparing the release will create the new tag in git and automatically push to github 
+# Preparing the release will create the new tag in git and automatically push to github
+# When 100% sure, you can skip the test by `-Darguments="-DskipTests"`
 $ mvn -DperformRelease=true release:prepare
 
 # stage the release
@@ -35,12 +36,32 @@ $ mvn release:perform
 $ ./build-release.sh 
 ```
 ### Test
+* Travis-CI
+* run ontop-test manually
+* run the protege plugin test
 
-### Upload the files
+### Release
 
-* Upload the files to the webDAV
+* Upload the files to the Bolzano webDAV server
 
 * Stage the artifacts in sonatype
 https://oss.sonatype.org 
 
- 
+* Update the document of wiki and ontop website
+
+* Send release emails to several maillists
+
+### Prepare for next development iteration
+
+Update branches in Github:
+Merge the tag for the release to master and the release branch to develop
+
+```console
+$ git checkout master
+$ git merge v-number # tag
+
+$ git checkout develop
+$ git merge release/v-number #branch 
+```
+
+### Time for celebration!

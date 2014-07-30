@@ -2,14 +2,17 @@
 
 __TOC__
 
-=== ??? :: Version 1.12.0 ===
-* Integration of new Optique R2RML API
-* Improved TBox reasoner implemenation
-* Less restrict mode of JDBC driver validation
-* Support for empty entities checking
-* Bug Fixes:
+=== June 26, 2014 :: Version 1.12.0 ===
+*  Support for  finding empty concepts and properties
+*  Integration with a new R2RML API
+*  Less restrictive mode for JDBC driver validation
+*  Faster TBox reasoner implementation
+*  Optional "Replace" Statement in the SQL translation. When "Replace" is off the SQL performs much better.
+*  Several Bug Fixes:
 ** Issue with 'true' in Oracle
 ** Meta-mapping editing in Protege
+** Problem with regex in Oracle
+** Several issues with R2RML
 
 
 === February 19, 2014 :: Version 1.11.0 ===

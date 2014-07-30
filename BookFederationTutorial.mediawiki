@@ -66,7 +66,7 @@ You can perform data preview through your metadata models without creating VDBs.
 #Do a right-click and select <tt>Modeling > Preview Data</tt>.
 #Browse the "SQL Results View" tab to see the returned data.
 
-  [[attachments/BookFederationTutorial/teiid-record-preview.png| 520px)]]
+[[attachments/BookFederationTutorial/teiid-record-preview.png| 520px)]]
 
 ==== Troubleshooting ====
 
@@ -78,7 +78,7 @@ There might be a deployment issue when you try to preview data for other differe
 The <tt>BookStores</tt> database consists of 2 tables. This database has a relationship with the <tt>BookPublication</tt>. This section will show you how to integrate both databases into a single Virtual Database (VDB).
 
 ==== Step 1: Create Data Source ====
- 
+
 In order for a VDB to be executable, a Data Source (or, Connection Factory) needs to be deployed in the server instance.
 
 #Select "books.xmi" in "Model Explorer" tab.
@@ -87,7 +87,7 @@ In order for a VDB to be executable, a Data Source (or, Connection Factory) need
 #Select the "Connection Source" by selecting "Use Connection Profile Info" option and choose <tt>books</tt> in the drop menu. Select "Finish".
 #Repeat all the steps to setup the data source for "bookstores.xmi" model.
 
-  [[attachments/BookFederationTutorial/teiid-data-source.png| 400px)]]
+[[attachments/BookFederationTutorial/teiid-data-source.png| 400px)]]
 
 ==== Step 2: Create VDB ====
 
@@ -127,7 +127,8 @@ where tb_books.bk_code = tb_seller.bk_code and
 <li>Do a right-click inside the editor and select <tt>Execute All</tt>.</li>
 <li>Check the results in the "SQL Results" tab.</li>
 </ol>
-  [[attachments/BookFederationTutorial/teiid-query-result.png| 500px)]]
+
+[[attachments/BookFederationTutorial/teiid-query-result.png| 500px)]]
 
 -----
 === Working with Ontop ===

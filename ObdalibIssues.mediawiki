@@ -3,7 +3,7 @@
 In the following we present in a categorized manner the remaining open issues the user has to be aware of:
 
 === RDF ===
-*'''Data types:''' at the moment we support only the following data types: integer, decimal, double, boolean, string, literal, dateTime.
+*'''Data types:''' at the moment we support only the following data types: integer, decimal, double, boolean, string, literal, dateTime. We do not support types in data properties given by the ontology (rdfs:range).
 *'''GRAPH''' is not supported yet.
 *'''DateTime''' with timezone presents a problem.
 
@@ -61,6 +61,7 @@ This will sometimes not work, when SomeClass will have multiple mappings to reas
 *'''DISTINCT''': presents issues when selecting multiple datatypes (integer, double, decimal) into the same result. 
 *'''Expressions''' inside BOUND, isIRI, isURI, isBLANK, isLITERAL, STR are not supported.
 *'''Aggregates''': HAVING condition is not (yet) supported. Using aggregate functions over any data type will return DOUBLE as a result data type. 
+*'''REGEX''' is not supported by MsSQL and DB2, while the other databases handle it differently: see [[Regex SPARQL filter]] 
 
 === Mapping ===
 *'''BNODES''' are not supported in the mapping language.
@@ -83,9 +84,21 @@ You have to split it into two mappings, e.g.
 === OWL API ===
 *'''Implementation''' of most OWLReasoner methods is missing.
 
+*'''Symbol @''' When we pass a literal to the OWL API, if it finds an "\@" it will interpret it as a language tag. The OWL API says: 
+
+```
+"If the datatype is  rdf:PlainLiteral, and the lexical value contains
+a language tag then the language tag will   be parsed out of the lexical value. For example, "abc@en"^^rdf:PlainLiteral would be parsed into a lexical value  of 'abc' and a language tag of 'en'. "
+```
+
+Thus, if one expects such symbols in an object property the best solutions are:
+1) cast the object to string in the mapping
+2) replace the @ in the query with \u0040.
+
+
 === Quest ===
 *'''Case sensitivity:''' correct SQL queries in mappings may fail because Quest registers the name with a different case.
-*'''Mixed template construction:''' mapping a concept or related concepts that will be joined should have the same template pattern. Either the full URI is contained in a database column or it is constructed with the help of templates in the mappings. Mixing the two methods is not supported because upon equality, comparison or join, our unfolder recognizes the template (`<http://example.org/id>`), but not the value of columns (`<base_uri/id>`). 
+*'''Mixed template construction:''' mapping a concept or related concepts that will be joined should have the same template pattern. Either the full URI is contained in a database column or it is constructed with the help of templates in the mappings. Mixing the two methods is not supported because upon equality, comparison or join, our unfolder recognizes the template, but not the value of columns. 
 
 ```
 {db_value1_uri} = {db_value2_uri} -> SUPPORTED
@@ -103,7 +116,7 @@ http://example.org/{id1} = http://example.org/{id2} -> SUPPORTED
 *'''UNOPTIMIZED SQL OPERATORS/FUNCTIONS''': MIN/MAX, CASE, WHEN clause, NUMERIC FUNCTIONS, STRING FUNCTIONS, DATE FUNCTIONS, NESTED SELECTS, MATCHES, RIGHT/FULL/SELF/CARTESIAN JOIN, SUBJOIN, ALL, ANY, UNION, INTERSECT, MINUM and EXCEPT 
 *:Unoptimized sql operators will be transformed in view and generate a result.
 *'''UNSUPPORTED SQL OPERATORS''':  EXISTS, UNIQUE, TOP 
-*'''REGEX OPERATOR''' is not supported by MsSQL and DB2, while the other databases handle it differently: see [[Regex SPARQL filter]] 
+*'''REGEX OPERATOR''' is not supported by MsSQL and DB2, while the other databases handle it differently
 
 === R2RML mappings ===
 *no support for '''inverseExpression'''
@@ -114,6 +127,7 @@ http://example.org/{id1} = http://example.org/{id2} -> SUPPORTED
 *no support for '''graphMaps''' (hence context graphs)
 *duplicate rows from database get processed as '''duplicate statements'''
 *bnode naming is arbitrary 
+*datatype objects are returned as IRI and not as literal. For example we return <http://example.com/base/2011-01-04> instead of "2011-01-04T00:00:00.0"^^xsd:dateTime
 
 The current state of the W3C R2RML compliance tests could be seen [[W3C-R2RML-Compliance| here]]
 

@@ -67,7 +67,7 @@ Lastly create a class attribute by going again to the next tab "Data properties"
 
 Defining a data source using '''-ontopPro-''' works as follows:
 
-*Select the "OBDA Model" tab. 
+*Select the "ontop Mappings" tab. 
 *Go to "Datasource Manager" sub-tab and click on the "Create New..." button.
 *Type "HelloWorld" as the ID for the data source (any name will do).
 *Fill in the JDBC connection parameters according to our tutorial database configuration:
@@ -86,35 +86,37 @@ Defining a data source using '''-ontopPro-''' works as follows:
 
 Now we will define the mapping assertions that will tell the reasoner how the data in the data source relates to the classes and properties in the ontology. Creating mappings  using '''-ontopPro-''' works as follows:
 
-*Still inside the "OBDA Model" tab, go to the "Mappings Manager" sub-tab and select the data source we just defined.
+*Still inside the "ontop Mappings" tab, go to the "Mappings Manager" sub-tab and select the data source we just defined.
 *Click the "Create" button. This action will launch a new dialog window.
-*Type the following SQL query in the '''Source (SQL Query)''' field that returns all PID entries from table Person. You can check the returned date by clicking the "Test SQL Query" button (shortcut CTRL+T).
-<pre>
-SELECT pid FROM person
-</pre>
-*Next, type the following '''triple graph''' in the '''Target (Triple Template)''' field. The string indicates how to construct triples using the data returned by the SQL query. Notice the <tt>{pid}</tt> variable that refers to the <tt>pid</tt> column name in the previous SQL query.
+*Type the following '''triple graph''' in the '''Target (Triple Template)''' field. The string indicates how to construct triples using the data returned by the SQL query. Notice the <tt>{pid}</tt> variable that refers to the <tt>pid</tt> column name in the previous SQL query.
 <pre>
  :Person-{pid} a :Person .
+</pre>
+*Next, type the following SQL query in the '''Source (SQL Query)''' field that returns all PID entries from table Person. You can check the returned date by clicking the "Test SQL Query" button (shortcut CTRL+T). Please note that the casing of the query may change from one database engine to another. With H2, the query looks as follows:
+<pre>
+SELECT "pid" FROM "person"
 </pre>
 
 [[attachments/SimpleHelloWorldTutorial/new-mapping-dialog.png| 380px| margin-left=20)]]
 
 Repeat the above steps to create two additional mappings. '''Note''' : The table cells below indicate ''Source (SQL Query)'' --> ''Target (Triple Template)''
-<pre>
-select pid_1, pid_2 from says_hello
-</pre>
 
 <pre>
-
 :Person-{pid_1} :saysHello :Person-{pid_2} .
 </pre>
 
 <pre>
-select pid, full_name from person
+
+select "pid_1", "pid_2" from "says_hello"
 </pre>
+
 <pre>
 :Person-{pid} :fullName {full_name} .
 </pre>
+<pre>
+select "pid", "full_name" from "person"
+</pre>
+
 
 [[attachments/SimpleHelloWorldTutorial/mappings.png| 600px| margin-left=20)]]
 
@@ -143,8 +145,8 @@ Now we can start Quest reasoner as follows:
 
 ==== Execution ====
 
-Go to "OBDA Query" tab and create a new query as follows:
-*In the "OBDA query editor" panel, click the "Attach Prefixes" button. This action will bring out a dialog box to add any relevant prefix definitions in the query. 
+Go to "ontop SPARQL" tab and create a new query as follows:
+*In the "ontop query editor" panel, click the "Attach Prefixes" button. This action will bring out a dialog box to add any relevant prefix definitions in the query. 
 *Select the <tt>:</tt> and the <tt>rdf</tt> prefix and click "Accept".
 *Type the query string as shown below and put it after the prefix definitions.
 <pre>

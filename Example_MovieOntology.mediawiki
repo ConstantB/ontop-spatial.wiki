@@ -12,7 +12,7 @@ The IMDB Movie Ontology is a sample scenario of using controlled vocabulary to s
 * [/ontop/ontop/wiki/attachments/Example_MovieOntology/movieontology.obda movieontology.obda]: the mapping file
 * [/ontop/ontop/wiki/attachments/Example_MovieOntology/movieontology.q movieontology.q]: the query file
 * [http://obdavm.inf.unibz.it/mo/ the SQL script] to generate the '''full''' IMDB database (requires a postgres database)
-* [/ontop/ontop/wiki/attachments/Example_MovieOntology/imdbpg.sql]: the SQL script to generate the '''schema only/no data''' IMDB database (requires postgres, doesn't include any data, just tables). Use it if you don't have space to restore the full IMDB dataset.
+* [/ontop/ontop/wiki/attachments/Example_MovieOntology/imdbpg.sql imdbpg.sql]: the SQL script to generate the '''schema only/no data''' IMDB database (requires postgres, doesn't include any data, just tables). Use it if you don't have space to restore the full IMDB dataset.
 
 ==== About Movie Ontology ====
 

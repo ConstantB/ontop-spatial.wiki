@@ -1,4 +1,3 @@
-
 == R2RML - The RDB2RDF Mapping Language ==
 
 __TOC__ 
@@ -51,8 +50,8 @@ R2RML has a well defined RDF vocabulary that can be used for specifying an R2RML
 
 A term can have the following properties set:
 *'''rr:termtype''': a string indicating whether subject or object generated using the value from column name specified for rr:column should be an IRI reference, blank node, or (if object) a literal.
-*'''rr:datatype''': apecifies the datatype of the object component for the generated triple from a logical table row.
-*'''rr:language''': specified the language for the object component for the generated triple from a logical table row.
+*'''rr:datatype''': specifies the datatype of the object component for the generated triple from a logical table row.
+*'''rr:language''': specifies the language for the object component for the generated triple from a logical table row.
 
 [[attachments/ObdalibRdb2rdf/term-map.png| margin-left=20)]]
 
@@ -64,13 +63,10 @@ However these features are easily implementable by modifying the SQL query durin
 
 ==== Example of an rr:inverseExpression ====
 
-Consider the folling fragment of a R2RML mapping:
+Consider the following fragment of a R2RML mapping:
 <pre>
      rr:logicalTable [rr:sqlQuery """
-{| border=1 class="simple"
-! "deptno") AS "deptId"
-|}
-
+       Select ('Department' || "deptno") AS "deptId"
             , "deptno"
             , "dname"
             , "loc"
@@ -79,15 +75,15 @@ Consider the folling fragment of a R2RML mapping:
 
     rr:subjectMap [ rr:column "deptId"; rr:inverseExpression "{deptno} = substr({deptId},length('Department')+1)"];
 </pre>
-In this mapping the rr:inverseExpression states that the value of the colum deptno is equal to the fragment of the deptId value, which we get by applying the substr method. In oder word it shows how to undo the concatination done in the SQL query. This allows to directly compare the value of an RDF node to a given value by applying the inverseExpression to the value of the RDF node, instead of going through each value of the the involved colum, applying the template or string modifications to it and then compare it with the value of the RDF node. 
+In this mapping the rr:inverseExpression states that the value of the colum deptno is equal to the fragment of the deptId value, which we get by applying the substr method. In oder word it shows how to undo the concatenation done in the SQL query. This allows to directly compare the value of an RDF node to a given value by applying the inverseExpression to the value of the RDF node, instead of going through each value of the the involved column, applying the template or string modifications to it and then compare it with the value of the RDF node. 
 NOTE: -ontop-'s current version doesn't have support for inverse expression yet!
 
 ==== Notes ====
 *a triple map contains only one subject map.
-*a subject map does not contain necesarly a rr:class element
+*a subject map does not contain necessarily a rr:class element
 *object classes can also be defined outside and used as a variable inside the triple map.
-*a R2RML mapping does not necesarly contain the rr:SQLQuery element, it is enough if the rr:tableName is set. In this case the SQL query is implicitly given as "SELECT * FROM TABLENAME".
-*The W3C WG has not yet made a final commitment of which will be the primary language to produce R2RML mappings, however their favorit seems to be TURTLE.
+*a R2RML mapping does not necessarily contain the rr:SQLQuery element, it is enough if the rr:tableName is set. In this case the SQL query is implicitly given as "SELECT * FROM TABLENAME".
+*The W3C WG has not yet made a final commitment of which will be the primary language to produce R2RML mappings, however their favorite seems to be TURTLE.
 *By default R2RML will suppress triples when the subject, predicate, or object columns are NULL, if an application needs other handling for NULL values then a SQLQuery can be defined in the mapping to convert NULL values to some other application specific value 
 
 === Translating between R2RML and Quest Mappings ===
@@ -224,9 +220,9 @@ The major difficulty in this translation is to mantain the uri template specifie
 The resulting mapping is: 
 <pre>
 m1: SELECT team_id, name, city FROM team → 
-    q($team_id, $name, $city) :- ex:Team(uri("http://example.com/soccer/team/",$team_id)), 
-                                              ex:has-name(uri("http://example.com/soccer/team/", $team_id),$name), 
-                                              ex:locatedIn(uri("http://example.com/soccer/team/",$team_id),$city)
+    q(team_id, name, city) :- ex:Team(uri("http://example.com/soccer/team/",team_id)), 
+                                              ex:has-name(uri("http://example.com/soccer/team/", team_id),name), 
+                                              ex:locatedIn(uri("http://example.com/soccer/team/",team_id),city)
 </pre>
 
 Translating the R2RML mapping for the player table is a little more complicated due to the join condition. In this case we need to completely change the SQL query so that we can perform the join expressed in the join condition. Therefore might need to change completely the SQL such that it takes into account the join. Furthermore we need to introduce the template expressed in this mapping as well as the template used in the team mapping. The other components can be translated as in the previous case.
@@ -234,9 +230,9 @@ The resulting Quest Mapping is:
 <pre>
 m2: SELECT team_id, player_id, name FROM team, player 
     WHERE team.team_id = player.team_id → 
-    q($team_id, $player_id, $name) :- ex:Team( uri("http://example.com/soccer/team/", $team_id)), 
-                                                               ex:name( uri("http://example.com/soccer/player/",$team_id), $name), 
-                                                               ex:playsFor( uri("http://example.com/soccer/player/", $player_id), uri("http://example.com/soccer/team/", $team_id))
+    q(team_id, player_id, name) :- ex:Team( uri("http://example.com/soccer/team/", team_id)), 
+                                                               ex:name( uri("http://example.com/soccer/player/",team_id), name), 
+                                                               ex:playsFor( uri("http://example.com/soccer/player/", player_id), uri("http://example.com/soccer/team/", team_id))
 </pre>
 
 === R2RML tools in -ontop- ===
@@ -253,8 +249,8 @@ Exporting mappings from -ontoPro- takes all mappings of a specific data source a
 === Open issues ===
 
 * no support for inverseExpression
-* predicate cannot be uritemplate (column reference or template declaration)
-* object cannot be uritemplate (column reference or template declaration) when predicate is rdf:type
+* predicate cannot be uritemplate (column reference or template declaration) {it will be supported soon}
+* object cannot be uritemplate (column reference or template declaration) when predicate is rdf:type {it will be supported soon}
 * no support for bnode in Quest
 * no support for sqlversion
 * no support for graphMaps (hence context graphs)

@@ -6,6 +6,14 @@ You need to download and install the right driver in Protege. See
 and
 [[ObdalibPluginJDBC|JDBC Information]]
 
+====Protege does not show the Ontop tabs!====
+To see the tabs go to Windows-> tabs-> Ontop Mappings  and Ontop SPARQL.
+
+==== Casing problems with SQL identifiers ====
+If you experience the following error message: "Error in identifying column name",
+it may be due to casing problems with the SQL identifiers used in your mappings.
+See [[Case-sensitivity-for-SQL-identifiers|this dedicated page]].
+
 ==== What is the mapping syntax?====
 To learn the mapping language [page](https://github.com/ontop/ontop/wiki/ObdalibQuestMappinglanguage).
 To see how to produce [[MappingDesignTips| efficient mappings]] (under construction.)
