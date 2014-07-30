@@ -46,6 +46,7 @@ c. SELECT ...
       ORDER BY (?o1 + ?o2)
 </pre>
 </ol>
+*'''ORDER BY''' require its variables to be also present in the projection part (SELECT ?var1 ?var2 ...).
 *'''FILTER(!BOUND)''': does not work in some cases, when reasoning is involved and there are multiple mappings for the left side of Left Join table. Example:
 <ol>
 <pre>
