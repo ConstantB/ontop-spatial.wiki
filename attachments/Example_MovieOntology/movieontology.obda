@@ -14,247 +14,11 @@ quest:		http://obda.org/quest#
 dbpedia:		http://dbpedia.org/ontology/
 owl2xml:		http://www.w3.org/2006/12/owl2-xml#
 
-[ClassDeclaration] @collection [[
-dbpedia:Asteroid, dbpedia:Priest, <http://schema.org/WebPage>, <http://dbpedia.org/datatype/squareMetre>, dbpedia:Olympics, <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>, <http://schema.org/Restaurant>, <http://dbpedia.org/datatype/cubicCentimetre>, dbpedia:Senator, dbpedia:SoccerLeague
-dbpedia:Broadcaster, dbpedia:Model, dbpedia:NationalCollegiateAthleticAssociationAthlete, dbpedia:NascarDriver, <http://schema.org/City>, dbpedia:Nerve, dbpedia:Musical, dbpedia:Cricketer, dbpedia:Criminal, owl:Thing
-dbpedia:Celebrity, dbpedia:Theatre, <http://dbpedia.org/datatype/second>, <http://schema.org/MusicRecording>, <http://dbpedia.org/datatype/kilometrePerSecond>, <http://dbpedia.org/datatype/megabyte>, dbpedia:Surname, dbpedia:GivenName, dbpedia:Saint, <http://dbpedia.org/datatype/fuelType>
-<http://schema.org/Book>, dbpedia:Non-ProfitOrganisation, dbpedia:Drug, dbpedia:Album, dbpedia:Species, dbpedia:RecordLabel, dbpedia:VicePresident, <http://schema.org/Museum>, dbpedia:MixedMartialArtsLeague, dbpedia:AustralianRulesFootballPlayer
-dbpedia:HistoricBuilding, <http://dbpedia.org/datatype/cubicMetrePerSecond>, dbpedia:PoloLeague, dbpedia:Election, dbpedia:Arena, dbpedia:RadioStation, dbpedia:Event, <http://schema.org/TVEpisode>, <http://schema.org/Product>, dbpedia:GovernmentAgency
-<http://schema.org/Event>, dbpedia:Lymph, dbpedia:LacrosseLeague, <http://dbpedia.org/datatype/valvetrain>, dbpedia:Activity, dbpedia:TennisPlayer, <http://dbpedia.org/datatype/engineConfiguration>, dbpedia:ChristianBishop, dbpedia:Company, <http://schema.org/Mountain>
-dbpedia:BodyOfWater, dbpedia:BasketballLeague, dbpedia:Road, dbpedia:MusicalArtist, dbpedia:Judge, <http://schema.org/MusicAlbum>, <http://schema.org/StadiumOrArena>, dbpedia:WrittenWork, dbpedia:Instrument, dbpedia:Single
-dbpedia:VoiceActor, <http://dbpedia.org/datatype/newtonMetre>, dbpedia:Locomotive, <http://dbpedia.org/datatype/inhabitantsPerSquareKilometre>, dbpedia:GreenAlga, dbpedia:EthnicGroup, dbpedia:Settlement, dbpedia:InlineHockeyLeague, dbpedia:GridironFootballPlayer, dbpedia:TennisLeague
-dbpedia:Legislature, dbpedia:CollegeCoach, dbpedia:TelevisionStation, <http://dbpedia.org/datatype/metre>, dbpedia:ComicsCreator, <http://schema.org/Place>, dbpedia:Brain, dbpedia:Archaea, dbpedia:LaunchPad, dbpedia:YearInSpaceflight
-dbpedia:Convention, dbpedia:BaseballPlayer, dbpedia:PolishKing, dbpedia:Stadium, <http://dbpedia.org/datatype/gramPerKilometre>, dbpedia:Game, dbpedia:SiteOfSpecialScientificInterest, <http://schema.org/CreativeWork>, dbpedia:Monument, dbpedia:Language
-<http://schema.org/Movie>, dbpedia:SupremeCourtOfTheUnitedStatesCase, dbpedia:Valley, dbpedia:MilitaryConflict, dbpedia:Beverage, dbpedia:ComicsCharacter, dbpedia:AdministrativeRegion, dbpedia:GrandPrix, dbpedia:SoftballLeague, dbpedia:GolfLeague
-dbpedia:Atoll, dbpedia:ResearchProject, dbpedia:Village, dbpedia:Reptile, dbpedia:Town, dbpedia:MemberOfParliament, dbpedia:Cardinal, dbpedia:VideogamesLeague, dbpedia:EurovisionSongContestEntry, <http://schema.org/SkiResort>
-dbpedia:SportsTeam, <http://schema.org/Person>, dbpedia:Painting, dbpedia:GaelicGamesPlayer, dbpedia:Airport, dbpedia:Software, dbpedia:MartialArtist, dbpedia:PokerPlayer, dbpedia:Boxer, dbpedia:Monarch
-dbpedia:SpaceShuttle, dbpedia:Tunnel, dbpedia:Insect, dbpedia:CricketLeague, <http://schema.org/CollegeOrUniversity>, dbpedia:PrimeMinister, dbpedia:University, dbpedia:Award, dbpedia:SkiArea, dbpedia:College
-dbpedia:Hotel, dbpedia:Cyclist, <http://dbpedia.org/datatype/kilometre>, <http://schema.org/SportsTeam>, dbpedia:Arachnid, <http://xmlns.com/foaf/0.1/Person>, dbpedia:Holiday, dbpedia:Country, dbpedia:CanadianFootballLeague, dbpedia:TelevisionEpisode
-dbpedia:Website, dbpedia:River, dbpedia:Work, dbpedia:PowerStation, dbpedia:FictionalCharacter, dbpedia:AmericanFootballLeague, dbpedia:Park, dbpedia:Food, dbpedia:MixedMartialArtsEvent, dbpedia:Deputy
-<http://schema.org/RiverBodyOfWater>, dbpedia:SportsLeague, dbpedia:BadmintonPlayer, dbpedia:SportsEvent, <http://dbpedia.org/datatype/cubicMetre>, <http://schema.org/LakeBodyOfWater>, <http://schema.org/ShoppingCenter>, <http://schema.org/Airport>, <http://schema.org/Festival>, dbpedia:CyclingLeague
-dbpedia:Planet, dbpedia:AcademicJournal, dbpedia:Eukaryote, dbpedia:Lighthouse, dbpedia:WorldHeritageSite, dbpedia:GeopoliticalOrganisation, dbpedia:FilmFestival, dbpedia:PoliticalParty, dbpedia:SoccerPlayer, dbpedia:VicePrimeMinister
-dbpedia:HistoricPlace, dbpedia:IceHockeyLeague, dbpedia:Bacteria, dbpedia:Pope, dbpedia:Cycad, <http://dbpedia.org/datatype/cubicKilometre>, dbpedia:HockeyTeam, dbpedia:OlympicResult, dbpedia:Ginkgo, dbpedia:Place
-dbpedia:Astronaut, dbpedia:WaterwayTunnel, dbpedia:Person, dbpedia:Writer, dbpedia:Fungus, dbpedia:Mollusca, <http://schema.org/Library>, <http://schema.org/Country>, dbpedia:ProgrammingLanguage, <http://schema.org/Hotel>
-dbpedia:FootballMatch, dbpedia:Bridge, dbpedia:ChessPlayer, dbpedia:Race, dbpedia:NaturalPlace, dbpedia:Mountain, dbpedia:Aircraft, dbpedia:Cleric, dbpedia:Governor, dbpedia:AutoRacingLeague
-dbpedia:Rocket, dbpedia:SnookerWorldRanking, dbpedia:RailwayLine, dbpedia:Architect, dbpedia:WrestlingEvent, dbpedia:Fern, dbpedia:ClubMoss, dbpedia:AustralianFootballLeague, dbpedia:SpaceStation, dbpedia:Crustacean
-dbpedia:RadioControlledRacingLeague, dbpedia:BaseballLeague, dbpedia:EducationalInstitution, dbpedia:Stream, <http://dbpedia.org/datatype/day>, dbpedia:WomensTennisAssociationTournament, dbpedia:ShoppingMall, dbpedia:Weapon, dbpedia:FloweringPlant, dbpedia:ChemicalElement
-dbpedia:Continent, dbpedia:BritishRoyalty, dbpedia:Device, dbpedia:MilitaryUnit, dbpedia:Newspaper, dbpedia:Amphibian, dbpedia:MusicFestival, dbpedia:Fish, dbpedia:Congressman, dbpedia:Skyscraper
-<http://dbpedia.org/datatype/squareKilometre>, dbpedia:Station, <http://schema.org/TelevisionStation>, <http://dbpedia.org/datatype/kilogram>, dbpedia:Scientist, dbpedia:FormulaOneRacer, dbpedia:Organisation, dbpedia:City, dbpedia:LunarCrater, dbpedia:MountainRange
-dbpedia:PaintballLeague, dbpedia:Chancellor, <http://dbpedia.org/datatype/centimetre>, <http://schema.org/School>, dbpedia:Royalty, dbpedia:RoadJunction, dbpedia:Colour, dbpedia:RugbyLeague, dbpedia:Bone, dbpedia:Project
-dbpedia:LegalCase, dbpedia:Magazine, dbpedia:CurlingLeague, dbpedia:Mammal, dbpedia:Museum, dbpedia:SpaceMission, <http://schema.org/Organization>, dbpedia:PublicTransitSystem, dbpedia:Book, dbpedia:President
-<http://dbpedia.org/datatype/minute>, dbpedia:Politician, dbpedia:Lake, <http://schema.org/SportsEvent>, dbpedia:RailwayTunnel, dbpedia:MeanOfTransportation, dbpedia:BasketballTeam, dbpedia:SpeedwayTeam, dbpedia:Plant, dbpedia:Airline
-dbpedia:RugbyPlayer, dbpedia:ArchitecturalStructure, dbpedia:SnookerChamp, dbpedia:PlayboyPlaymate, dbpedia:Mayor, dbpedia:MusicGenre, dbpedia:Wrestler, dbpedia:Spacecraft, dbpedia:ChemicalSubstance, dbpedia:ChemicalCompound
-dbpedia:TradeUnion, dbpedia:MusicalWork, dbpedia:AnatomicalStructure, dbpedia:VideoGame, dbpedia:AmericanFootballTeam, dbpedia:VolleyballLeague, dbpedia:Sculpture, dbpedia:Cave, <http://schema.org/Park>, dbpedia:School
-dbpedia:RoadTunnel, <http://dbpedia.org/datatype/millimetre>, dbpedia:Vein, dbpedia:SnookerPlayer, dbpedia:Gene, dbpedia:Infrastructure, <http://schema.org/RadioStation>, dbpedia:WineRegion, dbpedia:Sport, dbpedia:Currency
-dbpedia:Artery, dbpedia:RouteOfTransportation, dbpedia:Sales, dbpedia:MilitaryPerson, <http://schema.org/MusicGroup>, dbpedia:bibo:Book, dbpedia:Comedian, <http://schema.org/LandmarksOrHistoricalBuildings>, dbpedia:PeriodicalLiterature, dbpedia:Moss
-dbpedia:AmericanFootballPlayer, <http://schema.org/Canal>, dbpedia:Hospital, <http://schema.org/Hospital>, <http://dbpedia.org/datatype/hour>, <http://schema.org/Sculpture>, dbpedia:Film, dbpedia:Artist, dbpedia:SpeedwayLeague, dbpedia:IceHockeyPlayer
-dbpedia:FieldHockeyLeague, dbpedia:AdultActor, dbpedia:Protein, dbpedia:VolleyballPlayer, dbpedia:Bird, dbpedia:Ideology, dbpedia:PersonFunction, dbpedia:HandballLeague, dbpedia:AutomobileEngine, dbpedia:Gnetophytes
-dbpedia:Journalist, <http://dbpedia.org/datatype/kelvin>, dbpedia:Song, dbpedia:Ambassador, dbpedia:Automobile, dbpedia:ProtectedArea, dbpedia:BowlingLeague, dbpedia:Ship, <http://schema.org/EducationalOrganization>, dbpedia:Building
-dbpedia:Disease, dbpedia:Band, <http://schema.org/Continent>, dbpedia:Database, dbpedia:GolfPlayer, dbpedia:Canal, dbpedia:BiologicalDatabase, dbpedia:Conifer, dbpedia:Athlete, dbpedia:CanadianFootballTeam
-dbpedia:Grape, dbpedia:PopulatedPlace, <http://schema.org/BodyOfWater>, <http://dbpedia.org/datatype/kilometrePerHour>, dbpedia:LawFirm, dbpedia:Muscle, dbpedia:Restaurant, <http://schema.org/Language>, <http://dbpedia.org/datatype/kilogramPerCubicMetre>, dbpedia:FigureSkater
-dbpedia:SoccerClub, dbpedia:Name, dbpedia:MotorcycleRacingLeague, dbpedia:CanadianFootballPlayer, dbpedia:SoccerManager, <http://dbpedia.org/datatype/litre>, dbpedia:Philosopher, dbpedia:TelevisionShow, dbpedia:OfficeHolder, dbpedia:Animal
-dbpedia:Library, dbpedia:Lieutenant, dbpedia:Island, dbpedia:BroadcastNetwork, <http://dbpedia.org/datatype/kilowatt>, <http://schema.org/GovernmentOrganization>, dbpedia:Embryology, dbpedia:Actor, dbpedia:BoxingLeague, dbpedia:Play
-dbpedia:BasketballPlayer, <http://schema.org/Painting>, dbpedia:GovernmentType, dbpedia:MountainPass, mo:Micronesia, mo:Documentarial_Information, mo:Eastern_Asia, mo:Award, mo:Producer, mo:Western_Asia
-mo:Central_Asia, mo:Polynesia, page:Film_Director, mo:Imaginational_Entertainment, mo:Africa, mo:Australia_and_New_Zealand, mo:South_America, mo:Kids, mo:Sound_Mix, mo:Brute_Action
-mo:Fun, :Colorinfo, mo:Middle_Africa, mo:Thrilling, mo:America, mo:Intelectual_Entertainment, mo:Heavy_Sensible, mo:Old_Action, mo:Territory, mo:Presentation
-mo:Eastern_Europe, mo:Northern_America, :Actress, mo:Southeastern_Asia, mo:LatinAmerica, mo:Fast-Info, mo:Sensible_Thrilling, mo:Info-TV, mo:Special-Info, mo:Love
-mo:Western_Africa, mo:Online_retailer, mo:Musical_Entertainment, mo:Eastern_Africa, mo:Production_Company, mo:Historical_Information, mo:Southern_Europe, mo:Northern_Europe, mo:Southern_Asia, mo:SciFi_and_Fantasy
-mo:Logical_Thrilling, mo:Porn, mo:TV-Entertainment, mo:SocialActive, mo:Editor, mo:Oceania, dbpedia:Musical_Artist, mo:Europe, mo:Central_America, :Consumable_Product
-mo:Caribbean, mo:Certification, mo:Information, page:Place, mo:Northern_Africa, mo:TVSeries, mo:Melanesia, mo:Asia, mo:Entertaining_Information, mo:Genre
-mo:Sensible, mo:Entertainment, mo:Actionreach, mo:Colorinfo, mo:Western_Europe, mo:Southern_Africa, mo:Costume_Designer, mo:Experience, mo:Movie
-]]
-
-[ObjectPropertyDeclaration] @collection [[
-dbpedia:Spacecraft/dryCargo, dbpedia:capitalPosition, dbpedia:laurenceOlivierAward, dbpedia:Astronaut/timeInSpace, dbpedia:lowestPlace, dbpedia:mouthPlace, dbpedia:capitalRegion, dbpedia:leaderFunction, dbpedia:riverMouth, dbpedia:saint
-dbpedia:targetSpaceStation, dbpedia:lessPopulousCountry, dbpedia:district, dbpedia:notableCommander, dbpedia:canonizedPlace, dbpedia:governmentPosition, dbpedia:countryWithFirstSatelliteLaunched, dbpedia:metropolitanBorough, dbpedia:prospectTeam, dbpedia:biome
-dbpedia:generalManager, dbpedia:alumni, dbpedia:endingTheme, dbpedia:AutomobileEngine/cylinderBore, dbpedia:academicAdvisor, dbpedia:sourceConfluenceCountry, dbpedia:nationalTeam, dbpedia:winsAtChampionships, dbpedia:goldenRaspberryAward, dbpedia:commune
-dbpedia:fuelType, dbpedia:Weapon/width, dbpedia:architectualBureau, dbpedia:hometown, dbpedia:SpaceShuttle/distance, dbpedia:Rocket/lowerEarthOrbitPayload, dbpedia:building, dbpedia:alliance, dbpedia:formerHighschool, dbpedia:notableStudent
-dbpedia:predecessor, dbpedia:sportCountry, dbpedia:formerChoreographer, dbpedia:patron, dbpedia:assembly, dbpedia:field, dbpedia:majorIsland, dbpedia:owningOrganisation, dbpedia:trainer, dbpedia:resolution
-dbpedia:AutomobileEngine/co2Emission, dbpedia:principalArea, dbpedia:sourceConfluenceRegion, dbpedia:openingTheme, dbpedia:congressionalDistrict, dbpedia:formerPartner, dbpedia:affiliation, dbpedia:occupation, dbpedia:hasJunctionWith, dbpedia:railwayRollingStock
-dbpedia:meetingRoad, dbpedia:MeanOfTransportation/height, dbpedia:custodian, dbpedia:nobelLaureates, dbpedia:largestCity, dbpedia:relative, dbpedia:olympicOathSwornByAthlete, dbpedia:SpaceMission/stationVisitDuration, dbpedia:SpaceMission/mass, dbpedia:superintendent
-dbpedia:map, dbpedia:aircraftRecon, dbpedia:crew, dbpedia:associationOfLocalGovernment, dbpedia:mountainRange, dbpedia:winsAtProTournaments, dbpedia:arielAward, dbpedia:colour, dbpedia:jurisdiction, dbpedia:presenter
-dbpedia:Canal/maximumBoatLength, dbpedia:birthPlace, dbpedia:engineType, dbpedia:administrator, dbpedia:officialOpenedBy, dbpedia:largestSettlement, dbpedia:AutomobileEngine/displacement, dbpedia:supplies, dbpedia:maidenFlightRocket, dbpedia:aircraftAttack
-dbpedia:operatingSystem, dbpedia:aircraftInterceptor, dbpedia:Planet/mass, dbpedia:servingRailwayLine, dbpedia:uRN, dbpedia:homeStadium, dbpedia:canton, dbpedia:type, dbpedia:Spacecraft/dockedTime, dbpedia:language
-dbpedia:currency, dbpedia:almaMater, dbpedia:waterwayThroughTunnel, dbpedia:winsAtSenEuro, dbpedia:restingPlacePosition, dbpedia:firstRace, dbpedia:grades, dbpedia:AutomobileEngine/torqueOutput, dbpedia:opponent, dbpedia:aircraftHelicopterUtility
-dbpedia:Lake/areaOfCatchment, dbpedia:deathCause, dbpedia:executiveHeadteacher, dbpedia:viceChancellor, dbpedia:kingdom, dbpedia:committeeInLegislature, dbpedia:landingVehicle, dbpedia:vicePrincipalLabel, dbpedia:governorGeneral, dbpedia:poleDriverTeam
-dbpedia:Spacecraft/port1DockedTime, dbpedia:product, dbpedia:typeOfElectrification, dbpedia:climate, dbpedia:managerClub, dbpedia:citizenship, dbpedia:spurType, dbpedia:primeMinister, dbpedia:statisticLabel, dbpedia:Planet/orbitalPeriod
-dbpedia:firstAscentPerson, dbpedia:department, dbpedia:parentOrganisation, dbpedia:school, dbpedia:coProducer, dbpedia:philosophicalSchool, dbpedia:company, dbpedia:highestPosition, dbpedia:executiveProducer, dbpedia:photographer
-dbpedia:battle, dbpedia:computingMedia, dbpedia:currentPartner, dbpedia:twinCity, dbpedia:peabodyAward, dbpedia:premierePlace, dbpedia:governmentCountry, dbpedia:place, dbpedia:stateDelegate, dbpedia:notableWork
-dbpedia:equipment, dbpedia:board, dbpedia:astrologicalSign, dbpedia:dean, dbpedia:inflow, dbpedia:locatedInArea, dbpedia:basedOn, dbpedia:capitalMountain, dbpedia:closingFilm, dbpedia:memberOfParliament
-dbpedia:isPartOf, dbpedia:formerCoach, dbpedia:firstDriverCountry, dbpedia:religiousHeadLabel, dbpedia:homeport, dbpedia:SpaceMission/lunarSampleMass, dbpedia:religiousHead, dbpedia:team, dbpedia:pastMember, dbpedia:previousEvent
-dbpedia:neighboringMunicipality, dbpedia:subsequentInfrastructure, dbpedia:engine, dbpedia:sisterNewspaper, dbpedia:contractor, dbpedia:governmentType, dbpedia:format, dbpedia:SpaceMission/distanceTraveled, dbpedia:architect, dbpedia:Drug/meltingPoint
-dbpedia:firstDriver, dbpedia:species, dbpedia:languageRegulator, dbpedia:aircraftHelicopterAttack, dbpedia:filmFareAward, dbpedia:pictureFormat, dbpedia:AutomobileEngine/length, dbpedia:launchPad, dbpedia:aircraftBomber, dbpedia:developer
-dbpedia:architecturalStyle, dbpedia:chairLabel, dbpedia:domain, dbpedia:nationalOlympicCommittee, dbpedia:smallestCountry, dbpedia:gender, dbpedia:publisher, dbpedia:award, dbpedia:relation, dbpedia:borough
-dbpedia:city, dbpedia:managementPosition, dbpedia:complexion, dbpedia:film, dbpedia:residence, dbpedia:Spacecraft/cargoFuel, dbpedia:stylisticOrigin, dbpedia:chancellor, dbpedia:usedInWar, dbpedia:university
-dbpedia:mouthCountry, dbpedia:chaplain, dbpedia:poorestCountry, dbpedia:league, dbpedia:mergedIntoParty, dbpedia:Spacecraft/apoapsis, dbpedia:territory, dbpedia:Spacecraft/cargoWater, dbpedia:terytCode, dbpedia:valvetrain
-dbpedia:militaryUnit, dbpedia:taoiseach, dbpedia:nonFictionSubject, dbpedia:rocket, dbpedia:winsAtKLPGA, dbpedia:winsAtAlpg, dbpedia:genus, dbpedia:fastestDriverCountry, dbpedia:honours, dbpedia:source
-dbpedia:doctoralStudent, dbpedia:county, dbpedia:officerInCharge, dbpedia:populationPlace, dbpedia:actingHeadteacher, dbpedia:Planet/density, dbpedia:lowestState, dbpedia:sourceMountain, dbpedia:ingredient, dbpedia:blockAlloy
-dbpedia:denomination, dbpedia:voice, dbpedia:flagBearer, dbpedia:rebuilder, dbpedia:aircraftFighter, dbpedia:discoverer, dbpedia:voiceType, dbpedia:whaDraftTeam, dbpedia:fuel, dbpedia:subsequentWork
-dbpedia:countryWithFirstAstronaut, dbpedia:AutomobileEngine/powerOutput, dbpedia:leader, dbpedia:municipality, dbpedia:SpaceMission/stationEvaDuration, dbpedia:director, dbpedia:show, dbpedia:event, dbpedia:ChemicalSubstance/meltingPoint, dbpedia:bodyStyle
-dbpedia:operator, dbpedia:narrator, dbpedia:rocketFunction, dbpedia:innervates, dbpedia:sourcePosition, dbpedia:relatedMeanOfTransportation, dbpedia:capitalDistrict, dbpedia:splitFromParty, dbpedia:chiefEditor, dbpedia:launchSite
-dbpedia:Software/fileSize, dbpedia:coachedTeam, dbpedia:nationality, dbpedia:guest, dbpedia:doctoralAdvisor, dbpedia:firstDriverTeam, dbpedia:politicalPartyOfLeader, dbpedia:lastLaunchRocket, dbpedia:ground, dbpedia:manufacturer
-dbpedia:GeopoliticalOrganisation/areaMetro, dbpedia:sourceConfluence, dbpedia:nextMission, dbpedia:AutomobileEngine/topSpeed, dbpedia:routeStart, dbpedia:gameEngine, dbpedia:arrondissement, dbpedia:locationCountry, dbpedia:recordLabel, dbpedia:schoolBoard
-dbpedia:artist, dbpedia:veneratedIn, dbpedia:routeStartLocation, dbpedia:Weapon/length, dbpedia:naacpImageAward, dbpedia:AutomobileEngine/acceleration, dbpedia:mouthMountain, dbpedia:baftaAward, dbpedia:choreographer, dbpedia:Planet/periapsis
-dbpedia:patent, dbpedia:associate, dbpedia:PopulatedPlace/populationUrbanDensity, dbpedia:dfE, dbpedia:formerTeam, dbpedia:schoolPatron, dbpedia:nerve, dbpedia:firstLeader, dbpedia:LunarCrater/diameter, dbpedia:countySeat
-dbpedia:numberOfClassrooms, dbpedia:mouthPosition, dbpedia:politicGovernmentDepartment, dbpedia:clubsRecordGoalscorer, dbpedia:lieutenant, dbpedia:derivative, dbpedia:service, dbpedia:chairman, dbpedia:Canal/maximumBoatBeam, dbpedia:usingCountry
-dbpedia:automobilePlatform, dbpedia:artery, dbpedia:isoCodeRegion, dbpedia:instrument, dbpedia:winsAtPGA, dbpedia:rival, dbpedia:MeanOfTransportation/length, dbpedia:similar, dbpedia:governmentRegion, dbpedia:Weapon/height
-dbpedia:binomialAuthority, dbpedia:commandStructure, dbpedia:winsAtJapan, dbpedia:americanComedyAward, dbpedia:firstLaunchRocket, dbpedia:Infrastructure/length, dbpedia:officialLanguage, dbpedia:sourceConfluenceState, dbpedia:outflow, dbpedia:followingEvent
-dbpedia:thirdDriverCountry, dbpedia:beatifiedBy, dbpedia:aircraftTransport, dbpedia:administrativeDistrict, dbpedia:Weapon/weight, dbpedia:PopulatedPlace/areaTotal, dbpedia:eyeColor, dbpedia:beatifiedPlace, dbpedia:PopulatedPlace/populationMetroDensity, dbpedia:bloodType
-dbpedia:spokenIn, dbpedia:countryWithFirstSatellite, dbpedia:related, dbpedia:populationTotalReference, dbpedia:hairColor, dbpedia:precursor, dbpedia:screenActorsGuildAward, dbpedia:winsAtLET, dbpedia:Automobile/wheelbase, dbpedia:varietals
-dbpedia:lyrics, dbpedia:hasVariant, dbpedia:winsAtAsia, dbpedia:beltwayCity, dbpedia:archipelago, dbpedia:senator, dbpedia:coExecutiveProducer, dbpedia:iftaAward, dbpedia:march, dbpedia:distributingCompany
-dbpedia:playerInTeam, dbpedia:garrison, dbpedia:tonyAward, dbpedia:previousEditor, dbpedia:phylum, dbpedia:producer, dbpedia:designCompany, dbpedia:wikiPageWikiLink, dbpedia:actScore, dbpedia:areaOfSearch
-dbpedia:leaderName, dbpedia:highestMountain, dbpedia:largestCountry, dbpedia:province, dbpedia:selection, dbpedia:vein, dbpedia:sales, dbpedia:mouthRegion, dbpedia:literaryGenre, dbpedia:previousMission
-dbpedia:sport, dbpedia:militaryBranch, dbpedia:retiredRocket, dbpedia:launchVehicle, dbpedia:headteacher, dbpedia:knownFor, dbpedia:series, dbpedia:winsAtNWIDE, dbpedia:Spacecraft/periapsis, dbpedia:availableSmartCard
-dbpedia:ethnicGroup, dbpedia:routeEnd, dbpedia:managementPlace, dbpedia:secondTeam, dbpedia:webcast, dbpedia:winsAtLPGA, dbpedia:structuralSystem, dbpedia:license, dbpedia:significantBuilding, dbpedia:educationSystem
-dbpedia:aircraftTrainer, dbpedia:builder, dbpedia:Person/height, dbpedia:polishFilmAward, dbpedia:royalAnthem, dbpedia:iso6393Code, dbpedia:headChef, dbpedia:broadcastArea, dbpedia:legalForm, dbpedia:person
-dbpedia:musicComposer, dbpedia:originalLanguage, dbpedia:secretaryGeneral, dbpedia:mostPopulousCountry, dbpedia:winsAtJLPGA, dbpedia:principal, dbpedia:Planet/volume, dbpedia:countryOrigin, dbpedia:wikiPageExternalLink, dbpedia:river
-dbpedia:ruralMunicipality, dbpedia:openingFilm, dbpedia:lowestPosition, dbpedia:MeanOfTransportation/width, dbpedia:formerBroadcastNetwork, dbpedia:leaderParty, dbpedia:meetingCity, dbpedia:projectCoordinator, dbpedia:musicalArtist, dbpedia:gameArtist
-dbpedia:club, dbpedia:winterAppearances, dbpedia:fastestDriver, dbpedia:animal, dbpedia:secondPopularVote, dbpedia:starring, dbpedia:branchTo, dbpedia:layout, dbpedia:broadcastNetwork, dbpedia:AutomobileEngine/weight
-dbpedia:showJudge, dbpedia:movement, dbpedia:wikiPageRedirects, dbpedia:mouthState, dbpedia:aircraftElectronic, dbpedia:chef, dbpedia:computingPlatform, dbpedia:goldenCalfAward, dbpedia:brand, dbpedia:previousInfrastructure
-dbpedia:footedness, dbpedia:intercommunality, dbpedia:afiAward, dbpedia:sourceRegion, dbpedia:frazioni, dbpedia:poleDriver, dbpedia:isPartOfWineRegion, dbpedia:operatedBy, dbpedia:order, dbpedia:teachingStaff
-dbpedia:division, dbpedia:Planet/minimumTemperature, dbpedia:Canal/originalMaximumBoatLength, dbpedia:significantProject, dbpedia:isPartOfAnatomicalStructure, dbpedia:foundingPerson, dbpedia:torchBearer, dbpedia:mainOrgan, dbpedia:Planet/apoapsis, dbpedia:capitalPlace
-dbpedia:iso6391Code, dbpedia:branchFrom, dbpedia:AutomobileEngine/height, dbpedia:drainsTo, dbpedia:influenced, dbpedia:border, dbpedia:programmingLanguage, dbpedia:partner, dbpedia:Planet/meanRadius, dbpedia:isPartOfMilitaryConflict
-dbpedia:picture, dbpedia:location, dbpedia:orogeny, dbpedia:crewMember, dbpedia:winsInEurope, dbpedia:gaudiAward, dbpedia:trustee, dbpedia:sourceConfluencePosition, dbpedia:largestMetro, dbpedia:pastor
-dbpedia:regionServed, dbpedia:PopulatedPlace/areaMetro, dbpedia:currentMember, dbpedia:composer, dbpedia:maintainedBy, dbpedia:nearestCity, dbpedia:sourceState, dbpedia:illustrator, dbpedia:managementMountain, dbpedia:engineer
-dbpedia:summerAppearances, dbpedia:thirdTeam, dbpedia:thumbnail, dbpedia:targetAirport, dbpedia:foundationPlace, dbpedia:academyAward, dbpedia:MeanOfTransportation/mass, dbpedia:startPoint, dbpedia:editor, dbpedia:governmentMountain
-dbpedia:mostWins, dbpedia:otherAppearances, dbpedia:GrandPrix/course, dbpedia:musicBy, dbpedia:creativeDirector, dbpedia:mainInterest, dbpedia:parish, dbpedia:mission, dbpedia:president, dbpedia:nationalAffiliation
-dbpedia:provost, dbpedia:leftChild, dbpedia:parentCompany, dbpedia:party, dbpedia:fuelSystem, dbpedia:firstFlight, dbpedia:part, dbpedia:foundedBy, dbpedia:capitalCountry, dbpedia:coverArtist
-dbpedia:britishComedyAwards, dbpedia:viceLeader, dbpedia:Drug/boilingPoint, dbpedia:mostPopulatedCountry, dbpedia:genre, dbpedia:Canal/originalMaximumBoatBeam, dbpedia:Building/floorArea, dbpedia:category, dbpedia:shuttle, dbpedia:hubAirport
-dbpedia:rightChild, dbpedia:destination, dbpedia:Spacecraft/freeFlightTime, dbpedia:firstPopularVote, dbpedia:writer, dbpedia:island, dbpedia:creator, dbpedia:secondDriverCountry, dbpedia:component, dbpedia:college
-dbpedia:crosses, dbpedia:AutomobileEngine/diameter, dbpedia:spouse, dbpedia:lounge, dbpedia:jointCommunity, dbpedia:influencedBy, dbpedia:winsAtChallenges, dbpedia:nominee, dbpedia:ChemicalSubstance/density, dbpedia:aircraftPatrol
-dbpedia:computingInput, dbpedia:olympicOathSwornByJudge, dbpedia:Lake/volume, dbpedia:distributingLabel, dbpedia:promotion, dbpedia:sportGoverningBody, dbpedia:spurOf, dbpedia:powerType, dbpedia:associatedBand, dbpedia:successor
-dbpedia:internationalAffiliation, dbpedia:viceLeaderParty, dbpedia:variantOf, dbpedia:musicians, dbpedia:Planet/maximumTemperature, dbpedia:portrayer, dbpedia:incumbent, dbpedia:Spacecraft/cargoGas, dbpedia:spacecraft, dbpedia:creatorOfDish
-dbpedia:riverBranchOf, dbpedia:endPoint, dbpedia:majorVolcano, dbpedia:ideology, dbpedia:secondDriver, dbpedia:Planet/surfaceArea, dbpedia:leftTributary, dbpedia:management, dbpedia:aspectRatio, dbpedia:port1
-dbpedia:port2, dbpedia:vicePresident, dbpedia:Planet/temperature, dbpedia:silCode, dbpedia:appointer, dbpedia:musicSubgenre, dbpedia:satScore, dbpedia:Automobile/fuelCapacity, dbpedia:deathPlace, dbpedia:SpaceMission/lunarEvaTime
-dbpedia:inseeCode, dbpedia:sourcePlace, dbpedia:administrativeCollectivity, dbpedia:AutomobileEngine/pistonStroke, dbpedia:highestPlace, dbpedia:owningCompany, dbpedia:humanDevelopmentIndexRankingCategory, dbpedia:binomial, dbpedia:sourceDistrict, dbpedia:coolingSystem
-dbpedia:storyEditor, dbpedia:regionalLanguage, dbpedia:europeanParliamentGroup, dbpedia:projectParticipant, dbpedia:youthClub, dbpedia:authority, dbpedia:europeanAffiliation, dbpedia:sourceConfluenceMountain, dbpedia:billed, dbpedia:Rocket/mass
-dbpedia:previousWork, dbpedia:aircraftHelicopterCargo, dbpedia:plant, dbpedia:bodyDiscovered, dbpedia:AutomobileEngine/width, dbpedia:state, dbpedia:ceo, dbpedia:headquarter, dbpedia:vehicle, dbpedia:cesarAward
-dbpedia:Planet/averageSpeed, dbpedia:twinCountry, dbpedia:lastRace, dbpedia:aircraftHelicopterObservation, dbpedia:commander, dbpedia:fundedBy, dbpedia:draftTeam, dbpedia:majorLake, dbpedia:owner, dbpedia:iso6392Code
-dbpedia:booster, dbpedia:headquarters, dbpedia:originalEndPoint, dbpedia:child, dbpedia:poleDriverCountry, dbpedia:firstAppearance, dbpedia:house, dbpedia:lymph, dbpedia:principalEngineer, dbpedia:lieutenancyArea
-dbpedia:headAlloy, dbpedia:routeJunction, dbpedia:riverBranch, dbpedia:industry, dbpedia:formerBandMember, dbpedia:lessPopulatedCountry, dbpedia:subsidiary, dbpedia:rightTributary, dbpedia:governor, dbpedia:countryWithFirstSpaceflight
-dbpedia:ceremonialCounty, dbpedia:vicePrimeMinister, dbpedia:geminiAward, dbpedia:wineProduced, dbpedia:Planet/meanTemperature, dbpedia:locationCity, dbpedia:country, dbpedia:mouthDistrict, dbpedia:MeanOfTransportation/weight, dbpedia:thirdCommander
-dbpedia:addressInRoad, dbpedia:governmentPlace, dbpedia:Stream/discharge, dbpedia:family, dbpedia:olivierAward, dbpedia:namedAfter, dbpedia:highestRegion, dbpedia:fourthCommander, dbpedia:ChemicalSubstance/boilingPoint, dbpedia:grammyAward
-dbpedia:stateOfOrigin, dbpedia:placeOfBurial, dbpedia:distributor, dbpedia:monarch, dbpedia:localAuthority, dbpedia:parentMountainPeak, dbpedia:aircraftHelicopterMultirole, dbpedia:lunarRover, dbpedia:vicePrincipal, dbpedia:class
-dbpedia:MeanOfTransportation/diameter, dbpedia:wineRegion, dbpedia:canonizedBy, dbpedia:rector, dbpedia:head, dbpedia:richestCountry, dbpedia:keyPerson, dbpedia:alongside, dbpedia:mayor, dbpedia:recentWinner
-dbpedia:restingPlace, dbpedia:sourceConfluencePlace, dbpedia:deputy, dbpedia:SpaceMission/missionDuration, dbpedia:managementRegion, dbpedia:origin, dbpedia:Weapon/diameter, dbpedia:manager, dbpedia:highestState, dbpedia:training
-dbpedia:musicFusionGenre, dbpedia:Person/weight, dbpedia:winsAtSun, dbpedia:lastAppearance, dbpedia:era, dbpedia:childOrganisation, dbpedia:musicalBand, dbpedia:managementCountry, dbpedia:connotation, dbpedia:boilerPressure
-dbpedia:growingGrape, dbpedia:notableWine, dbpedia:simcCode, dbpedia:capital, dbpedia:associatedMusicalArtist, dbpedia:anthem, dbpedia:channel, dbpedia:winsAtAus, dbpedia:Spacecraft/port2DockedTime, dbpedia:Spacecraft/totalCargo
-dbpedia:handedness, dbpedia:highschool, dbpedia:highwaySystem, dbpedia:sisterCollege, dbpedia:academicDiscipline, dbpedia:subregion, dbpedia:designer, dbpedia:governingBody, dbpedia:chain, dbpedia:daylightSavingTimeZone
-dbpedia:firstWin, dbpedia:debutTeam, dbpedia:associateEditor, dbpedia:unitaryAuthority, dbpedia:personFunction, dbpedia:assistantPrincipal, dbpedia:programmeFormat, dbpedia:politicalPartyInLegislature, dbpedia:SpaceMission/lunarOrbitTime, dbpedia:wikiPageDisambiguates
-dbpedia:SpaceStation/volume, dbpedia:goyaAward, dbpedia:Stream/watershed, dbpedia:lastFlight, dbpedia:profession, dbpedia:lastWin, dbpedia:sexualOrientation, dbpedia:secondLeader, dbpedia:firstWinner, dbpedia:Stream/maximumDischarge
-dbpedia:lowestRegion, dbpedia:councilArea, dbpedia:comparable, dbpedia:meetingBuilding, dbpedia:employer, dbpedia:editing, dbpedia:railwayLineUsingTunnel, dbpedia:currentProduction, dbpedia:nrhpType, dbpedia:configuration
-dbpedia:secondCommander, dbpedia:Stream/dischargeAverage, dbpedia:SpaceMission/cmpEvaDuration, dbpedia:School/campusSize, dbpedia:SpaceMission/lunarSurfaceTime, dbpedia:government, dbpedia:timeZone, dbpedia:tenant, dbpedia:mediaType, dbpedia:cpu
-dbpedia:otherParty, dbpedia:associatedRocket, dbpedia:spokesperson, dbpedia:Stream/minimumDischarge, dbpedia:youthWing, dbpedia:organSystem, dbpedia:Work/runtime, dbpedia:runningMate, dbpedia:thirdDriver, dbpedia:religion
-dbpedia:campus, dbpedia:PopulatedPlace/areaUrban, dbpedia:coach, dbpedia:oilSystem, dbpedia:winsAtLAGT, dbpedia:GeopoliticalOrganisation/populationDensity, dbpedia:athletics, dbpedia:sheading, dbpedia:heir, dbpedia:PopulatedPlace/populationDensity
-dbpedia:significantDesign, dbpedia:aircraftHelicopter, dbpedia:aircraftHelicopterTransport, dbpedia:album, dbpedia:sourceCountry, dbpedia:notableIdea, dbpedia:goldenGlobeAward, dbpedia:curator, dbpedia:routeEndLocation, dbpedia:originalStartPoint
-dbpedia:ethnicity, dbpedia:cinematography, dbpedia:Lake/shoreLength, dbpedia:region, dbpedia:militaryRank, dbpedia:Spacecraft/totalMass, dbpedia:recordedIn, dbpedia:network, dbpedia:fastestDriverTeam, dbpedia:GrandPrix/distance
-dbpedia:education, dbpedia:languageCode, dbpedia:lowestMountain, dbpedia:winsAtMajors, dbpedia:nationalFilmAward, dbpedia:translator, dbpedia:languageFamily, dbpedia:chairperson, dbpedia:drainsFrom, dbpedia:homeArena
-dbpedia:associatedAct, dbpedia:majorShrine, dbpedia:SpaceShuttle/timeInSpace, dbpedia:sisterStation, dbpedia:parent, dbpedia:boiler, dbpedia:bandMember, dbpedia:author, dbpedia:winsAtOtherTournaments, dbpedia:giniCoefficientCategory
-dbpedia:emmyAward, dbpedia:constructionMaterial, dbpedia:compiler, dbpedia:managingEditor, dbpedia:federalState, mo:isDirectorOf, mo:isColorOf, mo:hasActress, mo:isActressIn, mo:isConsumableAs
-mo:isCostumeDesignerIn, mo:hasColor, mo:isComposerIn, :isAwardOf, mo:isFilmLocationOf, mo:enablesConsumptionOf, mo:hasSoundmix, mo:hasActor, mo:isProducedBy, :hasCompanyLocation
-mo:isCertifiedWith, mo:nominatedFor, mo:isAwardedWith, mo:hasComposer, mo:hasMaleActor, mo:hasReleasingCountry, mo:hasDirector, mo:produced, mo:isGenreOf, mo:partOfTerritory
-mo:belongsToGenre, mo:isEditorIn, mo:isActorIn, mo:isReleasingCountryOf, mo:isTranslatedTo, mo:isCertificationOf, mo:hasCostumeDesigner, mo:hasTranslatedMovie, mo:containsCountry, mo:hasEditor
-mo:hasProducer, :isMaleActorIn, mo:isSoundmixOf, mo:hasFilmLocation
-]]
-
-[DataPropertyDeclaration] @collection [[
-dbpedia:launches, dbpedia:timeshiftChannel, dbpedia:iataLocationIdentifier, dbpedia:PopulatedPlace/areaTotal, dbpedia:address, dbpedia:suborbitalFlights, dbpedia:ceeb, dbpedia:cmykCoordinateBlack, dbpedia:watershed, dbpedia:networth
-dbpedia:highestBuildingInYear, dbpedia:grayPage, dbpedia:functionEndYear, dbpedia:noteOnPlaceOfBurial, dbpedia:Work/runtime, dbpedia:egafdId, dbpedia:nationalYears, dbpedia:releaseDate, dbpedia:height, dbpedia:areaLand
-dbpedia:SpaceMission/lunarSampleMass, dbpedia:maximumElevation, dbpedia:numberOfMinistries, dbpedia:cargoWater, dbpedia:pseudonym, dbpedia:runwayDesignation, dbpedia:lastLaunch, dbpedia:demonym, dbpedia:infantMortality, dbpedia:dateClosed
-dbpedia:colourHexCode, dbpedia:races, dbpedia:AutomobileEngine/powerOutput, dbpedia:maximumInclination, dbpedia:reopeningDate, dbpedia:numberOfPlatformLevels, dbpedia:date, dbpedia:Spacecraft/port1DockedTime, dbpedia:totalCargo, dbpedia:epoch
-dbpedia:failedLaunches, dbpedia:Software/fileSize, dbpedia:School/campusSize, dbpedia:coden, dbpedia:espnId, dbpedia:acquirementDate, dbpedia:apoapsis, dbpedia:starRating, dbpedia:numberOfVolunteers, dbpedia:buildingStartDate
-dbpedia:icaoLocationIdentifier, dbpedia:lunarSampleMass, dbpedia:issDockings, dbpedia:wikiPageRevisionID, dbpedia:podiums, dbpedia:apparentMagnitude, dbpedia:numberOfRestaurants, dbpedia:productionStartYear, dbpedia:retired, dbpedia:frequency
-dbpedia:meanTemperature, dbpedia:AutomobileEngine/torqueOutput, dbpedia:decideDate, dbpedia:orbitalPeriod, dbpedia:totalTravellers, dbpedia:areaOfCatchment, dbpedia:inchi, dbpedia:totalPopulation, dbpedia:heightAboveAverageTerrain, dbpedia:distanceToLondon
-dbpedia:reopeningYear, dbpedia:carNumber, dbpedia:minorityLeader, dbpedia:port2DockingDate, dbpedia:lengthReference, dbpedia:SpaceMission/cmpEvaDuration, dbpedia:fansgroup, dbpedia:budget, dbpedia:throwingSide, dbpedia:schoolCode
-dbpedia:destructionDate, dbpedia:voltageOfElectrification, dbpedia:airportUsing, dbpedia:hsvCoordinateValue, dbpedia:broadcastStationClass, dbpedia:combatant, dbpedia:subtitle, dbpedia:runwayLength, dbpedia:numberOfWineries, dbpedia:Canal/maximumBoatBeam
-dbpedia:visitorsPerDay, dbpedia:teamName, dbpedia:dischargeAverage, dbpedia:Drug/meltingPoint, dbpedia:railwayPlatforms, dbpedia:layingDown, dbpedia:populationRural, dbpedia:sessionNumber, dbpedia:Spacecraft/apoapsis, dbpedia:entrezgene
-dbpedia:recommissioningDate, dbpedia:firstFlightStartDate, dbpedia:bgafdId, dbpedia:numberOfStaff, dbpedia:tvComId, dbpedia:periapsis, dbpedia:dissolutionYear, dbpedia:argueDate, dbpedia:buildingStartYear, dbpedia:iafdId
-dbpedia:numberOfMunicipalities, dbpedia:feastDay, dbpedia:numberOfCapitalDeputies, dbpedia:numberOfVisitorsAsOf, dbpedia:salary, dbpedia:other, dbpedia:approximateCalories, dbpedia:numberOfPiersInWater, dbpedia:areaMetro, dbpedia:partyNumber
-dbpedia:regime, dbpedia:schoolNumber, dbpedia:shareDate, dbpedia:personName, dbpedia:imdbId, dbpedia:Automobile/wheelbase, dbpedia:numberOfLawyers, dbpedia:wavelength, dbpedia:Planet/density, dbpedia:battleHonours
-dbpedia:Stream/dischargeAverage, dbpedia:battingSide, dbpedia:broadcastRepeater, dbpedia:poles, dbpedia:functionStartYear, dbpedia:numberOfOffices, dbpedia:synonym, dbpedia:amgid, dbpedia:lowest, dbpedia:numberOfPostgraduateStudents
-dbpedia:AutomobileEngine/displacement, dbpedia:teamSize, dbpedia:hgncid, dbpedia:openingYear, dbpedia:birthName, dbpedia:crewSize, dbpedia:seasonNumber, dbpedia:managerTitle, dbpedia:dressCode, dbpedia:command
-dbpedia:numberOfSeasons, dbpedia:cityType, dbpedia:access, dbpedia:diameter, dbpedia:editorTitle, dbpedia:shoreLength, dbpedia:weddingParentsDate, dbpedia:numberOfMembers, dbpedia:geology, dbpedia:electionMajority
-dbpedia:routeTypeAbbreviation, dbpedia:fileSize, dbpedia:stationStructure, dbpedia:cylinderBore, dbpedia:seniority, dbpedia:mass, dbpedia:motto, dbpedia:missionDuration, dbpedia:latestPreviewVersion, dbpedia:vehicleCode
-dbpedia:closingYear, dbpedia:SpaceShuttle/timeInSpace, dbpedia:mirDockings, dbpedia:decay, dbpedia:membership, dbpedia:passengersPerYear, dbpedia:formationYear, dbpedia:LunarCrater/diameter, dbpedia:startYearOfSales, dbpedia:firstFlightEndDate
-dbpedia:Spacecraft/port2DockedTime, dbpedia:nrhpReferenceNumber, dbpedia:canBaggageChecked, dbpedia:PopulatedPlace/populationDensity, dbpedia:colourName, dbpedia:modelEndYear, dbpedia:numberOfVisitors, dbpedia:Weapon/height, dbpedia:startDate, dbpedia:successfulLaunches
-dbpedia:settingOfPlay, dbpedia:meshNumber, dbpedia:dcc, dbpedia:impactFactor, dbpedia:frequentlyUpdated, dbpedia:model, dbpedia:activeYearsStartYear, dbpedia:conservationStatus, dbpedia:lineLength, dbpedia:cmykCoordinateCyanic
-dbpedia:individualisedPnd, dbpedia:nutsCode, dbpedia:birthYear, dbpedia:wheelbase, dbpedia:finalPublicationYear, dbpedia:locationIdentifier, dbpedia:trackNumber, dbpedia:rebuildingYear, dbpedia:Weapon/width, dbpedia:introduced
-dbpedia:day, dbpedia:casNumber, dbpedia:absoluteMagnitude, dbpedia:sourceElevation, dbpedia:effectiveRadiatedPower, dbpedia:creationYear, dbpedia:AutomobileEngine/length, dbpedia:numberOfPads, dbpedia:hipSize, dbpedia:lunarLandingSite
-dbpedia:Canal/maximumBoatLength, dbpedia:fate, dbpedia:isil, dbpedia:appearancesInNationalTeam, dbpedia:spacewalkBegin, dbpedia:PopulatedPlace/areaMetro, dbpedia:MeanOfTransportation/height, dbpedia:discharge, dbpedia:maximumBoatBeam, dbpedia:whaDraft
-dbpedia:subjectOfPlay, dbpedia:passengersPerDay, dbpedia:ascentDate, dbpedia:grossDomesticProduct, dbpedia:englishName, dbpedia:majorityFloorLeader, dbpedia:SpaceMission/distanceTraveled, dbpedia:giniCoefficient, dbpedia:numberOfMembersAsOf, dbpedia:shipDraft
-dbpedia:minorityFloorLeader, dbpedia:runtime, dbpedia:atcSupplemental, dbpedia:waistSize, dbpedia:certificationDate, dbpedia:areaUrban, dbpedia:Spacecraft/dockedTime, dbpedia:meshId, dbpedia:openAccessContent, dbpedia:Canal/originalMaximumBoatBeam
-dbpedia:unitedStatesNationalBridgeId, dbpedia:highestRank, dbpedia:modelStartDate, dbpedia:formerCallsign, dbpedia:firstAirDate, dbpedia:depth, dbpedia:railGauge, dbpedia:dockedTime, dbpedia:offeredClasses, dbpedia:identificationSymbol
-dbpedia:birthDate, dbpedia:functionStartDate, dbpedia:managementElevation, dbpedia:statisticYear, dbpedia:supplementalDraftRound, dbpedia:numberOfParticipatingNations, dbpedia:unknownOutcomes, dbpedia:servingTemperature, dbpedia:powerOutput, dbpedia:firstLaunchDate
-dbpedia:Weapon/length, dbpedia:iupacName, dbpedia:populationUrban, dbpedia:spacewalkEnd, dbpedia:visitorsTotal, dbpedia:goalsInLeague, dbpedia:humanDevelopmentIndex, dbpedia:orderDate, dbpedia:christeningDate, dbpedia:currentRank
-dbpedia:ascent, dbpedia:dateExtended, dbpedia:projectReferenceID, dbpedia:firstPublicationDate, dbpedia:goalsInNationalTeam, dbpedia:dissolutionDate, dbpedia:regionType, dbpedia:AutomobileEngine/pistonStroke, dbpedia:oclc, dbpedia:Spacecraft/freeFlightTime
-dbpedia:frozen, dbpedia:deliveryDate, dbpedia:publicationDate, dbpedia:floorCount, dbpedia:Lake/volume, dbpedia:Astronaut/timeInSpace, dbpedia:finalFlight, dbpedia:Person/height, dbpedia:Planet/volume, dbpedia:mainspan
-dbpedia:bedCount, dbpedia:alias, dbpedia:overallRecord, dbpedia:Planet/surfaceArea, dbpedia:icdo, dbpedia:setupTime, dbpedia:hsvCoordinateSaturation, dbpedia:slogan, dbpedia:staff, dbpedia:Spacecraft/totalCargo
-dbpedia:airDate, dbpedia:closingDate, dbpedia:virtualChannel, dbpedia:routeNumber, dbpedia:Canal/originalMaximumBoatLength, dbpedia:lastSeason, dbpedia:numberOfTerritories, dbpedia:satellitesDeployed, dbpedia:numberOfCounties, dbpedia:numberOfPages
-dbpedia:launch, dbpedia:centuryBreaks, dbpedia:role, dbpedia:nationalRanking, dbpedia:port1DockingDate, dbpedia:conservationStatusSystem, dbpedia:cost, dbpedia:activeYearsEndDate, dbpedia:routeDirection, dbpedia:classes
-dbpedia:numberOfSuites, dbpedia:prospectLeague, dbpedia:years, dbpedia:cuisine, dbpedia:capitalElevation, dbpedia:omim, dbpedia:loadLimit, dbpedia:numberOfVineyards, dbpedia:fuelConsumption, dbpedia:buildingEndYear
-dbpedia:lunarSurfaceTime, dbpedia:rocketStages, dbpedia:medlineplus, dbpedia:numberOfDoctoralStudents, dbpedia:AutomobileEngine/diameter, dbpedia:municipalityCode, dbpedia:rgbCoordinateGreen, dbpedia:formationDate, dbpedia:portfolio, dbpedia:fcRuns
-dbpedia:length, dbpedia:stationVisitDuration, dbpedia:cmykCoordinateMagenta, dbpedia:dateOfAbandonment, dbpedia:finalPublicationDate, dbpedia:functionEndDate, dbpedia:licensee, dbpedia:tournamentRecord, dbpedia:highestBreak, dbpedia:appearancesInLeague
-dbpedia:cylinderCount, dbpedia:assetUnderManagement, dbpedia:electionDate, dbpedia:purpose, dbpedia:currentlyUsedFor, dbpedia:giniCoefficientAsOf, dbpedia:noteOnRestingPlace, dbpedia:AutomobileEngine/topSpeed, dbpedia:issn, dbpedia:hsvCoordinateHue
-dbpedia:flyingHours, dbpedia:censusYear, dbpedia:GeopoliticalOrganisation/areaMetro, dbpedia:density, dbpedia:serviceEndDate, dbpedia:worldChampion, dbpedia:locusSupplementaryData, dbpedia:eruptionYear, dbpedia:bustSize, dbpedia:nationalTopographicSystemMapNumber
-dbpedia:headLabel, dbpedia:volume, dbpedia:notes, dbpedia:eTeatrId, dbpedia:lastElectionDate, dbpedia:chorusCharacterInPlay, dbpedia:displacement, dbpedia:course, dbpedia:maximumBoatLength, dbpedia:lastLaunchDate
-dbpedia:popularVote, dbpedia:icd10, dbpedia:Spacecraft/cargoFuel, dbpedia:MeanOfTransportation/mass, dbpedia:orbitalInclination, dbpedia:foundingYear, dbpedia:usSales, dbpedia:recordDate, dbpedia:minimumInclination, dbpedia:demographicsAsOf
-dbpedia:material, dbpedia:totalMass, dbpedia:populationMetroDensity, dbpedia:status, dbpedia:Spacecraft/dryCargo, dbpedia:hasNaturalBust, dbpedia:internationally, dbpedia:commissioningDate, dbpedia:AutomobileEngine/height, dbpedia:otherChannel
-dbpedia:sublimationPoint, dbpedia:populationTotal, dbpedia:coachingRecord, dbpedia:coastLine, dbpedia:timeInSpace, dbpedia:callsignMeaning, dbpedia:oldcode, dbpedia:marketCapitalisation, dbpedia:numberOfCompetitors, dbpedia:abbreviation
-dbpedia:lccn, dbpedia:interest, dbpedia:Planet/orbitalPeriod, dbpedia:Rocket/lowerEarthOrbitPayload, dbpedia:humanDevelopmentIndexAsOf, dbpedia:perCapitaIncome, dbpedia:premiereDate, dbpedia:programCost, dbpedia:numberBuilt, dbpedia:serviceStartYear
-dbpedia:Stream/watershed, dbpedia:surfaceArea, dbpedia:numberOfSilverMedalsWon, dbpedia:percentageOfAreaWater, dbpedia:visitorsPerYear, dbpedia:SpaceMission/stationEvaDuration, dbpedia:Planet/maximumTemperature, dbpedia:topSpeed, dbpedia:games, dbpedia:crownDependency
-dbpedia:bridgeCarries, dbpedia:perCapitaIncomeAsOf, dbpedia:topLevelDomain, dbpedia:numberOfPeopleAttending, dbpedia:Person/weight, dbpedia:unitCost, dbpedia:nameDay, dbpedia:Planet/periapsis, dbpedia:firstLaunch, dbpedia:populationTotalRanking
-dbpedia:pistonStroke, dbpedia:facilityId, dbpedia:numberOfVehicles, dbpedia:wins, dbpedia:hallOfFame, dbpedia:temperature, dbpedia:Spacecraft/cargoGas, dbpedia:netIncome, dbpedia:extinctionYear, dbpedia:distanceToCardiff
-dbpedia:GrandPrix/distance, dbpedia:demolitionYear, dbpedia:partialFailedLaunches, dbpedia:subdivisions, dbpedia:lcc, dbpedia:Planet/temperature, dbpedia:hasSurfaceForm, dbpedia:lifeExpectancy, dbpedia:rotationPeriod, dbpedia:weight
-dbpedia:gross, dbpedia:ChemicalSubstance/meltingPoint, dbpedia:shareOfAudience, dbpedia:careerPrizeMoney, dbpedia:port2DockedTime, dbpedia:introductionDate, dbpedia:europeanUnionEntranceDate, dbpedia:casSupplemental, dbpedia:operatingIncome, dbpedia:strength
-dbpedia:added, dbpedia:muteCharacterInPlay, dbpedia:isPartOfRoute, dbpedia:Spacecraft/periapsis, dbpedia:isPeerReviewed, dbpedia:lowerEarthOrbitPayload, dbpedia:measurements, dbpedia:port1DockedTime, dbpedia:averageClassSize, dbpedia:surfaceFormOccurrenceOffset
-dbpedia:worstDefeat, dbpedia:fareZone, dbpedia:demolitionDate, dbpedia:numberOfSports, dbpedia:visitorStatisticsAsOf, dbpedia:serviceNumber, dbpedia:reportingMark, dbpedia:bowlRecord, dbpedia:meshName, dbpedia:cargoFuel
-dbpedia:unloCode, dbpedia:distanceToDouglas, dbpedia:numberOfUndergraduateStudents, dbpedia:discontinued, dbpedia:endYearOfInsertion, dbpedia:sourceConfluenceElevation, dbpedia:governmentElevation, dbpedia:numberOfStations, dbpedia:meaning, dbpedia:originalMaximumBoatLength
-dbpedia:episodeNumber, dbpedia:emedicineSubject, dbpedia:parkingInformation, dbpedia:cmykCoordinateYellow, dbpedia:maximumTemperature, dbpedia:populationMetro, dbpedia:firstPublicationYear, dbpedia:dateConstruction, dbpedia:managerYears, dbpedia:fees
-dbpedia:startYearOfInsertion, dbpedia:Rocket/mass, dbpedia:utcOffset, dbpedia:majorityLeader, dbpedia:equity, dbpedia:projectEndDate, dbpedia:suppreddedDate, dbpedia:routeEndDirection, dbpedia:dorlandsPrefix, dbpedia:Planet/averageSpeed
-dbpedia:vehiclesPerDay, dbpedia:ChemicalSubstance/boilingPoint, dbpedia:percentageOfAreaWaterRound, dbpedia:rebuildDate, dbpedia:numberOfParkingSpaces, dbpedia:projectBudgetTotal, dbpedia:tuition, dbpedia:SpaceStation/volume, dbpedia:numberOfStudents, dbpedia:production
-dbpedia:decommissioningDate, dbpedia:ecNumber, dbpedia:distanceLaps, dbpedia:contractAward, dbpedia:id, dbpedia:aSide, dbpedia:SpaceMission/lunarSurfaceTime, dbpedia:premiereYear, dbpedia:Weapon/weight, dbpedia:numberOfCountries
-dbpedia:port2UndockingDate, dbpedia:refseq, dbpedia:registration, dbpedia:seatingCapacity, dbpedia:width, dbpedia:Spacecraft/totalMass, dbpedia:code, dbpedia:productionStartDate, dbpedia:agencyStationCode, dbpedia:serviceStartDate
-dbpedia:fastestLap, dbpedia:Lake/shoreLength, dbpedia:filmPolskiId, dbpedia:brainInfoType, dbpedia:shareSource, dbpedia:trackLength, dbpedia:numberOfEntrances, dbpedia:area, dbpedia:year, dbpedia:populationDensity
-dbpedia:irishName, dbpedia:bSide, dbpedia:Weapon/diameter, dbpedia:toll, dbpedia:youthYears, dbpedia:isbn, dbpedia:inclination, dbpedia:frequencyOfPublication, dbpedia:collection, dbpedia:maidenVoyage
-dbpedia:result, dbpedia:gridReference, dbpedia:cornishName, dbpedia:chromosome, dbpedia:maximumDepth, dbpedia:elevation, dbpedia:valvetrain, dbpedia:latestPreviewDate, dbpedia:PopulatedPlace/populationMetroDensity, dbpedia:cargoGas
-dbpedia:AutomobileEngine/acceleration, dbpedia:diseasesdb, dbpedia:mascot, dbpedia:currentRecord, dbpedia:serviceEndYear, dbpedia:militaryUnitSize, dbpedia:lunarOrbitTime, dbpedia:reservations, dbpedia:ageRange, dbpedia:digitalSubChannel
-dbpedia:projectObjective, dbpedia:discovered, dbpedia:areaTotal, dbpedia:rankingWins, dbpedia:allegiance, dbpedia:accessDate, dbpedia:chairmanTitle, dbpedia:landingSite, dbpedia:cmpEvaDuration, dbpedia:pubchem
-dbpedia:totalLaunches, dbpedia:gaelicName, dbpedia:endowment, dbpedia:draft, dbpedia:numberOfParticipatingAthletes, dbpedia:ratio, dbpedia:passengersUsedSystem, dbpedia:populationRuralDensity, dbpedia:distance, dbpedia:Infrastructure/length
-dbpedia:digitalChannel, dbpedia:originalMaximumBoatBeam, dbpedia:maximumDischarge, dbpedia:MeanOfTransportation/length, dbpedia:electionDateLeader, dbpedia:annualTemperature, dbpedia:office, dbpedia:orbits, dbpedia:dateUse, dbpedia:faaLocationIdentifier
-dbpedia:iucnCategory, dbpedia:criteria, dbpedia:otherWins, dbpedia:prominence, dbpedia:illiteracy, dbpedia:SpaceMission/lunarOrbitTime, dbpedia:ibdbId, dbpedia:deathDate, dbpedia:routeStartDirection, dbpedia:Spacecraft/cargoWater
-dbpedia:geologicPeriod, dbpedia:note, dbpedia:nssdcId, dbpedia:giniCoefficientRanking, dbpedia:uniprot, dbpedia:oversight, dbpedia:completionDate, dbpedia:restoreDate, dbpedia:Planet/meanTemperature, dbpedia:orbitalFlights
-dbpedia:rgbCoordinateBlue, dbpedia:isHandicappedAccessible, dbpedia:closed, dbpedia:icd9, dbpedia:PopulatedPlace/populationUrbanDensity, dbpedia:productionEndDate, dbpedia:floodingDate, dbpedia:certification, dbpedia:configuration, dbpedia:postalCode
-dbpedia:jstor, dbpedia:dorlandsSuffix, dbpedia:Planet/apoapsis, dbpedia:campusSize, dbpedia:anniversary, dbpedia:Planet/mass, dbpedia:debut, dbpedia:endYearOfSales, dbpedia:number, dbpedia:requirement
-dbpedia:scottishName, dbpedia:careerPoints, dbpedia:lowerAge, dbpedia:welshName, dbpedia:endDate, dbpedia:pdb, dbpedia:causalties, dbpedia:priceMoney, dbpedia:season, dbpedia:landingDate
-dbpedia:numberOfGoldMedalsWon, dbpedia:atcPrefix, dbpedia:captureDate, dbpedia:Stream/minimumDischarge, dbpedia:wikiPageID, dbpedia:formerChannel, dbpedia:ordination, dbpedia:transmission, dbpedia:firstAscentYear, dbpedia:characterInPlay
-dbpedia:runwaySurface, dbpedia:disbanded, dbpedia:background, dbpedia:freeFlightTime, dbpedia:speedLimit, dbpedia:escapeVelocity, dbpedia:yearOfConstruction, dbpedia:canonizedDate, dbpedia:publiclyAccessible, dbpedia:extinctionDate
-dbpedia:reopened, dbpedia:fuelType, dbpedia:distanceToEdinburgh, dbpedia:numberOfOfficials, dbpedia:yearOfElectrification, dbpedia:orderInOffice, dbpedia:nndbId, dbpedia:activeYearsEndYear, dbpedia:championships, dbpedia:plays
-dbpedia:manxName, dbpedia:rebuildingDate, dbpedia:acceleration, dbpedia:areaCode, dbpedia:distanceToCapital, dbpedia:title, dbpedia:coronationDate, dbpedia:draftPick, dbpedia:abstract, dbpedia:lastPosition
-dbpedia:drugbank, dbpedia:boilingPoint, dbpedia:shoeNumber, dbpedia:inn, dbpedia:Drug/boilingPoint, dbpedia:afdbId, dbpedia:albedo, dbpedia:draftRound, dbpedia:Building/floorArea, dbpedia:compressionRatio
-dbpedia:legislativePeriodName, dbpedia:distanceToBelfast, dbpedia:rgbCoordinateRed, dbpedia:productionEndYear, dbpedia:stationEvaDuration, dbpedia:detectionMethod, dbpedia:upperAge, dbpedia:SpaceMission/mass, dbpedia:impactFactorAsOf, dbpedia:sixthFormStudents
-dbpedia:Stream/maximumDischarge, dbpedia:leaderTitle, dbpedia:shipBeam, dbpedia:numberOfStateDeputies, dbpedia:foundingDate, dbpedia:broadcastTranslator, dbpedia:municipalityType, dbpedia:openingDate, dbpedia:SpaceMission/stationVisitDuration, dbpedia:bicycleInformation
-dbpedia:launchDate, dbpedia:numberOfGraduateStudents, dbpedia:floorArea, dbpedia:distanceTraveled, dbpedia:lastAirDate, dbpedia:minimumTemperature, dbpedia:range, dbpedia:tatoo, dbpedia:AutomobileEngine/weight, dbpedia:atcSuffix
-dbpedia:lunarEvaTime, dbpedia:specialist, dbpedia:GeopoliticalOrganisation/populationDensity, dbpedia:supplementalDraftYear, dbpedia:militaryCommand, dbpedia:numberOfTracks, dbpedia:port1UndockingDate, dbpedia:minimumElevation, dbpedia:dissolved, dbpedia:distanceToDublin
-dbpedia:PopulatedPlace/areaUrban, dbpedia:barPassRate, dbpedia:summerTemperature, dbpedia:speaker, dbpedia:automobileModel, dbpedia:activeYearsStartDate, dbpedia:titleDate, dbpedia:MeanOfTransportation/diameter, dbpedia:callSign, dbpedia:analogChannel
-dbpedia:numberOfEpisodes, dbpedia:band, dbpedia:averageSpeed, dbpedia:dryCargo, dbpedia:assets, dbpedia:Planet/minimumTemperature, dbpedia:draftYear, dbpedia:meltingPoint, dbpedia:projectStartDate, dbpedia:modelEndDate
-dbpedia:Planet/meanRadius, dbpedia:capacity, dbpedia:numberOfOrbits, dbpedia:shoots, dbpedia:otherServingLines, dbpedia:AutomobileEngine/co2Emission, dbpedia:distanceToCharingCross, dbpedia:dateAct, dbpedia:SpaceMission/missionDuration, dbpedia:firstGame
-dbpedia:buildingEndDate, dbpedia:review, dbpedia:emedicineTopic, dbpedia:ranking, dbpedia:shipLaunch, dbpedia:committee, dbpedia:productionYears, dbpedia:rankInFinalMedalCount, dbpedia:formerName, dbpedia:endangeredSince
-dbpedia:piercing, dbpedia:playingTime, dbpedia:ethnicGroupsInYear, dbpedia:co2Emission, dbpedia:lastFlightStartDate, dbpedia:currentSeason, dbpedia:numberOfIslands, dbpedia:mouthElevation, dbpedia:Automobile/fuelCapacity, dbpedia:numberOfFilms
-dbpedia:SpaceMission/lunarEvaTime, dbpedia:numberOfLines, dbpedia:dateCompleted, dbpedia:AutomobileEngine/cylinderBore, dbpedia:latestReleaseVersion, dbpedia:maidenFlight, dbpedia:minimumDischarge, dbpedia:wineYear, dbpedia:fc, dbpedia:position
-dbpedia:rating, dbpedia:shipDisplacement, dbpedia:arm, dbpedia:numberOfSpans, dbpedia:numberOfFederalDeputies, dbpedia:areaRural, dbpedia:graySubject, dbpedia:crews, dbpedia:projectType, dbpedia:officialSchoolColour
-dbpedia:latestReleaseDate, dbpedia:numberOfEmployees, dbpedia:beatifiedDate, dbpedia:commandModule, dbpedia:whaDraftYear, dbpedia:longtype, dbpedia:deathYear, dbpedia:numberOfLanes, dbpedia:numberOfRooms, dbpedia:facultySize
-dbpedia:iobdbId, dbpedia:campusType, dbpedia:SpaceShuttle/distance, dbpedia:bestFinish, dbpedia:brainInfoNumber, dbpedia:lastFlightEndDate, dbpedia:dateOfBurial, dbpedia:lunarModule, dbpedia:eurobabeIndexId, dbpedia:undraftedYear
-dbpedia:grossDomesticProductAsOf, dbpedia:populationAsOf, dbpedia:fuelCapacity, dbpedia:GrandPrix/course, dbpedia:notifyDate, dbpedia:AutomobileEngine/width, dbpedia:largestWin, dbpedia:areaWater, dbpedia:statisticValue, dbpedia:ChemicalSubstance/density
-dbpedia:circulation, dbpedia:Lake/areaOfCatchment, dbpedia:meanRadius, dbpedia:winterTemperature, dbpedia:numberOfBronzeMedalsWon, dbpedia:populationUrbanDensity, dbpedia:missions, dbpedia:modelStartYear, dbpedia:visitorsPercentageChange, dbpedia:currentStatus
-dbpedia:testaverage, dbpedia:MeanOfTransportation/width, dbpedia:redline, dbpedia:projectKeyword, dbpedia:serviceModule, dbpedia:Stream/discharge, dbpedia:classification, dbpedia:cosparId, dbpedia:revenue, dbpedia:projectBudgetFunding
-dbpedia:symbol, dbpedia:MeanOfTransportation/weight, mo:runtime, mo:releasedate, mo:title, mo:imdbrating, :companyName, :countryCode
-]]
-
 [SourceDeclaration]
 sourceUri	imdb-obda
 connectionUrl	jdbc:postgresql://localhost/imdb
-username	
-password	
+username    
+password    
 driverClass	org.postgresql.Driver
 
 [MappingDeclaration] @collection [[
@@ -295,15 +59,15 @@ target		imdb:company/{company_id} a mo:Production_Company .
 source		select company_id from movie_companies where movie_companies.company_type_id = 2
 
 mappingId	Person has Birth Date
-target		imdb:name/{person_id} dbpedia:birthDate dob^^xsd:string . 
+target		imdb:name/{person_id} dbpedia:birthDate {dob}^^xsd:string .
 source		select person_id, info as dob from person_info where info_type_id = 21
 
 mappingId	Person has Birth Name
-target		imdb:name/{person_id} dbpedia:birthName name . 
+target		imdb:name/{person_id} dbpedia:birthName {name} .
 source		select name.id as person_id, name.name as name from name
 
 mappingId	Movie has rating
-target		imdb:title/{movie_id} mo:imdbrating rating^^xsd:double . 
+target		imdb:title/{movie_id} mo:imdbrating {rating}^^xsd:double .
 source		select movie_id, info as rating from movie_info_idx where info_type_id = 101
 
 mappingId	Movies with any types of genre
@@ -423,11 +187,11 @@ target		imdb:genre/{title_id} a mo:Old_Action .
 source		select movie_info.movie_id as title_id from movie_info where movie_info.info_type_id = 3 and movie_info.info='Western'
 
 mappingId	Movie has production Budget
-target		imdb:title/{movie_id} dbpedia:budget budget^^xsd:string . 
+target		imdb:title/{movie_id} dbpedia:budget {budget}^^xsd:string .
 source		select movie_id, info as budget from movie_info where movie_info.info_type_id = 105
 
 mappingId	Movie gets Gross revenue
-target		imdb:title/{movie_id} dbpedia:gross gross^^xsd:string . 
+target		imdb:title/{movie_id} dbpedia:gross {gross}^^xsd:string .
 source		select movie_id, info as gross from movie_info where movie_info.info_type_id = 107
 
 mappingId	Movie has Actor
@@ -523,14 +287,14 @@ target		imdb:company/{cid}#country a mo:Eastern_Asia .
 source		select company_name.id as cid from company_name where company_name.country_code = '[cn]'
 
 mappingId	Company has name
-target		imdb:company/{company_id} mo2:companyName company_name . 
+target		imdb:company/{company_id} mo2:companyName {company_name} .
 source		select company_name.id as company_id, company_name.name as company_name from company_name
 
 mappingId	Movie has title and production year
-target		imdb:title/{id} mo:title title; dbpedia:productionStartYear production_year^^xsd:integer . 
+target		imdb:title/{id} mo:title {title}; dbpedia:productionStartYear {production_year}^^xsd:integer .
 source		select id, title, production_year from title
 
 mappingId	Country has country code
-target		imdb:company/{cid}#country mo2:countryCode country_code . imdb:company/{cid} mo2:hasCompanyLocation imdb:company/{cid}#country . 
+target		imdb:company/{cid}#country mo2:countryCode {country_code} . imdb:company/{cid} mo2:hasCompanyLocation imdb:company/{cid}#country .
 source		select company_name.id as cid, company_name.country_code as country_code from company_name
 ]]
