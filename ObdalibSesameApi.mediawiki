@@ -1,3 +1,4 @@
+We now recommend users to [[Ontopmaven| use ontop dependencies as maven libraries]]. The following of this page is the old approach for historical reference.
 
 == Quest for Sesame ==
 
