@@ -1,0 +1,4 @@
+== SPARQL Aggregation ==
+
+=== Default type inference ===
+When Ontop does not find a way to infer the type of a projected aggregated variable, it types it as a ''xsd:double''.
