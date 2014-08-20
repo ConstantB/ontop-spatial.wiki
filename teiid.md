@@ -1,5 +1,4 @@
 
-
 This installation use THIS products. When we tried to use different versions, they did not work together. For instance, Teiid 8.8 with Jboss 6.3 or  Teiid Designer with Eclipse Luna.
  
 Java 1.7
@@ -19,3 +18,33 @@ $ ./standalone.sh --server-config=standalone-teiid.xml
 
 
 http://teiiddesigner.jboss.org/downloads
+
+
+
+
+Follow instruction from: https://community.jboss.org/wiki/TeiidDesigner82QuickStartGuide/
+
+Utilize the Teiid Designer Guides View, which contains many sets of common tasks or actions. First, launch your eclipse/Designer instance and select the Designer perspective.
+
+Windows->Open Perspective -> Other.. -> Teiid Designer 
+
+
+STEP 1:  Define Teiid Model Project
+
+
+
+STEP 2: Create Teiid flat file or DB connection
+
+
+Adding the driver
+Action: go to Preferences,  "Data Management" , "Driver Definitions" node. 
+You should see a list of existing driver 
+definitions. Edit it and update the jar list 
+to point at the jar you want. Delete the one by default. Leave only 1 jar, the one you picked.
+
+Adding  flat file Connection
+Action: Double-click this action to display the Define Model Project dialog. In this dialog, either click New... button to launch the New Model Project wizard, or if you've already defined one or more projects, click the Existing... button to select one. Click OK when finished.
+
+Adding   Connection
+Action: Go to Model JDBC source, create JDBC connection, and create source model. Follow the instructions there.
+
