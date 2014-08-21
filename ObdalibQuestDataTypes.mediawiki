@@ -41,11 +41,11 @@ The table below shows you the correct and incorrect constant writing in SPARQL q
 
 Table below shows the cross compatibility of data types between different DBMS (i.e., H2, MySQL and PostgreSQL), Quest and Jena.
 
-{|  class="wikitable" style="text-align: center;" 
-!  rowspan=2 | Data Type
-!  colspan=3 | DBMS
-!  rowspan=2 | Quest
-!  rowspan=2 | Jena
+{|  class="wikitable" style="text-align: center;"
+!  rowspan="2" | Data Type
+!  colspan="3" | DBMS
+!  rowspan="2" | Quest
+!  rowspan="2" | Jena
 |- 
 ! H2
 ! MySQL
@@ -103,8 +103,6 @@ Table below shows the cross compatibility of data types between different DBMS (
 | DECIMAL
 | "1234.5678"<br/>1234.5678<br />"1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"+1234.5678"<br/>+1234.5678<br />"+1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"-1234.5678"<br/>-1234.5678<br />"-1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal>
 | -
-|-
-|- 
 |-  
 | DOUBLE Writing a double-precision number should use the scientific notation.
 | "1.2345678e+03"<br/>1.2345678e+03<br/>"1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double><br/>"+1.2345678e+03"<br/>+1.2345678e+03<br/>"+1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double><br/>"-1.2345678e+03"<br/>-1.2345678e+03<br/>"-1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double>
