@@ -7,7 +7,7 @@ This document provides you a guideline how to write data types properly in your 
 The table below shows you the correct and incorrect constant writing in SPARQL queries. The first column lists the data types that are supported by Quest. The second column shows you several options for writing the constant values. And the last column shows you some examples that would trigger parsing error in the system. 
 
 
-{|  class="wikitable" style="text-align: center;"
+{|  class="wikitable" style="text-align: left;"
 ! Data Type
 ! Valid Writing
 ! Invalid Writing
@@ -99,25 +99,9 @@ Table below shows the cross compatibility of data types between different DBMS (
 | boolean
 | COL_TYPE.BOOLEAN
 | xsd:boolean
-|- 
-| DECIMAL
-| "1234.5678"<br/>1234.5678<br />"1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"+1234.5678"<br/>+1234.5678<br />"+1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"-1234.5678"<br/>-1234.5678<br />"-1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal>
-| -
-|-  
-| DOUBLE Writing a double-precision number should use the scientific notation.
-| "1.2345678e+03"<br/>1.2345678e+03<br/>"1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double><br/>"+1.2345678e+03"<br/>+1.2345678e+03<br/>"+1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double><br/>"-1.2345678e+03"<br/>-1.2345678e+03<br/>"-1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double>
-| -
-|- 
-| DATE-TIME Writing a date-time value requires double-quote signs or using the XSD date time flag. However, when using the XSD date time flag, the string must follow to the international standard of date-time <a href="http://www.w3.org/TR/NOTE-datetime">ISO8601</a>.
-| "2012-02-06"<br/>"2012-02-06 10:48:12"<br/>"2012-02-06T10:48:12Z"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06T10:48:12.3Z"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime>
-| 2012-02-06<br/>2012-02-06 10:48:12<br/>2012-02-06T10:48:12Z<br/>"2012-02-06"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06 10:48:12"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime>
-|- 
-| BOOLEAN Writing a boolean value can be with or without double-quote signs, or using the XSD boolean flag.
-| "true"<br/>"TRUE"<br/>"1"<br/>true<br/>TRUE<br/>1<br/>"true"^^&lt;http://www.w3.org/2001/XMLSchema#boolean><br/>"1"^^&lt;http://www.w3.org/2001/XMLSchema#boolean>
-| "TRUE"^^&lt;http://www.w3.org/2001/XMLSchema#boolean>
 |}
 
-'''Note''': The difference between double-precision and decimal is that the first suggests the approximation value and the latter is the exact value. Thus, using double-precision (or float) may cause rounding and some digits are truncated.
+'''Note''': * The difference between double-precision and decimal is that the first suggests the approximation value and the latter is the exact value. Thus, using double-precision (or float) may cause rounding and some digits are truncated.
 
 === Recommendation ===
 
@@ -167,5 +151,10 @@ SELECT DISTINCT $x $amount WHERE { $x a :Stock; :amountOfShares $amount; :typeOf
 </li>
 </ul>
 
+
+==Next Release ==
+We consider the datatype given in the ontology and not only the datatype in the mappings.
+'''Note: ''' rdfs:Literal is different from all other datatypes (ex. rdfs:Literal is different from xsd:string).
+When a value is written in quotes, but no information about datatype is given we assume the value it's an rdfs:Literal.
 
 {{TracNotice|{{PAGENAME}}}}
