@@ -1,6 +1,6 @@
 == Data Types in OBDA System ==
 
-Since version 1.7, Quest supports data-typing in query answering. Currently, the reasoner can handle six primitive data types which are LITERAL, STRING, INTEGER, DOUBLE, DATE-TIME and BOOLEAN.
+Quest supports data-typing in query answering. Currently, the reasoner can handle seven primitive data types which are LITERAL, STRING, INTEGER, DOUBLE, DECIMAL, DATE-TIME and BOOLEAN.
 
 This document provides you a guideline how to write data types properly in your SPARQL queries. Particularly, in the case when you need constants in the query (e.g., for filtering). This is important so that the system can process the input data-types and produce a correct semantic output.
 
@@ -12,28 +12,28 @@ The table below shows you the correct and incorrect constant writing in SPARQL q
 ! Valid Writing
 ! Invalid Writing
 |- 
-| <b>LITERAL and STRING</b><br/><i>Writing these data types requires double-quote signs. Alternatively, you may put the XSD string flag.</i>
+| '''LITERAL and STRING''' ''Writing these data types requires double-quote signs. Alternatively, you may put the XSD string flag.''
 | "Via Roma 33"<br/>"Via Roma 33"^^&lt;http://www.w3.org/2001/XMLSchema#string>
 | Via Roma 33 (without quotes)
 |- 
-| <b>INTEGER</b><br/><i>Writing an integer can be done in three ways, i.e., with or without the quotes, or using the XSD integer flag.</i>
-| "123456789"<br/>123456789<br/>"123456789"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#integer><br/>"+12345678"<br/>+12345678<br/>"+123456789"</sup><sup>&lt;http://www.w3.org/2001/XMLSchema#integer><br/>"-12345678"<br/>-12345678<br/>"-123456789"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#integer>
+| '''INTEGER''' ''Writing an integer can be done in three ways, i.e., with or without the quotes, or using the XSD integer flag.''
+| "123456789"<br/>123456789<br/>"123456789"^^&lt;http://www.w3.org/2001/XMLSchema#integer><br/>"+12345678"<br/>+12345678<br/>"+123456789"^^&lt;http://www.w3.org/2001/XMLSchema#integer><br/>"-12345678"<br/>-12345678<br/>"-123456789"^^&lt;http://www.w3.org/2001/XMLSchema#integer>
 | -
 |- 
 | <b>DECIMAL</b><br/><i></i>
-| "1234.5678"<br/>1234.5678<br />"1234.5678"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"+1234.5678"<br/>+1234.5678<br />"+1234.5678"</sup><sup>&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"-1234.5678"<br/>-1234.5678<br />"-1234.5678"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#decimal>
+| "1234.5678"<br/>1234.5678<br />"1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"+1234.5678"<br/>+1234.5678<br />"+1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"-1234.5678"<br/>-1234.5678<br />"-1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal>
 | -
 |- 
 | <b>DOUBLE</b><br/><i>Writing a double-precision number should use the scientific notation.</i>
-| "1.2345678e+03"<br/>1.2345678e+03<br/>"1.2345678e+03"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#double><br/>"+1.2345678e+03"<br/>+1.2345678e+03<br/>"+1.2345678e+03"</sup><sup>&lt;http://www.w3.org/2001/XMLSchema#double><br/>"-1.2345678e+03"<br/>-1.2345678e+03<br/>"-1.2345678e+03"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#double>
+| "1.2345678e+03"<br/>1.2345678e+03<br/>"1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double><br/>"+1.2345678e+03"<br/>+1.2345678e+03<br/>"+1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double><br/>"-1.2345678e+03"<br/>-1.2345678e+03<br/>"-1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double>
 | -
 |- 
 | <b>DATE-TIME</b><br/><i>Writing a date-time value requires double-quote signs or using the XSD date time flag. However, when using the XSD date time flag, the string must follow to the international standard of date-time <a href="http://www.w3.org/TR/NOTE-datetime">ISO8601</a>.</i>
-| "2012-02-06"<br/>"2012-02-06 10:48:12"<br/>"2012-02-06T10:48:12Z"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06T10:48:12.3Z"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#dateTime>
-| 2012-02-06<br/>2012-02-06 10:48:12<br/>2012-02-06T10:48:12Z<br/>"2012-02-06"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06 10:48:12"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#dateTime>
+| "2012-02-06"<br/>"2012-02-06 10:48:12"<br/>"2012-02-06T10:48:12Z"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06T10:48:12.3Z"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime>
+| 2012-02-06<br/>2012-02-06 10:48:12<br/>2012-02-06T10:48:12Z<br/>"2012-02-06"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06 10:48:12"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime>
 |- 
 | <b>BOOLEAN</b><br/><i>Writing a boolean value can be with or without double-quote signs, or using the XSD boolean flag.</i>
-| "true"<br/>"TRUE"<br/>"1"<br/>true<br/>TRUE<br/>1<br/>"true"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#boolean><br/>"1"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#boolean>
+| "true"<br/>"TRUE"<br/>"1"<br/>true<br/>TRUE<br/>1<br/>"true"^^&lt;http://www.w3.org/2001/XMLSchema#boolean><br/>"1"^^&lt;http://www.w3.org/2001/XMLSchema#boolean>
 | "TRUE"^^&lt;http://www.w3.org/2001/XMLSchema#boolean>
 |}
 
@@ -99,21 +99,23 @@ Table below shows the cross compatibility of data types between different DBMS (
 | boolean
 | COL_TYPE.BOOLEAN
 | xsd:boolean
-|
-| DECIMAL
-| "1234.5678"<br/>1234.5678<br />"1234.5678"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"+1234.5678"<br/>+1234.5678<br />"+1234.5678"</sup><sup>&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"-1234.5678"<br/>-1234.5678<br />"-1234.5678"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#decimal>
-| -
 |- 
+| DECIMAL
+| "1234.5678"<br/>1234.5678<br />"1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"+1234.5678"<br/>+1234.5678<br />"+1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal><br/>"-1234.5678"<br/>-1234.5678<br />"-1234.5678"^^&lt;http://www.w3.org/2001/XMLSchema#decimal>
+| -
+|-
+|- 
+|-  
 | DOUBLE Writing a double-precision number should use the scientific notation.
-| "1.2345678e+03"<br/>1.2345678e+03<br/>"1.2345678e+03"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#double><br/>"+1.2345678e+03"<br/>+1.2345678e+03<br/>"+1.2345678e+03"</sup><sup>&lt;http://www.w3.org/2001/XMLSchema#double><br/>"-1.2345678e+03"<br/>-1.2345678e+03<br/>"-1.2345678e+03"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#double>
+| "1.2345678e+03"<br/>1.2345678e+03<br/>"1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double><br/>"+1.2345678e+03"<br/>+1.2345678e+03<br/>"+1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double><br/>"-1.2345678e+03"<br/>-1.2345678e+03<br/>"-1.2345678e+03"^^&lt;http://www.w3.org/2001/XMLSchema#double>
 | -
 |- 
 | DATE-TIME Writing a date-time value requires double-quote signs or using the XSD date time flag. However, when using the XSD date time flag, the string must follow to the international standard of date-time <a href="http://www.w3.org/TR/NOTE-datetime">ISO8601</a>.
-| "2012-02-06"<br/>"2012-02-06 10:48:12"<br/>"2012-02-06T10:48:12Z"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06T10:48:12.3Z"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#dateTime>
-| 2012-02-06<br/>2012-02-06 10:48:12<br/>2012-02-06T10:48:12Z<br/>"2012-02-06"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06 10:48:12"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#dateTime>
+| "2012-02-06"<br/>"2012-02-06 10:48:12"<br/>"2012-02-06T10:48:12Z"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06T10:48:12.3Z"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime>
+| 2012-02-06<br/>2012-02-06 10:48:12<br/>2012-02-06T10:48:12Z<br/>"2012-02-06"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime><br/>"2012-02-06 10:48:12"^^&lt;http://www.w3.org/2001/XMLSchema#dateTime>
 |- 
 | BOOLEAN Writing a boolean value can be with or without double-quote signs, or using the XSD boolean flag.
-| "true"<br/>"TRUE"<br/>"1"<br/>true<br/>TRUE<br/>1<br/>"true"<sup><sup>&lt;http://www.w3.org/2001/XMLSchema#boolean><br/>"1"</sup></sup>&lt;http://www.w3.org/2001/XMLSchema#boolean>
+| "true"<br/>"TRUE"<br/>"1"<br/>true<br/>TRUE<br/>1<br/>"true"^^&lt;http://www.w3.org/2001/XMLSchema#boolean><br/>"1"^^&lt;http://www.w3.org/2001/XMLSchema#boolean>
 | "TRUE"^^&lt;http://www.w3.org/2001/XMLSchema#boolean>
 |}
 
