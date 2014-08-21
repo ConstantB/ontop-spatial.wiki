@@ -1,4 +1,3 @@
-
 This installation use THIS products. When we tried to use different versions, they did not work together. For instance, Teiid 8.8 with Jboss 6.3 or  Teiid Designer with Eclipse Luna.
  
 Java 1.7
@@ -11,6 +10,9 @@ Eclipse Kepler
 
 
 $ rsync -a  teiid-8.8.1-jboss-dist/* jboss-eap-6.1/
+
+../bin
+./add-user.sh 
 
 
 $ ./standalone.sh --server-config=standalone-teiid.xml
@@ -48,3 +50,12 @@ Action: Double-click this action to display the Define Model Project dialog. In 
 Adding   Connection
 Action: Go to Model JDBC source, create JDBC connection, and create source model. Follow the instructions there.
 
+
+STEP 3: Create source model 
+
+Summary: Source models define the relational structure for your data sources. When added to a VDB and the data source JNDI name is specified the Teiid runtime framework can access the data source and return your source data.
+
+
+STEP 3.5 Create Teiid instance.
+
+Select JBoss EAP 6.1+ Runtime Server !!!!
