@@ -1,5 +1,8 @@
-
 == Installing Teiid ==
+
+This page is deprecated. See [[Teiid]] instead.
+
+
 
 __TOC__ 
 
