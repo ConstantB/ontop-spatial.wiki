@@ -44,7 +44,12 @@ Step 2: Set up the JBoss application server with Teiid support
 
 Step 3: Follow the BookFederation tutorial
 ------------------------------------------
-TODO: add a link
+See [[BookFederationTutorial]].
+
+Some tips:
+  - In have access to the Unibz network, you can use the following MYSQL database
+    for accessing the books database: `jdbc:mysql://10.7.20.39/books` (fish/fish)
+  - If you use H2 (eg. for the bookstores db), please make sure to provide a non-empty password. You may need to create a new user: `CREATE USER TEST PASSWORD 'test' ADMIN;`.
 
 
 Former notes
