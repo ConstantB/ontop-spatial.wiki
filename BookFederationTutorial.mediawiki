@@ -165,16 +165,16 @@ Go to the "OBDA Query" tab and try to run these query samples.
 
 * Get the full description for each store.
 <pre>
-PREFIX : <http://meraka/moss/exampleBooksExtended.owl#>
+PREFIX : <http://meraka/moss/exampleBooks.owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 select ?x ?y ?z where {?x rdf:type :Store. ?x :name ?y. ?x :address ?z}
 </pre>
 
 * Get all the books that are sold by 'Athesia'
 <pre>
-PREFIX : <http://meraka/moss/exampleBooksExtended.owl#>
+PREFIX : <http://meraka/moss/exampleBooks.owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-select ?title where {?x rdf:type :Store. ?x :sells ?y. ?y rdf:type :Book. ?y :title ?title. ?x :name "Athesia"^^xsd:string}
+select ?title where {?x rdf:type :Store. ?x :sells ?y. ?y rdf:type :Book. ?y :title ?title. ?x :name "Athesia"}
 </pre>
 
 
