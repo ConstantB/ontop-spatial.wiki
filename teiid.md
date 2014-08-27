@@ -1,3 +1,55 @@
+Teiid installation
+==================
+
+According to its website, http://teiid.jboss.org/,
+
+> Teiid is a data virtualization system that allows applications to use data from multiple, heterogeneous data stores.
+
+Teiid can thus be used to federate heterogeneous RDBMS behind one JDBC interface. This is its most common usage with Ontop.
+
+
+To install it, in August 2014, you need to download the following components:
+  - *Application server:* JBOSS EAP 6.1 (latest versions 6.2+ are NOT yet SUPPORTED). http://www.jboss.org/products/eap/download/ (you may need to register as a developer before downloading it).
+  - *Teiid library:* Teiid runtime http://teiid.jboss.org/downloads/ (the latest stable 8.8.1 works fine).
+  - *IDE*: Eclipse Kepler (no repository for Luna yet) http://www.eclipse.org/kepler/
+  - Java 1.6
+
+Step 1: Install the Teiid designer
+-----------------------------------
+ - Open Eclipse Kepler
+ - Go to *Help/Install new software...*
+ - Add this repository http://download.jboss.org/jbosstools/updates/release/kepler/integration-stack/
+ - Install *JBoss Data Virtualization Development* packages
+
+
+Step 2: Set up the JBoss application server with Teiid support
+---------------------------------------------------------------
+
+ - Download and unzip JBoss EAP 6.1
+ - Download and unzip the Teiid runtime (e.g. 8.8.1)
+ - Copy all the files at the root of the Teiid repository into the directory *jboss-eap-6.1*: `cp -R YOUR_TEIID_DIR/* YOUR_JBOSS_DIR/ `
+ - Create an admin user: `$YOUR_JBOSS_DIR/bin/add-user.sh`
+    - Type: management user
+    - Realm: ManagementRealm
+    - Username: admin
+    - Password: admin1664!
+ - Create an application user:
+    - Type: Application user
+    - Realm: ApplicationRealm
+    - Username: user
+    - Password: user1664!
+ - No need to run the application server here, we will do from the Teiid designer interface.
+   However, just in case, the command to run it is the following:
+   `./standalone.sh --server-config=standalone-teiid.xml`
+
+Step 3: Follow the BookFederation tutorial
+------------------------------------------
+TODO: add a link
+
+
+Former notes
+------------
+
 This installation use THIS products. When we tried to use different versions, they did not work together. For instance, Teiid 8.8 with Jboss 6.3 or  Teiid Designer with Eclipse Luna.
  
 Java 1.7
