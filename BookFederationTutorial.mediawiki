@@ -37,7 +37,7 @@ These steps will show you to create a server instance in Eclipse for data source
 #Click on the "No default server defined" link at the bottom of "Model Explorer" tab. A dialog window will pop out to create a new Teiid server connection.
 #Put the "Display Name": <tt>BookFederationServer</tt>
 #Click on "New..." link for the "JBoss Server" and another dialog window will pop out.
-#Select "JBoss AS 7.1"
+#Select "JBoss EAP 6.1+ Runtime Server"
 #Put the server's host name according to your server installation (by default, use <tt>localhost</tt> for local installation). Accept the other default values by selecting "Next".
 #Adjust the "Home Directory" to your <tt>JBOSS_HOME</tt> location.
 #Adjust the "Configuration file" to <tt>JBOSS_HOME/standalone/configuration/standalone-teiid.xml</tt>. Accept all the default values until it reaches "Finish".
@@ -54,7 +54,7 @@ These steps will show you to create a server instance in Eclipse for data source
 [[attachments/BookFederationTutorial/teiid-server-instance.png| 800px)]]
 
 #Go to "Teiid Server" tab (see image above). If the tab doesn't show, go to "Servers" tab, expand "Teiid Server Configuration" and do double-click on "BookFederationServer".
-#Go to "JDBC Connection" section and modify the "User name" as <tt>user</tt> and "Password" as <tt>user</tt>. Those are the default values.
+#Go to "JDBC Connection" section in the "Teiid instance" tab and modify the "User name" as <tt>user</tt> and "Password" as <tt>user1664!</tt> (if you have created an application user as described in [[Teiid]]).
 #Click on "Test JDBC Connection" link and "Test Administration Connection". Both must return OK.
 
 '''Data preview'''
