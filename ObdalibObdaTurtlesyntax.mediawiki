@@ -170,6 +170,7 @@ source        SELECT id, title, edition, comment FROM books
 target        :BID_{id} :title {title}^^xsd:string; :edition {edition}^^xsd:int; :description {comment} .
 </pre>
 
+The type used in the mapping has to agree with the type in the ontology (if specified).
 If the type is not specified (for example, for the :description property in the previous mapping), the system will look at the SQL type of the SQL column used in the mapping and will use the [http://www.w3.org/TR/r2rml/#natural-mapping '''Natural Mapping of SQL values'''] as defined by [http://www.w3.org/TR/r2rml/ R2RML standard].
 
 === Language tags ===
@@ -221,7 +222,6 @@ These two examples are equivalent ways of writing the triple template about 'A G
 <pre>
 :A_Game_of_Thrones :title "A Game of Thrones"@en-US, "Il Trono di Spade"@it .
 </pre>
-
 
 
 
