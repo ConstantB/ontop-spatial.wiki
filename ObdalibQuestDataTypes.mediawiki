@@ -39,20 +39,26 @@ The table below shows you the correct and incorrect constant writing in SPARQL q
 
 === Cross compatibility ===
 
-Table below shows the cross compatibility of data types between different DBMS (i.e., H2, MySQL and PostgreSQL), Quest and Jena.
+Table below shows the cross compatibility of data types between different DBMS (i.e., H2, MySQL and PostgreSQL), Quest and XSD Type.
 
 {|  class="wikitable" style="text-align: center;"
 !  rowspan="2" | Data Type
-!  colspan="3" | DBMS
+!  colspan="6" | DBMS
 !  rowspan="2" | Quest
-!  rowspan="2" | Jena
+!  rowspan="2" | XSD Type
 |- 
 ! H2
 ! MySQL
 ! PostgreSQL
+! Oracle
+! DB2
+! MsSQL
 |- 
 | LITERAL
 | varchar(<i>n</i>)
+| varchar(<i>n</i>)
+| varchar(<i>n</i>)
+| varchar2(<i>n</i>)
 | varchar(<i>n</i>)
 | varchar(<i>n</i>)
 | COL_TYPE.LITERAL
@@ -62,6 +68,9 @@ Table below shows the cross compatibility of data types between different DBMS (
 | varchar(<i>n</i>)
 | varchar(<i>n</i>)
 | varchar(<i>n</i>)
+| varchar2(<i>n</i>)
+| varchar(<i>n</i>)
+| varchar(<i>n</i>)
 | COL_TYPE.STRING
 | xsd:string
 |- 
@@ -69,11 +78,17 @@ Table below shows the cross compatibility of data types between different DBMS (
 | integer
 | integer
 | integer
+| number
+| integer 
+| integer
 | COL_TYPE.INTEGER
 | xsd:integer, xsd:int
 |- 
 | DECIMAL*
 | decimal
+| decimal
+| decimal
+| number
 | decimal
 | decimal
 | COL_TYPE.DECIMAL
@@ -83,10 +98,16 @@ Table below shows the cross compatibility of data types between different DBMS (
 | double precision
 | double precision
 | double precision
+| number
+| double precision
+| double precision
 | COL_TYPE.DOUBLE
 | xsd:double
 |- 
 | DATE-TIME
+| timestamp
+| timestamp
+| timestamp
 | timestamp
 | timestamp
 | timestamp
@@ -96,6 +117,9 @@ Table below shows the cross compatibility of data types between different DBMS (
 | BOOLEAN
 | boolean
 | boolean
+| boolean
+| boolean
+| ---
 | boolean
 | COL_TYPE.BOOLEAN
 | xsd:boolean
