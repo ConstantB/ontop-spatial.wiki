@@ -70,7 +70,7 @@ Table below shows the cross compatibility of data types between different DBMS (
 | varchar(<i>n</i>)
 | varchar2(<i>n</i>)
 | varchar(<i>n</i>)
-| varchar(<i>n</i>)
+| nvarchar(<i>n</i>)
 | COL_TYPE.STRING
 | xsd:string
 |- 
@@ -78,7 +78,7 @@ Table below shows the cross compatibility of data types between different DBMS (
 | integer
 | integer
 | integer
-| number
+| number(10,0)
 | integer 
 | integer
 | COL_TYPE.INTEGER
@@ -88,7 +88,7 @@ Table below shows the cross compatibility of data types between different DBMS (
 | decimal
 | decimal
 | decimal
-| number
+| number(x,y)
 | decimal
 | decimal
 | COL_TYPE.DECIMAL
@@ -98,7 +98,7 @@ Table below shows the cross compatibility of data types between different DBMS (
 | double precision
 | double precision
 | double precision
-| number
+| float(24)
 | double precision
 | double precision
 | COL_TYPE.DOUBLE
@@ -108,9 +108,9 @@ Table below shows the cross compatibility of data types between different DBMS (
 | timestamp
 | timestamp
 | timestamp
+| date
 | timestamp
-| timestamp
-| timestamp
+| datetime
 | COL_TYPE.DATETIME
 | xsd:dateTime
 |- 
@@ -120,7 +120,7 @@ Table below shows the cross compatibility of data types between different DBMS (
 | boolean
 | boolean
 | ---
-| boolean
+| bit
 | COL_TYPE.BOOLEAN
 | xsd:boolean
 |}
