@@ -246,12 +246,13 @@ WHERE {
 PREFIX : <http://www.movieontology.org/2009/11/09/movieontology.owl#>
 PREFIX mo: <http://www.movieontology.org/2009/10/01/movieontology.owl#>
 PREFIX dbpedia: <http://dbpedia.org/ontology/>
-select ?x ?title ?rating
+select distinct ?x ?title ?year ?rating
 where {
    ?x a mo:Movie; 
         mo:title ?title; 
         mo:imdbrating ?rating;
         mo:belongsToGenre [ a mo:Brute_Action ] .
+  ?x dbpedia:productionStartYear ?year .
 }
 order by desc(?rating)
 limit 25
@@ -260,7 +261,7 @@ limit 25
 PREFIX : <http://www.movieontology.org/2009/11/09/movieontology.owl#>
 PREFIX mo: <http://www.movieontology.org/2009/10/01/movieontology.owl#>
 PREFIX dbpedia: <http://dbpedia.org/ontology/>
-select ?x ?title ?rating
+select distinct ?x ?title ?rating
 where { 
   ?x a mo:Movie;
        mo:title ?title;
@@ -298,7 +299,7 @@ where {
   ?y a mo:America; :countryCode ?country_code .
 }
 
-[QueryItem="Find movie titles produced by production companies in Eastern Asia and has gross revenue over 1 million USD"]
+[QueryItem="Find movie titles produced by production companies in Eastern Asia"]
 PREFIX : <http://www.movieontology.org/2009/11/09/movieontology.owl#>
 PREFIX mo: <http://www.movieontology.org/2009/10/01/movieontology.owl#>
 PREFIX dbpedia: <http://dbpedia.org/ontology/>
@@ -317,7 +318,7 @@ PREFIX : <http://www.movieontology.org/2009/11/09/movieontology.owl#>
 PREFIX mo: <http://www.movieontology.org/2009/10/01/movieontology.owl#>
 PREFIX dbpedia: <http://dbpedia.org/ontology/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-SELECT $x $title $company_name
+SELECT DISTINCT $x $title $company_name
 WHERE { 
    $x a mo:Movie; mo:title ?title; mo:isProducedBy $y; mo:belongsToGenre $z .
    $y :companyName $company_name; :hasCompanyLocation [ a mo:Eastern_Asia ] .
@@ -329,7 +330,7 @@ PREFIX : <http://www.movieontology.org/2009/11/09/movieontology.owl#>
 PREFIX mo: <http://www.movieontology.org/2009/10/01/movieontology.owl#>
 PREFIX dbpedia: <http://dbpedia.org/ontology/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-SELECT $x $title $company_name
+SELECT DISTINCT $x $title $actor_name $company_name 
 WHERE { 
    $m a mo:Movie; mo:title ?title; mo:hasActor ?x; mo:hasDirector ?x; mo:isProducedBy $y; mo:belongsToGenre $z .
    $x dbpedia:birthName $actor_name .
