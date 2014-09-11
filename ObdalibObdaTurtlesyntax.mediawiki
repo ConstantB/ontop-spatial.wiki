@@ -173,6 +173,21 @@ target        :BID_{id} :title {title}^^xsd:string; :edition {edition}^^xsd:int;
 The type used in the mapping has to agree with the type in the ontology (if specified).
 If the type is not specified (for example, for the :description property in the previous mapping), the system will look at the SQL type of the SQL column used in the mapping and will use the [http://www.w3.org/TR/r2rml/#natural-mapping '''Natural Mapping of SQL values'''] as defined by [http://www.w3.org/TR/r2rml/ R2RML standard].
 
+The types supported by ontop at the moment are:
+* http://www.w3.org/2001/XMLSchema#string
+* http://www.w3.org/2001/XMLSchema#int
+* http://www.w3.org/2001/XMLSchema#integer
+* http://www.w3.org/2001/XMLSchema#decimal
+* http://www.w3.org/2001/XMLSchema#float
+* http://www.w3.org/2001/XMLSchema#double
+* http://www.w3.org/2001/XMLSchema#dateTime
+* http://www.w3.org/2001/XMLSchema#boolean	
+
+To be included in releases after 1.12.0:
+* http://www.w3.org/2001/XMLSchema#date
+* http://www.w3.org/2001/XMLSchema#time
+* http://www.w3.org/2001/XMLSchema#gYear
+
 === Language tags ===
 
 Language for a literal can be specified directly using symbol '@', for example:
