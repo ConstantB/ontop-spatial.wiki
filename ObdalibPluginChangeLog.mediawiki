@@ -3,8 +3,18 @@
 __TOC__
 
 === Version 1.13.0 (not released yet) ===
-* 
-*
+*  Support for providing implicit DB Constraints (e.g. foreign keys) to Ontop to generate efficient SQL
+*  Command line feature to generate pretty R2RML
+*  Stream output in the Protege Plugin
+*  Support for Regex in mappings
+*  Proper handling of datatypes in ontology and mappings 
+*  Support for hsql database
+*  Support for datatypes xsd:date, xsd:time and xsd:gYear 
+*  Bug Fixes:
+** Issue with nested equivalences in unfolder
+** Problem with multiple join conditions in R2RML
+** Cancelling running queries in Protege
+
 
 === June 26, 2014 :: Version 1.12.0 ===
 *  Support for  finding empty concepts and properties
