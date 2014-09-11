@@ -2,6 +2,10 @@
 
 __TOC__
 
+=== Version 1.13.0 (not released yet) ===
+* 
+*
+
 === June 26, 2014 :: Version 1.12.0 ===
 *  Support for  finding empty concepts and properties
 *  Integration with a new R2RML API
