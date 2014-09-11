@@ -14,6 +14,7 @@ __TOC__
 ** Issue with nested equivalences in unfolder
 ** Problem with multiple join conditions in R2RML
 ** Cancelling running queries in Protege
+** Blank lines in generated sql causes problems for oracle
 
 
 === June 26, 2014 :: Version 1.12.0 ===
