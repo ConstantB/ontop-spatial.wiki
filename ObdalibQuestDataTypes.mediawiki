@@ -177,8 +177,13 @@ SELECT DISTINCT $x $amount WHERE { $x a :Stock; :amountOfShares $amount; :typeOf
 
 
 ==Next Release ==
-We consider the datatype given in the ontology and not only the datatype in the mappings.
+We consider the datatype given in the ontology and not only the datatype in the mappings. If both are present they have to match. 
+
 '''Note: ''' rdfs:Literal is different from all other datatypes (ex. rdfs:Literal is different from xsd:string).
 When a value is written in quotes, but no information about datatype is given we assume the value it's an rdfs:Literal.
+New Datatype has been added xsd:date, xsd:time and xsd:gYear tested with mysql, postgres, oracle, hsqldb.
+
+'''Issue:''' With oracle driver v11 and up, theres a problem with date, oracle returns the wrong SQL type for DATE columns, it returns TIMESTAMP instead of DATE and ontop assigned xsd:dateTime instead of xsd:date.
+Manually type those columns.
 
 {{TracNotice|{{PAGENAME}}}}
