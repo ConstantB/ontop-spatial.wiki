@@ -119,6 +119,7 @@ http://example.org/{id1} = http://example.org/{id2} -> SUPPORTED
 *:Unoptimized sql operators will be transformed in view and generate a result.
 *'''UNSUPPORTED SQL OPERATORS''':  EXISTS, UNIQUE, TOP 
 *'''REGEX OPERATOR''' is not supported by MsSQL and DB2, while the other databases handle it differently
+*'''ALIAS''' cannot be repeated see also [[Case sensitivity for SQL identifiers]]
 
 === R2RML mappings ===
 *no support for '''inverseExpression'''
