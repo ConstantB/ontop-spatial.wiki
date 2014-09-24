@@ -15,16 +15,16 @@
 	<div>Connection URL: <code>jdbc:h2:tcp://localhost/~/test</code><br/>
 	Database Username: <code>sa</code><br/>
 	Database Password: <code></code>(note, the password is stored uncrypted in the .obda file)<br/>
-	Driver class: <code>org.h2.Driver</code></div><br/>
+	Driver class: <code>org.h2.Driver</code></div>
 
-	Add a <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">JDBC driver</a> for h2 databases in <code>Preferences -> JDBS Drivers</code>.
-        <div>Description: <code>h2 jdbc driver (you can give any name)<br/>
+	Add a <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">JDBC driver</a> for h2 databases in <code>Preferences -> JDBS Drivers</code>:<br/>
+        <div>Description: <code>h2 jdbc driver</code> (you can give any name)<br/>
 	Class Name: <code>org.h2.Driver</code><br/>
-	Driver File (jar): <code>.../h2folder/bin/h2-1.3.173.jar</code></div><br/>
+	Driver File (jar): <code>.../h2folder/bin/h2-1.3.173.jar</code></div>
 
- Now you can test connection.<br/><br/>
-	
-Refer to <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">this page</a> for more information on how to configure a data source (you will need a different <code>Connection URL</code> and a different <code>Driver class</code> for database systems different from Postgres). 
+	If you are using a different database server, refer to <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">this page</a> for more information on how to configure a data source (you will need a different <code>Connection URL</code>, <code>Driver class</code> and a different JDBC driver for database systems different from H2). 
+
+	Now you can test connection.
 
 5. The relational schema of the <code>books</code> database is as follows:
 	<div class="center"> ![The books schema](http://www.inf.unibz.it/~ebotoeva/teaching/odbs1314/lab-06/img03.png) </div> 
