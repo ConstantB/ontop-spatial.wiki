@@ -1,4 +1,4 @@
-1. Set up a database. You can either download a <a href="http://obda.inf.unibz.it/files/h2-ontop-050213.zip">pre-bundled H2 server</a> and run it in your memory. Alternatively, you can install your own database server, create a <code>books</code> database and populate it using the SQL scripts from <a href="https://github.com/ontop/ontop/wiki/InstallingTutorialDatabases">here</a>. 
+1. Set up a database. You can download a <a href="http://obda.inf.unibz.it/files/h2-ontop-050213.zip">pre-bundled H2 server</a> and run it in your memory. Alternatively, you can install your own database server, create a <code>books</code> database and populate it using the <a href="https://github.com/ontop/ontop/wiki/attachments/InstallingTutorialDatabases/tutorial.sqlfiles.zip">SQL scripts</a> (namely, <code>books.sql</code>) from <a href="https://github.com/ontop/ontop/wiki/InstallingTutorialDatabases">here</a>. 
 
 2. <a href="http://ontop.inf.unibz.it/?page_id=11">Download Protege 4.3 bundled with -ontopPro- </a> (you will need to register).<br/>
 	Run Protege 4.3 (<code>run.bat</code> file on Windows, and <code>sh run.sh</code> command from terminal on Linux/Mac). Note that only Java 7 is supported.
@@ -12,15 +12,15 @@
 	<div class="center"> ![Create a datasource](http://www.inf.unibz.it/~ebotoeva/teaching/odbs1314/lab-06/img02.png) </div> 
 
 	Fill the fields as follows if you are running the H2 server: <br/>
-	<div>Connection URL: <code>jdbc:h2:tcp://localhost/~/test</code><br/>
-	Database Username: <code>sa</code><br/>
-	Database Password: <code></code>(note, the password is stored uncrypted in the .obda file)<br/>
-	Driver class: <code>org.h2.Driver</code></div>
+	* Connection URL: <code>jdbc:h2:tcp://localhost/~/test</code><br/>
+	* Database Username: <code>sa</code><br/>
+	* Database Password: <code></code>(note, the password is stored uncrypted in the .obda file)<br/>
+	* Driver class: <code>org.h2.Driver</code>
 
-	Add a <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">JDBC driver</a> for h2 databases in <code>Preferences -> JDBS Drivers</code>:<br/>
-        <div>Description: <code>h2 jdbc driver</code> (you can give any name)<br/>
-	Class Name: <code>org.h2.Driver</code><br/>
-	Driver File (jar): <code>.../h2folder/bin/h2-1.3.173.jar</code></div>
+	and add a <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">JDBC driver</a> for h2 databases in <code>Preferences -> JDBS Drivers</code>:<br/>
+	* Description: <code>h2 jdbc driver</code> (you can give any name)<br/>
+	* Class Name: <code>org.h2.Driver</code><br/>
+	* Driver File (jar): <code>.../h2folder/bin/h2-1.3.173.jar</code>
 
 	If you are using a different database server, refer to <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">this page</a> for more information on how to configure a data source (you will need a different <code>Connection URL</code>, <code>Driver class</code> and a different JDBC driver for database systems different from H2). 
 
