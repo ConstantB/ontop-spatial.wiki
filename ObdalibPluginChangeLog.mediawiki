@@ -2,7 +2,7 @@
 
 __TOC__
 
-=== Version 1.13.0 (not released yet) ===
+=== Sept 25, 2014 ::  Version 1.13.0 ===
 *  Support for providing implicit DB Constraints (e.g. foreign keys) to Ontop to generate efficient SQL
 *  Command line feature to generate pretty R2RML
 *  Stream output in the Protege Plugin
