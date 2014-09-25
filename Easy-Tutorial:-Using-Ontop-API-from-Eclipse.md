@@ -8,7 +8,7 @@
 	
 [[attachments/EasyTutorialEclipse/img03.png]]
 
-Note that the <code>exampleBooks.obda</code> file contains the H2 database connection parameters. If you are running a different database, you need to modify these values. And remember to run a database from this [[tutorial|Easy-Tutorial:A-Using-Ontop-from-Protege]]. 
+Note that the <code>exampleBooks.obda</code> file contains the H2 database connection parameters. If you are running a different database, you need to modify these values. And remember to run a database from this [[tutorial|Easy-Tutorial:-Using-Ontop-from-Protege]]. 
 
 4. You can now run <code>QuestOWLExample.java</code> as a Java application. You will get the answers to <code>sparqlQuery</code> defined in the code. Also, you will get the SQL unfolding of that SPARQL query.
 
