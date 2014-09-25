@@ -53,7 +53,8 @@ https://oss.sonatype.org
 
 ### Prepare for next development iteration
 
-Update branches in Github:
+Update branches:
+
 Merge the tag for the release to master and the release branch to develop
 
 ```console
