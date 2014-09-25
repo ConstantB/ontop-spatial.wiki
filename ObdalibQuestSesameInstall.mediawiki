@@ -1,4 +1,3 @@
-
 __TOC__
 
 Using Quest as a SPARQL endpoint requires to webserver to run [http://www.openrdf.org/doc/sesame2/users/ch06.html Sesame Workbench] and some extra setup to install Quest. There are three ways to do this which we now list. Please try the first options first, these are the easiest ones. 
@@ -27,6 +26,13 @@ If you need to change the default port, or to you want to increase the memory av
 <blockquote>'''
 '''TIP:''' Keep in mind that the Jetty webserver and the Sesame workbench are systems that are independent from Quest, and hence we do not provide documentation on them. If you have any issues running the webserver/workbench please also check Jetty and Sesame's documentation.
 '''</blockquote>
+
+=== Troubleshooting ===
+If you get the error of the form:
+<pre>
+No suitable driver found for jdbc:postgresql://....
+</pre>
+You need to copy the corresponding JDBC driver into $JETTY_HOME/lib/ext.
 
 == Installing Quest using the prepacked Sesame Workbench ==
 This are the instructions to setup a Quest SPARQL endpoint in an '''existing Web Server''' such as Apache Tomcat (Version 6 only, version 7 seems to be incompatible with Sesame's workbench) or others. This is the second easiest option to install Quest. We have pre-packed Quest into the WAR files of Sesame 2.6.9 and you will simply need to drop this wars into the webapps folder of your web server as follows:
