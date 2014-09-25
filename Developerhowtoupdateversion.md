@@ -10,7 +10,7 @@ $ mvn versions:set -DnewVersion=2.0.0-SNAPSHOT
 ```
 pluginVersion=2.0.0-SNAPSHOT
 ```
-* Update `/ontop/ontop-protege4/src/main/resources/plugin.xml`
+* Update `/ontop/obdalib-protege4/src/main/resources/plugin.xml`
 
 ```xml
 <extension id="quest.reasoner.factory"
