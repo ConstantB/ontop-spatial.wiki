@@ -5,11 +5,13 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.12] and [[ObdalibPlugi
 = Start here =
 * [[EasyTutorial| Easy Tutorial: Using Ontop from Protege]] 
 
+* [[EasyTutorialOntopApi| Easy Tutorial: Using Ontop API from Eclipse]] 
+
+* [[ObdalibFirstSteps| Other Tutorials]] 
+
 * [[FAQ | Frequently Asked Questions (FAQ)]]
 
 * [[Searching-in-this-Wiki | How to Search in This Documentation]]
-
-* [[ObdalibFirstSteps| First steps]] 
 
 * [[ObdalibExamples| Examples]]
 
