@@ -20,7 +20,7 @@ If you are running the H2 database, fill the fields as follows:
 * Database Password: <code></code>(note, the password is stored uncrypted in the .obda file)
 * Driver class: <code>org.h2.Driver</code>
 
-Then add a <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">JDBC driver</a> for H2 databases in <code>Preferences -> JDBS Drivers</code>:
+Then add a <a href="https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC">JDBC driver</a> for H2 databases in <code>Preferences -> JDBC Drivers</code>:
 
 * Description: <code>h2 jdbc driver</code> (you can give any name)
 * Class Name: <code>org.h2.Driver</code>
