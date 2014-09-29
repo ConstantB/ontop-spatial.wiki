@@ -7,7 +7,7 @@ __TOC__
 
 * Bug Fixes:
 ** The redundant query elimination optimization sometimes does not handle facts properly
-** Some warning messages related to the the datatype range axioms are ambiguous
+** Some warning messages related to datatype range axioms are ambiguous
 
 === September 25, 2014 ::  Version 1.13.0 ===
 *  Support for providing implicit DB Constraints (e.g. foreign keys) to Ontop to generate efficient SQL
