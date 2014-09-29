@@ -5,7 +5,7 @@ __TOC__
 
 === Sept 29, 2014 ::  Version 1.13.1 ===
 * Bug Fixes:
-** Fix optimization, not to consider facts while removing redundant queries
+** Fix a bug: the redundant query elimination optimisation sometimes does not handle facts properly
 ** Remove some ambiguous warnings related to the the datatype range axioms 
 
 === Sept 25, 2014 ::  Version 1.13.0 ===
