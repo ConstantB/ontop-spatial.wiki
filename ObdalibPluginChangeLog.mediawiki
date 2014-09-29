@@ -3,9 +3,10 @@
 __TOC__
 
 
-=== Next release ::  Version 1.13.1 ===
+=== Sept 29, 2014 ::  Version 1.13.1 ===
 * Bug Fixes:
 ** Fix optimization, not to consider facts while removing redundant queries
+** Remove some ambiguous warnings related to the the datatype range axioms 
 
 === Sept 25, 2014 ::  Version 1.13.0 ===
 *  Support for providing implicit DB Constraints (e.g. foreign keys) to Ontop to generate efficient SQL
