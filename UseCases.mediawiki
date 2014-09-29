@@ -7,6 +7,7 @@ __TOC__
 * [http://www.sts.tu-harburg.de/ Hamburg University of Technology (TUHH), Germany]: OBDA is used for continous queries on data streams. 
 = Industry =
 * [http://www.nuance.com/index.htm Nuance]: Developing a semi-automatic matching approach which recommends new and modified data-integration rules to the user. 
+* [https://www.scch.at/en/ Software Competence Center Hagenberg, Austria]: is using Ontop in ACEPROM, a joint project with industrial partners aiming to achieve an automatic matching of job offers and job applicant's profiles. 
 
 = European Projects =
 * [http://optique.project.ifi.uio.no/ Optique]: Scalable end-user access to Big Data
