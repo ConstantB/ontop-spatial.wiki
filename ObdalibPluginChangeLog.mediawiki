@@ -3,12 +3,13 @@
 __TOC__
 
 
-=== Sept 29, 2014 ::  Version 1.13.1 ===
-* Bug Fixes:
-** Fix a bug: the redundant query elimination optimisation sometimes does not handle facts properly
-** Remove some ambiguous warnings related to the the datatype range axioms 
+=== September 29, 2014 ::  Version 1.13.1 ===
 
-=== Sept 25, 2014 ::  Version 1.13.0 ===
+* Bug Fixes:
+** The redundant query elimination optimization sometimes does not handle facts properly
+** Some warning messages related to the the datatype range axioms are ambiguous
+
+=== September 25, 2014 ::  Version 1.13.0 ===
 *  Support for providing implicit DB Constraints (e.g. foreign keys) to Ontop to generate efficient SQL
 *  Command line feature to generate pretty R2RML
 *  Stream output in the Protege Plugin
