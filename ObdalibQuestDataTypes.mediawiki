@@ -1,10 +1,10 @@
 == Data Types in OBDA System ==
 
-Quest supports data-typing in query answering. Currently, the reasoner can handle seven primitive data types which are LITERAL, STRING, INTEGER, DOUBLE, DECIMAL, DATE-TIME and BOOLEAN.
+Ontop supports data-typing in query answering. Currently, the reasoner can handle seven primitive data types which are LITERAL, STRING, INTEGER, DOUBLE, DECIMAL, DATE-TIME and BOOLEAN.
 
 This document provides you a guideline how to write data types properly in your SPARQL queries. Particularly, in the case when you need constants in the query (e.g., for filtering). This is important so that the system can process the input data-types and produce a correct semantic output.
 
-The table below shows you the correct and incorrect constant writing in SPARQL queries. The first column lists the data types that are supported by Quest. The second column shows you several options for writing the constant values. And the last column shows you some examples that would trigger parsing error in the system. 
+The table below shows you the correct and incorrect constant writing in SPARQL queries. The first column lists the data types that are supported by Ontop. The second column shows you several options for writing the constant values. And the last column shows you some examples that would trigger parsing error in the system. 
 
 
 {|  class="wikitable" style="text-align: left;"
@@ -39,12 +39,12 @@ The table below shows you the correct and incorrect constant writing in SPARQL q
 
 === Cross compatibility ===
 
-Table below shows the cross compatibility of data types between different DBMS (i.e., H2, MySQL and PostgreSQL), Quest and XSD Type.
+Table below shows the cross compatibility of data types between different DBMS (i.e., H2, MySQL and PostgreSQL), Ontop and XSD Type.
 
 {|  class="wikitable" style="text-align: center;"
 !  rowspan="2" | Data Type
 !  colspan="6" | DBMS
-!  rowspan="2" | Quest
+!  rowspan="2" | Ontop
 !  rowspan="2" | XSD Type
 |- 
 ! H2
@@ -176,7 +176,7 @@ SELECT DISTINCT $x $amount WHERE { $x a :Stock; :amountOfShares $amount; :typeOf
 </ul>
 
 
-==Next Release ==
+==Ontop 1.13 ==
 We consider the datatype given in the ontology and not only the datatype in the mappings. If both are present they have to match. 
 
 '''Note: ''' rdfs:Literal is different from all other datatypes (ex. rdfs:Literal is different from xsd:string).

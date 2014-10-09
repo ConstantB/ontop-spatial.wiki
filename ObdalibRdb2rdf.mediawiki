@@ -46,7 +46,7 @@ By applying the mapping we produce the following triples:
 </pre>   
 
 ==== R2RML features ====
-R2RML has a well defined RDF vocabulary that can be used for specifying an R2RML mapping for creating an RDF dataset. The whole vocabolary can be found [http://www.w3.org/TR/2011/WD-r2rml-20110324/#R2rmlSchema here]. Some features encoded it the R2RML vocabulary are not yet available in the Quest Mapping Language, but will be added soon. The list of unsupported vocabulary can be found at the bottom of the page.
+R2RML has a well defined RDF vocabulary that can be used for specifying an R2RML mapping for creating an RDF dataset. The whole vocabulary can be found [http://www.w3.org/TR/2011/WD-r2rml-20110324/#R2rmlSchema here]. Some features encoded it the R2RML vocabulary are not yet available in the Quest Mapping Language, but will be added soon. The list of unsupported vocabulary can be found at the bottom of the page.
 
 A term can have the following properties set:
 *'''rr:termtype''': a string indicating whether subject or object generated using the value from column name specified for rr:column should be an IRI reference, blank node, or (if object) a literal.
