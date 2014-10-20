@@ -22,7 +22,7 @@ SELECT "column", COLUMN FROM table
 if two columns have the same name at least one of them should use a different alias.
 
 ===Regular expressions===
-Note: In the next release we will support REGEX in Oracle, MySQL, PostgresSQL and H2.
+We  support REGEX in Oracle, MySQL, PostgresSQL and H2.
 Regex in SQL is not standard. DB2 and MsSQL do not provide an operator for regular expressions, while the other databases handle it differently.
 
 If the query contains an unknown regex operator, our SQL parser will create a view of the query.
