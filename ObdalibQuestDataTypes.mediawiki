@@ -183,14 +183,15 @@ We consider the datatype given in the ontology and not only the datatype in the 
 When a value is written in quotes, but no information about datatype is given we assume the value it's an rdfs:Literal.
 New Datatype has been added xsd:date, xsd:time and xsd:gYear tested with mysql, postgres, oracle, hsqldb.
 
-'''Issue:''' With oracle driver v11 and up, theres a problem with date, oracle returns the wrong SQL type for DATE columns, it returns TIMESTAMP instead of DATE and ontop assigned xsd:dateTime instead of xsd:date.
+'''Issues:''' 
+
+*'''Oracle driver''' With oracle driver v11 and up, theres a problem with date, oracle returns the wrong SQL type for DATE columns, it returns TIMESTAMP instead of DATE and ontop assigned xsd:dateTime instead of xsd:date.
 Manually type those columns.
 Different driver versions for oracle return different formats for TIMESTAMP, we support v11 and less format as:
 dd-MMM-yy HH.mm.ss.SSSSSS aa
 
-
-'''Datatype'''
+*'''Mapping Datatype repair'''
 When no information about the datatype is given we consider the type of the database.
-For particular cases of property that are not defined in the ontology (for example rdfs:label, rdfs:comment..) if no datatype is defined, we consider them as rdfs:Literal. 
+The same for particular cases of property that are not defined in the ontology (for example rdfs:label, rdfs:comment..) . 
  
 {{TracNotice|{{PAGENAME}}}}
