@@ -65,10 +65,11 @@ Here we are collecting ideas about new names for Ontop 2.0.
 - [x] SQLMappingParser -> SQLMappingSchemaExtractor
 - [x] ModelIOManager -> SQLMappingParser
 
+- [ ] NumericalOperationPredicate -> ArithmeticOperationPredicate
+
 
 ## Native Query Generation
 
 - [ ] NativeQueryGenerator.generateSourceQuery() -> NativeQueryGenerator.generateNativeQuery()
-
 
 
