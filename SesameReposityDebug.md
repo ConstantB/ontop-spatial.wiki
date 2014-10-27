@@ -24,4 +24,5 @@ Next we need to link the IntelliJ project with the deployed webapp.
 References
 
 [1] http://www.eclipse.org/jetty/documentation/current/enable-remote-debugging.html
+
 [2] http://www.eclipse.org/jetty/documentation/current/debugging-with-intellij.html
