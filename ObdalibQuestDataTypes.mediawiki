@@ -191,7 +191,7 @@ New Datatype has been added xsd:date, xsd:time and xsd:gYear tested with mysql, 
 When no information about the datatype is given in the ontology and in the mapping  we consider the type of the database.
 The same for particular cases of property that are not defined in the ontology (for example rdfs:label, rdfs:comment..) . 
 
-*SPARQL query 
+*'''SPARQL query'''
 When we query datatype in SPARQL we do not support subtype. For example if we ask for xsd:integer only type defined as xsd:integer will be returned. If we want between the result also the type defined as xsd:positiveInteger, we have to ask for them explicitly in the query.
  
 {{TracNotice|{{PAGENAME}}}}
