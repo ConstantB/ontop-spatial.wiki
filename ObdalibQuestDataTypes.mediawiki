@@ -185,8 +185,12 @@ New Datatype has been added xsd:date, xsd:time and xsd:gYear tested with mysql, 
 
 '''Issue:''' With oracle driver v11 and up, theres a problem with date, oracle returns the wrong SQL type for DATE columns, it returns TIMESTAMP instead of DATE and ontop assigned xsd:dateTime instead of xsd:date.
 Manually type those columns.
-Xifferent driver versions for oracle return different formats for TIMESTAMP, we support v11 and less format as:
+Different driver versions for oracle return different formats for TIMESTAMP, we support v11 and less format as:
 dd-MMM-yy HH.mm.ss.SSSSSS aa
 
 
+'''Datatype'''
+When no information about the datatype is given we consider the type of the database.
+For particular cases of property that are not defined in the ontology (for example rdfs:label, rdfs:comment..) if no datatype is defined, we consider them as rdfs:Literal. 
+ 
 {{TracNotice|{{PAGENAME}}}}
