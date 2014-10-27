@@ -66,4 +66,9 @@ Here we are collecting ideas about new names for Ontop 2.0.
 - [x] ModelIOManager -> SQLMappingParser
 
 
+## Native Query Generation
+
+- [ ] NativeQueryGenerator.generateSourceQuery() -> NativeQueryGenerator.generateNativeQuery()
+
+
 
