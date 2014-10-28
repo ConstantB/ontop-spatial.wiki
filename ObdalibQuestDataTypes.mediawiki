@@ -12,7 +12,7 @@ The table below shows you the correct and incorrect constant writing in SPARQL q
 ! Valid Writing
 ! Invalid Writing
 |- 
-| '''LITERAL and STRING''' ''Writing these data types requires double-quote signs. Alternatively, you may put the XSD string flag.'' '''NOTE:''' check behaviour for  [[ObdalibQuestDataTypes#Ontop 1.13 | versions after 1.13 ]]
+| '''LITERAL and STRING''' ''Writing these data types requires double-quote signs. Alternatively, you may put the XSD string flag.'' '''NOTE:''' check behaviour for  [[ObdalibQuestDataTypes#Ontop-1.13 | versions after 1.13 ]]
 | "Via Roma 33"<br/>"Via Roma 33"^^&lt;http://www.w3.org/2001/XMLSchema#string>
 | Via Roma 33 (without quotes)
 |- 
@@ -176,7 +176,7 @@ SELECT DISTINCT $x $amount WHERE { $x a :Stock; :amountOfShares $amount; :typeOf
 </ul>
 
 
-==Ontop 1.13 ==
+==Ontop-1.13 ==
 We consider the datatype given in the ontology and not only the datatype in the mappings. If both are present they have to match. 
 
 '''Note: ''' rdfs:Literal is different from all other datatypes (ex. rdfs:Literal is different from xsd:string).
