@@ -80,8 +80,8 @@ You have to split it into two mappings, e.g.
 ```
 
 === Sesame API and Workbench ===
-*'''Update''' and '''Delete''' RDF data triples are not supported yet by the system.
-*'''Delete Repository''' fails for repositories that cannot be created. The workaround is to delete it from Sesame's console.
+* Because the SPARQL Update language is not supported, it is not possible to  '''Update''' and '''Delete''' RDF data triples.
+*'''Delete Repository''' fails for repositories that cannot be created (invalid configuration). One workaround is to create a valid repository with the same name and then to delete it. Another workaround is to delete it from Sesame's console.
 
 === OWL API ===
 *'''Implementation''' of most OWLReasoner methods is missing.
