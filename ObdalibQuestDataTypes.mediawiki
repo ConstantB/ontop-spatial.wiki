@@ -176,7 +176,7 @@ SELECT DISTINCT $x $amount WHERE { $x a :Stock; :amountOfShares $amount; :typeOf
 </ul>
 
 
-==Ontop 1.13==
+==After Ontop 1.13==
 We consider the datatype given in the ontology and not only the datatype in the mappings. If both are present they have to match. 
 
 '''Note: ''' rdfs:Literal is different from all other datatypes (ex. rdfs:Literal is different from xsd:string).
