@@ -12,7 +12,7 @@ The table below shows you the correct and incorrect constant writing in SPARQL q
 ! Valid Writing
 ! Invalid Writing
 |- 
-| '''LITERAL and STRING''' ''Writing these data types requires double-quote signs. Alternatively, you may put the XSD string flag.''
+| '''LITERAL and STRING''' ''Writing these data types requires double-quote signs. Alternatively, you may put the XSD string flag.'' '''NOTE:''' check behaviour for version after 1.13 [[#Ontop 1.13]]
 | "Via Roma 33"<br/>"Via Roma 33"^^&lt;http://www.w3.org/2001/XMLSchema#string>
 | Via Roma 33 (without quotes)
 |- 
