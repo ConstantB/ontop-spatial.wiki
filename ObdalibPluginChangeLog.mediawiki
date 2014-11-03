@@ -2,6 +2,12 @@
 
 __TOC__
 
+=== November 4, 2014 ::  Version 1.14 ===
+* Added support in ontology and mappings for datatypes xsd:int, xsd:long, xsd:positiveInteger, xsd:negativeInteger, xsd:nonPositiveInteger, xsd:nonNegativeInteger, xsd:float 
+
+* Bug Fixes:
+** fix SPARQL functions (str(), lang()) to use rdfs:Literal instead of xsd:string
+** Issue converting datatypes of R2RML constants
 
 === September 29, 2014 ::  Version 1.13.1 ===
 
