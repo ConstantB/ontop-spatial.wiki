@@ -6,7 +6,7 @@ This page describe how to debug Protege Plugin of Ontop from Eclipse.
 
 The version of Eclipse used in this document is Kepler.
 
-**If you just want to test the plugin (without debugging), you only need to follow the first two steps and run protege as usual.**
+<b>If you just want to test the plugin (without debugging), you only need to follow the first two steps to build the protege plugin and run protege as usual.</b>
 
 == Download the protege bundle ==
 
