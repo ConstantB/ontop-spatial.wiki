@@ -6,8 +6,6 @@ This page describe how to debug Protege Plugin of Ontop from Eclipse or IntelliJ
 
 <b>If you just want to test the plugin (without debugging), you only need to follow the first two steps to build the protege plugin and run protege as usual.</b>
 
-
-
 == Build the protege plugin ==
 
 1. Download the protege bundle 
@@ -81,11 +79,32 @@ You can set the breakpoint in Eclipse like in the following screen shot.
 
 == Debug in IntelliJ ==
 
-Module Setting
+=== Module Setting ===
 
-Run Configuration
+[[attachments/ObdalibPluginDebug/intelliJ-module.png]]
 
-Run 
+=== Run Configuration ===
+
+* Main Class: <code>org.protege.osgi.framework.Launcher</code>
+
+* VM Options
+
+```
+-Dosgi.clean=true
+-Dlog4j.configuration=file:log4j.xml
+-Dorg.protege.allow.directory.bundles=true
+-Dorg.protege.plugin.extra="${workspace_loc:ontop-protege4}\target\classes"
+-Xmx3072m
+```
+* Working Directory: directory of Protege
+
+* Use classpath of module: <code>ontop-protege4</code>
+
+[[attachments/ObdalibPluginDebug/intelliJ-run-config.png]]
+
+=== Run / Debug ===
+
+[[attachments/ObdalibPluginDebug/intelliJ-debug.png]]
 
 == Troubleshooting ==
 
