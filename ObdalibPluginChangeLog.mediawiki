@@ -5,7 +5,7 @@ __TOC__
 === November 4, 2014 ::  Version 1.14 ===
 * Added support in ontology and mappings for datatypes xsd:int, xsd:long, xsd:positiveInteger, xsd:negativeInteger, xsd:nonPositiveInteger, xsd:nonNegativeInteger, xsd:float 
 * Optimized implementations of TBox classifications, and query containment checking, which are much faster than before
-
+* Validation for Sesame Workbench made stronger. It prevents repositories with an invalid configuration to be created.
 
 
 * Bug Fixes:
