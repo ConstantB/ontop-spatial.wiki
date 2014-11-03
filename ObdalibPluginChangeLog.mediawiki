@@ -8,6 +8,7 @@ __TOC__
 * Bug Fixes:
 ** fix SPARQL functions (str(), lang()) to use rdfs:Literal instead of xsd:string
 ** Issue converting datatypes of R2RML constants
+** Support UNICODE characters in TurtleParser
 
 === September 29, 2014 ::  Version 1.13.1 ===
 
