@@ -177,7 +177,8 @@ SELECT DISTINCT $x $amount WHERE { $x a :Stock; :amountOfShares $amount; :typeOf
 
 
 ==After Ontop 1.13==
-We consider the datatype given in the ontology and not only the datatype in the mappings. If both are present they have to match. 
+We consider the datatype given in the ontology and not only the datatype in the mappings. 
+If both are present they have to match. In the mappings, it is possible to have the same property with different datatypes, if in the ontology no information about the datatype is given.
 
 '''Note: ''' rdfs:Literal is different from all other datatypes (ex. rdfs:Literal is different from xsd:string).
 When a value is written in quotes, but no information about datatype is given we assume the value it's an rdfs:Literal.
