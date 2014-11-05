@@ -1,6 +1,6 @@
 __TOC__
 
-Current version [http://ontop.inf.unibz.it/?page_id=11 v1.13.1] ([[ObdalibPluginChangeLog| change log]]). 
+Current version [http://ontop.inf.unibz.it/?page_id=11 v1.14] ([[ObdalibPluginChangeLog| change log]]). 
 
 == Start here ==
 * [[Easy-Tutorial:-Using-Ontop-from-Protege| Easy Tutorial: Using Ontop from Protege]] 
