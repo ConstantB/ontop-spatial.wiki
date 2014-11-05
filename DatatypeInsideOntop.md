@@ -31,17 +31,17 @@ OWLAPI3Translator
 
 ```
 	SQLGenerator
-	private String getTypeColumnForSELECT(Term ht, List<String> signature, int hpos) {
+	private String getTypeColumnForSELECT(Term ht, List<String> signature, int hpos) 
 ```
 - 	XSD type -> jdbc Type
 
 ```
 	SQLGenerator
-	private int getVariableDataType (Term term, QueryAliasIndex idx) {
+	private int getVariableDataType (Term term, QueryAliasIndex idx) 
 ```
 
 - CODE -> COL_TYPE
 ```
 QuestResultset
-	private COL_TYPE getQuestType(int sqltype) {
+	private COL_TYPE getQuestType(int sqltype) 
 ```
