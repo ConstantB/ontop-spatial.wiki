@@ -39,3 +39,9 @@ OWLAPI3Translator
 	SQLGenerator
 	private int getVariableDataType (Term term, QueryAliasIndex idx) {
 ```
+
+- CODE -> COL_TYPE
+```
+QuestResultset
+	private COL_TYPE getQuestType(int sqltype) {
+```
