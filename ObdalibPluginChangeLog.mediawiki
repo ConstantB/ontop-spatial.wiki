@@ -12,6 +12,8 @@ __TOC__
 ** Fix SPARQL functions (str(), lang()) to use rdfs:Literal instead of xsd:string
 ** Issue converting datatypes of R2RML constants
 ** Support UNICODE characters in TurtleParser
+** Catch exceptions for Protege R2RML Export 
+** Fix conversion from ontop mappings to R2RML of language tag and triples
 
 === September 29, 2014 ::  Version 1.13.1 ===
 
