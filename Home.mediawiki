@@ -41,6 +41,7 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.13.1] ([[ObdalibPlugin
 * [[ ObdalibPluginDebug | How to debug Protege plugin in Eclipse or IntelliJ Idea]]
 * [[ SesameReposityDebug | How to debug Jetty with Sesame plugin in IntelliJ Idea]]
 * [ https://github.com/ontop/ontop/releases  Previous Releases]
-* [ https://github.com/ontop/ontop/wiki/NameRefactoring Name Refactoring ]
+* [[ NameRefactoring | Name Refactoring ]]
+* [[ DatatypeInsideOntop | Datatype handling inside Ontop ]]
 
 {{TracNotice|{{PAGENAME}}}}
