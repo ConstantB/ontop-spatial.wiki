@@ -7,6 +7,7 @@
 - java.sql.jdbc.Types
 
 - XSD data types (for Datalog)   ans1(xsd:int(x))
+- XML Schema
 
 - COL_TYPE (used for the signature of the Predicate)
 
@@ -25,6 +26,18 @@
 ```
 OWLAPI3Translator
 		private static Predicate.COL_TYPE getColumnType(OWLDatatype datatype) throws TranslationException 
+```
+
+- Sesame Datatype (XSD type) -> COL_TYPE
+```
+SesameRDFIterator
+		private Predicate.COL_TYPE getColumnType(URI datatype) 
+```
+
+- COL_TYPE -> Sesame Datatype
+```
+SesameBindingSet
+      private Binding createBinding(String bindingName) 
 ```
 
 - XSD type -> CODE	
@@ -46,20 +59,59 @@ QuestResultset
 	private COL_TYPE getQuestType(int sqltype) 
 ```
 
-- COL_TYPE -> string
+- jdbc Type -> XSD type
 ```
-JDBCUtil 
-	public String getSQLLexicalForm(ValueConstant constant)
-```		
+TypeMapper
+        private static TypeMapper typeMapper;
 
-- jdbc Types -> XSD type
-```
- TypeMapper
-***we return the most general XSD datatype from database SQL type in metadata ***
+NOTE: we return the most general XSD datatype from the correspondent database SQL type.
 ```
 
-- jdbc Types -> XSD type (use TypeMapper)
+- jdbc Type -> XSD type (use TypeMapper)
 ```
 MappingDatatypeRepair 
      private Predicate getDataTypeFunctor(Map<String, List<Object[]>> termOccurenceIndex, Variable variable) throws OBDAException 
+```
+
+- jdbc Type -> DB specific type
+```
+SQLDialectAdapters
+      public String sqlCast(String value, int type)  
+      private static Map<Integer, String> SqlDatatypes
+```
+
+- XSD type -> COL_TYPE
+```
+SparqlAlgebraToDatalogTranslator
+private COL_TYPE getDataType(LiteralImpl node) 
+```
+
+- COL_TYPE -> XSD type
+```
+SparqlAlgebraToDatalogTranslator
+private Predicate getDataTypePredicate(COL_TYPE dataType) throws RuntimeException 
+```
+
+- XML Schema -> COL_TYPE
+```
+SparqlAlgebraToDatalogTranslator
+private Function getConstantFunctionTerm(org.openrdf.query.algebra.ValueConstant expr) 
+```
+- COL_TYPE -> XSD type
+```
+ExpressionEvaluator
+private Predicate getDatatypePredicate(Term term) 
+```
+##Using Datatypes
+
+- COL_TYPE -> string
+```
+JDBCUtil 
+        public String getSQLLexicalForm(ValueConstant constant)
+```
+
+- jdbc Type -> boolean  true/false
+```
+SQLGenerator
+	private boolean isStringColType
 ```
