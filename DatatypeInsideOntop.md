@@ -45,3 +45,21 @@ OWLAPI3Translator
 QuestResultset
 	private COL_TYPE getQuestType(int sqltype) 
 ```
+
+- COL_TYPE -> string
+```
+JDBCUtil 
+	public String getSQLLexicalForm(ValueConstant constant)
+```		
+
+- jdbc Types -> XSD type
+```
+ TypeMapper
+***we return the most general XSD datatype from database SQL type in metadata ***
+```
+
+- jdbc Types -> XSD type (use TypeMapper)
+```
+MappingDatatypeRepair 
+     private Predicate getDataTypeFunctor(Map<String, List<Object[]>> termOccurenceIndex, Variable variable) throws OBDAException 
+```
