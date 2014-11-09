@@ -62,7 +62,7 @@ Here we are collecting ideas about new names for Ontop 2.0.
   
 - [ ] Attribute -> Column (or add comments to show that they are equivalent)
 
-- [x] SQLMappingParser -> SQLMappingSchemaExtractor
+- [x] SQLMappingParser -> SQLTableNameExtractor
 - [x] ModelIOManager -> OntopNativeMappingParser and OntopNativeMappingSerializer
 
 - [ ] NumericalOperationPredicate -> ArithmeticOperationPredicate
