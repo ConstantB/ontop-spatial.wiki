@@ -67,9 +67,9 @@ Here we are collecting ideas about new names for Ontop 2.0.
 
 - [ ] NumericalOperationPredicate -> ArithmeticOperationPredicate
 
+- [x] TypeMapper -> JdbcTypeMapper in obdalib-core
 
 ## Native Query Generation
 
 - [ ] NativeQueryGenerator.generateSourceQuery() -> NativeQueryGenerator.generateNativeQuery()
-
 
