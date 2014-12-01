@@ -141,6 +141,9 @@ See [[ObdalibQuestDataTypes]] for cross compatibility.
 * BIT -> BOOLEAN
 * CLOB -> LITERAL
 * OTHER	-> LITERAL
+
 ### From XSD to Ontop type (DatatypeFactoryImpl)
+
 ### From OWL2 datatype to Ontop type (OWLTypeMapper)
+
 ### From Java type to Database SQL (DialectAdapter classes)
