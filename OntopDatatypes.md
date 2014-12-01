@@ -94,12 +94,53 @@ Other supported datatypes not in OWL2QL Standard:
 * OTHER	
 		
 ## OWL2 ontology datatypes
+* XSD_DECIMAL
+* XSD_STRING
+* XSD_INTEGER
+* XSD_NON_NEGATIVE_INTEGER
+* XSD_DATE_TIME
+* XSD_INT
+* XSD_POSITIVE_INTEGER
+* XSD_NEGATIVE_INTEGER
+* XSD_NON_POSITIVE_INTEGER
+* XSD_UNSIGNED_INT
+* XSD_DOUBLE
+* XSD_FLOAT
+* XSD_LONG
+* XSD_BOOLEAN
+* RDF_PLAIN_LITERAL
+* RDFS_LITERAL
+* XSD_DATE_TIME_STAMP
 
 ## Database related types
 
+See [[ObdalibQuestDataTypes]] for cross compatibility.
+
 ## Translations inside Ontop
 
-* From Java SQL to Ontop type (JDBCTypeMapper)
-* From XSD to Ontop type (DatatypeFactoryImpl)
-* From OWL2 datatype to Ontop type (OWLTypeMapper)
-* From Java type to Database SQL (DialectAdapter classes)
+### From Java JDBC SQL to Ontop types (JDBCTypeMapper)
+* VARCHAR --> LITERAL
+* CHAR --> LITERAL 
+* LONGNVARCHAR --> LITERAL
+* LONGVARCHAR --> LITERAL
+* NVARCHAR --> LITERAL
+* NCHAR --> LITERAL
+* INTEGER --> INTEGER (INT?)
+* BIGINT --> INTEGER
+* SMALLINT -> INTEGER
+* TINYINT -> INTEGER
+* NUMERIC -> DECIMAL
+* DECIMAL -> DECIMAL
+* FLOAT -> DOUBLE (FLOAT?)
+* DOUBLE -> DOUBLE
+* REAL -> DOUBLE
+* DATE -> DATE
+* TIME -> TIME
+* TIMESTAMP -> DATETIME
+* BOOLEAN -> BOOLEAN
+* BIT -> BOOLEAN
+* CLOB -> LITERAL
+* OTHER	-> LITERAL
+### From XSD to Ontop type (DatatypeFactoryImpl)
+### From OWL2 datatype to Ontop type (OWLTypeMapper)
+### From Java type to Database SQL (DialectAdapter classes)
