@@ -2,10 +2,20 @@
 
 ## OWL2QL Datatypes
 * rdfs:Literal
+Every literal in RDF is an instance of rdfs:Literal, every XML Schema data is also an instance of rdfs:Literal.
+
 * xsd:decimal
-* xsd:integer
-* xsd:nonNegativeInteger
-* xsd:string
+It represents a subset of the real numbers, which can be represented by decimal numerals. Precision is not reflected in this value space.
+
+* **xsd:integer**
+It is derived from decimal by fixing the value of fractionDigits to be 0 and disallowing the trailing decimal point.
+
+* **xsd:nonNegativeInteger**
+It is derived from integer by setting the value of maxInclusive to be 0.
+
+* **xsd:string**
+The string datatype represents character strings in XML.
+
 * **xsd:dateTime**
 This datatype describes instances identified by the combination of a date and a time in the format:
 
@@ -19,12 +29,22 @@ Not supported yet:
 
 Its only difference from dateTime is that the time zone expression is required at the end of the value. 
 
-* rdf:PlainLiteral
-* rdf:XMLLiteral
+* **rdf:PlainLiteral**
+An rdf:PlainLiteral lexical form is a string of the form "abc@langTag" where "abc" is an arbitrary (possibly empty) string, and "langTag" is either the empty string or a (not necessarily lowercase) language tag.
+If no information is specified for a string, we refer to rdfs:PlainLiteral
+
+* **rdf:XMLLiteral**
+The class rdf:XMLLiteral is a subclass of rdfs:Literal and a class of all XML Schema data, which includes xsd:string and xsd:decimal and so on.
+
 * owl:real
 * owl:rational
-* xsd:normalizedString
-* xsd:token
+
+* **xsd:normalizedString**
+It represents white space normalized strings.  It is the set of strings that do not contain the carriage return (#xD), line feed (#xA) nor tab (#x9) characters. The basic type is string.
+
+* **xsd:token**
+It represents tokenized strings. It is the set of strings that do not contain the carriage return (#xD), line feed (#xA) nor tab (#x9) characters, that have no leading or trailing spaces (#x20) and that have no internal sequences of two or more spaces. The basic type is normalizedString
+
 * xsd:Name
 * xsd:NCName
 * xsd:NMTOKEN
