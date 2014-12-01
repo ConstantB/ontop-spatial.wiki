@@ -6,6 +6,15 @@ You need to download and install the right driver in Protege. See
 and
 [[ObdalibPluginJDBC|JDBC Information]]
 
+==== Protégé: No "JDBC drivers" tab in the preferences ====
+You probably can see the following message in the Protégé console:
+<code>
+org.osgi.framework.BundleException: Activator start error in bundle org.protege.osgi.jdbc.prefs [20].)
+org.protege.osgi.jdbc.RegistryException: java.lang.ClassNotFoundException: org.h2.Driver
+</code>
+
+Please go to the Preferences and click on "Reset preferences".
+
 ====Protege does not show the Ontop tabs!====
 To see the tabs go to Windows-> tabs-> Ontop Mappings  and Ontop SPARQL.
 
