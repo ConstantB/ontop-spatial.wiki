@@ -34,7 +34,7 @@ The Summary page contains your newly created repository's SPARQL endpoint URL (a
 
 ### Troubleshooting 
 
-If you recieve an error message "Could not create Sesame Repo!", the system encountered an error upon creating your repository. This might be due to a bad mapping, a failed JDBC connection, or any other error related to the OWL or OBDA file. In order to see the cause of the problem, one has to check the log of the Tomcat or Jetty server. For more information visit our [/ontop/ontop/wiki/ObdalibQuestSesameFAQ FAQ-s and Troubleshooting] page.
+If you recieve an error message "Could not create Sesame Repo!", the system encountered an error upon creating your repository. This might be due to a bad mapping, a failed JDBC connection, or any other error related to the OWL or OBDA file. In order to see the cause of the problem, one has to check the log of the Tomcat or Jetty server. For more information visit our [[FAQ-s and Troubleshooting | ObdalibQuestSesameFAQ]] page.
 
 
 ### Exporting ==
