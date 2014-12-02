@@ -21,7 +21,7 @@ This datatype describes instances identified by the combination of a date and a 
 
       [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
 
-Not supported yet:
+### Not supported yet:
 
 * **xsd:dateTimeStamp** a specific date and time in the format: 
 
@@ -66,7 +66,7 @@ It represents arbitrary Base64-encoded binary data. as a sequence of binary octe
 * **xsd:anyURI**
 It represents a Uniform Resource Identifier (URI) reference. His type should be used when the value fulfills the role of an IRI or its successor.
 
-Other supported datatypes not in OWL2QL Standard:
+### Other supported datatypes not in OWL2QL Standard:
 
 * **xsd:double**
 It represents an IEEE double-precision 64-bit floating-point number. Subset of real numbers.
@@ -95,7 +95,7 @@ It  is derived from unsignedLong by setting the value of maxInclusive to be 4294
 * **xsd:boolean**
 It represents the values of two-valued logic, logical yes/no values. The valid values for xsd:boolean are true, false, 0, and 1. 
 
-Other supported datatypes outside OWL standard:
+### Other supported datatypes outside OWL standard:
 
 * **xsd:gYear**
 gYear represents Gregorian calendar years. Month, day and time has to be absent. Timezone is optional.
