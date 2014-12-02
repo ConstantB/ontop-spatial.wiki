@@ -66,7 +66,7 @@ It represents arbitrary Base64-encoded binary data. as a sequence of binary octe
 * **xsd:anyURI**
 It represents a Uniform Resource Identifier (URI) reference. His type should be used when the value fulfills the role of an IRI or its successor.
 
-### Other supported datatypes not in OWL2QL Standard:
+### Supported datatypes not in OWL2QL Standard:
 
 * **xsd:double**
 It represents an IEEE double-precision 64-bit floating-point number. Subset of real numbers.
