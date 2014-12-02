@@ -54,7 +54,7 @@ Name represents XML Names, which can be used as an element-type name or attribut
 * **xsd:NCName**
 NCName represents XML "non-colonized" Names, a name that does not contain colons.
 
-* ** xsd:NMTOKEN**
+* **xsd:NMTOKEN**
 The type xsd:NMTOKEN represents a single string token.
 
 * **xsd:hexBinary**
