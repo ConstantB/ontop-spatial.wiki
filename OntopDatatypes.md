@@ -1,10 +1,10 @@
 # Types in Ontop
 
 ## OWL2QL Datatypes
-* rdfs:Literal
+* **rdfs:Literal**
 Every literal in RDF is an instance of rdfs:Literal, every XML Schema data is also an instance of rdfs:Literal.
 
-* xsd:decimal
+* **xsd:decimal**
 It represents a subset of the real numbers, which can be represented by decimal numerals. Precision is not reflected in this value space.
 
 * **xsd:integer**
@@ -36,8 +36,11 @@ If no information is specified for a string, we refer to rdfs:PlainLiteral
 * **rdf:XMLLiteral**
 The class rdf:XMLLiteral is a subclass of rdfs:Literal and a class of all XML Schema data, which includes xsd:string and xsd:decimal and so on.
 
-* owl:real
-* owl:rational
+* **owl:real**
+The value space of owl:real is the set of all real numbers.
+
+* **owl:rational**
+It is a subset of owl:real and contains xsd:decimal. It contains all rational numbers.
 
 * **xsd:normalizedString**
 It represents white space normalized strings.  It is the set of strings that do not contain the carriage return (#xD), line feed (#xA) nor tab (#x9) characters. The basic type is string.
@@ -45,24 +48,63 @@ It represents white space normalized strings.  It is the set of strings that do 
 * **xsd:token**
 It represents tokenized strings. It is the set of strings that do not contain the carriage return (#xD), line feed (#xA) nor tab (#x9) characters, that have no leading or trailing spaces (#x20) and that have no internal sequences of two or more spaces. The basic type is normalizedString
 
-* xsd:Name
-* xsd:NCName
-* xsd:NMTOKEN
-* xsd:hexBinary
-* xsd:base64Binary
-* xsd:anyURI
+* **xsd:Name**
+Name represents XML Names, which can be used as an element-type name or attribute name, among other things. The basic type is token.
+
+* **xsd:NCName**
+NCName represents XML "non-colonized" Names, a name that does not contain colons.
+
+* ** xsd:NMTOKEN**
+The type xsd:NMTOKEN represents a single string token.
+
+* **xsd:hexBinary**
+It represents arbitrary hex-encoded binary data. It has a sequence of binary octets. It uses hexadecimal encoding, where each binary octet is a two-character hexadecimal number.
+
+* **xsd:base64Binary**
+It represents arbitrary Base64-encoded binary data. as a sequence of binary octets. It uses base64 encoding, as described in RFC 3548.
+
+* **xsd:anyURI**
+It represents a Uniform Resource Identifier (URI) reference. His type should be used when the value fulfills the role of an IRI or its successor.
 
 Other supported datatypes not in OWL2QL Standard:
 
-* xsd:double
-* xsd:float 
-* xsd:nonPositiveInteger
-* xsd:positiveInteger
-* xsd:negativeInteger
-* xsd:long
-* xsd:int
-* xsd:unsignedInt
-* xsd:boolean
+* **xsd:double**
+It represents an IEEE double-precision 64-bit floating-point number. Subset of real numbers.
+
+* **xsd:float** 
+It represents an IEEE single-precision 32-bit floating-point number. 
+
+* **xsd:nonPositiveInteger**
+It is derived from integer by setting the value of maxInclusive to be 0. 
+
+* **xsd:positiveInteger**
+It is derived from integer by setting the value of minInclusive to be 1. 
+
+* **xsd:negativeInteger**
+It is derived from integer by setting the value of maxInclusive to be 1. Derived by nonPositiveInteger.
+
+* **xsd:long**
+It is derived from integer by setting the value of maxInclusive to be 9223372036854775807 and minInclusive to be -9223372036854775808. The basic type is integer.
+
+* **xsd:int** 
+It is derived by setting the value of maxInclusive to be 2147483647 and minInclusive to be -2147483648.  The basic type is long.
+
+* **xsd:unsignedInt**
+It  is derived from unsignedLong by setting the value of maxInclusive to be 4294967295. unsignedLong is a subset of nonNegativeInteger.
+
+* **xsd:boolean**
+It represents the values of two-valued logic, logical yes/no values. The valid values for xsd:boolean are true, false, 0, and 1. 
+
+Other supported datatypes outside OWL standard:
+
+* **xsd:gYear**
+gYear represents Gregorian calendar years. Month, day and time has to be absent. Timezone is optional.
+
+* **xsd:time**
+time represents instants of time that recur at the same point in each calendar day. Date is required to be absent.
+
+* **xsd:date**
+It represents top-open intervals of exactly one day in length on the timelines of dateTime. The time has to be absent, while the timezone is optional.
 
 ## Ontop datatypes (Predicate COL_TYPE)
 * UNSUPPORTED (-1)
