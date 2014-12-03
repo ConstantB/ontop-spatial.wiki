@@ -63,7 +63,19 @@ This will sometimes not work, when SomeClass will have multiple mappings to reas
 *'''Expressions''' inside BOUND, isIRI, isURI, isBLANK, isLITERAL, STR are not supported.
 *'''Aggregates''': HAVING condition is not (yet) supported. Using aggregate functions over any data type will return DOUBLE as a result data type. 
 *'''REGEX''' is not supported by MsSQL and DB2, while the other databases handle it differently: see [[Regex SPARQL filter]] 
-* When we query for datatypes we do not support subtype retrieval. For example if we ask for xsd:integer only type defined as xsd:integer will be returned. If we want between the result also the type defined as xsd:positiveInteger, we have to ask for them explicitly in the query.
+*When we query for datatypes we do not support subtype retrieval. For example if we ask for xsd:integer only type defined as xsd:integer will be returned. If we want between the result also the type defined as xsd:positiveInteger, we have to ask for them explicitly in the query.
+*URI with a hierarchical directory path of the form directory/directory/.../name are supported if we use them without prefix or with complete prefix. Example we can query <code> <http://en.wikipedia.org/wiki/BMW_7_Series#section/help></code> using it as it is  or with a complete prefix as:
+<ol>
+<pre>
+PREFIX bmwSection:http://en.wikipedia.org/wiki/BMW_7_Series#section/
+SELECT * WHERE {?x ?y bmwSection:help}
+</pre> 
+It is not supported the form:
+<pre>
+PREFIX bmw:http://en.wikipedia.org/wiki/BMW_7_Series#n
+SELECT * WHERE {?x ?y bmw:section/help} 
+</pre> 
+</ol>
 
 === Mapping ===
 *'''BNODES''' are not supported in the mapping language.
