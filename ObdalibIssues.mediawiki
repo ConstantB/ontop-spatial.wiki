@@ -72,7 +72,7 @@ SELECT * WHERE {?x ?y bmwSection:help}
 </pre> 
 It is not supported the form:
 <pre>
-PREFIX bmw:http://en.wikipedia.org/wiki/BMW_7_Series#n
+PREFIX bmw:http://en.wikipedia.org/wiki/BMW_7_Series#
 SELECT * WHERE {?x ?y bmw:section/help} 
 </pre> 
 </ol>
