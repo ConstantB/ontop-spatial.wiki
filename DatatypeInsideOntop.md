@@ -2,6 +2,8 @@
 
 *Note that this page is only intended for ontop developers*
 
+*Note that the behavior will be changed in the next stable release as described in [[OntopDatatypes]]*
+
 ## Datatypes inside ontop: 
 - SQL data type (DB and mappings) x #DBs, 
 - java.sql.jdbc.Types
