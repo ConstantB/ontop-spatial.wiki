@@ -123,7 +123,7 @@ source		select bid, authorID from Book
 OR one could compact the two mappings into one as follows:
 <pre>
 mappingId       Books
-target		<"&:;book/{$bid}/"> a :Book; :title $title; :author <"&:;author/{$authorid}/"> . 
+target		:book/{bid} a :Book; :title {title}; :author :author/{authorid} . 
 source		select bid, title, authorID from Book
 </pre>
 
