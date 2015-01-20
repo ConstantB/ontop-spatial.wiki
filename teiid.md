@@ -47,13 +47,30 @@ Step 3: Follow the BookFederation tutorial
 See [[BookFederationTutorial]].
 
 Some tips:
-  - In have access to the Unibz network, you can use the following MYSQL database
+  - If you have access to the Unibz network, you can use the following MYSQL database
     for accessing the books database: `jdbc:mysql://10.7.20.39/books` (fish/fish)
   - If you use H2 (eg. for the bookstores db), please make sure to provide a non-empty password. You may need to create a new user: `CREATE USER TEST PASSWORD 'test' ADMIN;`.
 
 
-Former notes
-------------
+Performance tips
+----------------
+
+### Augment heap size
+
+In the file  `$YOUR_JBOSS_DIR/bin/standalone.conf`, change the line
+
+    JAVA_OPTS="-Xms1303m -Xmx1303m -XX:MaxPermSize=256m -Djava.net.preferIPv4Stack=true"
+
+into (for example)
+
+    JAVA_OPTS="-Xms6000m -Xmx6000m -XX:MaxPermSize=256m -Djava.net.preferIPv4Stack=true"
+
+### Augment the number of active plans
+TODO: continue
+
+
+Former notes (OUTDATED)
+-----------------------
 
 This installation use THIS products. When we tried to use different versions, they did not work together. For instance, Teiid 8.8 with Jboss 6.3 or  Teiid Designer with Eclipse Luna.
  
