@@ -76,7 +76,16 @@ PREFIX bmw:http://en.wikipedia.org/wiki/BMW_7_Series#
 SELECT * WHERE {?x ?y bmw:section/help} 
 </pre> 
 </ol>
-
+* Two columns with the same name are treated as equal to each other. Example:
+<ol>
+<pre>
+mapping:
+{name} a :Person
+SQL Query:
+Select T1.name from T2, T1
+</pre>
+If both T1 and T2 have a table called ''name'' this 2 columns will be treated as equal to each other and one of the 2 will be used. It is possible that T2.name is used instead of T1.name
+</ol>
 === Mapping ===
 *'''BNODES''' are not supported in the mapping language.
 *'''Date, time and hexBinary''' are missing from our default mappings from SQL to RDF values.
