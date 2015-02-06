@@ -1,6 +1,6 @@
 __TOC__
 
-[[attachments/ObdalibPluginMenu/ontop-menu.png| margin-left=20)]]
+[[attachments/ontopProMenu/ontop-menu.png| margin-left=20)]]
 
 '''-ontopPro-''' offers additional features that come handy in different situations. 
 
@@ -48,7 +48,7 @@ Using the '''model statistics''' feature you will be able to know how many tripl
 
 '''Performance:''' Collecting statistics requires to execute all SQL queries in your mappings and to count the results. The count operation is performed at the server side to be efficient, however, it may still take a long time depending on the complexity of your mappings.
 
-[[attachments/ObdalibPluginMenu/obda-statistics.png| margin-left=20)]]
+[[attachments/ontopProMenu/obda-statistics.png| margin-left=20)]]
 
 == Check for Inconsistencies ==
 
@@ -61,7 +61,7 @@ Quest reasoner connects to the database and using the mappings for each entities
 
 Using the '''check for empties''' feature you will be able to know which are the empty concepts and roles without checking the database. It helps to verify the quality of the ontology and mappings.
 
-[[attachments/ObdalibPluginMenu/ontop-empties.png| margin-left=20)]]
+[[attachments/ontopProMenu/ontop-empties.png| margin-left=20)]]
 
 If the mappings are modified, it is necessary to stop and start the reasoner again to see the changes.
 For more information on the implementation see [[QuestOWLEmptyEntitiesChecker]].
