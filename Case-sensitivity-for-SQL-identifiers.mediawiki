@@ -27,3 +27,10 @@ We do not handle the case in the Lookuptable where we map the same name for two 
  SELECT "table1"."id" as id, "table2"."sid" as id FROM "table1", "table2"
 ```
 Quoted columns in the query are transformed in unquoted columns so that they will correspond with the values present in the lookuptable (where values are retrieved by the metadata).
+
+In next release:
+If in the mapping is used as an attribute that map to two possible columns (because they have the same name), the two columns are treated as equal.
+For example:
+SELECT parent.id, child.id FROM (SELECT id FROM oreda.inv_spec) AS child, (SELECT id FROM oreda.inventory) AS parent 
+
+ 

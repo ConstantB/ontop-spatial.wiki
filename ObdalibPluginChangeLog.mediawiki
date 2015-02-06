@@ -2,6 +2,16 @@
 
 __TOC__
 
+=== November 4, 2014 ::  Version 1.14.0 ===
+* Added support in ontology and mappings for datatypes xsd:int, xsd:long, xsd:positiveInteger, xsd:negativeInteger, xsd:nonPositiveInteger, xsd:nonNegativeInteger, xsd:float 
+* Optimized implementations of TBox classifications, and query containment checking, which are much faster than before
+* Validation for Sesame Workbench made stronger. It prevents repositories with an invalid configuration to be created.
+* Bug Fixes:
+** Fix SPARQL functions (str(), lang()) to use rdfs:Literal instead of xsd:string
+** Issue converting datatypes of R2RML constants
+** Support UNICODE characters in TurtleParser
+** Catch exceptions for Protege R2RML Export 
+** Fix conversion from ontop mappings to R2RML of language tag and triples
 
 === September 29, 2014 ::  Version 1.13.1 ===
 

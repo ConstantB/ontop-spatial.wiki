@@ -171,7 +171,7 @@ target        :BID_{id} :title {title}^^xsd:string; :edition {edition}^^xsd:int;
 </pre>
 
 The type used in the mapping has to agree with the type in the ontology (if specified).
-If the type is not specified (for example, for the :description property in the previous mapping), the system will look at the SQL type of the SQL column used in the mapping and will use the [http://www.w3.org/TR/r2rml/#natural-mapping '''Natural Mapping of SQL values'''] as defined by [http://www.w3.org/TR/r2rml/ R2RML standard].
+If the type is not specified (for example, for the ''description'' property in the previous mapping), the system will look at the SQL type of the SQL column used in the mapping and will use the [http://www.w3.org/TR/r2rml/#natural-mapping '''Natural Mapping of SQL values'''] as defined by [http://www.w3.org/TR/r2rml/ R2RML standard].
 
 The types supported by ontop at the moment are:
 * http://www.w3.org/2001/XMLSchema#string
@@ -183,10 +183,18 @@ The types supported by ontop at the moment are:
 * http://www.w3.org/2001/XMLSchema#dateTime
 * http://www.w3.org/2001/XMLSchema#boolean	
 
-To be included in releases after 1.12.0:
+Included in releases after 1.12.0:
 * http://www.w3.org/2001/XMLSchema#date
 * http://www.w3.org/2001/XMLSchema#time
 * http://www.w3.org/2001/XMLSchema#gYear
+
+Included in releases after 1.13.1:
+* http://www.w3.org/2001/XMLSchema#positiveInteger
+* http://www.w3.org/2001/XMLSchema#negativeInteger
+* http://www.w3.org/2001/XMLSchema#nonPositiveInteger
+* http://www.w3.org/2001/XMLSchema#nonNegativeInteger
+* http://www.w3.org/2001/XMLSchema#long
+* http://www.w3.org/2001/XMLSchema#unsignedInt
 
 === Language tags ===
 
@@ -237,6 +245,5 @@ These two examples are equivalent ways of writing the triple template about 'A G
 <pre>
 :A_Game_of_Thrones :title "A Game of Thrones"@en-US, "Il Trono di Spade"@it .
 </pre>
-
 
 

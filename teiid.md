@@ -47,13 +47,63 @@ Step 3: Follow the BookFederation tutorial
 See [[BookFederationTutorial]].
 
 Some tips:
-  - In have access to the Unibz network, you can use the following MYSQL database
+  - If you have access to the Unibz network, you can use the following MYSQL database
     for accessing the books database: `jdbc:mysql://10.7.20.39/books` (fish/fish)
   - If you use H2 (eg. for the bookstores db), please make sure to provide a non-empty password. You may need to create a new user: `CREATE USER TEST PASSWORD 'test' ADMIN;`.
 
 
-Former notes
-------------
+Configuration tips
+------------------
+
+### Augment heap size
+
+In the file  `$YOUR_JBOSS_DIR/bin/standalone.conf`, change the line
+
+    JAVA_OPTS="-Xms1303m -Xmx1303m -XX:MaxPermSize=256m -Djava.net.preferIPv4Stack=true"
+
+into (for example)
+
+    JAVA_OPTS="-Xms6000m -Xmx6000m -XX:MaxPermSize=256m -Djava.net.preferIPv4Stack=true"
+
+### Augment the number of active plans
+
+If you run complex queries, you might need to augment the number of active plans. If not, Teiid might block [(see this forum question)](https://developer.jboss.org/message/916361).
+
+For changing parameters of Teiid (or any other application managed by the JBoss AS), you need to use the CLI client to connect to the Application Server. 
+
+    $YOUR_JBOSS_DIR/bin/jboss-cli.sh
+    
+Then connect the local server
+
+    connect
+    
+Read the attribute value
+
+    subsystem=teiid:read-attribute(name=max-active-plans)
+
+You will then see
+
+    {
+      "outcome" => "success",
+      "result" => 20
+    }
+
+Change the value
+
+    /subsystem=teiid:write-attribute(name=max-active-plans, value=40)
+
+You then need to reboot the application server
+
+    reload
+
+## Log configuration
+For logging the queries Teiid sends to the source DBs, you need to set `org.teiid.CONNECTOR` to the `DEBUG` level.
+
+How to do this? Go to [your Application Server admin interface](http://localhost:9990/console/App.html#logging)
+in `Profile/Core/Logging/Core Categories` and add a `logger category`. 
+
+Former notes (OUTDATED)
+-----------------------
 
 This installation use THIS products. When we tried to use different versions, they did not work together. For instance, Teiid 8.8 with Jboss 6.3 or  Teiid Designer with Eclipse Luna.
  

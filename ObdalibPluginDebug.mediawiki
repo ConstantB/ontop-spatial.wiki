@@ -1,56 +1,54 @@
 __TOC__
 
-== Run/Debug Protege Plugin from Eclipse ==
+= Run/Debug Protege Plugin from Eclipse or IntelliJ =
 
-This page describe how to debug Protege Plugin of Ontop from Eclipse.
+This page describe how to debug Protege Plugin of Ontop from Eclipse or IntelliJ.
 
-The version of Eclipse used in this document is Kepler.
+<b>If you just want to test the plugin (without debugging), you only need to follow the first two steps to build the protege plugin and run protege as usual.</b>
 
-**If you just want to test the plugin (without debugging), you only need to follow the first two steps and run protege as usual.**
+== Build the protege plugin ==
 
-== Download the protege bundle ==
+1. Download the protege bundle 
 
 Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_id=11) and unzip it to e.g. `~/Downloads/Protege_4.3`
 
-== Build the protege plugin==
-
-* cd to the directory of ontop and compile the ontop project
+2. cd to the directory of ontop and compile the ontop project 
 ```console
 $ cd ontop
 $ mvn install -DskipTests
 ```
-
-Be sure to set the JAVA_HOME environment variable. For Mac:
+3. Be sure to set the JAVA_HOME environment variable. For Mac:
 ```console
 $ vim .bash_profile 
 Add this line:  export JAVA_HOME=$(/usr/libexec/java_home)
 $ source .bash_profile
 ```
+4. create the protege plugin
 
-* create the protege plugin
 ```console
 $ cd obdalib-protege41
 $ mvn bundle:bundle -DskipTests
 ```
+5. copy the generated plugin into the Protege 
 
-* copy the generated plugin into the Protege 
 ```console
 $ cp target/it.unibz.inf.obda.p4plugin-1.11.0.jar ~/Downloads/Protege_4.3/plugins/
 ```
 
-**Be sure that there is only one Protege plugin in the `plugins` directory of Protege**
+<b>Be sure that there is only one Protege plugin in the <code>plugins</code> directory of Protege</b>
 
-**Note that every time you modify the code, you need to recompile the ontop project and re-generate the plugin**
+<b>Note that every time you modify the code, you need to recompile the ontop project and re-generate the plugin</b>
 
-== Config Eclipse ==
+== Debug in Eclipse ==
 
+The version of Eclipse used in this document is Kepler.
 Create new run configuration in Eclipse, call it "run protege" or similar.
 
 Set the following arguments:
 
-Project: ```ontop-protege4```
+Project: <code>ontop-protege4</code>
 
-Main Class: ```org.protege.osgi.framework.Launcher```
+Main Class: <code>org.protege.osgi.framework.Launcher</code>
 
 [[attachments/ObdalibPluginDebug/screen1.png]]
 
@@ -70,8 +68,6 @@ Add two jars from Protege to the classpath
 
 [[attachments/ObdalibPluginDebug/screen3.png]]
 
-## Debug / Run
-
 Now you can debug/run the protege plugin. If you see the following warning, simply ignore it.
 
 [[attachments/ObdalibPluginDebug/screen4.png]]
@@ -80,6 +76,35 @@ You can set the breakpoint in Eclipse like in the following screen shot.
 
 [[attachments/ObdalibPluginDebug/screen5.png]]
 
+
+== Debug in IntelliJ ==
+
+=== Module Setting ===
+
+[[attachments/ObdalibPluginDebug/intelliJ-module.png]]
+
+=== Run Configuration ===
+
+* Main Class: <code>org.protege.osgi.framework.Launcher</code>
+
+* VM Options
+
+```
+-Dosgi.clean=true
+-Dlog4j.configuration=file:log4j.xml
+-Dorg.protege.allow.directory.bundles=true
+-Dorg.protege.plugin.extra="${workspace_loc:ontop-protege4}\target\classes"
+-Xmx3072m
+```
+* Working Directory: directory of Protege
+
+* Use classpath of module: <code>ontop-protege4</code>
+
+[[attachments/ObdalibPluginDebug/intelliJ-run-config.png]]
+
+=== Run / Debug ===
+
+[[attachments/ObdalibPluginDebug/intelliJ-debug.png]]
 
 == Troubleshooting ==
 

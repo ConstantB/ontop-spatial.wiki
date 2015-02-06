@@ -1,6 +1,6 @@
 __TOC__
 
-Current version [http://ontop.inf.unibz.it/?page_id=11 v1.13.1] ([[ObdalibPluginChangeLog| change log]]). 
+Current version [http://ontop.inf.unibz.it/?page_id=11 v1.14] ([[ObdalibPluginChangeLog| change log]]). 
 
 == Start here ==
 * [[Easy-Tutorial:-Using-Ontop-from-Protege| Easy Tutorial: Using Ontop from Protege]] 
@@ -14,17 +14,19 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.13.1] ([[ObdalibPlugin
 * [[ObdalibOwlApi| Setup Quest for OWLAPI3]]
 * [[ObdalibSPARQLendpoint| Setup Quest as a SPARQL end-point]]
 * [[ObdalibSesameApi| Setup Quest for Sesame]] 
+* [[ObdalibPluginUserManual | Ontop Protege User Manual ]]
 * [[ObdalibRdb2rdf| Using R2RML]]
 * [[ObdalibMappingExtraction| Mapping Extraction]]
 * [[RunningFromCommandLine| Quest from command line]] 
 * [[OntopMaven | Using Ontop as Maven Dependencies ]]
 * [[UseCases | How people use -ontop-... ]]
-
 == Learning more ==
 * [[ObdalibQuest| Quest]] 
 * [[ObdalibMappings| Mappings and connections]] 
 * [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 * [[ObdalibQuestPerformanceTuning| Performance Tuning]]
+** [[Implicit-database-constraints | Tuning to eliminate Joins ]]
+** [[Exact-Mappings | Tuning to eliminate Unions ]]
 * [[ObdalibOntoproPlugin| -ontopPro- plugin]]
 * [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
 
@@ -38,8 +40,10 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.13.1] ([[ObdalibPlugin
 * [[ DeveloperHowToGit | Git workflow ]]
 * [[ DeveloperHowToUpdateVersion | How to update the version number ]]
 * [[ DeveloperHowToRelease | How to make a new release ]]
-* [[ ObdalibPluginDebug | How to debug Protege plugin in Eclipse]]
+* [[ ObdalibPluginDebug | How to debug Protege plugin in Eclipse or IntelliJ Idea]]
+* [[ SesameReposityDebug | How to debug Jetty with Sesame plugin in IntelliJ Idea]]
 * [ https://github.com/ontop/ontop/releases  Previous Releases]
-* [ https://github.com/ontop/ontop/wiki/NameRefactoring Name Refactoring ]
+* [[ NameRefactoring | Name Refactoring ]]
+* [[ DatatypeInsideOntop | Datatype handling inside Ontop ]]
 
 {{TracNotice|{{PAGENAME}}}}

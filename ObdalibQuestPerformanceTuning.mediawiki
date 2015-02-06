@@ -112,18 +112,18 @@ When constructing the mappings, the URI-s contain the primary keys, i.e. the id-
 One can make for the table Books two mappings as follows:
 <pre>
 mappingId       Books
-target		<"&:;book/{$bid}/"> a :Book; :title $title . 
+target		:book/{bid} a :Book; :title {title} . 
 source		select bid, title from Book
 
 mappingId       Book has Author
-target		<"&:;book/{$bid}/"> :author <"&:;author/{$authorid}/">
+target		:book/{bid} :author :author/{authorid}/
 source		select bid, authorID from Book
 </pre>
 
 OR one could compact the two mappings into one as follows:
 <pre>
 mappingId       Books
-target		<"&:;book/{$bid}/"> a :Book; :title $title; :author <"&:;author/{$authorid}/"> . 
+target		:book/{bid} a :Book; :title {title}; :author :author/{authorid} . 
 source		select bid, title, authorID from Book
 </pre>
 
