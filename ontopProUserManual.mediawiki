@@ -4,19 +4,19 @@ In this page you will find information about the -ontopPro- plugin for Protege a
 
 The interface of -ontopPro- plugin is provided by means of several graphical elements: ontop Mappings and ontop SPARQL tabs, ontop menu, Quest submenu in Reasoner menu, and Quest tab in Preferences.
 
-; [[ontopProMappingsTab| ontop Mappings Tab]] : is the central control for building an OBDA model. The interface consists of three panels, [[ontopProMappingTab#DatasourceSelector| Datasource Manager]], [[ontopProModelTab#MappingAssistant| Mapping Assistant]], and [[ontopProModelTab#MappingManager| Mapping Manager]]
-[[attachments/ontopProUserManual/ontop-tab-datasource-manager.png]]
+* [[ontopProMappingsTab| ontop Mappings Tab]]: is the central control for building an OBDA model. The interface consists of three panels: [[ontopProMappingTab#DatasourceSelector| Datasource Manager]], [[ontopProModelTab#MappingAssistant| Mapping Assistant]], and [[ontopProModelTab#MappingManager| Mapping Manager]]
+[[attachments/ontopProUserManual/ontop-tab-datasource-manager.png|100px]]
 [[attachments/ontopProUserManual/ontop-tab-mapping-manager.png]]
 [[attachments/ontopProUserManual/ontop-tab-mapping-assistant.png]]
 
-; [[ontopProSPARQLTab| ontop SPARQL Tab]] : provides a [[ontopProQueryTab#QueryEditorInterface| query editor]] to test an OBDA model. [[ontopProQueryTab#QueryManager| Query manager]] allows to save/edit created queries. 
+* [[ontopProSPARQLTab| ontop SPARQL Tab]]: provides a [[ontopProQueryTab#QueryEditorInterface| query editor]] to test an OBDA model. [[ontopProQueryTab#QueryManager| Query manager]] allows to save/edit created queries. 
 [[attachments/ontopProUserManual/sparql-tab.png]]
 
-; [[ontopProMenu| ontop Menu]] : The items in ontop menu provide access to tools and functions that help you work with OBDA models. 
+* [[ontopProMenu| ontop Menu]]: The items in ontop menu provide access to tools and functions that help you work with OBDA models. 
 
-; [[ontopProQuestReasoner| Quest Reasoner]] : A submenu in the Reasoner menu that allows to choose the Quest reasoner.
+* [[ontopProQuestReasoner| Quest Reasoner]]: A submenu in the Reasoner menu that allows to choose the Quest reasoner.
 
-; [[ontopProQuestPreferences| Preferences]] : Preferences allow you to customize the appearance and behaviour of the -ontopPro- plugin. 
+* [[ontopProQuestPreferences| Preferences]]: Preferences allow you to customize the appearance and behaviour of the -ontopPro- plugin. 
 
 
 
