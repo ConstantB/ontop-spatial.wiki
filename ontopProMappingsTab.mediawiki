@@ -2,9 +2,9 @@ __TOC__
 
 The main tab in '''-ontopPro-''' is the OBDA Model tab. The tab can be enabled using the menu item '''Window -> Tabs -> OBDA Model'''.
 
-== Datasources Selector ==
+== Datasource Manager ==
 
-The Datasources Selector is the first sub-tab of the OBDA Model tab. Using this tab you will be able to manage data source declarations. Your OBDA model will consists of one or more data source declarations. All sources must be JDBC data sources and you must provide the usual JDBC connection parameters for them: 
+The Datasource Manager is the first sub-tab of the OBDA Model tab. Using this tab you will be able to manage data source declarations. Your OBDA model will consists of one or more data source declarations. All sources must be JDBC data sources and you must provide the usual JDBC connection parameters for them: 
 
 * The JDBC URL string. 
 * The database username,
@@ -122,7 +122,7 @@ book, author; pred:name
 *'''Class/Property elimination'''. If you delete a Class or Property from your ontology, all the triple patterns in the target templates of your mappings that involve that Class or Property will be deleted too. Note that if as a consequence, the target template becomes empty, the affected mapping(s) will be completely removed.
 *'''Refactoring - Entity renaming'''. If you rename one or more entities in the ontology, all triple patterns in the target template of your mappings will be automatically updated.
 
-== SQL Query Interface ==
+== Mapping Assistant ==
 
 Last, we also provide you with a tab where you can execute SQL queries over your database, directly. 
 
