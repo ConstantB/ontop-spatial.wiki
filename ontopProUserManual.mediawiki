@@ -9,7 +9,7 @@ The interface of -ontopPro- plugin is provided by means of several graphical ele
 [[attachments/ontopProUserManual/ontop-tab-mapping-manager.png]]
 [[attachments/ontopProUserManual/ontop-tab-mapping-assistant.png]]
 
-* [[ontopProSPARQLTab| ontop SPARQL Tab]]: provides a [[ontopProQueryTab#QueryEditorInterface| query editor]] to test an OBDA model. [[ontopProQueryTab#QueryManager| Query manager]] allows to save/edit created queries. 
+* [[ontopProSPARQLTab| ontop SPARQL Tab]]: provides a [[ontopProSPARQLTab#QueryEditorInterface| query editor]] to test an OBDA model. [[ontopProSPARQLTab#QueryManager| Query manager]] allows to save/edit created queries. 
 [[attachments/ontopProUserManual/sparql-tab.png]]
 
 * [[ontopProMenu| ontop Menu]]: The items in ontop menu provide access to tools and functions that help you work with OBDA models. 
