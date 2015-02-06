@@ -20,12 +20,13 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.14] ([[ObdalibPluginCh
 * [[RunningFromCommandLine| Quest from command line]] 
 * [[OntopMaven | Using Ontop as Maven Dependencies ]]
 * [[UseCases | How people use -ontop-... ]]
-
 == Learning more ==
 * [[ObdalibQuest| Quest]] 
 * [[ObdalibMappings| Mappings and connections]] 
 * [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 * [[ObdalibQuestPerformanceTuning| Performance Tuning]]
+** [[Implicit-database-constraints | Tuning to eliminate Joins ]]
+** [[Exact-Mappings | Tuning to eliminate Unions ]]
 * [[ObdalibOntoproPlugin| -ontopPro- plugin]]
 * [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
 
