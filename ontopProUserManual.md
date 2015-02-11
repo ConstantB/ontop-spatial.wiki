@@ -4,13 +4,11 @@ In this page you will find information about the -ontopPro- plugin for Protege a
 
 The interface of -ontopPro- plugin is provided by means of several graphical elements: ontop Mappings and ontop SPARQL tabs, ontop menu, Quest submenu in Reasoner menu, and Quest tab in Preferences.
 
-* [ontop Mappings Tab](https://github.com/ontop/ontop/wiki/ontopProMappingsTab): is the central control for building an OBDA model. The interface consists of three panels: [Datasource Manager](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#DatasourceManager), [Mapping Manager](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#MappingManager), and [Mapping Assistant](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#MappingAssistant)
+* [ontop Mappings Tab](https://github.com/ontop/ontop/wiki/ontopProMappingsTab): is the central control for building an OBDA model. The interface consists of three panels: 
 
-![Datasource Manager](attachments/ontopProUserManual/ontop-tab-datasource-manager.png)
-
-[[attachments/ontopProUserManual/ontop-tab-datasource-manager.png | width=200px]]
-[[attachments/ontopProUserManual/ontop-tab-mapping-manager.png | width=200px]]
-[[attachments/ontopProUserManual/ontop-tab-mapping-assistant.png | width=200px]]
+| [Datasource Manager](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#DatasourceManager) | [Mapping Manager](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#MappingManager) | [Mapping Assistant](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#MappingAssistant) |
+|----------------|-----------------|--------------|
+| [[attachments/ontopProUserManual/ontop-tab-datasource-manager.png | width=200px]] | [[attachments/ontopProUserManual/ontop-tab-mapping-manager.png | width=200px]] | [[attachments/ontopProUserManual/ontop-tab-mapping-assistant.png | width=200px]] |
 
 * [ontop SPARQL Tab](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab): provides a [query editor](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab#QueryEditorInterface) to test an OBDA model. [Query manager](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab#QueryManager) allows to save/edit created queries. 
 
