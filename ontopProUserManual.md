@@ -1,23 +1,30 @@
 In this page you will find information about the -ontopPro- plugin for Protege and its features. The plugin is being actively developed, so if you notice any inconsistencies of this documentation with the current version of the plugin, or you would like to know more information about specific topics, please feel free to contact us.
 
-### -ontopPro- Plugin for Protege ===
+### -ontopPro- Plugin for Protege
 
 The interface of -ontopPro- plugin is provided by means of several graphical elements: ontop Mappings and ontop SPARQL tabs, ontop menu, Quest submenu in Reasoner menu, and Quest tab in Preferences.
 
-* [[ontopProMappingsTab| ontop Mappings Tab]]: is the central control for building an OBDA model. The interface consists of three panels: [[ontopProMappingsTab#DatasourceManager| Datasource Manager]], [[ontopProMappingsTab#MappingManager| Mapping Manager]], and [[ontopProMappingsTab#MappingAssistant| Mapping Assistant]]
+* [ontop Mappings Tab](https://github.com/ontop/ontop/wiki/ontopProMappingsTab): is the central control for building an OBDA model. The interface consists of three panels: [Datasource Manager](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#DatasourceManager), [Mapping Manager](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#MappingManager), and [Mapping Assistant](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#MappingAssistant)
+
+![Datasource Manager](attachments/ontopProUserManual/ontop-tab-datasource-manager.png)
 
 [[attachments/ontopProUserManual/ontop-tab-datasource-manager.png | width=200px]]
 [[attachments/ontopProUserManual/ontop-tab-mapping-manager.png | width=200px]]
 [[attachments/ontopProUserManual/ontop-tab-mapping-assistant.png | width=200px]]
 
-* [[ontopProSPARQLTab| ontop SPARQL Tab]]: provides a [[ontopProSPARQLTab#QueryEditorInterface| query editor]] to test an OBDA model. [[ontopProSPARQLTab#QueryManager| Query manager]] allows to save/edit created queries. 
-[[attachments/ontopProUserManual/sparql-tab.png | width=300px]]
+* [ontop SPARQL Tab](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab): provides a [query editor](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab#QueryEditorInterface) to test an OBDA model. [Query manager](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab#QueryManager) allows to save/edit created queries. 
 
-* [[ontopProMenu| ontop Menu]]: The items in ontop menu provide access to tools and functions that help you work with OBDA models. 
+[[attachments/ontopProUserManual/sparql-tab.png | width=200px]]
 
-* [[ontopProQuestReasoner| Quest Reasoner]]: A submenu in the Reasoner menu that allows to choose the Quest reasoner.
+* [ontop Menu](https://github.com/ontop/ontop/wiki/ontopProMenu): The items in ontop menu provide access to tools and functions that help you work with OBDA models. 
 
-* [[ontopProQuestPreferences| Quest Preferences]]: Preferences allow you to customize the appearance and behaviour of the -ontopPro- plugin. 
+[[attachments/ontopProUserManual/ontop-menu.png | width=200px]]
+
+* [Quest Reasoner](https://github.com/ontop/ontop/wiki/ontopProQuestReasoner): A submenu in the Reasoner menu that allows to choose the Quest reasoner.
+
+* [Quest Preferences](https://github.com/ontop/ontop/wiki/ontopProQuestPreferences): Preferences allow you to customize the appearance and behaviour of the -ontopPro- plugin. 
+
+[[attachments/ontopProUserManual/quest-preferences.png | width=200px]]
 
 
 
