@@ -14,3 +14,6 @@ Please note that you need to create Sesame repository.
 Ignore queries 10 and 8: edit the file `queries/explore/ignoreQueries`and add:
 
     10 8
+
+Replace `rdf:type`(`a`) by `bsbm:type` when the type corresponds to entry in the DB  (Q3 and Q4 in `queries/explore/`)
+   
