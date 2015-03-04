@@ -76,16 +76,13 @@ PREFIX bmw:http://en.wikipedia.org/wiki/BMW_7_Series#
 SELECT * WHERE {?x ?y bmw:section/help} 
 </pre> 
 </ol>
-* Two columns with the same name are treated as equal to each other. Example:
-<ol>
-<pre>
-mapping:
-{name} a :Person
-SQL Query:
-Select T1.name from T2, T1
-</pre>
-If both T1 and T2 have a table called ''name'' this 2 columns will be treated as equal to each other and one of the 2 will be used. It is possible that T2.name is used instead of T1.name
-</ol>
+* With arithmetic expression (multiply, subtract, addition) a literal value is returned and not the specified datatype.
+* No support for cast function (e.g. xsd:string(...), xsd:integer(...) ).
+* REPLACE function is supported with some limitation based on the database used. See [[Replace SPARQL filter]].
+We do not support the use of flags.
+* A concat using literals with language tag is not supported. A simple literal will be returned instead. 
+* Union of BIND is not supported. 
+
 === Mapping ===
 *'''BNODES''' are not supported in the mapping language.
 *'''Date, time and hexBinary''' are missing from our default mappings from SQL to RDF values.
@@ -99,6 +96,16 @@ You have to split it into two mappings, e.g.
  {x} rdf:type :{y}; :prop1 {z}.   <-  SELECT x,y,z,w FROM sometable
  :{z} :prop2 {w} .                <-  SELECT x,y,z,w FROM sometable
 ```
+* Two columns with the same name are treated as equal to each other. Example:
+<ol>
+<pre>
+mapping:
+{name} a :Person
+SQL Query:
+Select T1.name from T2, T1
+</pre>
+If both T1 and T2 have a table called ''name'' this 2 columns will be treated as equal to each other and one of the 2 will be used. It is possible that T2.name is used instead of T1.name
+</ol>
 
 === Sesame API and Workbench ===
 * Because the SPARQL Update language is not supported, it is not possible to  '''Update''' and '''Delete''' RDF data triples.
