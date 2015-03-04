@@ -6,4 +6,4 @@ Ontop supports the `replace` SPARQL filter  by translating into similar filter e
 
 * Oracle: REGEXP_REPLACE extends the functionality of the REPLACE function by letting you search a string for a regular expression pattern. 
 
-* DB2 and SQL Server and Mysql: REPLACE (source-string, search-string ,replace-string) Replaces all occurrences of search-string in source-string with replace-string. DO not support for regular expression 
+* DB2 and SQL Server and Mysql: REPLACE (source-string, search-string ,replace-string) Replaces all occurrences of search-string in source-string with replace-string. Do not support for regular expressions.
