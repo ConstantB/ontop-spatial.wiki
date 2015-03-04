@@ -1,11 +1,9 @@
-Ontop supports the `replace` SPARQL filter  by translating into similar filter expressions in sql. As regular expression filtering is not part of standard SQL, the use of the `replace` filter in SPARQL expressions therefore depends on the underlying database.
+Ontop supports the `replace` SPARQL filter  by translating into similar filter expressions in sql. As regular expression filtering is not part of standard SQL, the use of the `replace` filter in SPARQL expressions therefore depends on the underlying database. DB2, Mysql and SQL server do not support the use of regexp expression in replace.
 
-* Mysql: 
+* H2: REGEXP_REPLACE('Hello    World', ' +', ' '). Replaces each substring that matches a regular expression.
 
-* H2:  
+* Postgres: regexp_replace(string text, pattern text, replacement text [, flags text])
 
-* Postgres: 
+* Oracle: REGEXP_REPLACE extends the functionality of the REPLACE function by letting you search a string for a regular expression pattern. 
 
-* Oracle: 
-
-* DB2 and SqlServer: 
+* DB2 and SQL Server and Mysql: REPLACE (source-string, search-string ,replace-string) Replaces all occurrences of search-string in source-string with replace-string. DO not support for regular expression 
