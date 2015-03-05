@@ -154,6 +154,7 @@ http://example.org/{id1} = http://example.org/{id2} -> SUPPORTED
 *'''UNSUPPORTED SQL OPERATORS''':  EXISTS, UNIQUE, TOP 
 *'''REGEX OPERATOR''' is not supported by MsSQL and DB2, while the other databases handle it differently
 *'''ALIAS''' cannot be repeated see also [[Case sensitivity for SQL identifiers]]
+*'''REPLACE''' is translated in the databases H2, Postgres and Oracle with regexp_replace.
 
 === R2RML mappings ===
 *no support for '''inverseExpression'''
