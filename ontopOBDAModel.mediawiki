@@ -48,15 +48,13 @@ Then, the previous mapping would imply the following 6 RDF triples:
 
 Although this example gives you an idea of how mappings work, we want to note that the full meaning of mappings, as well as their restrictions is not really defined by -ontopPro-, but by our reasoner Quest. Please, take a look at the documentation for Quest on this topic to have a full picture of the features and limitations of the mapping language.
 
-<pre>
-#div class="important"
 '''Vocabulary Restrictions and TBoxes through mappings'''. Note that currently '''-ontop-''' does not allow mappings that generate TBox axioms. For that reason, RDFS or OWL vocabulary is not allowed in mappings, with the exception of <tt>rdf:type</tt>. For example, the following mapping is invalid:
 
 <pre>
 ?x rdfs:subClassOf ?y
 SELECT x, y FROM subclass 
 </pre>
-</pre>
+
 
 The full syntax of a mapping axiom can be found [[ontopMappingSyntax#Mapping_axiom| here]]
 
