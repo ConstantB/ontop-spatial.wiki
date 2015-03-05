@@ -14,8 +14,8 @@ In order to be enable Quest in Protégé 4.1, you need to ''start'' it first by 
 
 Once Quest is started you will be able to send SPARQL queries and retrieve the answers. This facility can be found under "OBDA Query" tab.
 
-Note that '''changes in the mappings or ontology are not automatically detected by Quest'''. If you change any of these, you need to rerun the reasoner by doing '''synchronization''' as follows:
-#Select the "Reasoner" in menu bar,
+Note that '''changes in the mappings or ontology are not detected automatically by Quest'''. If you change any of these, you need to rerun the reasoner by doing '''synchronization''' as follows:
+# Select the "Reasoner" in menu bar,
 # Click on "Synchronize reasoner".
 
 In some cases you may need to stop Quest to restart it. To stop Quest do as follows:
@@ -31,7 +31,7 @@ There is a couple of features that is available in Quest but not to the other OW
 '''NOTE:''' Any changes in the configuration require you to restart Quest.
 '''</blockquote>
 
-[[attachments/ontopProQuestPreferences/quest-preference.png| 420px| margin-left=20)]]
+[[attachments/ontopProUserManual/quest-preferences.png| 360px| margin-left=20)]]
 
 ==== First Order Reformulation ====
 
