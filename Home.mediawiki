@@ -14,7 +14,7 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.14] ([[ObdalibPluginCh
 * [[ObdalibOwlApi| Setup Quest for OWLAPI3]]
 * [[ObdalibSPARQLendpoint| Setup Quest as a SPARQL end-point]]
 * [[ObdalibSesameApi| Setup Quest for Sesame]] 
-* [[ObdalibPluginUserManual | Ontop Protege User Manual ]]
+* [[ontopProUserManual | ontopPro Protege plugin User Manual ]]
 * [[ObdalibRdb2rdf| Using R2RML]]
 * [[ObdalibMappingExtraction| Mapping Extraction]]
 * [[RunningFromCommandLine| Quest from command line]] 
