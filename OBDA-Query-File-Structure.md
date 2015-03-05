@@ -68,4 +68,4 @@ where {
 
 Notice that after the <tt>[QueryItem=\<...\>]</tt> header keyword, users are free to write the query and the system will read the input using exactly the same words, including empty spaces and newlines (in verbatim). The example above shows two individual queries and one query group with one member.
 
-
+Go to [[ObdaFileFormats| OBDA and Q File Formats]] to learn more about file formats employed by -ontop-. 
