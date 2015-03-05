@@ -1,4 +1,4 @@
-== Quest Mapping syntax ==
+== Ontop Mapping syntax ==
 
 __TOC__
 
@@ -82,15 +82,15 @@ The specification is as follows:
 
 '''Subject node'''. The subject node can be one of the following terms:
 
-1. URI reference* (e.g., <code><http://www.example.org/library#BID_FF125></code>) or
+1. URI reference (e.g., <code><http://www.example.org/library#BID_FF125></code>) or
 
 2. URI template  (e.g., <code><http://www.example.org/library#BID_{id}></code>)
 
-'''Predicate node'''. The predicate node only accept URI reference* (e.g., <code><http://www.example.org/library#title></code>)
+'''Predicate node'''. The predicate node only accept URI reference (e.g., <code><http://www.example.org/library#title></code>)
 
 '''Object node'''. The object node can be one of the following terms:
 
-1. URI reference* (e.g., <code><http://www.example.org/library#Book></code>),
+1. URI reference (e.g., <code><http://www.example.org/library#Book></code>),
 
 2. Column variable: typed or untyped (e.g., <code>{id}^^xsd:integer</code>, <code>{id}</code>)
 
@@ -129,12 +129,12 @@ target        <http://example.org/{vendor}/{product}/{part}> a :Part .
 Note that you can repeat place holders in a URI template as you please.
 
 ==== Prefixes ====
-Prefixes can be used when writing a URI templates. A prefix must be enclosed between the symbols '&' and ';' and it will be replaced by the prefix definition when the system initializes.
+Prefixes can be used when writing a URI templates. Every prefix will be replaced by its definition when ontop parses the mappings.
 
 Example. Assume that the following prefixes are defined:
 <pre>
-PREFIX   :	<http://www.example.org/ontology1#>
-PREFIX   p:	<http://www.example.org/ontology2#>
+PREFIX   :	http://www.example.org/ontology1#
+PREFIX   p:	http://www.example.org/ontology2#
 </pre>
 
 Then this mapping axiom:
