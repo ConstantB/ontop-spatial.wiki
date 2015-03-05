@@ -25,4 +25,8 @@ The interface of -ontopPro- plugin is provided by means of several graphical ele
 [[attachments/ontopProUserManual/quest-preferences.png | width=200px]]
 
 
+### Useful Information 
 
+* [Requirements and Installation](https://github.com/ontop/ontop/wiki/ontopProInstallation)
+* [Keyboard shortcuts](https://github.com/ontop/ontop/wiki/ontopProShortcuts)
+* [OBDA and Q file formats](https://github.com/ontop/ontop/wiki/ontopProObdafiles)
