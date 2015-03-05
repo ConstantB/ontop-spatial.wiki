@@ -78,9 +78,14 @@ SELECT * WHERE {?x ?y bmw:section/help}
 </ol>
 * With arithmetic expression (multiply, subtract, addition) a literal value is returned and not the specified datatype.
 * No support for cast function (e.g. xsd:string(...), xsd:integer(...) ).
-* REPLACE function is supported with some limitation based on the database used. See [[Replace SPARQL filter]].
-* REPLACE does not support the use of flags.
-* A concat using literals with language tag is not supported. A simple literal will be returned instead. 
+* REPLACE function is supported with some limitations based on the database used. See [[Replace SPARQL filter]].
+* Functions: REPLACE, CONCAT, REGEX return results even if the variables used are not string literals (not null as expected by SPARQL specifications). CONCAT and REGEX return always a literal. Example:
+```
+CONCAT("123"^^xsd:integer, "456"^^xsd:integer) will return "123456" 
+REPLACE(153, 5, 2) will return "123"
+REGEX("123456", 123, "i") return true
+```
+* Bug with CONCAT and literals with language tags. A simple literal will be returned if the information about the language tag is stored in a column of the database. 
 * Union of BIND is not supported. 
 
 === Mapping ===
