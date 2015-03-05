@@ -93,7 +93,7 @@ REGEX("123456", 123, "i") return true
 <ol>
 Instead of:
 ```
-SELECT  ?title (?p AS ?fullPrice) (?fullPrice*(1-?discount) AS ?customerPrice)
+SELECT  ?title (?p AS ?fullPrice) (?fullPrice*?discount) AS ?customerPrice)
 { ?x ns:price ?p .
   ?x dc:title ?title . 
   ?x ns:discount ?discount .
@@ -101,7 +101,7 @@ SELECT  ?title (?p AS ?fullPrice) (?fullPrice*(1-?discount) AS ?customerPrice)
 ```
 Use:
 ```
-SELECT  ?title  (?fullPrice*(1-?discount) AS ?customerPrice)
+SELECT  ?title  (?fullPrice*?discount) AS ?customerPrice)
 { 
   ?x dc:title ?title . 
   ?x ns:discount ?discount .
