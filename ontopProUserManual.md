@@ -29,4 +29,4 @@ The interface of -ontopPro- plugin is provided by means of several graphical ele
 
 * [Requirements and Installation](https://github.com/ontop/ontop/wiki/ontopProInstallation)
 * [Keyboard shortcuts](https://github.com/ontop/ontop/wiki/ontopProShortcuts)
-* [OBDA and Q file formats](https://github.com/ontop/ontop/wiki/ontopProObdafiles)
+* [OBDA and Q file formats](https://github.com/ontop/ontop/wiki/ontopObdaFileFormats)
