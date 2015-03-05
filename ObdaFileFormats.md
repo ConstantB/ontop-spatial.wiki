@@ -17,7 +17,5 @@ Then the mapping and query files will be stored and named as follows:
 When you load an ontology using Protégé, **-ontopPro-** will search any corresponding mapping and query files and will load all OBDA artifacts (i.e., datasource, mappings and queries) automatically.
 
 For more information about the mapping and query file and their syntax, please refer to these pages:
-* [[ObdaFileFormat| OBDA File Structure]]
-* [[ObdaQueryFileFile| OBDA Query File Structure]]
-
-
+* [OBDA File Structure](https://github.com/ontop/ontop/wiki/ObdaFileFormat)
+* [OBDA Query File Structure](https://github.com/ontop/ontop/wiki/ObdaQueryFileFormat)
