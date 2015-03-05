@@ -80,19 +80,42 @@ SELECT * WHERE {?x ?y bmw:section/help}
 * No support for '''cast''' function (e.g. xsd:string(...), xsd:integer(...) ).
 * '''REPLACE''' function is supported with some limitations based on the database used. See [[Replace SPARQL filter]].
 * '''Functions''': REPLACE, CONCAT, REGEX return results even if the variables used are not string literals (not null as expected by SPARQL specifications). CONCAT and REGEX return always a literal. Example:
+<ol>
 ```
 CONCAT("123"^^xsd:integer, "456"^^xsd:integer) will return "123456" 
 REPLACE(153, 5, 2) will return "123"
 REGEX("123456", 123, "i") return true
 ```
+</ol>
 * Bug with '''CONCAT''' and literals with language tags. A simple literal will be returned if the information about the language tag is stored in a column of the database. 
 * Union of '''BIND''' is not supported. 
-
+* Do not use '''SELECT Expressions''' with more variable declarations, use the correspondant version with BIND. Example:
+<ol>
+Instead of:
+```
+SELECT  ?title (?p AS ?fullPrice) (?fullPrice*(1-?discount) AS ?customerPrice)
+{ ?x ns:price ?p .
+  ?x dc:title ?title . 
+  ?x ns:discount ?discount .
+}
+```
+Use:
+```
+SELECT  ?title  (?fullPrice*(1-?discount) AS ?customerPrice)
+{ 
+  ?x dc:title ?title . 
+  ?x ns:discount ?discount .
+  (?p AS ?fullPrice)
+  ?x ns:price ?fullPrice .
+}
+```
+</ol>
 === Mapping ===
 *'''BNODES''' are not supported in the mapping language.
 *'''Date, time and hexBinary''' are missing from our default mappings from SQL to RDF values.
 *Mappings cannot involve '''subClassOf''' (BSBM uses them), that is the database cannot contain the ontology. If it does, `rdf:type` doesn't work appropriately. 
 *'''Only one subject''' is allowed in the target of the mapping. For instance, the following mapping is UNSUPPORTED:
+<ol>
 ```
  {x} rdf:type :{y}; :prop1 {z}. :{z} :prop2 {w} .   <-  SELECT x,y,z,w FROM sometable
 ```
@@ -101,6 +124,7 @@ You have to split it into two mappings, e.g.
  {x} rdf:type :{y}; :prop1 {z}.   <-  SELECT x,y,z,w FROM sometable
  :{z} :prop2 {w} .                <-  SELECT x,y,z,w FROM sometable
 ```
+</ol>
 * Two columns with the same name are treated as equal to each other. Example:
 <ol>
 <pre>
