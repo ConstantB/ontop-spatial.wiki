@@ -1,12 +1,12 @@
-== OBDA Models ==
+== OBDA Model ==
 
-A central notion in -ontop- are '''OBDA models'''. An OBDA model is a specification of the way in which the data in a data source is related to the vocabulary of an OWL or RDFS ontology. An OBDA model is composed by a set of '''data source declarations''' and a set of '''mappings axioms'''. 
+A central notion in -ontop- is that of an '''OBDA model'''. An OBDA model is a specification of how the data in a data source is related to the vocabulary of an OWL or RDFS ontology. An OBDA model is composed by a set of '''data source declarations''' and a set of '''mappings axioms'''. 
 
 === Data source declarations in -ontop- ===
 
 A '''data source declaration''' associates an actual data source to an "identifier", i.e., a URI, and to a set of '''access properties''' that enable a system to establish a connection to the source. -ontopPro- currently supports JDBC data sources, and requires the usual JDBC access properties (i.e., jdbc url, username, password, jdbc driver).
 
-The full syntax can be found [[ontopMappingSyntax#Data_source| here]]
+The full syntax of a data source declaration can be found [[ontopMappingSyntax#Data_source| here]]
 
 === Mapping axioms in -ontop- ===
 
@@ -58,24 +58,20 @@ SELECT x, y FROM subclass
 </pre>
 </pre>
 
+The full syntax of a mapping axiom can be found [[ontopMappingSyntax#Mapping_axiom| here]]
 
-The full syntax can be found [[ontopMappingSyntax#Mapping_axiom| here]]
-
-=== Serialization of mappings ===
-
-An important aspect of making mappings is being able to document them, version them and persist them. To do this, -ontopPro- and -ontopCore- allow you to serialize your mappings into '''.obda''' files, that you can later reuse with -ontopPro- or direclty with Quest.
 
 The current syntax of '''.obda files''' is unstable. We will soon change it drastically, hence we dont recommend working with these files directly at the moment. 
 
 
-=== R2RML support ===
+== R2RML support ==
 
 Mappings in -ontop- are, in general, compatible with R2RML. However, support for this syntax is not supported yet. We will include support for this format in the second quarter of 2012.
 
 
 == Useful Information ==
 * [[ontopMappingSyntax| Detailed information about mappings]], e.g., full syntax description, full semantics, examples, etc.
-* [[ObdaFileFormats| OBDA file format]], i.e., how mappings are stored
+* [[ObdaFileFormats| OBDA file format]], i.e., how the OBDA model is serialized.
 * [[MetaMapping| Meta Mapping]]
 * [[ObdalibPluginJDBC| About JDBC Drivers and JDBC connectivity]]
 * [[MultiSchemaFeaturesIssues| Multi-schema]]
