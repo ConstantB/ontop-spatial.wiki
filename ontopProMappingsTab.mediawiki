@@ -53,28 +53,6 @@ Note that the dialog will not allow you to write a '''wrong''' mapping, meaning 
 
 '''Updating/Editing/Modifying a mapping''': An existing mapping can be updated by double clicking on it, or selecting it and pressing the space bar.
 
-=== Prefixes ===
-
-When creating a mapping you can use full URI templates or abbreviated ones using prefix definitions, by default the mapping editor allows you to use the following prefixes:
-
-<pre>
-xsd:     http://www.w3.org/2001/XMLSchema#
-rdf:     http://www.w3.org/1999/02/22-rdf-syntax-ns#
-rdfs:    http://www.w3.org/2000/01/rdf-schema#
-:      YOUR_ONTOLOGYS_BASE_URI
-</pre>
-
-Note that the default prefix (:) is always pointing to your ontology's base URI as defined by Protege. In addition to these prefixes you may define any other prefixes in Protege's prefix manager tab, all of these will be available for you to use in your mappings. 
-
-=== Context menu ===
-
-A '''right click''' over the mapping list will bring out a list of operations that you can execute over your. Included in these operations are:
-*'''Validate SQL''' This will validate the SQL queries in each of the selected mappings by executing each of them. A summary of the execution of the queries will be shown in the end. Note that the execution will be limited to make sure only one tuple is returned, however, this operation may take some time.
-
-  [[attachments/ontopProMappingsTab/validate-sql.png| width=400px]]
-
-*'''Execute SQL''' This will open a new dialog where the result of executing the SQL query of the selected mapping will be displayed.
-
 === Managing mappings ===
 
 '''Deleting mappings:''' To delete a mapping(s) you should select it and click <tt>BACKSPACE</tt> or <tt>DEL</tt>. Note that there is no undo function for this operation.
@@ -114,6 +92,28 @@ id:Book
 *A combination of different filters.
 book, author; pred:name
 </pre>
+
+=== Prefixes ===
+
+When creating a mapping you can use full URI templates or abbreviated ones using prefix definitions, by default the mapping editor allows you to use the following prefixes:
+
+<pre>
+xsd:     http://www.w3.org/2001/XMLSchema#
+rdf:     http://www.w3.org/1999/02/22-rdf-syntax-ns#
+rdfs:    http://www.w3.org/2000/01/rdf-schema#
+:      YOUR_ONTOLOGYS_BASE_URI
+</pre>
+
+Note that the default prefix (:) is always pointing to your ontology's base URI as defined by Protege. In addition to these prefixes you may define any other prefixes in Protege's prefix manager tab, all of these will be available for you to use in your mappings. 
+
+=== Context menu ===
+
+A '''right click''' over the mapping list will bring out a list of operations that you can execute over your. Included in these operations are:
+*'''Validate SQL''' This will validate the SQL queries in each of the selected mappings by executing each of them. A summary of the execution of the queries will be shown in the end. Note that the execution will be limited to make sure only one tuple is returned, however, this operation may take some time.
+
+  [[attachments/ontopProMappingsTab/validate-sql.png| width=400px]]
+
+*'''Execute SQL''' This will open a new dialog where the result of executing the SQL query of the selected mapping will be displayed.
 
 === Ontology events ===
 
