@@ -70,7 +70,7 @@ Mappings in -ontop- are, in general, compatible with R2RML. However, support for
 
 
 == Useful Information ==
-* [[ontopMappingSyntax| Detailed information about mappings]], e.g., full syntax description, full semantics, examples, etc.
+* [[ontopMappingSyntax| Detailed information about mappings]], e.g., syntax description, semantics, examples, etc.
 * [[ObdaFileFormats| OBDA file format]], i.e., how the OBDA model is serialized.
 * [[MetaMapping| Meta Mapping]]
 * [[ObdalibPluginJDBC| About JDBC Drivers and JDBC connectivity]]
