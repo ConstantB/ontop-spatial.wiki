@@ -1,23 +1,38 @@
 == OBDA Model ==
 
-A central notion in -ontop- is that of an '''OBDA model'''. An OBDA model is a specification of how the data in a data source is related to the vocabulary of an OWL or RDFS ontology. An OBDA model is composed by a set of '''data source declarations''' and a set of '''mappings axioms'''. 
+A central notion in -ontop- is that of an '''OBDA model'''. An OBDA model is a specification of how the data in a data source is related to the vocabulary of an OWL or an RDFS ontology. An OBDA model is composed by a set of '''data source declarations''' and a set of '''mappings axioms'''. 
 
-=== Data source declarations in -ontop- ===
+* A '''data source declaration''' associates an actual data source to an "identifier", i.e., a URI, and to a set of '''access properties''' that enable a system to establish a connection to the source. -ontop- currently supports JDBC data sources, and requires the usual JDBC access properties (i.e., jdbc url, username, password, jdbc driver).
 
-A '''data source declaration''' associates an actual data source to an "identifier", i.e., a URI, and to a set of '''access properties''' that enable a system to establish a connection to the source. -ontopPro- currently supports JDBC data sources, and requires the usual JDBC access properties (i.e., jdbc url, username, password, jdbc driver).
-
-The full syntax of a data source declaration can be found [[ontopMappingSyntax#Data_source| here]]
-
-=== Mapping axioms in -ontop- ===
-
-Mappings in '''-ontop-''' can be seen as "rules" that indicate how to construct ABox assertions or RDF triples from the data that comes for SQL queries. A mapping is composed by a "source" and a "target", the first is an '''arbitrary SQL query''' over the database you are mapping, and the second is a '''template for ABox assertions or RDF triples''' that should get constructed using the rows returned by the SQL query.
-
-For example, a mapping for a given database and ontology could look like this:
+* A '''mapping axiom''' can be seen as a "rule" that indicates how to construct ABox assertions or RDF triples given the data that comes from an SQL query. Therefore, a mapping axiom is composed by a "source query", an '''SQL query''' over the data source, and a "target query",  a '''template for ABox assertions or RDF triples''' that should be constructed using the rows returned by the SQL query.
+For example, a mapping for a given database and ontology could be as follows:
 
 <pre>
 <http://example.org/object-{id}> rdf:type :Employee; :name ?name^^xsd:string; :country "Italy" . 
 SELECT id, name FROM employee
 </pre>
+
+
+== The current implementation of OBDA model in -ontop- ==
+
+=== Data source ===
+
+An OBDA model must include one and only one data source. The data source is the database that holds the data of the system and over which the queries will be executed. Data sources in '''-ontop-''' are identified by a URI and are defined by means of JDBC connection properties. For example:
+
+<pre>
+sourceUri=http://example.org/database/fub/Books
+connectionUrl=jdbc:h2:tcp://localhost/books
+username=myuser
+password=mypassword
+driverClass=org.h2.Driver
+</pre>
+
+These parameters have the usual JDBC meaning and properties. To know more about JDBC connectivity and drivers, [[ObdalibPluginJDBC| follow this link]].
+
+=== Mapping axioms in -ontop- ===
+
+Mappings in '''-ontop-''' can be seen as "rules" that indicate how to construct ABox assertions or RDF triples from the data that comes for SQL queries. A mapping is composed by a "source" and a "target", the first is an '''arbitrary SQL query''' over the database you are mapping, and the second is a '''template for ABox assertions or RDF triples''' that should get constructed using the rows returned by the SQL query.
+
 
 Note that the target of the mapping is given in a "Turtle-like" syntax that allows for the usual turtle shortcuts. It is different than Turtle in that it allows for column references (e.g., $id and $name). It also allows for "URI-templates" that allow you to create URIs from the data in the database. 
 Also note, '''the triple pattern must end with a final space and dot, e.g., ' .'.
@@ -59,12 +74,242 @@ SELECT x, y FROM subclass
 The full syntax of a mapping axiom can be found [[ontopMappingSyntax#Mapping_axiom| here]]
 
 
-The current syntax of '''.obda files''' is unstable. We will soon change it drastically, hence we dont recommend working with these files directly at the moment. 
+The full syntax of a data source declaration can be found [[ontopMappingSyntax#Data_source| here]]
 
 
-== R2RML support ==
+=== Mapping axiom ===
 
-Mappings in -ontop- are, in general, compatible with R2RML. However, support for this syntax is not supported yet. We will include support for this format in the second quarter of 2012.
+Each mapping must also contain one or more '''mapping axioms'''. A '''mapping axiom''' is defined as a pair of ''source'' and ''target''. The source is an arbitraty SQL query over the database and the target is a ''triple template'' that contains ''placeholders'' that reference column names mentioned in the source query. 
+
+For example, the following is a valid Quest mapping:
+<pre>
+mappingId     Book collection
+source        SELECT id, title FROM books
+target        <http://www.example.org/library#BID_{id}> rdf:type :Book; :title {title} .
+</pre>
+
+Note that the target of a mapping looks like RDF triples in turtle syntax, except that the triple's subject or object may contain place holders. In the previous example we have two types of place holders, one is a variable, i.e., <code>{title}</code>, and another is a '''URI Template''', <code><http://www.example.org/library#BID_{id}></code>.
+
+=== Meaning of a mapping ===
+
+A mapping axiom generates RDF triples, one set of RDF triples for each result row returned by the source query. The triples are created by replacing the place holders in the target with the values from the row. For example, if the previous SQL query returned the following rows:
+
+{| 
+! id 
+! title 
+|- 
+|  'FF123' 
+|  'A Game of Thrones' 
+|- 
+| 'FF124' 
+|  'A Clash of Kings' 
+|- 
+| 'FF125' 
+|  'A Storm of Swords' 
+|}
+
+
+Then then the previous mapping axiom generates the following triples:
+
+```text
+<http://www.example.org/library#BID_FF123> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/library#Book> .
+<http://www.example.org/library#BID_FF123> <http://www.example.org/library#title> "A Game of Thrones" .
+
+<http://www.example.org/library#BID_FF124> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/library#Book> .
+<http://www.example.org/library#BID_FF124> <http://www.example.org/library#title> "A Clash of Kings" .
+
+<http://www.example.org/library#BID_FF125> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/library#Book> .
+<http://www.example.org/library#BID_FF125> <http://www.example.org/library#title> "A Storm of Swords" .
+```
+
+Note that each row generates two triples, since the target in the mapping had 2 triple templates. Also that the URI template <tt>:BID_{id}</tt> and the variable <tt>{title}</tt> get placed by actual URI's or literals. 
+
+=== Turtle syntax for target in mappings ===
+
+The ''target triple template'' is written like an RDF ''subject-predicate-object (SPO)'' graph. We adapt the [http://www.w3.org/TR/turtle/ Turtle] syntax to represent the target in mapping assertions.
+
+```text
+target        <http://www.example.org/library#BID_{id}> rdf:type :Book .
+                                  [S]                     [P]     [O] 
+```
+
+<pre>
+target        <http://www.example.org/library#BID_{id}> :title {title} .
+                                  [S]                     [P]    [O] 
+</pre>
+
+
+The specification is as follows:
+
+'''Subject node'''. The subject node can be one of the following terms:
+
+1. URI reference (e.g., <code><http://www.example.org/library#BID_FF125></code>) or
+
+2. URI template  (e.g., <code><http://www.example.org/library#BID_{id}></code>)
+
+'''Predicate node'''. The predicate node only accept URI reference (e.g., <code><http://www.example.org/library#title></code>)
+
+'''Object node'''. The object node can be one of the following terms:
+
+1. URI reference (e.g., <code><http://www.example.org/library#Book></code>),
+
+2. Column variable: typed or untyped (e.g., <code>{id}^^xsd:integer</code>, <code>{id}</code>)
+
+3. Literal: typed literal or plain literal (e.g., <code>"John"^^xsd:string</code>, <code>"123"^^xsd:int</code>, <code>"Il Trono di Spade"@it</code> (literal with language), <code>"John"</code>, <code>123</code>)
+
+4. URI template (e.g., <code><http://www.example.org/Author-{pid}></code>)
+
+<blockquote>
+'''<font color="red">Vocabulary Restrictions and TBoxes through mappings</font>. Note that currently '''-ontop-''' does not allow mappings that generate TBox axioms. For that reason, RDFS or OWL vocabulary is not allowed in mappings, with the exception of <code>rdf:type</code>. For example, the following mapping is invalid:'''
+
+<pre>
+?x rdfs:subClassOf ?y
+SELECT x, y FROM subclass 
+</pre>
+</blockquote>
+
+<blockquote>
+'''<font color="red">Type from the database.</font>. Since v1.9, Ontop  allows to obtain the class names from the database. For example, the following is valid. See [[MetaMapping]] for more details'''
+
+<pre>
+?x rdf:type ?y
+SELECT x, y FROM table
+</pre>
+</blockquote>
+
+
+==== Compact form ====
+
+Turtle syntax allows writing down an RDF graph in a compact textual form.
+
+===== Predicate list =====
+
+These two examples are equivalent ways of writing the ''triple template'' about Author. Notice that the predicate <tt>rdf:type</tt> can be written shortly as predicate <tt>a</tt>.
+<pre>
+:Author-{ID} a :Author .
+:Author-{ID} :firstName {FNAME} .
+:Author-{ID} :lastName {LNAME} .
+:Author-{ID} :writes :Book-{ID} .
+</pre>
+
+<pre>
+:Author-{ID} a :Author; :firstName {FNAME}; :lastName {LNAME}; :writes :Book-{ID} .
+</pre>
+
+===== Object list =====
+These two examples are equivalent ways of writing the triple template about 'A Game of Thrones' book.
+<pre>
+:A_Game_of_Thrones :title "A Game of Thrones"@en-US .
+:A_Game_of_Thrones :title "Il Trono di Spade"@it .
+</pre>
+
+<pre>
+:A_Game_of_Thrones :title "A Game of Thrones"@en-US, "Il Trono di Spade"@it .
+</pre>
+
+
+
+
+=== URI Templates ===
+
+Note that URI Templates are arbitrary strings with place holders. More over, you can use more than one place holder in the URI template, this will allow you to construct complex URI paths. For example:
+
+<pre>
+mappingId     Student list
+source        SELECT product, part, vendor FROM product
+target        <http://example.org/{vendor}/{product}/{part}> a :Part .
+</pre>
+
+Note that you can repeat place holders in a URI template as you please.
+
+==== Prefixes ====
+Prefixes can be used when writing a URI templates. Every prefix will be replaced by its definition when ontop parses the mappings.
+
+Example. Assume that the following prefixes are defined:
+<pre>
+PREFIX   :	http://www.example.org/ontology1#
+PREFIX   p:	http://www.example.org/ontology2#
+</pre>
+
+Then this mapping axiom:
+<pre>
+mappingId     Example
+source        SELECT col1, col2 FROM table
+target        <http://www.example.org/ontology1#{col1}> :property <http://www.example.org/ontology2#{col2}>
+</pre>
+
+is equivalent to this mapping axiom:
+<pre>
+mappingId     Example
+source        SELECT col1, col2 FROM table
+target        :{col1} :title p:{col2}
+</pre>
+
+<blockquote>
+'''<font color="red">Stick to One Notation.</font> Please, do not mix the notation. That is, do not write statements such as:'''
+<pre>
+mappingId     Example
+source        SELECT col1, col2 FROM table
+target        <:{col1}> :title <p:{col2}>
+</pre>
+</blockquote>
+
+=== Types ===
+
+It is possible to create typed literals by specifying the type in the mapping. For example:
+
+<pre>
+mappingId     Book titles
+source        SELECT id, title, edition, comment FROM books
+target        :BID_{id} :title {title}^^xsd:string; :edition {edition}^^xsd:int; :description {comment} .
+</pre>
+
+The type used in the mapping has to agree with the type in the ontology (if specified).
+If the type is not specified (for example, for the ''description'' property in the previous mapping), the system will look at the SQL type of the SQL column used in the mapping and will use the [http://www.w3.org/TR/r2rml/#natural-mapping '''Natural Mapping of SQL values'''] as defined by [http://www.w3.org/TR/r2rml/ R2RML standard].
+
+The types supported by ontop at the moment are:
+* http://www.w3.org/2001/XMLSchema#string
+* http://www.w3.org/2001/XMLSchema#int
+* http://www.w3.org/2001/XMLSchema#integer
+* http://www.w3.org/2001/XMLSchema#decimal
+* http://www.w3.org/2001/XMLSchema#float
+* http://www.w3.org/2001/XMLSchema#double
+* http://www.w3.org/2001/XMLSchema#dateTime
+* http://www.w3.org/2001/XMLSchema#boolean	
+
+Included in releases after 1.12.0:
+* http://www.w3.org/2001/XMLSchema#date
+* http://www.w3.org/2001/XMLSchema#time
+* http://www.w3.org/2001/XMLSchema#gYear
+
+Included in releases after 1.13.1:
+* http://www.w3.org/2001/XMLSchema#positiveInteger
+* http://www.w3.org/2001/XMLSchema#negativeInteger
+* http://www.w3.org/2001/XMLSchema#nonPositiveInteger
+* http://www.w3.org/2001/XMLSchema#nonNegativeInteger
+* http://www.w3.org/2001/XMLSchema#long
+* http://www.w3.org/2001/XMLSchema#unsignedInt
+
+=== Language tags ===
+
+Language for a literal can be specified directly using symbol '@', for example:
+
+
+<pre>
+mappingId     Book titles in Italian
+source        SELECT id, title FROM books where lang='ITALIAN'
+target        :BID_{id} :title {title}@it .
+</pre>
+
+Or it can be obtained from the database through a column reference. For example:
+
+<pre>
+mappingId     Book titles in Italian
+source        SELECT id, title, lang FROM books
+target        :BID_{id} :title {title}@{lang} .
+</pre>
+
+Note that in the second case, the value of the column containing the language tag must be a valid RDF language tag normalized to lower-case.
 
 
 == Useful Information ==
