@@ -30,7 +30,7 @@ Making a source declaration requires you to click the "Create New..." button and
 The Mapping Manager is where you will spent most time. Using the Mapping manager you can create and manage the mappings for your datasources. 
 
 <blockquote>'''
-'''TIP:''' Here we only describe the functionality of '''-ontopPro-''' w.r.t. declaring sources and mappings. For a full description of the syntax and meaning of mappings [[ObdalibObdaTurtlesyntax| see our document on mappings]]. 
+'''TIP:''' Here we only describe the functionality of '''-ontopPro-''' w.r.t. declaring sources and mappings. For a full description of the syntax and meaning of mappings [[ontopMappingSyntax| see our document on mappings]]. 
 '''</blockquote>
 
 === Creating a new mapping ===
