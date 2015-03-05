@@ -1,4 +1,4 @@
-An important aspect of creating an [[ontopOBDAModel| OBDA model]] is being able to document, version and persist it. To do this, [[ontopProUserManual| -ontopPro-]] and -ontopCore- allow you to serialize your OBDA model into '''.obda''' files, that you can later reuse with -ontopPro- or directly with Quest. 
+An important aspect of creating an [OBDA model](https://github.com/ontop/ontop/wiki/ontopOBDAModel) is being able to document, version and persist it. To do this, [-ontopPro-](https://github.com/ontop/ontop/wiki/ontopProUserManual) and -ontopCore- allow you to serialize your OBDA model into '''.obda''' files, that you can later reuse with -ontopPro- or directly with Quest. 
 
 ## OBDA and Q File Formats. 
 
