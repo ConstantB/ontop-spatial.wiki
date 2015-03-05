@@ -26,5 +26,3 @@ The interface of -ontopPro- plugin is provided by means of several graphical ele
 
 
 
-
-{{TracNotice|{{PAGENAME}}}}
