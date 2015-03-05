@@ -122,6 +122,6 @@ source        SELECT fname, lname, id FROM students
 </pre>
 **Note**: Remember to add a space before and after semicolumn in the target.
 
-For more information on the mapping syntax see [here][[https://github.com/ontop/ontop/wiki/ObdalibObdaTurtlesyntax]].
-
-Go to [OBDA and Q File Formats](https://github.com/ontop/ontop/wiki/ObdaFileFormats) to learn more about other file formats employed by -ontop-.
+## Useful Information
+* [ontop Mapping Syntax](https://github.com/ontop/ontop/wiki/ontopMappingSyntax).
+* [OBDA and Q File Formats](https://github.com/ontop/ontop/wiki/ObdaFileFormats).
