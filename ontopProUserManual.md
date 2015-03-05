@@ -18,9 +18,9 @@ The interface of -ontopPro- plugin is provided by means of several graphical ele
 
 [[attachments/ontopProUserManual/ontop-menu.png | width=200px]]
 
-* [Quest Reasoner](https://github.com/ontop/ontop/wiki/ontopProQuestReasoner): A submenu in the Reasoner menu that allows to choose the Quest reasoner.
+* [Quest Reasoner](https://github.com/ontop/ontop/wiki/ontopProQuestPreferences#StartingSynchronizingStoping_Quest): A submenu in the Reasoner menu that allows to choose the Quest reasoner.
 
-* [Quest Preferences](https://github.com/ontop/ontop/wiki/ontopProQuestPreferences): Preferences allow you to customize the appearance and behaviour of the -ontopPro- plugin. 
+* [Quest Preferences](https://github.com/ontop/ontop/wiki/ontopProQuestPreferences): Preferences allow you to customize the settings of the Quest reasoner. 
 
 [[attachments/ontopProUserManual/quest-preferences.png | width=200px]]
 
