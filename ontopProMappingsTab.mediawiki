@@ -29,7 +29,6 @@ Making a source declaration requires you to click the "Create New..." button and
 
 The Mapping Manager is where you will spent most time. Using the Mapping manager you can create and manage the mappings for your datasources. 
 
-
 <blockquote>'''
 '''TIP:''' Here we only describe the functionality of '''-ontopPro-''' w.r.t. declaring sources and mappings. For a full description of the syntax and meaning of mappings [[ObdalibObdaTurtlesyntax| see our document on mappings]]. 
 '''</blockquote>
@@ -38,11 +37,11 @@ The Mapping Manager is where you will spent most time. Using the Mapping manager
 
 All mappings are composed by an ID, the target and the source.
 
-[[attachments/ObdalibPluginModelTab/mapping-component.png | width=400px]]
+[[attachments/ontopProMappingsTab/mapping-component.png | width=400px]]
 
 To create a new mapping for a data source simply select the data source and click the "+ Create" button. This will display the following dialog:
 
-  [[attachments/ObdalibPluginModelTab/modify-mapping.png| 400px]]
+[[attachments/ontopProMappingsTab/modify-mapping.png| width=400px]]
 
 Using this dialog you can edit all the components of the mapping. You may also test the SQL query you want to use for your mapping.
 
@@ -72,7 +71,7 @@ Note that the default prefix (:) is always pointing to your ontology's base URI 
 A '''right click''' over the mapping list will bring out a list of operations that you can execute over your. Included in these operations are:
 *'''Validate SQL''' This will validate the SQL queries in each of the selected mappings by executing each of them. A summary of the execution of the queries will be shown in the end. Note that the execution will be limited to make sure only one tuple is returned, however, this operation may take some time.
 
-  [[attachments/ObdalibPluginModelTab/validate-sql.png| 400px]]
+  [[attachments/ontopProMappingsTab/validate-sql.png| width=400px]]
 
 *'''Execute SQL''' This will open a new dialog where the result of executing the SQL query of the selected mapping will be displayed.
 
@@ -100,7 +99,7 @@ A '''filter''' is an expression that indicates which mappings to show. There are
 
 '''Browsing''': If you want to browse mappings for specific Classes or Properties, you may use the Class and Property views on the sides of the tab. Clicking on these tabs will automatically add a filter string to the filter field. If you '''check the Enable filter''' checkbox you will see that the filter gets automatically applied.
 
-[[attachments/ObdalibPluginModelTab/model-browse.png| 600px]]
+[[attachments/ontopProMappingsTab/model-browse.png| width=600px]]
 
 '''Searching'''. More sophisticated search is possible by creating the filter string manually. It is possible to put more than one search keyword by separating them using a comma. Users can also combine different filters to create a narrow result by separating them using a semi-colon. Use the check box "Apply Filters" to disable/enable this filtering feature.
 
@@ -130,7 +129,7 @@ Last, we also provide you with a tab where you can execute SQL queries over your
 
 Starting from version 1.7 (Build 2178), -ontopPro- plugin introduces a new mapping editor panel called the '''Mapping Assistant'''. This new feature is a utility tool to help users making mappings easier and faster. This wiki page will give you an overview to each component and a step-by-step guide how to create a mapping using this new tool.
 
-[[attachments/ObdalibPluginMappingAssistant/mapping-assistant-main-panel.png| 540px]]
+[[attachments/ObdalibPluginMappingAssistant/mapping-assistant-main-panel.png| width=540px]]
 
 There are four main components in the Mapping Assistant:
 # '''Data source selector''': Use the drop box to choose the data source that you are going to use.
@@ -153,18 +152,18 @@ This section will show you how to create a '''''class mapping''''' and '''''data
 
 But before we start, let me introduce some of the features for populating the data set. Point your mouse cursor to '''Data source selector''' and select a data source (see image below). The action will fill up the '''Data Set''' combo box immediately with table names from the data source. 
 
-[[attachments/ObdalibPluginMappingAssistant/step1.png| 800px| margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step1.png| width=540px]]
 
 If you select one of the table name then the editor will print a complete standard SQL SELECT query and the '''Data Preview''' panel immediately presents you the rows. You can adjust the number of previewed rows at the corner right side. By default, the data preview panel shows only the first 20 rows.
 
-[[attachments/ObdalibPluginMappingAssistant/step2.png| 800px| margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step2.png| width=540px]]
 
 Now let we start having the mapping for class <tt>Book</tt>. From the '''Data Set''' choose table <tt>tb_books</tt>.
 
 * '''Step 1-2''': Click on the <tt>bk_code</tt> column header in the data preview table. The name will be immediately copied to the '''Focus on URI''' field as part of the URI template. Please note that to make this action works, the cursor must be active inside the text field. <br>
 * '''Step 3''': Type the name of the class <tt>Book</tt> in the '''Mapping for class''' text field.
 
-[[attachments/ObdalibPluginMappingAssistant/step3.png| 800px| margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step3.png| width=540px]]
 
 To create the data property mapping <tt>title</tt>, the step is similar:
 
@@ -172,11 +171,11 @@ To create the data property mapping <tt>title</tt>, the step is similar:
 * '''Step 2-3''': Again click on the <tt>bk_title</tt> column header and the name will be immediately copied to the property mapping item's text field. Notice that the item has an extra '''Data type selector''' component at the top right corner. We will use this component in the second mapping creation. <br>
 * '''Step 4''': Select the '''Create Mapping''' button to store the new mapping.
 
-[[attachments/ObdalibPluginMappingAssistant/step4.png| 800px| margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step4.png| width=540px]]
 
 Go to the '''Mapping Manager''' tab to check the newly created mapping.
 
-[[attachments/ObdalibPluginMappingAssistant/stored-mapping.png| 650px| margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/stored-mapping.png| width=540px]]
 
 ----
 
@@ -191,11 +190,11 @@ We are going to link another '''''data property''''' <tt>genre</tt> and with spe
 * '''Step 7''': Select <tt>xsd:string</tt> in the '''Data type selector''' to specify the data type for this attribute. Using this option it will override the type of data provided both by the database schema and ontology. In this case, "xsd:string" will be the ultimate data type for object predicate <tt>gen_name</tt>.
 * '''Step 8''': Select '''Create Mapping''' button to finish creating the mapping.
 
-[[attachments/ObdalibPluginMappingAssistant/step5.png| 800px| margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step5.png| width=540px]]
 
 Go to the '''Mapping Manager''' tab and check the new mapping. There are two things to observe: (1) notice the class <tt>Book</tt> is not mentioned in the mapping and (2) the variable <tt>$gen_name</tt> has an additional data type tag <tt>xsd:string</tt>.
 
-[[attachments/ObdalibPluginMappingAssistant/stored-mapping2.png| 650px| margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/stored-mapping2.png| width=540px]]
 
 ----
 
@@ -209,11 +208,11 @@ Finally we are going to link an '''''object property''''' <tt>writtenBy</tt>.
 * '''Step 5-6''': Click on the <tt>wr_id</tt> column header to copy the name to property mapping item's field.
 * '''Step 7''': Select '''Create Mapping''' button to finish creating the mapping.
 
-[[attachments/ObdalibPluginMappingAssistant/step6.png| 800px| margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/step6.png| width=540px]]
 
 The final result of the mappings can be checked (or edited) in the '''Mapping Manager''' panel.
 
-[[attachments/ObdalibPluginMappingAssistant/stored-mapping3.png| 650px| margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/stored-mapping3.png| width=540px]]
 
 
 
