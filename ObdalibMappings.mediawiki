@@ -1,7 +1,7 @@
 === Mappings and connections ===
 * [[ObdalibObdaTurtlesyntax| Quest's mapping syntax]]
 * [[MetaMapping| Meta Mapping]]
-* [[ObdalibObdaFile| OBDA file format]]
+* [[ObdaFileFormats| OBDA file format]]
 * [[ObdalibPluginJDBC| About JDBC Drivers and JDBC connectivity]]
 * [[MultiSchemaFeaturesIssues| Multi-schema]]
 
