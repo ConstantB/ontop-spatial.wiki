@@ -21,11 +21,11 @@ Making a source declaration requires you to click the "Create New..." button and
 '''TIP:''' You can have access to non-relational data bases, e.g., '''XML, CSV, Excel, etc'''., by means of data federation tools, e.g., Teiid (see our tutorial), or JDBC bridges (e.g., the JDBC-ODBC bridges, and [http://www.javaprogrammingforums.com/jdbc-database-tutorials/356-how-connect-excel-spreadsheet-using-jdbc-java.html Excel ODBC]). Note that performance in these configurations will depend on the execution performance of the source of your choice.
 '''</blockquote>
 
-[[attachments/ObdalibPluginModelTab/obda-model-tab.png| 600px| margin-left=20)]]
+[[attachments/ontopProUserManual/ontop-tab-datasource-manager.png | width=540px]] 
 
 == Mapping Manager ==
 
-[[attachments/ObdalibPluginModelTab/obda-mapping-tab.png| 600px| margin-left=20)]]
+[[attachments/ontopProUserManual/ontop-tab-mapping-manager.png | width=540px]] 
 
 The Mapping Manager is where you will spent most time. Using the Mapping manager you can create and manage the mappings for your datasources. 
 
@@ -38,11 +38,11 @@ The Mapping Manager is where you will spent most time. Using the Mapping manager
 
 All mappings are composed by an ID, the target and the source.
 
-[[attachments/ObdalibPluginModelTab/mapping-component.png| margin-left=20)]]
+[[attachments/ObdalibPluginModelTab/mapping-component.png | width=400px]]
 
 To create a new mapping for a data source simply select the data source and click the "+ Create" button. This will display the following dialog:
 
-  [[attachments/ObdalibPluginModelTab/modify-mapping.png| 400px| margin-left=20)]]
+  [[attachments/ObdalibPluginModelTab/modify-mapping.png| 400px]]
 
 Using this dialog you can edit all the components of the mapping. You may also test the SQL query you want to use for your mapping.
 
@@ -72,7 +72,7 @@ Note that the default prefix (:) is always pointing to your ontology's base URI 
 A '''right click''' over the mapping list will bring out a list of operations that you can execute over your. Included in these operations are:
 *'''Validate SQL''' This will validate the SQL queries in each of the selected mappings by executing each of them. A summary of the execution of the queries will be shown in the end. Note that the execution will be limited to make sure only one tuple is returned, however, this operation may take some time.
 
-  [[attachments/ObdalibPluginModelTab/validate-sql.png| 400px| margin-left=20)]]
+  [[attachments/ObdalibPluginModelTab/validate-sql.png| 400px]]
 
 *'''Execute SQL''' This will open a new dialog where the result of executing the SQL query of the selected mapping will be displayed.
 
@@ -100,7 +100,7 @@ A '''filter''' is an expression that indicates which mappings to show. There are
 
 '''Browsing''': If you want to browse mappings for specific Classes or Properties, you may use the Class and Property views on the sides of the tab. Clicking on these tabs will automatically add a filter string to the filter field. If you '''check the Enable filter''' checkbox you will see that the filter gets automatically applied.
 
-[[attachments/ObdalibPluginModelTab/model-browse.png| 600px| margin-left=20)]]
+[[attachments/ObdalibPluginModelTab/model-browse.png| 600px]]
 
 '''Searching'''. More sophisticated search is possible by creating the filter string manually. It is possible to put more than one search keyword by separating them using a comma. Users can also combine different filters to create a narrow result by separating them using a semi-colon. Use the check box "Apply Filters" to disable/enable this filtering feature.
 
@@ -126,26 +126,26 @@ book, author; pred:name
 
 Last, we also provide you with a tab where you can execute SQL queries over your database, directly. 
 
-[[attachments/ObdalibPluginModelTab/obda-sql-query-tab.png| 600px| margin-left=20)]]
+[[attachments/ontopProUserManual/ontop-tab-mapping-assistant.png | width=540px]] 
 
 Starting from version 1.7 (Build 2178), -ontopPro- plugin introduces a new mapping editor panel called the '''Mapping Assistant'''. This new feature is a utility tool to help users making mappings easier and faster. This wiki page will give you an overview to each component and a step-by-step guide how to create a mapping using this new tool.
 
-[[attachments/ObdalibPluginMappingAssistant/mapping-assistant-main-panel.png| 800px| margin-left=20)]]
+[[attachments/ObdalibPluginMappingAssistant/mapping-assistant-main-panel.png| 540px]]
 
 There are four main components in the Mapping Assistant:
-#'''Data source selector''': Use the drop box to choose the data source that you are going to use.
-2. '''SQL query editor''': Write down the SQL query that is going to be the <tt>source query</tt> in the mapping.
-3. '''Data preview''': Review the rows/data coming from the SQL query to assure the correctness of your data linking.
-4. '''Data linking panel''': Link the column names to the ontology descriptions and create mappings.
+# '''Data source selector''': Use the drop box to choose the data source that you are going to use.
+# '''SQL query editor''': Write down the SQL query that is going to be the <tt>source query</tt> in the mapping.
+# '''Data preview''': Review the rows/data coming from the SQL query to assure the correctness of your data linking.
+# '''Data linking panel''': Link the column names to the ontology descriptions and create mappings.
 
 ----
 
 === Creating new mappings ===
 
 This guide will show you how to create three mappings for [[BookTutorial| Book Tutorial]], namely:
-#Create class mapping <tt>Book</tt> and data property mapping <tt>title</tt>.
-2. Create data property mapping <tt>genre</tt> with defined data type <br>
-3. Create object property mapping <tt>writtenBy</tt>.
+# Create class mapping <tt>Book</tt> and data property mapping <tt>title</tt>.
+# Create data property mapping <tt>genre</tt> with defined data type <br>
+# Create object property mapping <tt>writtenBy</tt>.
 
 === Linking class and data property ===
 
