@@ -4,10 +4,8 @@ A central notion in -ontop- is that of '''OBDA model'''. An OBDA model is a spec
 
 * A '''data source declaration''' associates an actual data source to an "identifier", i.e., a URI, and to a set of '''access properties''' that enable a system to establish a connection to the source. -ontop- currently supports JDBC data sources, and requires the usual JDBC access properties (i.e., jdbc url, username, password, jdbc driver).
 
-* A '''mapping axiom''' can be seen as a "rule" that indicates how to construct ABox assertions or RDF triples given the data that comes from an SQL query. Therefore, a mapping axiom is composed by a "source query", an '''SQL query''' over the data source, and a "target query",  a '''template for ABox assertions or RDF triples''' that should be constructed using the rows returned by the SQL query. For example, a mapping for a given database and ontology could be as follows:
-
-'''Target''': <code><http://example.org/object-{id}> rdf:type :Employee; :name {name}^^xsd:string; :country "Italy" . </code>
-
+* A '''mapping axiom''' can be seen as a "rule" that indicates how to construct ABox assertions or RDF triples given the data that comes from an SQL query. Therefore, a mapping axiom is composed by a "source query", an '''SQL query''' over the data source, and a "target query",  a '''template for ABox assertions or RDF triples''' that should be constructed using the rows returned by the SQL query. For example, a mapping for a given database and ontology could be as follows:<br/>
+'''Target''': <code><http://example.org/object-{id}> rdf:type :Employee; :name {name}^^xsd:string; :country "Italy" . </code><br/>
 '''Source''': <code>SELECT id, name FROM employee</code>
 
 === Meaning of a mapping axiom ===
@@ -87,7 +85,7 @@ These parameters have the usual JDBC meaning and properties. To know more about 
 
 === Mapping axioms ===
 
-An OBDA model must also contain one or more '''mapping axioms'''. A '''mapping axiom''' consists of three fields: ''mappingId'', ''source'' and ''target''. The mappingId is any string identifying the axiom, the source is an arbitraty SQL query over the database, and the target is a ''triple template'' that contains ''placeholders'' that reference column names mentioned in the source query. 
+An OBDA model must also contain one or more '''mapping axioms'''. A '''mapping axiom''' consists of three fields: ''mappingId'', ''source'' and ''target''. The mappingId is any string identifying the axiom, the source is an arbitraty SQL query over the database, and the [[TurtleSyntax| target]] is a ''triple template'' that contains ''placeholders'' that reference column names mentioned in the source query. 
 For example, the following is a valid -ontop- mapping:
 <pre>
 mappingId     Book collection
@@ -95,7 +93,7 @@ source        SELECT id, title FROM books
 target        <http://www.example.org/library#BID_{id}> rdf:type :Book; :title {title} .
 </pre>
 
-Here in the target, we have two types of placeholders: one is a [[URILiteralTemplate#Literal_Template| literal template]], i.e., <code>{title}</code>, and another is a [[URILiteralTemplate#URI_Template| URI Template]], i.e., <code><http://www.example.org/library#BID_{id}></code>. The former placeholder is used to generate literal values, while the latter is used to create object URIs from the data in the database. 
+Here in the [[TurtleSyntax| target]], we have two types of placeholders: one is a [[URILiteralTemplate#Literal_Template| literal template]], i.e., <code>{title}</code>, and another is a [[URILiteralTemplate#URI_Template| URI Template]], i.e., <code><http://www.example.org/library#BID_{id}></code>. The former placeholder is used to generate literal values, while the latter is used to create object URIs from the data in the database. 
 
 '''Note''' that the triples in the target are written using [[TurtleSyntax| Turtle syntax]], which allows for the usual Turtle shortcuts. Also note that '''the triple pattern must end with a final space and dot'''.
 
