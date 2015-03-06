@@ -17,12 +17,12 @@ Your OBDA model will consist of one or more [[ontopOBDAModel#Data_source| data s
 
 Making a data source declaration requires you to click the "Create New..." button and enter the parameters. Once the information is filled you may use the "Test Connection" button to check that the system can establish a connection to the database. Make sure the connection is correct before querying using Quest.
 
-<blockquote>'''
-'''TIP:''' To become familiar with JDBC Drivers or JDBC connections please read the information we have on the [[ObdalibPluginJDBC| JDBC page]].
+<blockquote>
+TIP:''' To become familiar with JDBC Drivers or JDBC connections please read the information we have on the [[ObdalibPluginJDBC| JDBC page]].
 '''</blockquote>
 
-<blockquote>'''
-'''TIP:''' You can have access to non-relational data bases, e.g., '''XML, CSV, Excel, etc'''., by means of data federation tools, e.g., Teiid (see our tutorial), or JDBC bridges (e.g., the JDBC-ODBC bridges, and [http://www.javaprogrammingforums.com/jdbc-database-tutorials/356-how-connect-excel-spreadsheet-using-jdbc-java.html Excel ODBC]). Note that performance in these configurations will depend on the execution performance of the source of your choice.
+<blockquote>
+TIP:''' You can have access to non-relational data bases, e.g., '''XML, CSV, Excel, etc'''., by means of data federation tools, e.g., Teiid (see our tutorial), or JDBC bridges (e.g., the JDBC-ODBC bridges, and [http://www.javaprogrammingforums.com/jdbc-database-tutorials/356-how-connect-excel-spreadsheet-using-jdbc-java.html Excel ODBC]). Note that performance in these configurations will depend on the execution performance of the source of your choice.
 '''</blockquote>
 
 
@@ -39,32 +39,45 @@ The Mapping Manager is where you will spent most time. Using the Mapping manager
 
 === Creating a new mapping ===
 
-All mappings are composed by an ID, the target and the source.
+All [[ontopOBDAModel#Mapping_axioms| mappings]] are composed by a mappingID, a target and a source.
 
 [[attachments/ontopProMappingsTab/mapping-component.png | width=400px]]
 
-To create a new mapping for a data source simply select the data source and click the "+ Create" button. This will display the following dialog:
+To create a new mapping for a data source simply select the data source and click the <code>+ Create</code> button. This will display the following dialog:
 
 [[attachments/ontopProMappingsTab/modify-mapping.png| width=400px]]
 
 Using this dialog you can edit all the components of the mapping. You may also test the SQL query you want to use for your mapping.
 
-Note that the dialog will not allow you to write a '''wrong''' mapping, meaning that the syntax of the target template is wrong, or if the target template refers to classes or properties that are not defined in the ontology. Note that the dialog will not validate the SQL query automatically.
+'''Note''' that the dialog will not allow you to write a '''wrong''' [[TurtleSyntax| target]], meaning that the syntax of the target template is wrong, or if the target template refers to classes or properties that are not defined in the ontology. Note that the dialog will not validate the SQL query automatically.
 
-<blockquote>'''
-'''TIP:''' You may use the shortcut <tt>CONTROL + ENTER</tt> instead of clicking the '''Accept''' button and <tt>CONTROL + T</tt> to test the SQL query.'''
+<blockquote>
+TIP:''' You may use the shortcut <tt>CONTROL + ENTER</tt> instead of clicking the '''Accept''' button and <tt>CONTROL + T</tt> to test the SQL query.'''
 </blockquote>
 
-'''Updating/Editing/Modifying a mapping''': An existing mapping can be updated by double clicking on it, or selecting it and pressing the space bar.
+==== Using Prefixes ====
+
+When creating the [[TurtleSyntax| target]] of a mapping you can use full URI templates or abbreviated ones using prefix definitions. By default the mapping editor allows you to use the following prefixes:
+
+<pre>
+xsd:     http://www.w3.org/2001/XMLSchema#
+rdf:     http://www.w3.org/1999/02/22-rdf-syntax-ns#
+rdfs:    http://www.w3.org/2000/01/rdf-schema#
+:      YOUR_ONTOLOGYS_BASE_URI
+</pre>
+
+Note that the default prefix (:) is always pointing to your ontology's base URI as defined by Protege. In addition to these prefixes you may define any other prefixes in Protege's '''Prefix Manager''' tab, all of these will be available for you to use in your mappings. 
 
 === Managing mappings ===
+
+'''Updating/Editing/Modifying a mapping''': An existing mapping can be updated by double clicking on it, or selecting it and pressing the space bar.
 
 '''Deleting mappings:''' To delete a mapping(s) you should select it and click <tt>BACKSPACE</tt> or <tt>DEL</tt>. Note that there is no undo function for this operation.
 
 '''Copying a mapping:''' Sometimes it is convenient to duplicate a mapping, for example, when you want to create a new mapping that is a variation of an existing mapping. To do this, simply select the mapping you want to copy and click the "Copy" button. This will add the new mapping with a fresh id to the bottom of the list. 
 
-<blockquote>'''
-'''TIP:''' You may '''select multiple mappings''' using the usual shortcuts (CONTROL + CLICK, SHIFT + CLICK).
+<blockquote>
+TIP:''' You may '''select multiple mappings''' using the usual shortcuts (CONTROL + CLICK, SHIFT + CLICK).
 '''</blockquote>
 
 === Searching and browsing ===
@@ -96,19 +109,6 @@ id:Book
 *A combination of different filters.
 book, author; pred:name
 </pre>
-
-=== Prefixes ===
-
-When creating a mapping you can use full URI templates or abbreviated ones using prefix definitions, by default the mapping editor allows you to use the following prefixes:
-
-<pre>
-xsd:     http://www.w3.org/2001/XMLSchema#
-rdf:     http://www.w3.org/1999/02/22-rdf-syntax-ns#
-rdfs:    http://www.w3.org/2000/01/rdf-schema#
-:      YOUR_ONTOLOGYS_BASE_URI
-</pre>
-
-Note that the default prefix (:) is always pointing to your ontology's base URI as defined by Protege. In addition to these prefixes you may define any other prefixes in Protege's prefix manager tab, all of these will be available for you to use in your mappings. 
 
 === Context menu ===
 
