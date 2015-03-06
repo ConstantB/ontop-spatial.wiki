@@ -1,0 +1,46 @@
+== URI Template ==
+
+URI templates are used in the target of [[ontopOBDAModel#Mapping_axioms| mapping axioms]] for identification of generated objects. A URI Template is an arbitrary string with placeholders, e.g., <code><http://www.example.org/library#BID_{id}></code>. More than one placeholder can appear in a URI template, which allows to construct complex URI paths. For example:
+
+<pre>
+mappingId     Spare parts
+source        SELECT product, part, vendor FROM product
+target        <http://example.org/{vendor}/{product}/{part}> a :Part .
+</pre>
+
+Note that you can repeat place holders in a URI template as you please.
+
+== Prefixes in URI Templates ==
+
+Prefixes can be used when writing a URI template. Every prefix will be replaced by its definition when ontop parses the mappings. 
+
+Example. Assume that the following prefixes are defined:
+<pre>
+PREFIX   :	http://www.example.org/ontology1#
+PREFIX   p:	http://www.example.org/ontology2#
+</pre>
+
+Then this mapping axiom:
+<pre>
+mappingId     Example
+source        SELECT col1, col2 FROM table
+target        <http://www.example.org/ontology1#{col1}> :property <http://www.example.org/ontology2#{col2}>
+</pre>
+
+is equivalent to this mapping axiom:
+<pre>
+mappingId     Example
+source        SELECT col1, col2 FROM table
+target        :{col1} :title p:{col2}
+</pre>
+
+<blockquote>
+'''Beware not to use angle brackets in combination with prefixes. That is, the following is wrong syntax:'''
+<pre>
+mappingId     Example
+source        SELECT col1, col2 FROM table
+target        <:{col1}> :title <p:{col2}>
+</pre>
+</blockquote>
+
+'''Note''' that the prefixes must be defined in advance. The default prefix <code>:</code> is always available and it is the URI of the ontology.
