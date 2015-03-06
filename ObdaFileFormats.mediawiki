@@ -1,0 +1,21 @@
+== OBDA and Q File Formats ==
+
+-ontop- version 1.7 (build 1599) introduces a new [[ObdaFileFormat| OBDA]] and a new [[ObdaQueryFileFormat| Query]] file formats. Before this version, the OBDA file contained both ''the OBDA model'' and ''saved queries''. However, it has been decided to have the two things separate in the new -ontop- version.
+
+Saving an OBDA project using Protégé will automatically create an <tt>.obda</tt> file storing the [[ontopOBDAModel| OBDA model]] (the data source and mapping declarations), and a <tt>.q</tt> file storing the SPARQL queries. Both files are saved in the same folder location as the ontology and use the same name as the ontology does. For example, you have an existing OWL ontology file:
+<pre>
+/documents/ontologies/myontology.owl
+</pre>
+
+Then the [[ObdaFileFormat| OBDA]] and [[ObdaQueryFileFormat| Query]] files will be stored and named as follows:
+
+<pre>
+/documents/ontologies/myontology.obda
+/documents/ontologies/myontology.q
+</pre>
+
+When you load an ontology using Protégé, [[ontopProUserManual| -ontopPro-]] will look for the corresponding OBDA and Query files, and will load all OBDA artifacts (i.e., datasource, mappings and queries) automatically.
+
+For more information about the OBDA and Query file structures, please refer to these pages:
+* [[ObdaFileFormat| OBDA File Structure]]
+* [[ObdaQueryFileFormat| OBDA Query File Structure]]
