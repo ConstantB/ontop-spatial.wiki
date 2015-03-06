@@ -11,15 +11,18 @@ The interface of -ontopPro- plugin is provided by means of several graphical ele
 | [[attachments/ontopProUserManual/ontop-tab-datasource-manager.png | width=180px]] | [[attachments/ontopProUserManual/ontop-tab-mapping-manager.png | width=180px]] | [[attachments/ontopProUserManual/ontop-tab-mapping-assistant.png | width=180px]] |
 
 * [ontop SPARQL Tab](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab): provides a [query editor](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab#QueryEditorInterface) to test an [OBDA model](https://github.com/ontop/ontop/wiki/ontopOBDAModel). [Query manager](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab#QueryManager) allows to save/edit created queries. 
+
 [[attachments/ontopProUserManual/sparql-tab.png | width=200px]]
 * [ontop Menu](https://github.com/ontop/ontop/wiki/ontopProMenu): The items in ontop menu provide access to tools and functions that help you work with [OBDA models](https://github.com/ontop/ontop/wiki/ontopOBDAModel). 
+
 [[attachments/ontopProUserManual/ontop-menu.png | width=200px]]
 * [Quest Reasoner](https://github.com/ontop/ontop/wiki/ontopProQuestPreferences#StartingSynchronizingStoping_Quest): A submenu in the Reasoner menu that allows to choose the [Quest reasoner](https://github.com/ontop/ontop/wiki/ObdalibQuest).
 * [Quest Preferences](https://github.com/ontop/ontop/wiki/ontopProQuestPreferences): Preferences allow you to customize the settings of the [Quest reasoner](https://github.com/ontop/ontop/wiki/ObdalibQuest). 
+
 [[attachments/ontopProUserManual/quest-preferences.png | width=200px]]
 
 
-### Useful Information 
+### Useful Links 
 
 * [Requirements and Installation](https://github.com/ontop/ontop/wiki/ontopProInstallation)
 * [Keyboard shortcuts](https://github.com/ontop/ontop/wiki/ontopProShortcuts)
