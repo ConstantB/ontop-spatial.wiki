@@ -1,5 +1,3 @@
-An important aspect of creating an [OBDA model](https://github.com/ontop/ontop/wiki/ontopOBDAModel) is being able to document, version and persist it. To do this, [-ontopPro-](https://github.com/ontop/ontop/wiki/ontopProUserManual) and -ontopCore- allow you to serialize your OBDA model into '''.obda''' files, that you can later reuse with -ontopPro- or directly with Quest. 
-
 ## OBDA and Q File Formats. 
 
 -ontop- version 1.7 (build 1599) introduces a new OBDA and a new query file formats. Before this version, the OBDA file contained both _mapping declarations_ and _saved queries_. However, it has been decided to have the two things separate in the new -ontop- version.
