@@ -35,9 +35,8 @@ Then, the previous mapping would generate the following 6 RDF triples:
          :country "Italy".
 </pre>
 
-Note that each row generates three triples, since the target in the mapping had 3 triple templates. Also note that by replacing <code>{id}</code> in the [[URITemplate| URI template]] <code><http://example.org/object-{id}></code> by the value 22, we get an actual URI <code><http://example.org/object-22></code>, and by replacing <code>{name}</code> in <code>{name}^^xsd:string</code> by the value John, we obtain an actual literal value <code>"John"^^xsd:string</code>. 
+Note that each row generates three triples, since the target in the mapping had 3 triple templates. Also note that by replacing <code>{id}</code> in the [[URILiteralTemplate#URI_Template| URI template]] <code><http://example.org/object-{id}></code> by the value 22, we get an actual URI <code><http://example.org/object-22></code>, and by replacing <code>{name}</code> in the [[URILiteralTemplate#Literal_Template| literal template]] <code>{name}^^xsd:string</code> by the value John, we obtain an actual literal value <code>"John"^^xsd:string</code>. 
 
-Although this example gives you an idea of how mappings work, we want to note that the full meaning of mappings, as well as their restrictions is not really defined by -ontopPro-, but by our reasoner Quest. Please, take a look at the documentation for Quest on this topic to have a full picture of the features and limitations of the mapping language.
 
 <!--  Another example
 {| 
@@ -67,7 +66,6 @@ Then then the previous mapping axiom generates the following triples:
 <http://www.example.org/library#BID_FF125> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.example.org/library#Book> .
 <http://www.example.org/library#BID_FF125> <http://www.example.org/library#title> "A Storm of Swords" .
 ```
-
 End of another example -->
 
 
@@ -97,17 +95,19 @@ source        SELECT id, title FROM books
 target        <http://www.example.org/library#BID_{id}> rdf:type :Book; :title {title} .
 </pre>
 
-Here in the target, we have two types of placeholders: one is a variable, i.e., <code>{title}</code>, and another is a '''URI Template''', i.e., <code><http://www.example.org/library#BID_{id}></code>. The former placeholder is used to generate literal values, while the latter is used to create object URIs from the data in the database. 
+Here in the target, we have two types of placeholders: one is a [[URILiteralTemplate#Literal_Template| literal template]], i.e., <code>{title}</code>, and another is a [[URILiteralTemplate#URI_Template| URI Template]], i.e., <code><http://www.example.org/library#BID_{id}></code>. The former placeholder is used to generate literal values, while the latter is used to create object URIs from the data in the database. 
 
 '''Note''' that the triples in the target are written using [[TurtleSyntax| Turtle syntax]], which allows for the usual Turtle shortcuts. Also note that '''the triple pattern must end with a final space and dot'''.
 
-==== Vocabulary Restrictions and TBox axioms through mapping axioms ====
+==== Mapping Restrictions ====
 Note that currently '''-ontop-''' does not allow mappings that generate TBox axioms. For that reason, RDFS or OWL vocabulary is not allowed in mappings, with the exception of <tt>rdf:type</tt>. For example, the following mapping is invalid:
 
 <pre>
 ?x rdfs:subClassOf ?y
 SELECT x, y FROM subclass 
 </pre>
+
+For a full picture of the features and limitations of the mapping language, please take a look at the documentation for our reasoner [[ObdalibQuest| Quest]].
 
 
 === Serialization of OBDA Model ===
@@ -118,8 +118,9 @@ An important aspect of creating an OBDA model is being able to document, version
 
 
 
-== Useful Information ==
-* [[ontopMappingSyntax| Detailed information about mappings]], e.g., syntax description, semantics, examples, etc.
+== Useful Links ==
+* [[TurtleSyntax| Turtle syntax of triple patterns]]
+* [[URILiteralTemplate| Detailed information on URI and Literal templates]]
 * [[ObdaFileFormats| OBDA file format]], i.e., how the OBDA model is serialized.
 * [[MetaMapping| Meta Mapping]]
 * [[ObdalibPluginJDBC| About JDBC Drivers and JDBC connectivity]]
