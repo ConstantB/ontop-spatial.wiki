@@ -107,6 +107,15 @@ Note that currently '''-ontop-''' does not allow mappings that generate TBox axi
 SELECT x, y FROM subclass 
 </pre>
 
+<blockquote>
+'''Since v1.9, Ontop  allows to obtain the class names from the database. For example, the following is valid. See [[MetaMapping]] for more details'''
+
+<pre>
+?x rdf:type ?y
+SELECT x, y FROM table
+</pre>
+</blockquote>
+
 For a full picture of the features and limitations of the mapping language, please take a look at the documentation for our reasoner [[ObdalibQuest| Quest]].
 
 
