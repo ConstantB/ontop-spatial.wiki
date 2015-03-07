@@ -1,10 +1,10 @@
 __TOC__
 
-The ontop Mappings tab is the main tab in '''-ontopPro-''' and it used for building an [[ontopOBDAModel| OBDA model]]. The tab can be enabled using the menu item '''Window -> Tabs -> ontop Mappings'''. The interface consists of three sub-tabs: [[ontopProMappingsTab#Datasource_Manager| Datasource Manager]], [[ontopProMappingsTab#Mapping_Manager| Mapping Manager]] and [[ontopProMappingsTab#Mapping_Assistant| Mapping Assistant]].
+The ontop Mappings tab is the main tab in [[ontopProUserManual| -ontopPro-]] and it used for building an [[ontopOBDAModel| OBDA model]]. The tab can be enabled using the menu item '''Window -> Tabs -> ontop Mappings'''. The interface consists of three sub-tabs: [[ontopProMappingsTab#Datasource_Manager| Datasource Manager]], [[ontopProMappingsTab#Mapping_Manager| Mapping Manager]] and [[ontopProMappingsTab#Mapping_Assistant| Mapping Assistant]].
 
 == Datasource Manager ==
 
-The Datasource Manager is the first sub-tab of the ontop Mappings tab. Using this tab you will be able to manage data source declarations. 
+The Datasource Manager is the first sub-tab of the '''ontop Mappings''' tab. Using this tab you will be able to manage data source declarations. 
 
 [[attachments/ontopProUserManual/ontop-tab-datasource-manager.png | width=540px]] 
 
