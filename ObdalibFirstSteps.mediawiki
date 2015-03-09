@@ -6,7 +6,7 @@
 '''</blockquote>
 
 The following is a list of tutorials that will introduce you to the core ideas behind OBDA and the main features of '''Quest''' and '''-ontopPro- (the Protege 4.x plugin).
-* [[ObdalibPluginInstallation| Requirements and Installation]]
+* [[ontopProInstallation| Requirements and Installation]]
 * [[InstallingTutorialDatabases| Prepare the tutorial databases]]
 * [[RunningFromCommandLite| Run Quest fast and easy from command line]]
 
