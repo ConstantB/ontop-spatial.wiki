@@ -5,14 +5,14 @@
 '''HINT:''' [http://www.youtube.com/watch?feature=player_embedded&v=KHtlARfex4c Watch the demonstration video first!]
 '''</blockquote>
 
-The following is a list of tutorials that will introduce you to the core ideas behind OBDA and the main features of '''Quest''' and '''-ontopPro- (the Protege 4.x plugin).
+The following is a list of tutorials that will introduce you to the core ideas behind OBDA and the main features of '''Quest''' and [[ontopProUserManual| -ontopPro-]] (the Protege 4.x plugin).
 * [[ontopProInstallation| Requirements and Installation]]
 * [[InstallingTutorialDatabases| Prepare the tutorial databases]]
 * [[RunningFromCommandLite| Run Quest fast and easy from command line]]
 
 Making mapping with '''-ontopPro-''' and querying with SPARQL using '''Quest''' (in Protégé 4.x)
 * [[ontopOBDAModel#Mapping_axioms| -ontop-'s mapping syntax]]. An explanation of mappings in ontop
-* [[SimpleHelloWorldTutorial| Tutorial: Hello World!]]. '''Key concepts''': creating simple mappings, using Quest in Virtual RDF Graph mode, saving/loading <tt>*.obda</tt> and <tt>*.q</tt> files, making queries using SPARQL.
+* [[SimpleHelloWorldTutorial| Tutorial: Hello World!]] '''Key concepts''': creating simple mappings, using Quest in Virtual RDF Graph mode, saving/loading <tt>[[OBDAFileFormat| *.obda]]</tt> and <tt>[[OBDAQueryFileFormat| *.q]]</tt> files, making queries using SPARQL.
 * [[BookTutorial| Tutorial: Mapping a database to an ontology]]. '''Key concepts''': creating complex mappings, utilizing a reasoner for inferences w.r.t. hierarchies, making more queries using SPARQL.
 * [[HandlingNArityTutorial| Tutorial: Reification]]. '''Key concepts''': introducing n-ary relations in mappings, using compound keys and relation-class reification.
 
