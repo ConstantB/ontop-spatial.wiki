@@ -8,6 +8,7 @@ Advanced Tutorials
 * [[BookFederationTutorial_Part2]]
 * [[BookTutorial]]
 * [[BookTutorial_Classical]]
+* [[HandlingNArityTutorial]]
 * [[ObdalibQuestTutorialDirectAnnotationFunction]]
 * [[ObdalibQuestTutorialEtableFunction]]
 * [[StockExchangeTutorial_Classical]]
