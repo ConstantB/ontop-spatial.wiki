@@ -4,7 +4,7 @@ A central notion in -ontop- is that of '''OBDA model'''. An OBDA model is a spec
 
 * A '''data source declaration''' associates an actual data source to an "identifier", i.e., a URI, and to a set of '''access properties''' that enable a system to establish a connection to the source. -ontop- currently supports JDBC data sources, and requires the usual JDBC access properties (i.e., jdbc url, username, password, jdbc driver).
 
-* A '''mapping axiom''' can be seen as a "rule" that indicates how to construct ABox assertions or RDF triples given the data that comes from an SQL query. Therefore, a mapping axiom is composed by a "source query", an '''SQL query''' over the data source, and a "target query",  a '''template for ABox assertions or RDF triples''' that should be constructed using the rows returned by the SQL query. For example, a mapping for a given database and ontology could be as follows:<br/>
+* A '''mapping axiom''' can be seen as a "rule" that indicates how to construct ABox assertions or RDF triples given the data that comes from an SQL query. Therefore, a mapping axiom is composed by a "source query", an '''SQL query''' over the data source, and a "target query",  a '''template for ABox assertions or RDF triples''' that should be constructed using the rows returned by the SQL query. 
 
 == The -ontop- implementation ==
 
