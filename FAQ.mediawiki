@@ -2,7 +2,7 @@ __TOC__
 
 ====The Protege Plugins complains: No suitable driver found for .. (driver)====
 You need to download and install the right driver in Protege. See
-[[ObdalibPluginInstallation#wiki-Setting_up_the_JDBC_Drivers_in_Protege| Setting up JDBC Drivers]]
+[[ontopProInstallation#setting-up-the-jdbc-drivers-in-protege| Setting up JDBC Drivers]]
 and
 [[ObdalibPluginJDBC|JDBC Information]]
 
