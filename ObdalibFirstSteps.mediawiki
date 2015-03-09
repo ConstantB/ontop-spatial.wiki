@@ -8,7 +8,7 @@
 The following is a list of tutorials that will introduce you to the core ideas behind OBDA and the main features of '''Quest''' and [[ontopProUserManual| -ontopPro-]] (the Protege 4.x plugin).
 * [[ontopProInstallation| Requirements and Installation]]
 * [[InstallingTutorialDatabases| Prepare the tutorial databases]]
-* [[RunningFromCommandLite| Run Quest fast and easy from command line]]
+* [[RunningFromCommandLine| Run Quest fast and easy from command line]]
 
 Making mapping with '''-ontopPro-''' and querying with SPARQL using '''Quest''' (in Protégé 4.x)
 * [[ontopOBDAModel#Mapping_axioms| -ontop-'s mapping syntax]]. An explanation of mappings in ontop
