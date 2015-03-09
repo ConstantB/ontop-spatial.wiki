@@ -1,7 +1,14 @@
+Basic Tutorials
+* [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse]]
+* [[Easy-Tutorial:-Using-Ontop-from-Protege]]
+
+Advanced Tutorials
 * [[BookFederationTutorial]]
 * [[BookFederationTutorial_Part2]]
 * [[BookTutorial]]
 * [[BookTutorial_Classical]]
+* [[ObdalibQuestTutorialDirectAnnotationFunction]]
+* [[ObdalibQuestTutorialEtableFunction]]
 * [[SimpleHelloWorldTutorial]]
 * [[StockExchangeTutorial_Classical]]
 * [[StockExchangeTutorial_Virtual]]
