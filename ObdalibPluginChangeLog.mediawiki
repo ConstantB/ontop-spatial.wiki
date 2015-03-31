@@ -2,6 +2,11 @@
 
 __TOC__
 
+=== (next release) 2015 ::  Version 1.15.0 ===
+
+* upgrade Protege plugin for Protege 5
+* implementation of Autoclosable in the API for `try with resource` 
+
 === November 4, 2014 ::  Version 1.14.0 ===
 * Added support in ontology and mappings for datatypes xsd:int, xsd:long, xsd:positiveInteger, xsd:negativeInteger, xsd:nonPositiveInteger, xsd:nonNegativeInteger, xsd:float 
 * Optimized implementations of TBox classifications, and query containment checking, which are much faster than before
