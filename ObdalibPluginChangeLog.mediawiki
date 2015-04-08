@@ -11,6 +11,7 @@ __TOC__
 * Support for xsd:dateTimeStap
 * Improved Optimization techniques (Contribution by Roman Konchakov)
 * Implementation of Autoclosable in the API for `try with resource` 
+* Bug Fixes
 
 === November 4, 2014 ::  Version 1.14.0 ===
 * Added support in ontology and mappings for datatypes xsd:int, xsd:long, xsd:positiveInteger, xsd:negativeInteger, xsd:nonPositiveInteger, xsd:nonNegativeInteger, xsd:float 
