@@ -6,7 +6,7 @@ __TOC__
 
 * upgrade Protege plugin for Protege 5
 * Better support for  SPARQL BIND
-* Support for SPARQL Concat
+* Support for SPARQL Concat and Replace
 * Support for SQL Concat (in the mappings)
 * Support for xsd:dateTimeStap
 * Improved Optimization techniques (Contribution by Roman Konchakov)
