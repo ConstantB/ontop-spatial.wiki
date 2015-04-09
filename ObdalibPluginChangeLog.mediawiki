@@ -4,13 +4,14 @@ __TOC__
 
 === (next release) 2015 ::  Version 1.15.0 ===
 
-* upgrade Protege plugin for Protege 5
+* Upgrade the Protege plugin to Protégé 5
 * Better support for  SPARQL BIND
 * Support for SPARQL Concat and Replace
 * Support for SQL Concat and Replace (in the mappings)
 * Support for xsd:dateTimeStap
 * Improved Optimization techniques (Contribution by Roman Konchakov)
 * Implementation of Autoclosable in the API for `try with resource` 
+* Handle the 30-characters limit for variable names in Oracle.
 * Bug Fixes
 
 === November 4, 2014 ::  Version 1.14.0 ===
