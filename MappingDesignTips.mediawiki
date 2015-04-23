@@ -27,6 +27,8 @@
 
 * Use primary keys as part of the URI templates if possible.
 
+* You can force the creation of a sub-view by adding a DISTINCT. It is something cheaper to join with a SELECT DISTINCT sub-view than with a highly redundant multi-set.
+
  
 == Ontology Design Tips ==
 
