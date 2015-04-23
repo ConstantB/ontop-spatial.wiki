@@ -1,4 +1,4 @@
-Ontop can be used as SPARQL end-point by running [[Sesame Workbench|http://rdf4j.org/sesame/2.8/docs/articles/workbench.docbook?view]]. The ways to run Ontop as SPARQL end-point are stated [[here|https://github.com/ontop/ontop/wiki/ObdalibQuestSesameInstall]]. Accessing Ontop end-point with [[Twinkle|http://www.ldodds.com/projects/twinkle/]] SPARQL Query tool is explained as following:
+Ontop can be used as SPARQL end-point by running [[Sesame Workbench|http://rdf4j.org/sesame/2.8/docs/articles/workbench.docbook?view]]. The ways to run Ontop as SPARQL end-point are remarked [[here|https://github.com/ontop/ontop/wiki/ObdalibQuestSesameInstall]]. Accessing Ontop end-point with [[Twinkle|http://www.ldodds.com/projects/twinkle/]] SPARQL Query tool is explained as following:
 
 1. First of all we need to add a new repository to Sesame Workbench.
    * <tt>Repositories -> New Repository</tt>
