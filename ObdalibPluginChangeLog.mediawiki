@@ -12,6 +12,7 @@ __TOC__
 * Improved Optimization techniques (Contribution by Roman Konchakov)
 * Implementation of Autoclosable in the API for `try with resource` 
 * Handle the 30-characters limit for variable names in Oracle.
+* Create a sub-view when SELECT DISTINCT is used in the mappings.
 * Bug Fixes
 
 === November 4, 2014 ::  Version 1.14.0 ===
