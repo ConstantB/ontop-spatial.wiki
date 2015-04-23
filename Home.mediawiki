@@ -12,7 +12,7 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.14] ([[ObdalibPluginCh
 
 == Using -ontop- ==
 * [[ObdalibSPARQLendpoint| Setup Ontop as an SPARQL end-point]]
-** [[ObdalibSPARQLendpoint| Access Ontop end-point with Twinkle]]
+** [[Access-Ontop-end-point-with-Twinkle| Access Ontop end-point with Twinkle]]
 * Setup Ontop as Api
 ** [[ObdalibOwlApi| Setup Ontop for OWLAPI3]]
 ** [[ObdalibSesameApi| Setup Ontop for Sesame API]] 
