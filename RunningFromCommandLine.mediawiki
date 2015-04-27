@@ -47,12 +47,12 @@ You can obtain the result in three different formats: Turtle, N3 or RDFXML.
 
 ==== Run QuestOWLMaterializer ====
 <pre>
-materializeOWL.[bat/sh] [owlfile] [obdafile] [format] ([outputfile])
+materializeOWL.[bat/sh] [obdafile] [owlfile]  ([outputfile])
 </pre>
 
 ==== Run QuestSesameMaterializer ====
 <pre>
-materializeSesame.[bat/sh] [owlfile] [obdafile] [format] ([outputfile])
+materializeSesame.[bat/sh] [obdafile] [owlfile] [format] ([outputfile])
 </pre>
 
 Format should be one of: '''Turtle''' / '''N3''' / '''RDFXML'''.
