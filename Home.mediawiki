@@ -21,6 +21,7 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.14] ([[ObdalibPluginCh
 * [[ObdalibMappingExtraction| Mapping Extraction]]
 * [[RunningFromCommandLine| Ontop from command line]] 
 * [[OntopMaven | Using Ontop as Maven Dependencies ]]
+* [[Ontop Preferences]]
 * [[UseCases | How people use -ontop-... ]]
 == Learning more ==
 * [[ObdalibQuest| Quest]] 
