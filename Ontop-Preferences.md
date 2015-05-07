@@ -34,33 +34,28 @@ User should create a <code>.properties</code> file to configure ontop preference
 
 Content of an example virtual ABox configuration file is as following:
 
-<code>
-
-rewrite=true
-org.obda.owlreformulationplatform.sqlGenerateReplace=true
-org.obda.owlreformulationplatform.aboxmode=virtual
-max_pool_size=20
-initial_pool_size=2
-remove_abandoned=false
-abandoned_timeout=60
-keep_alive=true
-JDBC_URL=jdbc:mysql://10.7.20.39:3306/uobm
-DBUSER=fish
-DBPASSWORD=fish
-JDBC_DRIVER=com.mysql.jdbc.Driver
-</code>  
+<code>rewrite=true</code><br>
+<code>org.obda.owlreformulationplatform.sqlGenerateReplace=true</code><br>
+<code>org.obda.owlreformulationplatform.aboxmode=virtual</code><br>
+<code>max_pool_size=20</code><br>
+<code>initial_pool_size=2</code><br>
+<code>remove_abandoned=false</code><br>
+<code>abandoned_timeout=60</code><br>
+<code>keep_alive=true</code><br>
+<code>JDBC_URL=jdbc:mysql://10.7.20.39:3306/uobm</code><br>
+<code>DBUSER=fish</code><br>
+<code>DBPASSWORD=fish</code><br>
+<code>JDBC_DRIVER=com.mysql.jdbc.Driver</code><br>
 
 Content of an example classic ABox configuration file is as following:
 
-<code>
-rewrite=true
-org.obda.owlreformulationplatform.sqlGenerateReplace=true
-org.obda.owlreformulationplatform.aboxmode=classic
-org.obda.owlreformulationplatform.dbtype=semantic
-org.obda.owlreformulationplatform.obtainFromOntology=true
-org.obda.owlreformulationplatform.obtainFromMappings=false
-STORAGE_LOCATION=h2-inmemory
-</code>
+<code>rewrite=true</code><br>
+<code>org.obda.owlreformulationplatform.sqlGenerateReplace=true</code><br>
+<code>org.obda.owlreformulationplatform.aboxmode=classic</code><br>
+<code>org.obda.owlreformulationplatform.dbtype=semantic</code><br>
+<code>org.obda.owlreformulationplatform.obtainFromOntology=true</code><br>
+<code>org.obda.owlreformulationplatform.obtainFromMappings=false</code><br>
+<code>STORAGE_LOCATION=h2-inmemory</code><br>
 
 **rewrite** can be set as <code>true</code> or <code>false</code>. Setting it as <code>true</code> enables query rewriting. The algorithm which is used for rewriting is TreeWitness.
 
