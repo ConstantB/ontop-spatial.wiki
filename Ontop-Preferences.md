@@ -18,31 +18,83 @@ Ontop presents two kind of data configuration mode: <code>Virtual ABox</code> an
 
   * **Direct:** In this mode Ontop creates one table per each class/property. 
 
-  * **Semantic Index:** In this mode Ontop uses one table for each type of assertions, i.e., class, object, and data property assertions (in the last case one for each value domain). In these tables, the class or property is determined by a numeric id <code>(idx)</code> and a set of numeric intervals. The assignment of ids to classes and properties is done taking into account the TBox. In this way the value of <code>idx</code> encodes the implied hierarchical structure of TBox. 
+  * **Semantic Index:** In this mode Ontop uses one table for each type of assertions, i.e., class, object, and data property assertions (in the last case one for each value domain). In these tables, the class or property is determined by a numeric id <code>(idx)</code>. The assignment of ids to classes and properties is done taking into account the TBox. In this way the value of <code>idx</code> encodes the implied hierarchical structure of TBox. 
 
 2. **Database location:** This configuration determines the location of the database that will serve as ABox repository in classic mode.
 
-  * **In-Memory (H2-DB):** By enabling this configuration, user lets Ontop to create an H2 in-memory database to hold the ABox.
+  * **In-Memory (H2-DB):** By enabling this configuration, user lets Ontop to create a H2 in-memory database to hold the ABox.
 
 3. **Data Source(s):** This mode indicates where the ABox should be read from. The options for this configuration are <code>From active ontology's ABox</code> and <code>From the current mappings in the OBDA model</code>.
   * **From active ontology's ABox:** This option indicates that the ABox data should be read from the loaded ontology.
-  * **From the current mappings in the OBDA model:** This option indicates that the ABox data should be read from the OBDA model. Ontop materializes the triples into an in-memory h2 database which are mapped from database to ontology.  
+  * **From the current mappings in the OBDA model:** This option indicates that the ABox data should be read from the OBDA model. Ontop materializes the triples into a H2 in-memory database which are mapped from database to ontology.  
 
 ### Configure Ontop from the Source Code
 
-User should create a <code>.properties</code> file to configure ontop preferences and should set <code>DEFAULT_PROPERTIESFILE</code> string to the name of <code>.properties</code> file. Otherwise default Ontop configurations (i.e. <code>QuestDefaults.properties</code> file) will be in charge.
+User should create a <code>.properties</code> file to configure ontop preferences and should set <code>DEFAULT_PROPERTIESFILE</code> string inside the <code>QuestPreferences.java</code> class to the path of <code>.properties</code> file. Otherwise default Ontop configurations (i.e. <code>QuestDefaults.properties</code> file) will be in charge.
 
-Content of an example configuration file is as following:
+Content of an example virtual ABox configuration file is as following:
 
 <code>
 rewrite=true
+org.obda.owlreformulationplatform.sqlGenerateReplace=true
+org.obda.owlreformulationplatform.aboxmode=virtual
+max_pool_size=20
+initial_pool_size=2
+remove_abandoned=false
+abandoned_timeout=60
+keep_alive=true
+JDBC_URL=jdbc:mysql://10.7.20.39:3306/uobm
+DBUSER=fish
+DBPASSWORD=fish
+JDBC_DRIVER=com.mysql.jdbc.Driver
+</code>  
 
-org.obda.owlreformulationplatform.reformulationTechnique=TreeWitness
-org.obda.owlreformulationplatform.optimizeTboxSigma=false
-org.obda.owlreformulationplatform.optimizeEquivalences=true
+Content of an example classic ABox configuration file is as following:
+
+<code>
+rewrite=true
+org.obda.owlreformulationplatform.sqlGenerateReplace=true
 org.obda.owlreformulationplatform.aboxmode=classic
-
 org.obda.owlreformulationplatform.dbtype=semantic
 org.obda.owlreformulationplatform.obtainFromOntology=true
 org.obda.owlreformulationplatform.obtainFromMappings=false
-</code>  
+STORAGE_LOCATION=h2-inmemory
+</code>
+
+**rewrite** can be set as <code>true</code> or <code>false</code>. Setting it as <code>true</code> enables query rewriting. The algorithm which is used for rewriting is TreeWitness.
+
+**org.obda.owlreformulationplatform.sqlGenerateReplace** can be set as <code>true</code> or <code>false</code>. By setting it as true, the system can be enabled to generate the long nested REPLACE expressions.
+
+>More information for the rest is in *"Configure Ontop from the Protege Plugin"* section.
+
+**org.obda.owlreformulationplatform.aboxmode** can be set as <code>virtual</code> or <code>classic</code>. Please look at *"Data Configuration"* section.
+
+**Virtual ABox Mode**
+
+  * **max_pool_size** sets maximum pool size according to database server's resources.
+
+  * **initial_pool_size** sets initial pool size according to server's resources.
+
+  * **remove_abandoned** can be set as <code>true</code> or <code>false</code>. Setting it to true lets the system to put abandoned(not properly closed) connections back to pool after timeout (in seconds).
+
+  * **abandoned_timeout** allows borrowed connections to be put back into the connection pool after a connection has not been used for a specific amount of time.
+
+  * **keep_alive** setting will use <code>SELECT 1</code> test query to make sure connection is alive before passing it.
+
+  * **JDBC_URL** should be set to an JDBC connection URL. For more details about connection URLs please look at [[here|https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC]].
+
+  * **DBUSER** should be set to database user name.
+
+  * **DBPASSWORD** should be set to database password.
+
+  * **JDBC_DRIVER** should be set to an JDBC driver class. For more details about JDBC drivers please look at [[here|https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC]]. 
+
+**Classic ABox Mode**
+
+  * **org.obda.owlreformulationplatform.dbtype** can be set as <code>direct</code> or <code>semantic</code>. Please look at *"Schema organization strategy of Classic ABox"* item.
+
+  * **org.obda.owlreformulationplatform.obtainFromOntology** can be set as <code>true</code> or <code>false</code>. Please look at *"Data Source(s)"* item.
+
+  * **org.obda.owlreformulationplatform.obtainFromMappings** can be set as <code>true</code> or <code>false</code>. Please look at *"Data Source(s)"* item.
+
+  * **STORAGE_LOCATION** can be set as only <code>h2-inmemory</code>. Please look at *"Database location"* item.
