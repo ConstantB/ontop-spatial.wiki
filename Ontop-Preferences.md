@@ -36,6 +36,7 @@ Content of an example configuration file is as following:
 
 <code>
 rewrite=true
+
 org.obda.owlreformulationplatform.reformulationTechnique=TreeWitness
 org.obda.owlreformulationplatform.optimizeTboxSigma=false
 org.obda.owlreformulationplatform.optimizeEquivalences=true
