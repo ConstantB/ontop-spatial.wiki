@@ -35,6 +35,7 @@ User should create a <code>.properties</code> file to configure ontop preference
 Content of an example virtual ABox configuration file is as following:
 
 <code>
+
 rewrite=true
 org.obda.owlreformulationplatform.sqlGenerateReplace=true
 org.obda.owlreformulationplatform.aboxmode=virtual
