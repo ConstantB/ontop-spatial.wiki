@@ -32,7 +32,7 @@ Ontop presents two kind of data configuration mode: <code>Virtual ABox</code> an
 
 User should create a <code>.properties</code> file to configure ontop preferences and should set <code>DEFAULT_PROPERTIESFILE</code> string inside the <code>QuestPreferences.java</code> class to the path of <code>.properties</code> file. Otherwise default Ontop configurations (i.e. <code>QuestDefaults.properties</code> file) will be in charge.
 
-Content of an example virtual ABox configuration file is as following:
+The content of an example configuration file which is set to virtual ABox mode is as following:
 
 <code>rewrite=true</code><br>
 <code>org.obda.owlreformulationplatform.sqlGenerateReplace=true</code><br>
@@ -47,7 +47,7 @@ Content of an example virtual ABox configuration file is as following:
 <code>DBPASSWORD=fish</code><br>
 <code>JDBC_DRIVER=com.mysql.jdbc.Driver</code><br>
 
-Content of an example classic ABox configuration file is as following:
+The content of an example configuration file which is set to classic ABox mode is as following:
 
 <code>rewrite=true</code><br>
 <code>org.obda.owlreformulationplatform.sqlGenerateReplace=true</code><br>
@@ -57,7 +57,7 @@ Content of an example classic ABox configuration file is as following:
 <code>org.obda.owlreformulationplatform.obtainFromMappings=false</code><br>
 <code>STORAGE_LOCATION=h2-inmemory</code><br>
 
-**rewrite** can be set as <code>true</code> or <code>false</code>. Setting it as <code>true</code> enables query rewriting. The algorithm which is used for rewriting is TreeWitness.
+**rewrite** can be set as <code>true</code> or <code>false</code>. Setting it as <code>true</code> enables query rewriting. The algorithm which is used for rewriting is TreeWitness. TreeWitness is a new technique written by R. Kontchakov, which is much faster than any other rewriting techniques.
 
 **org.obda.owlreformulationplatform.sqlGenerateReplace** can be set as <code>true</code> or <code>false</code>. By setting it as true, the system can be enabled to generate the long nested REPLACE expressions.
 
@@ -75,7 +75,7 @@ Content of an example classic ABox configuration file is as following:
 
   * **abandoned_timeout** allows borrowed connections to be put back into the connection pool after a connection has not been used for a specific amount of time.
 
-  * **keep_alive** setting will use <code>SELECT 1</code> test query to make sure connection is alive before passing it.
+  * **keep_alive** setting uses <code>SELECT 1</code> test query to make sure connection is alive before passing it.
 
   * **JDBC_URL** should be set to an JDBC connection URL. For more details about connection URLs please look at [[here|https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC]].
 
