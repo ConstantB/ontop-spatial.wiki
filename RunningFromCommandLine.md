@@ -3,6 +3,8 @@
 
 Ontop ships a shell script (`ontop` for *nix)  and a bat file (`ontop.bat` for Windows) exposing the core functionality and several utilities through the command line interface. It is an easy way to get the system quickly set-up, tested for correct execution, and querying or materializing as needed. 
 
+## Running Ontop CLI
+
 First, you have to download `ontop` zip file from our [download page](http://ontop.inf.unibz.it/?page_id=11).
 Unzip it in a folder. Open the command line terminal and cd to that folder.
 For Windows use the `ontop.bat` file, for Linux and OS X use the `ontop` file.
@@ -41,7 +43,6 @@ The second option is the '''materialization utility''', it does not need any que
 ## ontop bootstrap
 
 
-== Running Quest using the command line utilities ==
 
 
 
