@@ -23,15 +23,73 @@ Commands are:
 See 'ontop help <command>' for more information on a specific command.
 ```
 
-## ontop query
 
-This functionality is designed for users to be able to test their system quickly using the command line utilities. 
+
+### jdbc configuratoin
+
+### PATH
+## `ontop query`
+
+The `ontop query` command is designed for users to be able to test their system quickly using the command line utilities. 
 You can use them if you already have a scenario test case including:
-* the ontology (owl) and the mappings (obda) files,
+* the ontology (owl) and the mappings (obda or RM2RML) files,
 * a working database to connect to,
-* (and a text file containing one SPARL query.) 
-The '''querying utility''' helps you to set up the system, run the query from the query string file over it, and get the results either in output file or terminal output. What the script actually does is to set up Quest using the owl and the obda file, parses the query from the file and executes it over the created instance of Quest.
+* a SPARQL query file
 
+The `ontop query` command helps you to set up the system, run the query from the query string file over it, and get the results either in output file or terminal output. What the script actually does is to set up Quest using the owl and the mapping file, parses the query from the file and executes it over the created instance of Quest.
+
+```
+$ ./ontop help query
+NAME
+        ontop query - Query the RDF graph exposed by the mapping and the OWL
+        ontology
+
+SYNOPSIS
+        ontop query [ {-d | --driver-class} <jdbcUrl> ] [ --disable-reasoning ]
+                [ {-l | --url} <jdbcUrl> ] {-m | --mapping} <mappingFile>
+                [ {-o | --output} <output> ] [ {-p | --password} <jdbcPassword> ]
+                [ {-q | --query} <queryFile> ] [ {-t | --ontology} <ontologyFile> ]
+                [ {-u | --username} <jdbcUserName> ]
+
+OPTIONS
+        -d <jdbcUrl>, --driver-class <jdbcUrl>
+            class name of the jdbc Driver (only for R2RML mapping)
+
+        --disable-reasoning
+            disable OWL reasoning. Default: false
+
+        -l <jdbcUrl>, --url <jdbcUrl>
+            jdbcUrl for the jdbc connection (only for R2RML mapping)
+
+        -m <mappingFile>, --mapping <mappingFile>
+            Mapping file in R2RML (.ttl) or in Ontop native format (.obda)
+
+        -o <output>, --output <output>
+            output file (default) or directory (for --separate-files)
+
+        -p <jdbcPassword>, --password <jdbcPassword>
+            password for the jdbc connection (only for R2RML mapping)
+
+        -q <queryFile>, --query <queryFile>
+            SPARQL query file
+
+        -t <ontologyFile>, --ontology <ontologyFile>
+            OWL ontology file
+
+        -u <jdbcUserName>, --username <jdbcUserName>
+            user name for the jdbc connection (only for R2RML mapping)
+```
+
+```
+$ ./ontop query -m /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.ttl  -t /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.owl -o /tmp/q1.csv -l jdbc:mysql://localhost/lubm1 -u test -p test  -d com.mysql.jdbc.Driver -q /Users/xiao/Projects/iswc2014-benchmark/Ontop/q1.txt
+
+$ cat /tmp/q1.csv
+x
+<http://www.Department0.University0.edu/GraduateStudent44>
+<http://www.Department0.University0.edu/GraduateStudent101>
+<http://www.Department0.University0.edu/GraduateStudent124>
+<http://www.Department0.University0.edu/GraduateStudent142>
+```
 
 ## ontop materialize
 
