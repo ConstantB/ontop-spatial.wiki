@@ -15,7 +15,7 @@ __TOC__
 * Implementation of Autoclosable in the API for `try with resource` 
 * Create a sub-query when SELECT DISTINCT is used in the mappings.
 * Bug Fixes
- * Handle the 30-characters limit for variable names in Oracle.
+** Handle the 30-characters limit for variable names in Oracle.
 
 === November 4, 2014 ::  Version 1.14.0 ===
 * Added support in ontology and mappings for datatypes xsd:int, xsd:long, xsd:positiveInteger, xsd:negativeInteger, xsd:nonPositiveInteger, xsd:nonNegativeInteger, xsd:float 
