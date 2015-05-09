@@ -1,4 +1,4 @@
-== Ontop Change Log ==
+== Ontop Changelog ==
 
 __TOC__
 
