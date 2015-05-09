@@ -80,8 +80,30 @@ OPTIONS
             user name for the jdbc connection (only for R2RML mapping)
 ```
 
+### Example 1. 
+
+Execute a SPARQL query using Ontop mapping.
+
 ```
-$ ./ontop query -m /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.ttl  -t /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.owl -o /tmp/q1.csv -l jdbc:mysql://localhost/lubm1 -u test -p test  -d com.mysql.jdbc.Driver -q /Users/xiao/Projects/iswc2014-benchmark/Ontop/q1.txt
+$  ./ontop query -m /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.obda \
+  -t /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.owl \
+  -q /Users/xiao/Projects/iswc2014-benchmark/Ontop/q1.txt
+
+x
+<http://www.Department0.University0.edu/GraduateStudent44>
+<http://www.Department0.University0.edu/GraduateStudent101>
+<http://www.Department0.University0.edu/GraduateStudent124>
+<http://www.Department0.University0.edu/GraduateStudent142>
+```
+
+### Example 2. 
+
+Execute a SPARQL query using R2RML mapping and output the query result to a file.
+```
+$ ./ontop query -m /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.ttl \
+ -t /Users/xiao/Projects/iswc2014-benchmark/LUBM/univ-benchQL.owl \
+ -o /tmp/q1.csv -l jdbc:mysql://10.7.20.39/lubm1 -u fish   -p fish  \
+ -d com.mysql.jdbc.Driver -q /Users/xiao/Projects/iswc2014-benchmark/Ontop/q1.txt
 
 $ cat /tmp/q1.csv
 x
