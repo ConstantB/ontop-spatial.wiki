@@ -12,10 +12,11 @@ __TOC__
 * Support for SQL Concat and Replace (in the mappings)
 * Support for xsd:dateTimeStap
 * Improved Optimization techniques (Contribution by Roman Konchakov)
-* Implementation of Autoclosable in the API for `try with resource` 
+* Implementation of Autoclosable interface for core classes in the API to support `try with resource`. 
 * Create a sub-query when SELECT DISTINCT is used in the mappings.
 * Bug Fixes
 ** Handle the 30-characters limit for variable names in Oracle.
+** Fix the mapping render of Protege when multiple subjects are in the target of mapping.
 
 === November 4, 2014 ::  Version 1.14.0 ===
 * Added support in ontology and mappings for datatypes xsd:int, xsd:long, xsd:positiveInteger, xsd:negativeInteger, xsd:nonPositiveInteger, xsd:nonNegativeInteger, xsd:float 
