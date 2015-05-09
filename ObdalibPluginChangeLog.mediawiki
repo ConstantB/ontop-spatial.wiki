@@ -4,7 +4,9 @@ __TOC__
 
 === (next release) 2015 ::  Version 1.15.0 ===
 
+
 * Upgrade the Protege plugin to Protégé 5
+* New Command line interface
 * Better support for  SPARQL BIND
 * Support for SPARQL Concat and Replace
 * Support for SQL Concat and Replace (in the mappings)
