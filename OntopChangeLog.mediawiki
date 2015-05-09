@@ -1,4 +1,4 @@
-== Change Log ==
+== Ontop Change Log ==
 
 __TOC__
 
@@ -7,15 +7,15 @@ __TOC__
 
 * Upgrade the Protege plugin to Protégé 5
 * New Command line interface
-* Better support for  SPARQL BIND
+* Better support for SPARQL BIND
 * Support for SPARQL Concat and Replace
 * Support for SQL Concat and Replace (in the mappings)
 * Support for xsd:dateTimeStap
 * Improved Optimization techniques (Contribution by Roman Konchakov)
 * Implementation of Autoclosable in the API for `try with resource` 
-* Handle the 30-characters limit for variable names in Oracle.
-* Create a sub-view when SELECT DISTINCT is used in the mappings.
+* Create a sub-query when SELECT DISTINCT is used in the mappings.
 * Bug Fixes
+ * Handle the 30-characters limit for variable names in Oracle.
 
 === November 4, 2014 ::  Version 1.14.0 ===
 * Added support in ontology and mappings for datatypes xsd:int, xsd:long, xsd:positiveInteger, xsd:negativeInteger, xsd:nonPositiveInteger, xsd:nonNegativeInteger, xsd:float 
