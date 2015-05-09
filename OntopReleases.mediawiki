@@ -1,4 +1,4 @@
-== Ontop Changelog ==
+== Ontop Releases ==
 
 __TOC__
 
