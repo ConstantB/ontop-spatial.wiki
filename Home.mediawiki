@@ -19,7 +19,8 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.14] ([[OntopReleases|R
 * [[ontopProUserManual | -ontopPro- Protege plugin User Manual ]]
 * [[ObdalibRdb2rdf| Using R2RML]]
 * [[ObdalibMappingExtraction| Mapping Extraction]]
-* [[OntopCLI| Ontop from command line]] 
+* [[OntopCLI| Ontop from command line ]] 
+** `ontop query`, `ontop materialize`, `ontop mapping`, `ontop bootstrap`
 * [[OntopMaven | Using Ontop as Maven Dependencies ]]
 * [[Ontop Preferences]]
 * [[UseCases | How people use -ontop-... ]]
