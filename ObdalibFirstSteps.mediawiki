@@ -5,7 +5,7 @@
 '''HINT:''' [http://www.youtube.com/watch?feature=player_embedded&v=KHtlARfex4c Watch the demonstration video first (note that the syntax in the video is already outdated. We are preparing a new video!)]
 '''</blockquote>
 
-The following is a list of tutorials that will introduce you to the core ideas behind OBDA and the main features of '''Quest''' and [[ontopProUserManual| -ontopPro-]] (the Protege 4.x plugin).
+The following is a list of tutorials that will introduce you to the core ideas behind OBDA and the main features of '''Ontop''' and [[ontopProUserManual| Protege plugin]].
 * [[ontopProInstallation| Requirements and Installation]]
 * [[InstallingTutorialDatabases| Prepare the tutorial databases]]
 * [[OntopCLI| Run Ontop fast and easy from command line]]
