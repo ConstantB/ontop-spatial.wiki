@@ -250,66 +250,36 @@ OPTIONS
 
 ## ontop bootstrap
 
-=== Querying Quest using SPARQL ===
+```
+NAME
+        ontop bootstrap - Bootstrap ontology and mapping from the database
 
-Querying Quest is useful when you want to execute a SPARQL query over the system. It is a quick way to set up and test your scenario. 
+SYNOPSIS
+        ontop bootstrap [ {-b | --base-uri} <baseURI> ]
+                [ {-d | --driver-class} <jdbcUrl> ] [ {-l | --url} <jdbcUrl> ]
+                {-m | --mapping} <mappingFile> [ {-p | --password} <jdbcPassword> ]
+                [ {-t | --ontology} <ontologyFile> ]
+                [ {-u | --username} <jdbcUserName> ]
 
-==== Run QuestOWL ====
-<pre>
-queryOWL.[bat/sh] [owlfile] [obdafile] [queryfile] ([outputfile])
-</pre>
+OPTIONS
+        -b <baseURI>, --base-uri <baseURI>
+            base uri of the generated mapping
 
-==== Run QuestSesame ====
-<pre>
-querySesame.[bat/sh] [owlfile] [obdafile] [queryfile] ([outputfile])
-</pre>
+        -d <jdbcUrl>, --driver-class <jdbcUrl>
+            class name of the jdbc Driver (only for R2RML mapping)
 
-The outputfile is optional, if none is given, the result will be written in the command line surface.
+        -l <jdbcUrl>, --url <jdbcUrl>
+            jdbcUrl for the jdbc connection (only for R2RML mapping)
 
+        -m <mappingFile>, --mapping <mappingFile>
+            Mapping file in R2RML (.ttl) or in Ontop native format (.obda)
 
+        -p <jdbcPassword>, --password <jdbcPassword>
+            password for the jdbc connection (only for R2RML mapping)
 
-=== Materializing with Quest into RDF ===
+        -t <ontologyFile>, --ontology <ontologyFile>
+            OWL ontology file
 
-Materialization is the process of populating your ontology with the values from the database, obtained through the mappings. 
-It transforms the data from database together with the mappings into RDF triples. 
-You can obtain the result in three different formats: Turtle, N3 or RDFXML. 
-
-==== Run QuestOWLMaterializer ====
-<pre>
-materializeOWL.[bat/sh] [obdafile] [owlfile]  ([outputfile])
-</pre>
-
-==== Run QuestSesameMaterializer ====
-<pre>
-materializeSesame.[bat/sh] [obdafile] [owlfile] [format] ([outputfile])
-</pre>
-
-Format should be one of: '''Turtle''' / '''N3''' / '''RDFXML'''.
-The outputfile is optional, if none is given, the result will be written in the command line surface.
-
-=== Examples ===
-*Windows, querySesame utility, booktutorial scenario
-[[attachments/RunningFromCommandLine/querySesameTerminal.png| 650px)]]
-
-*Windows, materializaOWL utility, booktutorial scenario, N3 output file
-[[attachments/RunningFromCommandLine/materializeOWLTerminal.png| 650px)]]
-
-[[attachments/RunningFromCommandLine/materializeResultN3.png| 750px)]]
-
-*Linux, queryOWL utility, booktutorial scenario, output file
-In Linux, first you have to make the .sh files executable with the command:
-<pre>
-chmod +x *.sh 
-</pre>
-as shown on the following screenshot:
-
-[[attachments/RunningFromCommandLine/queryOWLTerminal.png| 750px)]]
-
-[[attachments/RunningFromCommandLine/queryOWLResults.png| 750px)]]
-
-*Linux, materializeSesame utility, booktutorial scenario, Turtle output
-[[attachments/RunningFromCommandLine/materializeSesameTerminal.png| 750px)]]
-
-
-
-{{TracNotice|{{PAGENAME}}}}
+        -u <jdbcUserName>, --username <jdbcUserName>
+            user name for the jdbc connection (only for R2RML mapping)
+```
