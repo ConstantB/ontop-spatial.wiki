@@ -23,11 +23,14 @@ Commands are:
 See 'ontop help <command>' for more information on a specific command.
 ```
 
-
-
 ### jdbc configuratoin
 
+For jdbc drivers, you will need to manually download them and put them into the `jdbc` directory.
+
 ### PATH
+
+Consider put the directory of ontop to your `PATH`.
+
 ## `ontop query`
 
 The `ontop query` command is designed for users to be able to test their system quickly using the command line utilities. 
@@ -117,14 +120,135 @@ x
 
 The second option is the '''materialization utility''', it does not need any query file, but instead, needs the user to specify a format in which he/she wants the output (either to terminal or output file). Materialization is helpful when you want to generate RDF data out of your database, using the provided mappings. This utility will take all the triples that the mappings can produce from the data source, and write it to file or terminal surface. For large sets of data the result will be large and might take some seconds to produce. The user can choose between three different formats of output: Turtle, N3 or RDF/XML. 
 
+```
+NAME
+        ontop materialize - Materialize the RDF graph exposed by the mapping and
+        the OWL ontology
+
+SYNOPSIS
+        ontop materialize [ {-d | --driver-class} <jdbcUrl> ]
+                [ --disable-reasoning ] [ {-f | --format} <outputFormat> ]
+                [ {-l | --url} <jdbcUrl> ] {-m | --mapping} <mappingFile>
+                [ {-o | --output} <output> ] [ {-p | --password} <jdbcPassword> ]
+                [ --separate-files ] [ {-t | --ontology} <ontologyFile> ]
+                [ {-u | --username} <jdbcUserName> ]
+
+OPTIONS
+        -d <jdbcUrl>, --driver-class <jdbcUrl>
+            class name of the jdbc Driver (only for R2RML mapping)
+
+        --disable-reasoning
+            disable OWL reasoning. Default: false
+
+        -f <outputFormat>, --format <outputFormat>
+            The format of the materialized ontology. Default: rdfxml
+
+            This options value is restricted to the following value(s):
+                rdfxml
+                owlxml
+                turtle
+
+        -l <jdbcUrl>, --url <jdbcUrl>
+            jdbcUrl for the jdbc connection (only for R2RML mapping)
+
+        -m <mappingFile>, --mapping <mappingFile>
+            Mapping file in R2RML (.ttl) or in Ontop native format (.obda)
+
+        -o <output>, --output <output>
+            output file (default) or directory (for --separate-files)
+
+        -p <jdbcPassword>, --password <jdbcPassword>
+            password for the jdbc connection (only for R2RML mapping)
+
+        --separate-files
+            generating separate files for different classes/properties. This is
+            useful for materializing large OBDA setting. Default: false.
+
+        -t <ontologyFile>, --ontology <ontologyFile>
+            OWL ontology file
+
+        -u <jdbcUserName>, --username <jdbcUserName>
+            user name for the jdbc connection (only for R2RML mapping)
+```
 
 ## ontop mapping
 
+```
+NAME
+        ontop mapping - Manipulate mapping files
+
+SYNOPSIS
+        ontop mapping { pretty-r2rml | to-obda | to-r2rml } [--] [cmd-options]
+
+        Where command-specific options [cmd-options] are:
+            pretty-r2rml: {-i | --input} <input.ttl> {-o | --output}
+                    <pretty.ttl>
+            to-obda: {-i | --input} <mapping.ttl> [ {-o | --output} <mapping.obda> ]
+            to-r2rml: [ {-t | --ontology} <ontology.owl> ] {-i | --input}
+                    <mapping.obda> [ {-o | --output} <mapping.ttl> ]
+
+        See 'ontop help mapping <command>' for more information on a specific command.
+```
+
+###  `ontop mapping to-r2rml`
+
+```
+NAME
+        ontop mapping to-r2rml - Convert ontop native mapping format (.obda) to
+        R2RML format
+
+SYNOPSIS
+        ontop mapping to-r2rml {-i | --input} <mapping.obda>
+                [ {-o | --output} <mapping.ttl> ] [ {-t | --ontology} <ontology.owl> ]
+
+OPTIONS
+        -i <mapping.obda>, --input <mapping.obda>
+            Input mapping file in Ontop native format (.obda)
+
+        -o <mapping.ttl>, --output <mapping.ttl>
+            Output mapping file in R2RML format (.ttl)
+
+        -t <ontology.owl>, --ontology <ontology.owl>
+            OWL ontology file
+```
+### `ontop mapping to-obda`
+
+```
+NAME
+        ontop mapping to-obda - Convert R2RML format to ontop native mapping
+        format (.obda)
+
+SYNOPSIS
+        ontop mapping to-obda {-i | --input} <mapping.ttl>
+                [ {-o | --output} <mapping.obda> ]
+
+OPTIONS
+        -i <mapping.ttl>, --input <mapping.ttl>
+            Input mapping file in R2RML format (.ttl)
+
+        -o <mapping.obda>, --output <mapping.obda>
+            Output mapping file in Ontop native format (.obda)
+```
+
+###  `ontop mapping pretty-r2rml`
+
+```
+NAME
+        ontop mapping pretty-r2rml - prettify R2RML file using Jena
+
+SYNOPSIS
+        ontop mapping pretty-r2rml {-i | --input} <input.ttl>
+                {-o | --output} <pretty.ttl>
+
+OPTIONS
+        -i <input.ttl>, --input <input.ttl>
+            Input mapping file in Ontop native format (.obda)
+
+        -o <pretty.ttl>, --output <pretty.ttl>
+            Input mapping file in Ontop native format (.obda)
+```
+
 ## ontop bootstrap
-
-
-
-
 
 === Querying Quest using SPARQL ===
 
