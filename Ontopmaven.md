@@ -64,6 +64,6 @@ and add the bolzano maven repo to your `pom.xml`
 
 ## A complete example
 
-For a complete example, please visit https://github.com/ontop/ontop-examples .
+For a complete example, please visit https://github.com/ontop/ontop-api-examples .
 
 
