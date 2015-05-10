@@ -13,14 +13,14 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.14] ([[OntopReleases|R
 == Using -ontop- ==
 * [[ObdalibSPARQLendpoint| Setup Ontop as an SPARQL end-point]]
 ** [[Access-Ontop-end-point-with-Twinkle| Access Ontop end-point with Twinkle]]
-* Setup Ontop as Api
+* Setup Ontop as API
 ** [[ObdalibOwlApi| Setup Ontop for OWLAPI3]]
 ** [[ObdalibSesameApi| Setup Ontop for Sesame API]] 
 * [[ontopProUserManual | -ontopPro- Protege plugin User Manual ]]
 * [[ObdalibRdb2rdf| Using R2RML]]
 * [[ObdalibMappingExtraction| Mapping Extraction]]
 * [[OntopCLI| Ontop from command line ]] 
-** `ontop query`, `ontop materialize`, `ontop mapping`, `ontop bootstrap`
+** ontop query, ontop materialize, ontop mapping, ontop bootstrap
 * [[OntopMaven | Using Ontop as Maven Dependencies ]]
 * [[Ontop Preferences]]
 * [[UseCases | How people use -ontop-... ]]
