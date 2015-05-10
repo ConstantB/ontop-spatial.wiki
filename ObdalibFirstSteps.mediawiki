@@ -2,13 +2,13 @@
 
 
 <blockquote>'''
-'''HINT:''' [http://www.youtube.com/watch?feature=player_embedded&v=KHtlARfex4c Watch the demonstration video first!]
+'''HINT:''' [http://www.youtube.com/watch?feature=player_embedded&v=KHtlARfex4c Watch the demonstration video first (note that the syntax in the video is already outdated. We are preparing a new video!)]
 '''</blockquote>
 
 The following is a list of tutorials that will introduce you to the core ideas behind OBDA and the main features of '''Quest''' and [[ontopProUserManual| -ontopPro-]] (the Protege 4.x plugin).
 * [[ontopProInstallation| Requirements and Installation]]
 * [[InstallingTutorialDatabases| Prepare the tutorial databases]]
-* [[OntopCLI| Run Quest fast and easy from command line]]
+* [[OntopCLI| Run Ontop fast and easy from command line]]
 
 Making mapping with '''-ontopPro-''' and querying with SPARQL using '''Quest''' (in Protégé 4.x)
 * [[ontopOBDAModel#Mapping_axioms| -ontop-'s mapping syntax]]. An explanation of mappings in ontop
