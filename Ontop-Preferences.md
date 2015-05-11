@@ -30,7 +30,7 @@ Ontop presents two kind of data configuration mode: <code>Virtual ABox</code> an
 
 ### Configure Ontop from the Source Code
 
-User should create a <code>.properties</code> file to configure ontop preferences and should set <code>DEFAULT_PROPERTIESFILE</code> string inside the <code>QuestPreferences.java</code> class to the path of <code>.properties</code> file. Otherwise default Ontop configurations (i.e. <code>QuestDefaults.properties</code> file) will be in charge.
+User should create a <code>.properties</code> file to configure ontop preferences and should set <code>DEFAULT_PROPERTIESFILE</code> string inside the <code>QuestPreferences.java</code> class to the path of <code>.properties</code> file. Otherwise default Ontop configurations (i.e. <code>QuestDefaults.properties</code> file) will be in charge. User can also set each Ontop preference individually by calling <code>setProperty</code> function of <code>QuestPreferences</code> class.
 
 The content of an example configuration file which is set to virtual ABox mode is as following:
 
