@@ -26,7 +26,7 @@ Ontop presents two kind of data configuration mode: <code>Virtual ABox</code> an
 
 3. **Data Source(s):** This mode indicates where the ABox should be read from. The options for this configuration are <code>From active ontology's ABox</code> and <code>From the current mappings in the OBDA model</code>.
   * **From active ontology's ABox:** This option indicates that the ABox data should be read from the loaded ontology.
-  * **From the current mappings in the OBDA model:** This option indicates that the ABox data should be read from the OBDA model. Ontop materializes the triples into a H2 in-memory database which are mapped from database to ontology.  
+  * **From the current mappings in the OBDA model:** This option indicates that the ABox data should be read from the OBDA model. Ontop materializes the data as triples into an H2 in-memory database which are mapped from database to ontology.  
 
 ### Configure Ontop from the Source Code
 
@@ -61,8 +61,6 @@ The content of an example configuration file which is set to classic ABox mode i
 
 **org.obda.owlreformulationplatform.sqlGenerateReplace** can be set as <code>true</code> or <code>false</code>. By setting it as true, the system can be enabled to generate the long nested REPLACE expressions.
 
->More information for the rest is in *"Configure Ontop from the Protege Plugin"* section.
-
 **org.obda.owlreformulationplatform.aboxmode** can be set as <code>virtual</code> or <code>classic</code>. Please look at *"Data Configuration"* section.
 
 **Virtual ABox Mode**
@@ -86,6 +84,8 @@ The content of an example configuration file which is set to classic ABox mode i
   * **JDBC_DRIVER** should be set to an JDBC driver class. For more details about JDBC drivers please look at [[here|https://github.com/ontop/ontop/wiki/ObdalibPluginJDBC]]. 
 
 **Classic ABox Mode**
+
+>More information for the rest is in *"Configure Ontop from the Protege Plugin"* section.
 
   * **org.obda.owlreformulationplatform.dbtype** can be set as <code>direct</code> or <code>semantic</code>. Please look at *"Schema organization strategy of Classic ABox"* item.
 
