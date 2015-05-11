@@ -5,7 +5,7 @@ Go to <code>Launcher -> Preferences -> Quest</code> to configure Ontop preferenc
 
 ####First Order Reformulation
 
-**Enable Query Rewriting:** This mode indicates if the query should be rewritten w.r.t. the TBox during query answering. Query rewriting is necessary in such cases that the concepts and roles for atoms in query have many sub-concepts and sub-roles according to TBox.
+**Enable Query Rewriting:** This mode indicates if the query should be rewritten w.r.t. the existential axioms in TBox. When enabled, Ontop applies the treewitness rewriting algorithm to handle the unnamed individuals introduced existential axioms.
 
 ####Data Configuration
 Ontop presents two kind of data configuration mode: <code>Virtual ABox</code> and <code>Classic ABox</code>. This configuration  defines how data assertions are given to the system.
