@@ -32,7 +32,7 @@ Ontop presents two kind of data configuration mode: <code>Virtual ABox</code> an
 
 User should create a <code>.properties</code> file to configure Ontop preferences and should set <code>DEFAULT_PROPERTIESFILE</code> string inside the <code>QuestPreferences.java</code> class to the path of <code>.properties</code> file by calling <code>setCurrentValueOf</code> function of <code>QuestPreferences</code> class. Otherwise default Ontop configurations (i.e. <code>QuestDefaults.properties</code> file) will be in charge. User can also set each Ontop preference individually by calling <code>setCurrentValueOf</code> function.
 
-The content of an example configuration file which is set to virtual ABox mode is as following:
+**EXAMPLE:** The content of an example configuration file which is set to virtual ABox mode is as following:
 
 <code>rewrite=true</code><br>
 <code>org.obda.owlreformulationplatform.sqlGenerateReplace=true</code><br>
@@ -57,9 +57,10 @@ The content of an example configuration file which is set to classic ABox mode i
 <code>org.obda.owlreformulationplatform.obtainFromMappings=false</code><br>
 <code>STORAGE_LOCATION=h2-inmemory</code><br>
 
-**rewrite** can be set as <code>true</code> or <code>false</code>. Setting it as <code>true</code> enables query rewriting. The algorithm which is used for rewriting is TreeWitness. TreeWitness is a new technique written by R. Kontchakov, which is much faster than any other rewriting techniques.
+**OPTIONS:**
+**rewrite** can be set as <code>true</code> or <code>false</code>. Setting it as <code>true</code> enables query rewriting. The algorithm which is used for rewriting is TreeWitness. TreeWitness is a new technique written by R. Kontchakov, which performs very well compared to other rewriting techniques.
 
-**org.obda.owlreformulationplatform.sqlGenerateReplace** can be set as <code>true</code> or <code>false</code>. By setting it as true, the system can be enabled to generate the long nested REPLACE expressions.
+**org.obda.owlreformulationplatform.sqlGenerateReplace** can be set as <code>true</code> or <code>false</code>. By setting it as true, the system can be enabled to generate the long nested REPLACE expressions that replace any non valid symbol in URIs, such as blank spaces, by its equivalent percent-encoding, e.g. %20.
 
 **org.obda.owlreformulationplatform.aboxmode** can be set as <code>virtual</code> or <code>classic</code>. Please look at *"Data Configuration"* section.
 
