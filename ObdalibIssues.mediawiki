@@ -135,6 +135,25 @@ Select T1.name from T2, T1
 </pre>
 If both T1 and T2 have a table called ''name'' this 2 columns will be treated as equal to each other and one of the 2 will be used. It is possible that T2.name is used instead of T1.name
 </ol>
+* If the source query may lead to the creation of a sub-view (e.g. if it uses a DISTINCT or operators unsupported by our mapping parser), please make sure to use '''variables of the view''' in the target, not fully qualified column names of one of the tables used in the view definition.
+<ol>
+Example: 
+Currently unsupported mapping:
+```
+target		:series-{se.id} :hasSeason :series-{se.id}-season-{te.season_nr} .
+source		SELECT DISTINCT se.id, te.season_nr
+			FROM title se, title te
+			WHERE se.kind_id=2 AND se.id = te.episode_of_id AND te.season_nr IS NOT NULL
+```
+Supported variant:
+```
+target		:series-{vid} :hasSeason :series-{vid}-season-{vseason_nr} .
+source		SELECT DISTINCT se.id AS vid, te.season_nr AS vseason_nr
+			FROM title se, title te
+			WHERE se.kind_id=2 AND se.id = te.episode_of_id AND te.season_nr IS NOT NULL
+```
+</ol>
+  
 
 === Sesame API and Workbench ===
 * Because the SPARQL Update language is not supported, it is not possible to  '''Update''' and '''Delete''' RDF data triples.
