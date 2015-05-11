@@ -58,6 +58,7 @@ The content of an example configuration file which is set to classic ABox mode i
 <code>STORAGE_LOCATION=h2-inmemory</code><br>
 
 **OPTIONS:**
+
 **rewrite** can be set as <code>true</code> or <code>false</code>. Setting it as <code>true</code> enables query rewriting. The algorithm which is used for rewriting is TreeWitness. TreeWitness is a new technique written by R. Kontchakov, which performs very well compared to other rewriting techniques.
 
 **org.obda.owlreformulationplatform.sqlGenerateReplace** can be set as <code>true</code> or <code>false</code>. By setting it as true, the system can be enabled to generate the long nested REPLACE expressions that replace any non valid symbol in URIs, such as blank spaces, by its equivalent percent-encoding, e.g. %20.
