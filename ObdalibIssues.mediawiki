@@ -198,7 +198,9 @@ http://example.org/{id1} = http://example.org/{id2} -> SUPPORTED
 *no support for '''graphMaps''' (hence context graphs)
 *duplicate rows from database get processed as '''duplicate statements'''
 *bnode naming is arbitrary 
-*datatype objects are returned as IRI and not as literal. For example we return ```<http://example.com/base/2011-01-04>``` instead of "2011-01-04T00:00:00.0"^^xsd:dateTime
+*datatype objects are returned as IRI and not as literal. 
+For example we return ```<http://example.com/base/2011-01-04>```
+instead of "2011-01-04T00:00:00.0"^^xsd:dateTime
 
 The current state of the W3C R2RML compliance tests could be seen [[W3C-R2RML-Compliance| here]]
 
