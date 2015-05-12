@@ -114,17 +114,7 @@ SELECT  ?title  (?fullPrice*?discount) AS ?customerPrice)
 *'''BNODES''' are not supported in the mapping language.
 *'''Date, time and hexBinary''' are missing from our default mappings from SQL to RDF values.
 *Mappings cannot involve '''subClassOf''' (BSBM uses them), that is the database cannot contain the ontology. If it does, `rdf:type` doesn't work appropriately. 
-*'''Only one subject''' is allowed in the target of the mapping. For instance, the following mapping is UNSUPPORTED:
-<ol>
-```
- {x} rdf:type :{y}; :prop1 {z}. :{z} :prop2 {w} .   <-  SELECT x,y,z,w FROM sometable
-```
-You have to split it into two mappings, e.g.
-```
- {x} rdf:type :{y}; :prop1 {z}.   <-  SELECT x,y,z,w FROM sometable
- :{z} :prop2 {w} .                <-  SELECT x,y,z,w FROM sometable
-```
-</ol>
+* `rdfs:label` in the mapping is not recognised by Protege, unless `rdfs:label` is declared as a DatatypeProperty.
 * Two columns with the same name are treated as equal to each other. Example:
 <ol>
 <pre>
