@@ -198,7 +198,7 @@ http://example.org/{id1} = http://example.org/{id2} -> SUPPORTED
 *no support for '''graphMaps''' (hence context graphs)
 *duplicate rows from database get processed as '''duplicate statements'''
 *bnode naming is arbitrary 
-*constant type objects are returned as simple literal. 
+*constant type objects are returned as simple literal. Constant-valued term maps are not considered as having a term type, and specifying rr:termType on these term maps has no effect. 
 For example we return "2011-01-04T00:00:00.0"
 instead of "2011-01-04T00:00:00.0"^^xsd:dateTime
 
