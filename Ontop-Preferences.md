@@ -65,6 +65,8 @@ The content of an example configuration file which is set to classic ABox mode i
 
 **org.obda.owlreformulationplatform.aboxmode** can be set as <code>virtual</code> or <code>classic</code>. Please look at *"Data Configuration"* section.
 
+**org.obda.owlreformulationplatform.distinctResultSet** can be set as <code>true</code> or <code>false</code>. The default value is false. By setting it as true, select distinct in a SPARQL query is executed removing duplicates from the result set instead of executing SQL queries with distinct. This choice can improve the performance, but can return incorrect results with query using limit or offset.
+
 **Virtual ABox Mode**
 
   * **max_pool_size** sets maximum pool size according to database server's resources.
