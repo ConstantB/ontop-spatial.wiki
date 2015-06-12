@@ -10,7 +10,7 @@ This page describe how to debug Protege Plugin of Ontop from Eclipse or IntelliJ
 
 1. Download the protege bundle 
 
-Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_id=11) and unzip it to e.g. `~/Downloads/Protege_4.3`
+Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_id=11) and unzip it to e.g. `~/Downloads/Protege_5`
 
 2. cd to the directory of ontop and compile the ontop project 
 ```console
@@ -32,7 +32,7 @@ $ mvn bundle:bundle -DskipTests
 5. copy the generated plugin into the Protege 
 
 ```console
-$ cp target/it.unibz.inf.obda.p4plugin-1.11.0.jar ~/Downloads/Protege_4.3/plugins/
+$ cp target/it.unibz.inf.obda.p4plugin-1.11.0.jar ~/Downloads/Protege_5/plugins/
 ```
 
 <b>Be sure that there is only one Protege plugin in the <code>plugins</code> directory of Protege</b>
