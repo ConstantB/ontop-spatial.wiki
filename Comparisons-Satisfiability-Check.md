@@ -1,4 +1,4 @@
-the code I added resides in the packages **ontop-reformulation-core**, in the class `it.unibz.krdb.obda.owlrefplatform.core.unfolding.ComparisonsSatisfiability`, and in **ontop-test**, where I added some test cases.
+The code for this feature resides in the packages **ontop-reformulation-core**, mainly in the class `it.unibz.krdb.obda.owlrefplatform.core.unfolding.ComparisonsSatisfiability`, and in **ontop-quest-owlapi3**, where there are some test cases.
 
 ### The unfolding
 
@@ -14,7 +14,7 @@ More precisely, the edits I made are located in the ``it.unibz.krdb.obda.owlrefp
   <li> *evaluate expressions*;
 </ul>
 
-The satisfiability of comparisons that I implemented is checked during this last step, in particular in the function ``evaluateExpressions(CQIE)``, called as a last resort through ``ComparisonsSatisfiability.unsatisfiable(CQIE)``.
+The satisfiability of comparisons is checked during this last step, in particular in the function ``evaluateExpressions(CQIE)``, called as a last resort through ``ComparisonsSatisfiability.unsatisfiable(CQIE)``.
 
 ## The comparisons satisfiability check
 In order to understand the optimization, let's see an example. Let's consider the two mapping assertions in the Datalog format:
@@ -36,7 +36,7 @@ is clearly unsatisfiable, given the contradicting comparisons regarding the vari
 
 [This article](#refs) is the starting point for the algorithm that was implemented. In that paper, different cases are considered, according to the kind of arithmetical comparisons and to the datatypes that are allowed. It turns out that the problem of deciding satisfiability of the comparisons when the variables range over natural numbers is much more difficult (*NP-complete* on the number of comparisons) than the one that concerns variables that range over real numbers (*linear*).
 
-We decided to implement at first the version for real numbers, since it possess a feasible computational complexity.
+We decided to implement at first the version for real numbers, since it possesses a feasible computational complexity.
 
 The rough steps executed by the algorithm are the following:
 * eliminate trivial inequalities;
@@ -76,13 +76,11 @@ would be classified as satisfiable, or better, as *not unsatisfiable*.
 
 ## Test cases
 
-In order to test the algorithm, I created some test cases in the style of *JUnit*.
+The test cases use a dummy ontology (OWL file) that declares concepts as `Gt3`, `Lt1`, `Gt3or5` (the intuition is that an individual should belong to this concept if it corresponds to some data that is respectively greater than 3, less than 1, greater than 3 or 5), and roles such as `Gt` and `Lt` (meaning that two individuals in that relation correspond to two pieces of data that are in the corresponding arithmetical relation). The data is from a schema of a dummy SQL table with one dummy column.
 
-I created a dummy ontology (OWL file) that declares concepts as `Gt3`, `Lt1`, `Gt3or5` (the intuition is that an individual should belong to this concept if it corresponds to some data that is respectively greater than 3, less than 1, greater than 3 or 5), and roles such as `Gt` and `Lt` (meaning that two individuals in that relation correspond to two pieces of data that are in the corresponding arithmetical relation). I also defined a dummy SQL table with one dummy column.
+As usual the ontology, that can be found in `/ontop-quest-owlapi3/src/test/resources/comparisons/in.owl`, is loaded through `OWLOntologyManager`, while the OBDA data, that contains mapping declarations, can be found in `/ontop-quest-owlapi3/src/test/resources/comparisons/in.obda`; here the mappings in the Ontop mapping language consist of a source (an SQL query), and a target (RDF triples).
 
-The ontology, that can be found in `ontop\quest-test\src\test\resources\comparisons\in.owl`, is loaded through `OWLOntologyManager`, while the OBDA data, that contains mapping declarations, can be found in `ontop\quest-test\src\test\resources\comparisons\in.obda`; here the mappings in the Ontop mapping language consist of a source (an SQL query), and a target (RDF triples).
-
-In order to run the tests, I created an instance of the `QuestOWL` reasoner, and then new `QuestOWLStatement`s to execute the SPARQL queries that we want to unfold. If the SPARQL query is found to be unsatisfiable, then the unfolded SQL query should be the empty string.
+In order to run the tests, an instance of the `QuestOWL` reasoner is created, and then new `QuestOWLStatement`s to execute the SPARQL queries that we want to unfold. If the SPARQL query is found to be unsatisfiable, then the unfolded SQL query should be the empty string.
 
 ## <a name="refs"></a>References
 * [1] Sha Guo et al: “Solving Satisfiability and Implication Problems in Database Systems”
