@@ -2,7 +2,7 @@ The code for this feature resides in the packages **ontop-reformulation-core**, 
 
 ### The unfolding
 
-More precisely, the edits I made are located in the ``it.unibz.krdb.obda.owlrefplatform.core.unfolding`` package; this package implements the generation of an SQL query for a given SPARQL query. The unfolding Java code incorporates the following steps:
+More precisely, the changes are located in the ``it.unibz.krdb.obda.owlrefplatform.core.unfolding`` package; this package implements the generation of an SQL query for a given SPARQL query. As of now, the unfolding Java code incorporates the following steps:
 
 * *translation to Datalog*;
 * *flattening*: flatten the query by applying resolution steps to every atom against the rules in the unfolding program;
