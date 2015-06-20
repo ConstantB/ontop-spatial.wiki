@@ -70,11 +70,11 @@ Once we computed the strongly connected components, we have to check two things:
 
 If the query is found to be unsatisfiable, it is eliminated during evaluation as if it evaluated to the *false* atom (`OBDAVocabulary.FALSE`); if instead it is satisfiable, or if this test cannot show the query not to be (the algorithm is not complete), the original query is kept.
 
-This algorithm is not complete, since for example it treats variables as ranging over real numbers. This means that the Datalog query
+This algorithm is not complete, since for example it treats any number occurring in the query as a real number (Double). This means that the Datalog query
 ```prolog
 ans1(X) :- A(X), B(Y), 0 =< X =< 1, 0 =< Y =< 1, X != Y.
 ```
-would be classified as satisfiable, or better, as *not unsatisfiable*.
+would be classified as *not unsatisfiable*, even if the comparisons are not satisfiable if the variables range only over natural numbers.
 
 ## Test cases
 
