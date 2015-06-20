@@ -2,7 +2,7 @@ The code for this feature resides in the packages **ontop-reformulation-core**, 
 
 ### The unfolding
 
-More precisely, the changes are located in the ``it.unibz.krdb.obda.owlrefplatform.core.unfolding`` package; this package implements the generation of an SQL query for a given SPARQL query. As of now, the unfolding Java code incorporates the following steps:
+More precisely, the changes are located in the ``it.unibz.krdb.obda.owlrefplatform.core.unfolding`` package; this package implements the generation of an SQL query for a given SPARQL query. As of now (Ontop 1.15), the unfolding Java code incorporates the following steps:
 
 * *translation to Datalog*;
 * *flattening*: flatten the query by applying resolution steps to every atom against the rules in the unfolding program;
@@ -50,7 +50,9 @@ Given a conjunctive query, the first step is to *eliminate trivial inequalities*
 The elimination of atoms of the form `const1 (op) const2`, where `(op)` is an inequality operation, is done in the functions `evalEqNeq`, `evalGtLt` and `evalGteLte`; the elimination of atoms like `var = var` or `var != var` in the function `evalEqNeq`.
 In order to achieve so, I had to improve the existing functions, and create from scratch `evalGtLt` and `evalGteLte`.
 
-As the next step, all the atoms in the body are scanned in sequence. When an `and` predicate is encountered, it is flattened. In case of `or`s the current state of the algorithm is duplicated, and the same satisfiability check is run for both the possibilities of the arguments of the disjunction.
+As the next step, all the atoms in the body are scanned in sequence. When an `and` predicate is encountered, it is flattened.
+
+In case of `or`s, both the possibilities in the disjunction should be considered. Currently, when a disjunction occurs, the algorithm naively duplicates the current state of the algorithm (the graph built up to now, the body of the query, the disequality constraints, etc.) and runs recursively two satisfiability checks, one for each possibility among the arguments of the disjunction. This is exactly as in the case of an arbitrary propositional logic formula, when satisfiability is checked by exhaustively/recursively splitting/evaluating every disjunction. Of course this algorithm can take time exponential in the size of the length of the query, but usually the nesting and the occurrence of `or`s is limited.
 
 For each variable occurring in the body, the corresponding *minumum range* is built: by "minimum range" we mean the interval (at the beginning, the trivial one) that is consecutively shrinked while the constraints on the corresponding variable are scanned. As an example, at first the minimum range for the variable `x` is `[-inf, +inf]`; when the atom `x =< 1` is found in the body, the range is replaced by `[-inf, 1]`; and so forth. In order to represent minimum ranges in Java, the specific class `DoubleInterval` was created.
 
@@ -76,9 +78,11 @@ would be classified as satisfiable, or better, as *not unsatisfiable*.
 
 ## Test cases
 
-The test cases use a dummy ontology (OWL file) that declares concepts as `Gt3`, `Lt1`, `Gt3or5` (the intuition is that an individual should belong to this concept if it corresponds to some data that is respectively greater than 3, less than 1, greater than 3 or 5), and roles such as `Gt` and `Lt` (meaning that two individuals in that relation correspond to two pieces of data that are in the corresponding arithmetical relation). The data is from a schema of a dummy SQL table with one dummy column.
+The test cases use an ontology (OWL file) that declares concepts as `Lt1or2` or `Lt1orGt7` : the intuition is that an individual should belong to these concepts if it corresponds to some data that is respectively less-than-one-or-less-than-2, and less-than-1-or-greater-than-7. These concepts are useful since they allow to have queries with disjunctions occurring in them. In the ontology there are also the DataProperties`Gt`, `Lt`, etc. They are used at the same time as *roles* and as *properties*. This means that in a query can occur in the right hand side both a "materialized" individual (ex: `:obj1 :Gt :obj2`), meaning that the two individuals in that relation correspond to two pieces of data that are in the corresponding arithmetical relation; in the right hand side can also occur a value (ex: `:obj1 :Gt '2'^^xsd:int`), and the intended meaning from the mapping is similar.
 
-As usual the ontology, that can be found in `/ontop-quest-owlapi3/src/test/resources/comparisons/in.owl`, is loaded through `OWLOntologyManager`, while the OBDA data, that contains mapping declarations, can be found in `/ontop-quest-owlapi3/src/test/resources/comparisons/in.obda`; here the mappings in the Ontop mapping language consist of a source (an SQL query), and a target (RDF triples).
+The schema for the data is a dummy SQL table with one dummy column `COL`.
+
+As usual the ontology, that can be found in `/ontop-quest-owlapi3/src/test/resources/comparisons/in.owl`, is loaded through `OWLOntologyManager`, while the OBDA data, that contains the mapping declarations, can be found in `/ontop-quest-owlapi3/src/test/resources/comparisons/in.obda`; here the mappings in the Ontop mapping language consist of a source (an SQL query), and a target (RDF triples).
 
 In order to run the tests, an instance of the `QuestOWL` reasoner is created, and then new `QuestOWLStatement`s to execute the SPARQL queries that we want to unfold. If the SPARQL query is found to be unsatisfiable, then the unfolded SQL query should be the empty string.
 
