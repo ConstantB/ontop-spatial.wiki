@@ -5,13 +5,19 @@ The code for this feature resides in the packages **ontop-reformulation-core**, 
 More precisely, the changes are located in the ``it.unibz.krdb.obda.owlrefplatform.core.unfolding`` package; this package implements the generation of an SQL query for a given SPARQL query. As of now (Ontop 1.15), the unfolding Java code incorporates the following steps:
 
 * *translation to Datalog*;
+* *remove irrelevant rules* (non-answer queries);
+* *unfolding*<ul>
+<li>*compute partial evaluation*: resolve data atoms, unfold Joins and LeftJoins;
+<li>*enforce equalities*;
+</ul>
 * *flattening*: flatten the query by applying resolution steps to every atom against the rules in the unfolding program;
 * *replacing equivalences*: remove all references to class/properties with equivalents and replace them by the equivalents;
 * *normalization*: expand Joins;
 * *rewriting*: optimize the query with respect to *Sigma rules*;
 * *partial evaluation*: resolve atoms with unifiable rules in the unfolding program;<ul>
-<li>*remove irrelevant rules* (non-answer queries);
-  <li> *evaluate expressions*;
+<li>again *unfolding*;
+<li>again *remove irrelevant rules*;
+  <li> *evaluate boolean expressions*;
 </ul>
 
 The satisfiability of comparisons is checked during this last step, in particular in the function ``evaluateExpressions(CQIE)``, called as a last resort through ``ComparisonsSatisfiability.unsatisfiable(CQIE)``.
@@ -78,13 +84,13 @@ would be classified as *not unsatisfiable*, even if the comparisons are not sati
 
 ## Test cases
 
-The test cases use an ontology (OWL file) that declares concepts as `Lt1or2` or `Lt1orGt7` : the intuition is that an individual should belong to these concepts if it corresponds to some data that is respectively less-than-one-or-less-than-2, and less-than-1-or-greater-than-7. These concepts are useful since they allow to have queries with disjunctions occurring in them. In the ontology there are also the DataProperties`Gt`, `Lt`, etc. They are used at the same time as *roles* and as *properties*. This means that in a query can occur in the right hand side both a "materialized" individual (ex: `:obj1 :Gt :obj2`), meaning that the two individuals in that relation correspond to two pieces of data that are in the corresponding arithmetical relation; in the right hand side can also occur a value (ex: `:obj1 :Gt '2'^^xsd:int`), and the intended meaning from the mapping is similar.
+The test cases use an ontology (OWL file) that declares concepts as `Lt1or2` or `Lt1orGt7` : the intuition is that an individual should belong to these concepts if it corresponds to some data that is respectively less-than-one-or-less-than-2, and less-than-1-or-greater-than-7. These concepts are useful since they allow to have queries with disjunctions occurring in them. In the ontology there are also the predicates `Gt`, `Lt`, etc. They are used at the same time as *roles* and as (data) *properties*. This means that in a query can occur in the right hand side both a "materialized" individual (ex: `:obj1 :Gt :obj2`), meaning that the two individuals in that relation correspond to two pieces of data that are in the corresponding arithmetical relation; in the right hand side can also occur a value (ex: `:obj1 :Gt '2'^^xsd:int`), and the intended meaning from the mapping is similar.
 
 The schema for the data is a dummy SQL table with one dummy column `COL`.
 
 As usual the ontology, that can be found in `/ontop-quest-owlapi3/src/test/resources/comparisons/in.owl`, is loaded through `OWLOntologyManager`, while the OBDA data, that contains the mapping declarations, can be found in `/ontop-quest-owlapi3/src/test/resources/comparisons/in.obda`; here the mappings in the Ontop mapping language consist of a source (an SQL query), and a target (RDF triples).
 
-In order to run the tests, an instance of the `QuestOWL` reasoner is created, and then new `QuestOWLStatement`s to execute the SPARQL queries that we want to unfold. If the SPARQL query is found to be unsatisfiable, then the unfolded SQL query should be the empty string.
+In order to run the tests, an instance of the `QuestOWL` reasoner is created, and then new `QuestOWLStatement`s to execute the SPARQL queries that we want to unfold. If the SPARQL query is found to be unsatisfiable, then the unfolded SQL query will be the empty string.
 
 ## <a name="refs"></a>References
 * [1] Sha Guo et al: “Solving Satisfiability and Implication Problems in Database Systems”
