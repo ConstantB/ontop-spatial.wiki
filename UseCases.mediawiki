@@ -5,6 +5,7 @@ __TOC__
 * [http://modul.ac.at/departments/new-media-technology/ Modul University - New Media Technology]: RDB2RDF conversion of statistical tourism data using RDF Data Cube Vocabulary
 * [http://med.unsw.edu.au/ The University of New South Wales, Australia]: OBDA is utilized on research for Primary Health Care Informatics at Faculty of Medicine. 
 * [http://www.sts.tu-harburg.de/ Hamburg University of Technology (TUHH), Germany]: OBDA is used for continous queries on data streams. 
+* [http://en.psu.ru/ Perm State University, Russia]: enhancing legacy information systems with a natural language query interface service; automating OBDA frameworks configuration.
 
 = Industry =
 * [http://www.nuance.com/index.htm Nuance]: Developing a semi-automatic matching approach which recommends new and modified data-integration rules to the user. 
