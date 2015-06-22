@@ -1,29 +1,42 @@
 
-OBS Project Report
-===================
+<h1 style="text-align: center;">
+  OBS Project Report<br>
+  <div style="font-size: 0.6em;">Nika Pona</div>
+  <div style="font-size: 0.4em;">23.04.2015</div>
+
+</h1>
 
 
-##Backround and goal
+###Aim of the project
 
-####Goal:
+In Ontop system one queries the data using SPARQL query language. SPARQL queries are then optimized through Datalog rewriting and then translated into simpler SQL queries. Currently many SPARQL functions are not supported. The goal of my project was to implement some missing functions and create tests for them. The implementation involved extending classes for Datalog translation and SQL generation. The latter process is quite complex since functions on strings and hash functions are implemented differently in various SQL dialects. I tested the implemented functions on an H2 and PostgreSQL database with simple Books ontology and corresponding mappings.
 
-The goal of this project was to familiarize with Ontop system and implement some missing features.
+###Contribution
 
-##Contribution
+I implemented translation of SPARQL functions to SQL on strings, numerics, date and time and hash functions in ``SparqAlgebraToDatalogTranslator.java`` and created tests on H2 and PostgreSQL databases. The latter also allowed to detect some mistakes done in functions implemented earlier.
 
-I implemented translation of SPARQL functions on strings, numerics, date and time and hash functions in ``SparqAlgebraToDatalogTranslator.java``.
+To implement the functions I had to make changes in the following classes:
 
-Changes |
---------|
 `OBDAVocabulary.java` |
 `OBDADataFactory.java`|
 `OBDADataFactoryImpl.java`|
 `SparqAlgebraToDatalogTranslator.java` |
-`SQLGenrator.java`|
+`SQLGenerator.java`|
+
+Since functions are treated differently in some dialects, I had to change the dialect adapters as well:
+
 `SQLDialectAdapter.java` |
+`SQL99DialectAdapter.java` |
+`H2SQlDialectAdapter.java` |
+`PostgreSQLDialectAdapter.java` |
+`MySQLDialectAdapter.java` |
+`TeiidSQLDialectAdapter.java` |
+`DB2SQLDialectAdapter.java` |
+`SQLServerDialectAdapter.java` |
 
+One can see the list of avaliable SPARQL functions and their description here: http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#SparqlOps. Below I list the functions I implemented and provide a table summarizing the differences in their implementation within different SQL dialects.
 
-###Functions on strings
+####Functions on strings
 
 ~~~java
 xsd:integer  STRLEN(string literal str)
@@ -38,7 +51,7 @@ simple literal ENCODE_FOR_URI(string literal ltrl)
 
 ####Boolean functions on strings
 
-~~~
+~~~java
 xsd:boolean  STRENDS(string literal arg1, string literal arg2)
 xsd:boolean  STRSTARTS(string literal arg1, string literal arg2)
 xsd:boolean  CONTAINS(string literal arg1, string literal arg2)
@@ -46,29 +59,33 @@ xsd:boolean  CONTAINS(string literal arg1, string literal arg2)
 
 ####Functions on RDF tems
 
-~~~
+~~~java
 simple literal  STRUUID()
 ~~~
 
-###Dialect Adapters:
+####Dialect Adapters
 
-SPARQL function | SQL 99               | MySQL          |H2           |  
-----------------|----------------------|----------------|-------------|
-STRLEN()        | LENGTH()             | CHAR_LENGTH()  |SQL99        |  
-SUBSTR()        | SUBSTR()             | SQL99          |SQL99        |  
-UCASE(), LCASE()| UPPER(), LOWER()     | SQL99          |SQL99        |
-STRBEFORE()     | LEFT(),CHARINDEX()   | LEFT(),INSTR() |SQL99        |
-STRAFTER()      | ???, REGEX_REPLACE() |                |             |
-ENCODE_FOR_URI()| use REPLACE()        | SQL99          |SQL99        |
-UUID()          | UUID()               | none           |RANDOM_UUID()|
-STRENDS()       | CHARINDEX(),LENGTH() | CHAR_LENGTH(),INSTR() | SQL99|
-STRSTARTS()     | RIGHT(),LENGTH()     | CHAR_LENGTH(),RIGHT() | SQL99|
-CONTAINS()      | CHARINDEX()          | INSTR()        | SQL99|
+In the SQL dialect column I list function I used in implementation. To see the actual implementation consult the corresponding SQL Adapter class: https://github.com/akinanop/ontop/tree/ad9ac2386c99e92ab215857574e2b149cc91cfbf/reformulation-core/src/main/java/it/unibz/krdb/obda/owlrefplatform/core/queryevaluation.
+
+SPARQL  | SQL99/SQLServer               | MySQL          |H2           | PostgreSQL
+----------------|----------------------|----------------|-------------|------------
+STRLEN()        | LENGTH()             | CHAR_LENGTH()  |SQL99        |  CHAR_LENGTH()
+SUBSTR()        | SUBSTR()             | SQL99          |SQL99        |  SQL99
+UCASE(), LCASE()| UPPER(), LOWER()     | SQL99          |SQL99        | SQL99
+STRBEFORE()     | LEFT(),CHARINDEX()   | INSTR() |SQL99        | POSITION()
+STRAFTER()      | REGEX_REPLACE()      |   N/A             | SQL99     | SQL99
+ENCODE_FOR_URI()| REPLACE()        | SQL99          |SQL99        | SQL99
+UUID()          | UUID()               | N/A           |RANDOM_UUID()| SQL99
+STRENDS()       | CHARINDEX(),LENGTH() | CHAR_LENGTH(),INSTR() | SQL99| CHAR_LENGTH(), POSITION()
+STRSTARTS()     | RIGHT(),LENGTH()     | CHAR_LENGTH(),RIGHT() | SQL99|CHAR_LENGTH()
+CONTAINS()      | CHARINDEX()          | INSTR()        | SQL99| POSITION()
 
 
-Dialects comparison table: http://en.wikibooks.org/wiki/SQL_Dialects_Reference/Functions_and_expressions/String_functions.
+Here is an incomplete, but useful table of dialects functions on strings comparison: http://en.wikibooks.org/wiki/SQL_Dialects_Reference/Functions_and_expressions/String_functions.
 
-###Numeric functions
+####Numeric functions
+
+Numeric functions are uniform across SQL dialects and programming languages, thus their implementation was quite straightforward.
 
 ~~~
 numeric  ABS (numeric term)
@@ -78,13 +95,11 @@ numeric  FLOOR (numeric term)
 xsd:double  RAND ( )
 ~~~
 
-####Dialect Adapters:
-
-Numeric functions are uniform across SQL dialects.
-
 ###Hash functions
 
-~~~
+Most dialects support just one hash algorithm.
+
+~~~java
 simple literal  MD5 (xsd:string arg)
 simple literal  SHA1 (xsd:string arg)
 simple literal  SHA256 (xsd:string arg)
@@ -104,39 +119,28 @@ DB2| None
 
 ###Functions on Date and Time
 
-Useful link: http://en.wikibooks.org/wiki/SQL_Dialects_Reference/Functions_and_expressions/Date_and_time_functions.
+These are also uniform across dialect with the exception for timezone extraction. See this wiki page: http://en.wikibooks.org/wiki/SQL_Dialects_Reference/Functions_and_expressions/Date_and_time_functions.
 
-
-DB |Built-in functions on date and time:| Syntax (timzone)
+DB |Built-in functions on date and time:| Syntax
 ---|------------------------------------|-------
+SQL99| all|  EXTRACT(... FROM ... )
 H2 | all except Timezone | EXTRACT(... FROM ... )
-Postgress | all | EXTRACT(TIMEZONE FROM  ...)
-SQL Server| all | DATEPART(TZoffset, ...)
-Oracle|  EXTRACT(TIMEZONE_ABBR FROM  ...)
+Postgress | all | EXTRACT(... FROM  ...)
+SQL Server| all | DATEPART(..., ...)
+Oracle| all |EXTRACT(... FROM  ...)
 MySQL| all except timezone | EXTRACT(... FROM ... )
-Teiid| all except timezone | In Teiid all date values are in the timezone of the server. (NOW())
-HSQLDB| all | -//-//-
-DB2| all | -//-//-
-
-
-##SQL Adapters for different dialects
-
-1. MySQL:
-2. SQL Server:
-3. H2:
-4. DB2:
-5. Teiid:
-6. PostgreSQL:
-7. Oracle:
+Teiid| all except timezone | EXTRACT(... FROM ... )
+HSQLDB| all | EXTRACT(... FROM ... )
+DB2| all | EXTRACT(... FROM ... )
 
 ##Test cases
 
-I reused Books ontology to create new test cases
+I extended Books ontology and mappings to create new test cases
 for the implemented functions on H2 database.
-See `BindTestWithFunctions.java`.
+See https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctions.java. Moreover, I made the same tests for PostgreSQL database to see how the dialect adapter works: `BindTestWithFunctionsPostgreSQL.java`. The tests show that the functions work as expected for H2, but there are some problems with PostgreSQL dialect adapter and previous translations.
+This is the database I used:
 
-~~~SQL
-
+```SQL
 
 CREATE TABLE books (
     id int NOT NULL,
@@ -159,7 +163,10 @@ ALTER TABLE books
 
 
 
-~~~
+```
 
-(See: `ontop-quest-owlapi3/src/test/resources/test/
-  bind/sparqlBindWithFns-create-h2.sql`).
+####Summary of the outcome
+
+* all functions on strings, numerics, date and time and hash functions specified implemented and tested for H2 dialect
+* dialect adapaters completed for MySQL and PostgreSQL
+* tests on PostgreSQL database shown that there are some mistakes made in the code previously
