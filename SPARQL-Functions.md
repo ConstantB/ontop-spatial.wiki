@@ -68,7 +68,7 @@ In columns corresponding to SQL dialects I list functions I used in implementati
 SPARQL  | SQL99/SQLServer               | MySQL          |H2           | PostgreSQL
 ----------------|----------------------|----------------|-------------|------------
 STRLEN()        | LENGTH()             | CHAR_LENGTH()  |SQL99        |  CHAR_LENGTH()
-SUBSTR()        | SUBSTR()             | SQL99          |SQL99        |  SQL99
+SUBSTR()        | SUBSTR()             | SQL99          |SQL99        |  SUBSTRING(... FROM ... FOR)
 UCASE(), LCASE()| UPPER(), LOWER()     | SQL99          |SQL99        | SQL99
 STRBEFORE()     | LEFT(),CHARINDEX()   | INSTR() |SQL99        | POSITION()
 STRAFTER()      | REGEX_REPLACE()      |   N/A             | SQL99     | SQL99
@@ -157,16 +157,12 @@ INSERT INTO books VALUES (4, 'The Logic Book: Introduction, Second Edition', 10,
 
 ALTER TABLE books
     ADD CONSTRAINT books_pkey PRIMARY KEY (id);
-
-
-
 ```
 
-You can see the tests here: [BindTestWithFunctions]( https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctions.java). Moreover, I made the same tests for PostgreSQL database to see how the dialect adapter works: [BindTestWithFunctionsPostgreSQL]( https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctionsPostgreSQL.java). The tests show that the functions work as expected for H2, but there is one problem with PostgreSQL (see testStrStarts in the above file).
-
+You can see the tests here: [BindTestWithFunctions]( https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctions.java). Moreover, I made the same tests for PostgreSQL database to see how the dialect adapter works: [BindTestWithFunctionsPostgreSQL]( https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctionsPostgreSQL.java). The tests show that the functions work as expected for H2 and PostgreSQL.
 ###Summary of the outcome
 
 * Functions on Strings, Numerics, Date and Time, as well as Hash functions [specified](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#SparqlOps) are implemented and tested for H2 and PostgreSQL dialect and ready to be used;
 * Dialect adapaters for Date/Time and Hash functions are completed and ready to be tested for all dialects;
-* Dialect adapters for functions on Strings are ready for SQLServer, MySQL and PostgreSQL dialects;
+* Dialect adapters for functions on Strings are ready to be tested for SQLServer and MySQL dialects;
 
