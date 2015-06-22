@@ -93,7 +93,7 @@ numeric  FLOOR (numeric term)
 xsd:double  RAND ( )
 ~~~
 
-###Hash functions
+####Hash functions
 
 Most dialects support just one hash algorithm, so the default behavior is to throw an error.
 
@@ -115,7 +115,7 @@ Teiid| None
 HSQLDB| None
 DB2| None
 
-###Functions on Date and Time
+####Functions on Date and Time
 
 Functions on Date and Time are mostly uniform across SQL dialects with the exception for timezone extraction.
 
@@ -131,7 +131,7 @@ Teiid| all except timezone | N/A
 HSQLDB| all | EXTRACT(TIMEZONE_HOUR FROM ... )
 DB2| all | EXTRACT(TIMEZONE_HOUR FROM ... )
 
-##Test cases
+###Test cases
 
 I extended Books ontology and mappings to create new test cases for the implemented functions on H2 database.
 
@@ -165,7 +165,7 @@ ALTER TABLE books
 You can see the tests here: [BindTestWithFunctions]( https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctions.java). Moreover, I made the same tests for PostgreSQL database to see how the dialect adapter works: [BindTestWithFunctionsPostgreSQL]( https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctionsPostgreSQL.java). The tests show that the functions work as expected for H2, but there are some problems with PostgreSQL dialect adapter and previous translations.
 
 
-####Summary of the outcome
+###Summary of the outcome
 
 * Functions on Strings, Numerics, Date and Time, as well as Hash functions [specified](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#SparqlOps) are implemented and tested for H2 dialect and ready to be used;
 * Dialect adapaters for Date/Time and Hash functions are completed and ready to be tested for all dialects;
