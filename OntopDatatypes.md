@@ -21,11 +21,10 @@ This datatype describes instances identified by the combination of a date and a 
 
       [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
 
-* **xsd:dateTimeStamp** a specific date and time in the format: 
+* **xsd:dateTimeStamp** a specific date and time in the format. Its only difference from dateTime is that the time zone expression is required at the end of the value: 
 
        [-]CCYY-MM-DDThh:mm:ssZ | [-]CCYY-MM-DDThh:mm:ss(+|-)hh:mm 
 
-Its only difference from dateTime is that the time zone expression is required at the end of the value. 
 
 ### Not supported yet:
 
