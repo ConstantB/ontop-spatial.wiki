@@ -167,6 +167,7 @@ ALTER TABLE books
 
 ####Summary of the outcome
 
-* all functions on strings, numerics, date and time and hash functions specified implemented and tested for H2 dialect
-* dialect adapaters completed for MySQL and PostgreSQL
-* tests on PostgreSQL database shown that there are some mistakes made in the code previously
+* Functions on Strings, Numerics, Date and Time, as well as Hash functions [specified](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#SparqlOps) are implemented and tested for H2 dialect and ready to be used;
+* Dialect adapaters for Date/Time and Hash functions are completed and ready to be tested for all dialects;
+* Dialect adapters for functions on Strings are ready for SQLServer, MySQL and PostgreSQL dialects;
+* A test on PostgreSQL database has shown that there are bugs in Dialect Adapter, which have to be fixed before any further tests can be done. 
