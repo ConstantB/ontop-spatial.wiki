@@ -9,7 +9,7 @@
 
 ###Aim of the project
 
-In Ontop system one queries the data using SPARQL query language. SPARQL queries are then optimized through Datalog rewriting and then translated into simpler SQL queries. Currently many SPARQL functions are not supported. The goal of my project was to implement some missing functions and create tests for them. The implementation involved extending classes for Datalog translation and SQL generation. The latter process is quite complex since functions on strings and hash functions are implemented differently in various SQL dialects. I tested the implemented functions on an H2 and PostgreSQL database with simple Books ontology and corresponding mappings. To see the changes I made click [here](https://github.com/ontop/ontop/compare/master...akinanop:master) or go to https://github.com/akinanop/ontop. 
+In Ontop system one queries the data using SPARQL query language. SPARQL queries are then optimized through Datalog rewriting and then translated into simpler SQL queries. Currently many SPARQL functions are not supported. The goal of my project was to implement some missing functions and create tests for them. The implementation involved extending classes for Datalog translation and SQL generation. The latter process is quite complex since functions on strings and hash functions are implemented differently in various SQL dialects. I tested the implemented functions on an H2 and PostgreSQL database with simple Books ontology and corresponding mappings. To see the changes I made click [here](https://github.com/ontop/ontop/compare/master...akinanop:master) ("Files Changed") or go to https://github.com/akinanop/ontop. 
 
 ###Contribution
 
