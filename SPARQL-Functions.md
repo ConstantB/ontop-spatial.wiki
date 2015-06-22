@@ -1,6 +1,6 @@
 
-<h2 style="text-align: center;">
-  OBS Project Report<br> </h2>
+<h1 style="text-align: center;">
+  OBS Project Report<br> </h1>
   <div style="font-size: 0.9em; text-align: center;">Nika Pona</div>
   <div style="font-size: 0.9em;text-align: center;">23.04.2015</div>
 
@@ -13,7 +13,7 @@ In Ontop system one queries the data using SPARQL query language. SPARQL queries
 
 ###Contribution
 
-I implemented SPARQL functions on Strings, Numerics, Date and Time, as well as Hash functions, which are from called in  [SparqlAlgebraToDatalogTranslator](https://github.com/akinanop/ontop/blob/master/reformulation-core/src/main/java/it/unibz/krdb/obda/owlrefplatform/core/translator/SparqlAlgebraToDatalogTranslator.java). I made changes in the following classes:
+I implemented SPARQL functions on Strings, Numerics, Date and Time, as well as Hash functions, which are called in  [SparqlAlgebraToDatalogTranslator](https://github.com/akinanop/ontop/blob/master/reformulation-core/src/main/java/it/unibz/krdb/obda/owlrefplatform/core/translator/SparqlAlgebraToDatalogTranslator.java). I made changes in the following classes:
 
 `OBDAVocabulary.java` |
 `OBDADataFactory.java`|
