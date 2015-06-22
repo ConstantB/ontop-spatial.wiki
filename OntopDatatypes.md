@@ -21,13 +21,13 @@ This datatype describes instances identified by the combination of a date and a 
 
       [-]CCYY-MM-DDThh:mm:ss[Z|(+|-)hh:mm]
 
-### Not supported yet:
-
 * **xsd:dateTimeStamp** a specific date and time in the format: 
 
        [-]CCYY-MM-DDThh:mm:ssZ | [-]CCYY-MM-DDThh:mm:ss(+|-)hh:mm 
 
 Its only difference from dateTime is that the time zone expression is required at the end of the value. 
+
+### Not supported yet:
 
 * **rdf:PlainLiteral**
 An rdf:PlainLiteral lexical form is a string of the form "abc@langTag" where "abc" is an arbitrary (possibly empty) string, and "langTag" is either the empty string or a (not necessarily lowercase) language tag.
