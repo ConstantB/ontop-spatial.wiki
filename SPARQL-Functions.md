@@ -162,12 +162,11 @@ ALTER TABLE books
 
 ```
 
-You can see the tests here: [BindTestWithFunctions]( https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctions.java). Moreover, I made the same tests for PostgreSQL database to see how the dialect adapter works: [BindTestWithFunctionsPostgreSQL]( https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctionsPostgreSQL.java). The tests show that the functions work as expected for H2, but there are some problems with PostgreSQL dialect adapter and previous translations.
-
+You can see the tests here: [BindTestWithFunctions]( https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctions.java). Moreover, I made the same tests for PostgreSQL database to see how the dialect adapter works: [BindTestWithFunctionsPostgreSQL]( https://github.com/akinanop/ontop/blob/ad9ac2386c99e92ab215857574e2b149cc91cfbf/quest-owlapi3/src/test/java/it/unibz/krdb/obda/reformulation/tests/BindTestWithFunctionsPostgreSQL.java). The tests show that the functions work as expected for H2, but there is one problem with PostgreSQL (see testStrStarts in the above file).
 
 ###Summary of the outcome
 
-* Functions on Strings, Numerics, Date and Time, as well as Hash functions [specified](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#SparqlOps) are implemented and tested for H2 dialect and ready to be used;
+* Functions on Strings, Numerics, Date and Time, as well as Hash functions [specified](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#SparqlOps) are implemented and tested for H2 and PostgreSQL dialect and ready to be used;
 * Dialect adapaters for Date/Time and Hash functions are completed and ready to be tested for all dialects;
 * Dialect adapters for functions on Strings are ready for SQLServer, MySQL and PostgreSQL dialects;
-* A test on PostgreSQL database has shown that there are bugs in Dialect Adapter, which have to be fixed before any further tests can be done.
+
