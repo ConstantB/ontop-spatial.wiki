@@ -9,19 +9,17 @@
 
 ###Aim of the project
 
-In Ontop system one queries the data using SPARQL query language. SPARQL queries are then optimized through Datalog rewriting and then translated into simpler SQL queries. Currently many SPARQL functions are not supported. The goal of my project was to implement some missing functions and create tests for them. The implementation involved extending classes for Datalog translation and SQL generation. The latter process is quite complex since functions on strings and hash functions are implemented differently in various SQL dialects. I tested the implemented functions on an H2 and PostgreSQL database with simple Books ontology and corresponding mappings.
+In Ontop system one queries the data using SPARQL query language. SPARQL queries are then optimized through Datalog rewriting and then translated into simpler SQL queries. Currently many SPARQL functions are not supported. The goal of my project was to implement some missing functions and create tests for them. The implementation involved extending classes for Datalog translation and SQL generation. The latter process is quite complex since functions on strings and hash functions are implemented differently in various SQL dialects. I tested the implemented functions on an H2 and PostgreSQL database with simple Books ontology and corresponding mappings. To see the changes I made click [here](https://github.com/ontop/ontop/compare/master...akinanop:master) or go to https://github.com/akinanop/ontop. 
 
 ###Contribution
 
-I implemented translation of SPARQL functions to SQL on strings, numerics, date and time and hash functions in ``SparqAlgebraToDatalogTranslator.java`` and created tests on H2 and PostgreSQL databases. The latter also allowed to detect some mistakes done in functions implemented earlier.
-
-To implement the functions I had to make changes in the following classes:
+I implemented translation of SPARQL functions to SQL on strings, numerics, date and time and hash functions in [SparqlAlgebraToDatalogTranslator.java](https://github.com/akinanop/ontop/blob/master/reformulation-core/src/main/java/it/unibz/krdb/obda/owlrefplatform/core/translator/SparqlAlgebraToDatalogTranslator.java). To implement the functions I had to make changes in the following classes:
 
 `OBDAVocabulary.java` |
 `OBDADataFactory.java`|
 `OBDADataFactoryImpl.java`|
 `SparqAlgebraToDatalogTranslator.java` |
-`SQLGenerator.java`|
+`SQLGenerator.java`
 
 Since functions are treated differently in some dialects, I had to change the dialect adapters as well:
 
@@ -32,9 +30,11 @@ Since functions are treated differently in some dialects, I had to change the di
 `MySQLDialectAdapter.java` |
 `TeiidSQLDialectAdapter.java` |
 `DB2SQLDialectAdapter.java` |
-`SQLServerDialectAdapter.java` |
+`SQLServerDialectAdapter.java` 
 
-One can see the list of avaliable SPARQL functions and their description here: http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#SparqlOps. Below I list the functions I implemented and provide a table summarizing the differences in their implementation within different SQL dialects.
+
+
+One can see the list of avaliable SPARQL functions and their description here: http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#SparqlOps. Below I list the functions I implemented and provide a table summarizing the differences in their implementation within various SQL dialects.
 
 ####Functions on strings
 
@@ -81,7 +81,7 @@ STRSTARTS()     | RIGHT(),LENGTH()     | CHAR_LENGTH(),RIGHT() | SQL99|CHAR_LENG
 CONTAINS()      | CHARINDEX()          | INSTR()        | SQL99| POSITION()
 
 
-Here is an incomplete, but useful table of dialects functions on strings comparison: http://en.wikibooks.org/wiki/SQL_Dialects_Reference/Functions_and_expressions/String_functions.
+Here is an incomplete, but useful table of functions on strings for SQL dialects: http://en.wikibooks.org/wiki/SQL_Dialects_Reference/Functions_and_expressions/String_functions.
 
 ####Numeric functions
 
