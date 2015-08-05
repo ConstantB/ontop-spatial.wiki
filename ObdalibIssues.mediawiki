@@ -67,12 +67,12 @@ This will sometimes not work, when SomeClass will have multiple mappings to reas
 *'''URI''' with a hierarchical directory path of the form directory/directory/.../name are supported if we use them without prefix or with complete prefix. Example we can query <code> <http://en.wikipedia.org/wiki/BMW_7_Series#section/help></code> using it as it is  or with a complete prefix as:
 <ol>
 <pre>
-PREFIX bmwSection:http://en.wikipedia.org/wiki/BMW_7_Series#section/
+PREFIX bmwSection: http://en.wikipedia.org/wiki/BMW_7_Series#section/
 SELECT * WHERE {?x ?y bmwSection:help}
 </pre> 
 It is not supported the form:
 <pre>
-PREFIX bmw:http://en.wikipedia.org/wiki/BMW_7_Series#
+PREFIX bmw: http://en.wikipedia.org/wiki/BMW_7_Series#
 SELECT * WHERE {?x ?y bmw:section/help} 
 </pre> 
 </ol>
