@@ -20,12 +20,14 @@ This will create a table in the database <dbname>, with the same name as the sha
 4. **Now add mappings**! Now the ontology and the mappings can be created as in the default case of ontop 
 5. Run geospatial queries! For example, 
 _Select the geometries of ports_
+
+```
 select distinct ?geo where {
                 ?x lgd:landUse lgd:port .
                 ?x geo:asWKT ?geo .
                 ?x1 geo:asWKT ?geo1 .
                 FILTER(<http://www.opengis.net/def/function/geosparql/sfIntersects>(?geo,?geo1))};
-
+```
 
  
 
