@@ -8,12 +8,14 @@ First, for the sake of the example, we will use the following shapefiles about [
 3. Import the shpfile to the database <dbname> using the shp2pgsql tool: 
 `shp2pgsql -I -s 4326 <path-to-shapefile>` > <dump-name>.sql
 
+The -I argument means that an R-tree index will be used on the geometry column of the table. The -s argument is the SRID of the geometries (**ATTENTION**: be sure that you provide the correct SRID or your geometries will not be represented correctly! 4326 is the srid for the world geodetic system (WGS84)). In most cases, the data provider mentions also the Coordinate reference system in which the geometries are represented.
+
 This step assumes that the database <dbname> already exists. If you do not want to import the shapefile as a table in an existing database (e.g., to, possibly, add it to an existing dataset), you should have created a database named <dbnaem> before and it should be spatially enabled, i.e., the postgis extension should be created for that database (`CREATE EXTENSION postgis;`). Then you can perform the step described above. 
 
 Next, Run the produced sql script <dump-name>.sql as follows: 
 `psql -d <dbname> -f <dump-name>.sql`
 
-This will create a table in the database <dbname>, with the same name as the shapefile name, and every column of that table will have the same name as the respective attribute of the shapefile. 
+This will create a table in the database <dbname>, with the same name as the shapefile name, and every column of that table will have the same name as the respective attribute of the shapefile. Note that an "extra" column is added: The geometry column where geometries are stored.
 
 4. **Now add mappings**! Now the ontology and the mappings can be created as in the default case of ontop 
 5. Run geospatial queries! For example, 
