@@ -6,7 +6,7 @@ First, for the sake of the example, we will use the following shapefiles about [
 1. Download the data provided in the link above
 2. Make sure you have  permissions to access the shapefiles in the folder you just extracted. 
 3. Import the shpfile to the database <dbname> using the shp2pgsql tool: 
-`shp2pgsql -I -s 4326 <path-to-shapefile>` > <dump-name>.sql
+`shp2pgsql -I -s 4326 <path-to-shapefile> > <dump-name>.sql`
 
 The -I argument means that an R-tree index will be used on the geometry column of the table. The -s argument is the SRID of the geometries (**ATTENTION**: be sure that you provide the correct SRID or your geometries will not be represented correctly! 4326 is the srid for the world geodetic system (WGS84)). In most cases, the data provider mentions also the Coordinate reference system in which the geometries are represented.
 
